@@ -1,0 +1,25 @@
+- id: u01
+  sida: "2"
+  sammanhang: "Naturvårdsverkets handläggare till Regeringskansliet den 6 september 2026, om frågorna från producenten, hela meddelandet utom hälsning och underskrift."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Jag kommer behöva ta dessa frågor till jurister och diskutera internt innan vi svarar. Hur avser ni svara på de sistnämnda?
+  relaterat: [u02, u03]
+
+- id: u02
+  sida: "2"
+  sammanhang: "Regeringskansliet till Naturvårdsverkets handläggare den 7 september 2026. Svaret gäller producentens fråga 7, som citeras först i meddelandet."
+  amnen: [sma-producenter]
+  text: |-
+    Jag tänker på omnibusen och CEA – det är ju möjligheter på EU-nivå.
+    På nationell nivå vet jag inte – det beror på vad ni ser för möjligheter eller skulle det behövas ett regeringsuppdrag?
+  relaterat: [u01, u03]
+
+- id: u03
+  sida: "1"
+  sammanhang: "Naturvårdsverkets handläggare till Regeringskansliet den 7 september 2026, svar på meddelandet i u02, första och andra stycket."
+  amnen: [arsavgift, ovriga-avgifter, sma-producenter, likabehandling]
+  text: |-
+    Instämmer.
+    Nationella - vi håller på och tittar på det. Tror det är svårt att reglera de admin avgifterna PRO tar… Det finns ju visst arbete som PRO behöver göra lika för alla producenter, oavsett hur mycket de tillhandahåller och därför är det skäligt att denna kostnad är samma för alla producenter oavsett volymerna producenten tillhandahåller. (arbete såsom rapportera till NV kvartalsvis, lägga upp producenter i systemen mm).
+  relaterat: [u01, u02]
