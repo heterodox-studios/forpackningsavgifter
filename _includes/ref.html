@@ -1,0 +1,2 @@
+{%- comment -%} A source reference after a sentence: [label], linked to the source page, or to one extract when include.u is given. {%- endcomment -%}
+<span class="ref">[<a href="{{ '/referens/' | append: include.id | append: '/' | relative_url }}{% if include.u %}#{{ include.u }}{% endif %}">{{ include.t }}</a>]</span>

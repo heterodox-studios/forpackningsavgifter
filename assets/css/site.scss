@@ -157,3 +157,12 @@ code.hash { font-size: 0.8rem; }
 .ordlista dd p { margin: 0.2rem 0; }
 a.term { color: inherit; text-decoration: none; }
 a.term abbr[title] { text-decoration: underline dotted var(--violet); }
+
+// Fee explainer
+.fokus { display: inline-block; vertical-align: middle; font-size: 0.75rem; font-weight: 600; padding: 0.1rem 0.5rem; border-radius: 999px; border: 1px solid var(--muted); color: var(--muted); margin-left: 0.4rem; }
+.fokus.i-fokus { border-color: var(--raspberry); background: var(--pink-bg); color: var(--raspberry); }
+p > .fokus:first-child, p .fokus { margin-left: 0; }
+.avgift { border-top: 1px solid var(--rule); margin-top: 1.5rem; scroll-margin-top: 1rem; }
+.vem { color: var(--muted); font-size: 0.95rem; }
+.ref { font-size: 0.85rem; white-space: nowrap; }
+.innehall { padding-left: 1.2rem; }
