@@ -1,0 +1,14 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Naturvårdsverkets svar den 1 december 2026, hela svaret utom hälsning, underskrift och upplysningen om särskilt beslut."
+  amnen: [provning-och-tillsyn, publicering]
+  text: |-
+    En sammanställd handling av det slag som du begärt att få ta del av finns inte. Det är inte möjligt att tillmötesgå din begäran genom rutinbetonade åtgärder. Med stöd av 2 kap. 7 § tryckfrihetsförordningen avslås din begäran.
+    Det vi kan tillhandahålla är antal förpackningsproducenter per godkänd PRO som under 2025 inte rapporterat förpackningsmängder till Naturvårdsverket (se tabellen nedan). Observera att vissa företag är anslutna till mer än en PRO.
+  tabell:
+    - [PRO, Antal]
+    - [Näringslivets Producentansvar i Sverige AB, "650"]
+    - ["Näringslivets Producentansvar i Sverige AB, Returpack AB", "7"]
+    - ["Näringslivets Producentansvar i Sverige AB, TMResponsibility AB", "5"]
+    - [Returpack AB, "47"]
+    - [TMResponsibility AB, "47"]

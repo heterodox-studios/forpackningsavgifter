@@ -521,6 +521,22 @@
     Heterodox AB ger in en skrivelse till Klimat- och näringslivsdepartementet i ärende KN2025/02333, med kopia till Naturvårdsverket: förpackningsavgiften bör beräknas enbart efter mängd.
   sources: [kn-skrivelse-2026-11-24]
 
+- date: 2026-11-24
+  matter: "NV-26-114281"
+  spar: [mina-begaranden, handlingar]
+  typ: begaran
+  sv: >-
+    Heterodox AB begär ut de förpackningsmängder för 2025 som producenterna har rapporterat till Naturvårdsverket, utan namn men så att varje producents mängder går att föra samman, tillsammans med vilken organisation producenten har anlitat.
+  sources: [nv-26-114281-begaran]
+
+- date: 2026-12-01
+  matter: "NV-26-114281"
+  spar: [mina-begaranden, handlingar]
+  typ: handling
+  sv: >-
+    Naturvårdsverket avslår begäran: en sammanställning av det slaget finns inte och kan inte tas fram med rutinbetonade åtgärder. Verket redovisar i stället hur många anslutna producenter per organisation som inte har rapporterat förpackningsmängder för 2025, bland dem 650 hos enbart NPA och 47 hos enbart TMR.
+  sources: [nv-26-114281-svar, nv-26-114281-bekraftelse]
+
 - date: 2026-12-02
   matter: "NV-26-113396"
   spar: [mina-begaranden, handlingar]
@@ -528,6 +544,14 @@
   sv: >-
     Naturvårdsverket lämnar ut e-post med NPA och TMR, tillsynsrapporterna, tillsynsplanen för 2026 och Miljödepartementets promemoria från 2021. Verket skriver att det inte finns några rättsliga analyser eller föredragningar att lämna ut, och att tillsynen 2026 inte har haft fokus på avgifter. Beräkningar och analyser av avgifternas verkan avslås som potentiella handlingar.
   sources: [nv-26-113396-svar, nv-26-113396-epost-producent, nv-26-113396-epost-npa, nv-26-113396-epost-tmr, nv-25-052932-inspektionsrapport, nv-25-052925-tillsynsrapport, nv-25-057734-tillsynsplan-2026, m2021-02118-promemoria]
+
+- date: 2026-12-02
+  matter: "NV-26-114281"
+  spar: [mina-begaranden, handlingar]
+  typ: begaran
+  sv: >-
+    Följdfrågor om hur rapporterna kommer in till Naturvårdsverket och hur uppgifterna lagras, med begäran om befintlig dokumentation. Den 4 december bekräftar Naturvårdsverket att en begäran har kommit in under ett nytt ärendenummer, NV-26-116359.
+  sources: [nv-26-114281-fragor, nv-26-116359-bekraftelse]
 
 - date: 2026-12-04
   matter: "NV-26-113396"

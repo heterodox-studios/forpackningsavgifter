@@ -1040,3 +1040,48 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Allmän handling, bilaga till domstolens svar.
 - **Status** filed in M 6211-26
 
+## Begäran om allmän handling – förpackningsmängder per producent 2025
+
+- **id** `nv-26-114281-begaran`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-24
+- **SHA-256** `b09f87e21c7ab247c09d9f8b5483699ed49c348c0ad48d5e93c517c3075f67e1`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-114281
+
+## Bekräftelse av mottagande, NV-26-114281
+
+- **id** `nv-26-114281-bekraftelse`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-11-27
+- **SHA-256** `dec27fbcb5247739bce7c5f6531a4d375bcca25dab79119da66637e45520f1d0`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-114281
+
+## Svar: begäran avslås, med tabell över producenter som inte rapporterat 2025
+
+- **id** `nv-26-114281-svar`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-01
+- **SHA-256** `521d0b3702048a513d45c25564244c0a925b59dbf74a6b85377130d05cdaa7fd`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-114281
+
+## Frågor om hur rapporterna kommer in och lagras
+
+- **id** `nv-26-114281-fragor`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-02
+- **SHA-256** `c9fcfb8179994cb145a4f3d9cbd5070552d94d40fdc18e34c2ec1a9048f3cbae`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-114281
+
+## Mottagningsbekräftelse, NV-26-116359
+
+- **id** `nv-26-116359-bekraftelse`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-04
+- **SHA-256** `59156b94a5a7d4e8fa05bc824e06135a87919e96375fb30b81f2c01a7070d664`
+- **Terms** Allmän handling. Ärendet gäller troligen frågorna den 2 december 2026.
+- **Status** filed in NV-26-114281
+

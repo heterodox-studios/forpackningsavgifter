@@ -1697,3 +1697,80 @@
   filed: true
   matter: "M 6211-26"
   filed_on: 2026-11-18
+
+# --- NV-26-114281: förpackningsmängder per producent 2025
+
+- id: nv-26-114281-begaran
+  title: "Begäran om allmän handling – förpackningsmängder per producent 2025"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-11-24
+  sha256: "b09f87e21c7ab247c09d9f8b5483699ed49c348c0ad48d5e93c517c3075f67e1"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "NV-26-114281"
+  filed_on: 2026-11-24
+
+- id: nv-26-114281-bekraftelse
+  title: "Bekräftelse av mottagande, NV-26-114281"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-11-27
+  sha256: "dec27fbcb5247739bce7c5f6531a4d375bcca25dab79119da66637e45520f1d0"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-114281"
+  filed_on: 2026-11-27
+
+- id: nv-26-114281-svar
+  title: "Svar: begäran avslås, med tabell över producenter som inte rapporterat 2025"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-01
+  sha256: "521d0b3702048a513d45c25564244c0a925b59dbf74a6b85377130d05cdaa7fd"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-114281"
+  filed_on: 2026-12-01
+
+- id: nv-26-114281-fragor
+  title: "Frågor om hur rapporterna kommer in och lagras"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-12-02
+  sha256: "c9fcfb8179994cb145a4f3d9cbd5070552d94d40fdc18e34c2ec1a9048f3cbae"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "NV-26-114281"
+  filed_on: 2026-12-02
+
+- id: nv-26-116359-bekraftelse
+  title: "Mottagningsbekräftelse, NV-26-116359"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-04
+  sha256: "59156b94a5a7d4e8fa05bc824e06135a87919e96375fb30b81f2c01a7070d664"
+  terms: "Allmän handling. Ärendet gäller troligen frågorna den 2 december 2026."
+  public: false
+  filed: true
+  matter: "NV-26-114281"
+  filed_on: 2026-12-04
