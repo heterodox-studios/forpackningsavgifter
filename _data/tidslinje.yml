@@ -1,0 +1,126 @@
+# The chronological record, rendered at /tidslinje/.
+#
+# An entry is an event: something sent, received, decided or enacted. It exists
+# whether or not any page is written about it. Event dates live here and in a
+# page's `covers`, never in a backdated publication date.
+#
+# Only what the publishability rule allows: the document behind the entry must
+# be public, or sent to or received from an authority or court in a numbered
+# matter, or filed as a bilaga to such a submission. An entry that does not meet
+# that is absent, not commented out.
+#
+# Fields
+#   date     the date of the event (YYYY-MM-DD)
+#   matter   the matter, by name; "—" when none
+#   sv       one or two neutral sentences describing the event
+#   sources  optional list of source ids from _data/sources.yml
+
+- date: 2026-05-08
+  matter: "NV-26-047294"
+  sv: >-
+    Begäran om tillsyn av producentansvarsorganisationernas avgiftsstrukturer lämnas in till Naturvårdsverket.
+
+- date: 2026-07-03
+  matter: "NV-26-047294"
+  sv: >-
+    Naturvårdsverket avslutar tillsynsärendet.
+
+- date: 2026-07-03
+  matter: "NV-26-078676"
+  sv: >-
+    Begäran om dagboksblad och lista över juristhandlingar, 67 minuter efter att beslutet delgivits.
+
+- date: 2026-07-08
+  matter: "NV-26-078676"
+  sv: >-
+    Förtydligad begäran om samma handlingar.
+
+- date: 2026-07-09
+  matter: "NV-26-078676"
+  sv: >-
+    Begäran avslås. Sju mejl mellan handläggare och jurist anses inte vara allmänna handlingar.
+
+- date: 2026-07-20
+  matter: "M 6211-26"
+  sv: >-
+    Överklagande av beslutet ges in, på processuella grunder: upphävande och återförvisning.
+
+- date: 2026-07-20
+  matter: "NV-26-080836"
+  sv: >-
+    Begäran om utlämnande av NPA:s godkännandeakt.
+
+- date: 2026-07-20
+  matter: "NV-26-080838"
+  sv: >-
+    Begäran om utlämnande av TMR:s godkännandeakt.
+
+- date: 2026-07-20
+  matter: "NV-26-080840"
+  sv: >-
+    Diariesökning efter övriga ansökningar om godkännande.
+
+- date: 2026-07-22
+  matter: "NV-26-080836"
+  sv: >-
+    Akterna lämnas ut.
+
+- date: 2026-07-23
+  matter: "NV-26-022147"
+  sv: >-
+    Diariesökningen visar en tredje ansökan: Plaståtervinning i Wermland AB. Ansökan begärs ut.
+
+- date: 2026-07-27
+  matter: "NV-26-080838"
+  sv: >-
+    På frågan om TMR:s minsta debitering någonsin prövats svarar Naturvårdsverket: nej.
+
+- date: 2026-07-29
+  matter: "NV-26-080836"
+  sv: >-
+    Begäran om vad avgiftskomponenterna faktiskt består av.
+
+- date: 2026-07-31
+  matter: "NV-26-080836"
+  sv: >-
+    Naturvårdsverket svarar ja på motsvarande fråga för NPA, och att handlingarna inte innehåller någon närmare förklaring av hur avgiften byggts.
+
+- date: 2026-08-06
+  matter: "NV-26-084512"
+  sv: >-
+    Upplysning om det rättsliga läget kring volymoberoende avgiftskomponenter ges in i den pågående prövningen av PiW:s ansökan, med kvantitativ bilaga.
+
+- date: 2026-08-17
+  matter: "NV-26-084512"
+  sv: >-
+    Skrivelsen har registrerats som ett eget ärende i stället för att läggas i ansökningsakten.
+
+- date: 2026-08-31
+  matter: "NV-26-084512"
+  sv: >-
+    Svar till handläggaren om skrivelsens placering, med tre frågor och en synpunkt enligt 23 § och 26 § förvaltningslagen.
+
+- date: 2026-09-03
+  matter: "Joining a PRO"
+  sv: >-
+    Ansökan om anslutning görs hos NPA. Avtalspaketet kommer samma eftermiddag, osignerat.
+
+- date: 2026-09-04
+  matter: "NV-26-084512"
+  sv: >-
+    Enhetschefen bekräftar att skrivelsen kommit fram och utlovar återkoppling. Ingen av de tre frågorna besvaras.
+
+- date: 2026-09-07
+  matter: "Joining a PRO"
+  sv: >-
+    Frågor till NPA före undertecknande: proportionering, avtalstid, och om Gröna Punkten kan väljas bort.
+
+- date: 2026-09-10
+  matter: "M 6211-26"
+  sv: >-
+    Komplettering i målet ges in, med bilagorna M–Y.
+
+- date: 2026-09-10
+  matter: "NV-26-084512"
+  sv: >-
+    Rättelsenotis skickas in: bilagans siffror ligger lågt, eftersom den lägsta debiteringen om 500 kr inte var känd när den skrevs.
