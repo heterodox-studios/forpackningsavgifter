@@ -1,0 +1,13 @@
+# Corrections log, rendered at /rattelser/. Newest first.
+#
+# Every correction is published as a resolved entry: what was wrong, what it
+# says now, and why. An empty list is the correct state until the first error
+# is found.
+#
+# Fields (all required)
+#   date    when the correction was made (YYYY-MM-DD)
+#   where   the page, and the passage or figure, that changed
+#   was     what it said before
+#   now     what it says now
+#   why     the reason, with the source for the corrected version
+[]
