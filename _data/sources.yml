@@ -1,0 +1,102 @@
+# The source register. Every source the site cites, one entry per source.
+#
+# Nothing on the site may cite a source that is not listed here, and
+# scripts/check_publishable.rb enforces that. SOURCES.md is generated from this
+# file by scripts/gen_sources.rb: edit here, not there.
+#
+# Fields
+#   id         permanent slug; also the address /referens/<id>/
+#   title      as published
+#   publisher  who published or authored it; organisations by short form
+#   upphov     who wrote it: lagstiftare, myndighet, domstol, foretag, eu, egen.
+#              Decides hosting: company-authored documents are never hosted.
+#   kind       what it is: förordning, taxa, webbsida, avtal, e-post, beslut ...
+#   date       the document's own date, where it has one
+#   url        where the original can be read, when it is public
+#   retrieved  the date the copy behind the extracts was taken
+#   sha256     checksum of that copy
+#   wayback    Internet Archive capture. Required when public is true.
+#   terms      licence or terms the source was published under
+#   public     true when anyone can read it at url without asking
+#   filed      true when it was sent to, or received from, an authority or a
+#              court in a numbered matter, or filed as a bilaga to such a
+#              submission. Requires matter, date and sha256.
+#   matter     the matter it was filed in, by name
+#
+# A source that is neither public nor filed cannot be listed.
+
+- id: forordning-2022-1274
+  title: "Förordning (2022:1274) om producentansvar för förpackningar"
+  publisher: "Klimat- och näringslivsdepartementet"
+  upphov: lagstiftare
+  kind: förordning
+  date: 2022-06-30
+  url: "https://rkrattsbaser.gov.se/sfst?bet=2022%3A1274"
+  retrieved: 2026-12-04
+  wayback: "https://web.archive.org/web/20261204180453/https://rkrattsbaser.gov.se/sfst?bet=2022%3A1274"
+  terms: "Författningstext, fri att återge (1 kap. 1 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
+- id: avfallsdirektivet-2008-98
+  title: "Europaparlamentets och rådets direktiv 2008/98/EG om avfall (konsoliderad)"
+  publisher: "Europeiska unionen"
+  upphov: eu
+  kind: direktiv
+  date: 2008-11-19
+  url: "https://eur-lex.europa.eu/eli/dir/2008/98/oj"
+  retrieved: 2026-12-04
+  wayback: "https://web.archive.org/web/20261130015243/https://eur-lex.europa.eu/eli/dir/2008/98/oj"
+  terms: "© Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU"
+  public: true
+  filed: false
+
+- id: ppwr-2025-40
+  title: "Förordning (EU) 2025/40 om förpackningar och förpackningsavfall"
+  publisher: "Europeiska unionen"
+  upphov: eu
+  kind: förordning
+  date: 2024-12-19
+  url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
+  retrieved: 2026-12-04
+  wayback: "https://web.archive.org/web/20261203012456/https://eur-lex.europa.eu/eli/reg/2025/40/oj"
+  terms: "© Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU"
+  public: true
+  filed: false
+
+- id: npa-avgiftssidan
+  title: "Förpackningsavgifter (avgiftssidan på npa.se)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: webbsida
+  url: "https://npa.se/producentansvaret/forpackningsavgifter"
+  retrieved: 2026-12-04
+  wayback: "https://web.archive.org/web/20261204131408/https://npa.se/producentansvaret/forpackningsavgifter"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: tmr-prislista-2026-08
+  title: "PRISLISTA – avgifter fr.o.m. 2026-01-01 och 2027-01-01"
+  publisher: "TMR"
+  upphov: foretag
+  kind: prislista
+  url: "https://tmr.se/wp-content/uploads/2026/08/TMR_PRISLISTA_SE.pdf"
+  retrieved: 2026-12-04
+  sha256: "42d51f9a6b4e4b300ab54e7c862219ea6279f6a4a64fc2bdbb469c9d709ddd93"
+  wayback: "https://web.archive.org/web/20261204131350/https://tmr.se/wp-content/uploads/2026/08/TMR_PRISLISTA_SE.pdf"
+  terms: "© TMR. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: nv-producentansvarsorganisationer
+  title: "Producentansvarsorganisationer för förpackningar"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: webbsida
+  url: "https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/producentansvarsorganisationer-for-forpackningar/"
+  retrieved: 2026-12-04
+  wayback: "https://web.archive.org/web/20260510090447/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/producentansvarsorganisationer-for-forpackningar/"
+  terms: "© Naturvårdsverket. Citeras och arkiveras."
+  public: true
+  filed: false
