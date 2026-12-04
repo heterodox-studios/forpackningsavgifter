@@ -132,6 +132,29 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/relaterat 'u09'/, out)
   end
 
+  MISSPELT = "Näringslivets Producentansvar AB"
+
+  def misspelt_extract(extra = "")
+    "- id: u01\n  sida: \"1\"\n  sammanhang: S.\n  amnen: [avgift]\n  text: |-\n    Enligt #{MISSPELT}.\n#{extra}"
+  end
+
+  def test_misspelt_name_in_quoted_text_needs_a_note
+    ok, out = run_check(reference(misspelt_extract))
+    refute ok
+    assert_match(/add an anmarkning/, out)
+  end
+
+  def test_misspelt_name_in_quoted_text_with_a_note_passes
+    ok, out = run_check(reference(misspelt_extract("  anmarkning: Namnet står så i källan.\n")))
+    assert ok, out
+  end
+
+  def test_misspelt_name_outside_quoted_text_still_fails
+    ok, out = run_check(reference(misspelt_extract("  anmarkning: Står #{MISSPELT} i källan.\n")))
+    refute ok
+    assert_match(/is not the organisation's name/, out)
+  end
+
   def test_reusing_a_retired_id_fails
     ok, out = run_check(reference(extract("u01"), "- s1#u01\n"))
     refute ok

@@ -162,8 +162,18 @@ MISSPELLINGS = [
   "Näringslivets producentansvar AB",
   "Näringslivets Producentansvar AB"
 ].freeze
+# Verbatim extracts are exempt: a source may misspell a name, and the extract
+# reproduces it. Such an extract must carry an `anmarkning`, a note shown
+# after it on the page; that is checked with the extracts below. Every other
+# field of an extract file is still checked here.
 (content_files(%w[.md .html .yml .yaml .js])).each do |path|
   text = File.read(path, encoding: "UTF-8")
+  if rel(path).start_with?("_data/utdrag/")
+    list = YAML.safe_load(text, permitted_classes: [Date]) rescue nil
+    if list.is_a?(Array)
+      text = list.map { |u| u.is_a?(Hash) ? u.reject { |k, _| %w[text tabell].include?(k) }.values.flatten.join("\n") : u.to_s }.join("\n")
+    end
+  end
   MISSPELLINGS.each do |bad|
     err "#{rel(path)}: \"#{bad}\" is not the organisation's name." if text.include?(bad)
   end
@@ -346,7 +356,11 @@ Dir.glob(File.join(ROOT, "_data", "utdrag", "*.yml")).sort.each do |path|
     (u["relaterat"] || []).each do |r|
       err "#{label}##{id}: relaterat '#{r}' is not an extract in this file." unless ids.include?(r.to_s)
     end
-    if u["tabell"] && !(u["tabell"].is_a?(Array) && u["tabell"].all? { |row| row.is_a?(Array) })
+    quoted = [u["text"].to_s, u["tabell"].to_s].join("\n")
+if MISSPELLINGS.any? { |bad| quoted.include?(bad) } && u["anmarkning"].to_s.strip.empty?
+  err "#{label}##{id}: the quoted text misspells an organisation's name. Keep it verbatim and add an anmarkning giving the registered name."
+end
+if u["tabell"] && !(u["tabell"].is_a?(Array) && u["tabell"].all? { |row| row.is_a?(Array) })
       err "#{label}##{id}: tabell must be a list of rows."
     end
     current << "#{sid}##{id}"

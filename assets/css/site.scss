@@ -142,6 +142,8 @@ code.hash { font-size: 0.8rem; }
 .ankare { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .kopiera { font: inherit; font-size: 0.85rem; color: var(--violet); background: none; border: 1px solid var(--violet); border-radius: 0.3rem; padding: 0.05rem 0.5rem; cursor: pointer; }
 .sammanhang { color: var(--muted); font-size: 0.95rem; margin: 0.2rem 0; }
+.anmarkning { font-size: 0.95rem; border-left: 3px solid var(--muted); padding-left: 0.6rem; margin: 0.4rem 0; }
+.anmarkning .etikett { font-weight: 600; }
 .citat { margin: 0.5rem 0; padding: 0.5rem 1rem; border-left: 4px solid var(--raspberry); background: var(--pink-bg); }
 .citat p { margin: 0.4rem 0; }
 .tabell { overflow-x: auto; }
