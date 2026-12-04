@@ -42,6 +42,25 @@ The check refuses a public copy of a company-authored source, and a url on a pri
 
 `ruby scripts/check_links.rb` fetches every source with a `url` and reports each as Gone (404/410, or redirected to an unrelated page), Changed (SHA-256 differs; a warning only for HTML pages), Archive missing (the Wayback capture does not load), Could not check (server error, timeout, or the site refuses automated requests; each retried once) or OK. `--markdown FILE` also writes a report; `--only ID,ID` narrows it. It is a maintenance tool, not part of the check or the build, and exits 1 when anything is Gone, Changed or missing its archive.
 
+### Tariff files
+
+The calculator reads `_data/tariffer/<org>-<period>.yml`, one file per organisation and validity period. A file is committed only with figures checked against an archived source; the check refuses any empty (`null` or `~`) value in this folder.
+
+| Field | Meaning |
+|---|---|
+| `org` | `npa` or `tmr` |
+| `namn` | label in the price-set selector, e.g. `NPA 2027` |
+| `giltig_fran` | first day in force (YYYY-MM-DD) |
+| `giltig_till` | last day in force; leave the key out while the schedule has no end date |
+| `source_id` | the price list in `_data/sources.yml`; `utdrag` names its table extracts |
+| `per_kg` | SEK per kg excl. moms, by use (`privat`, `ej_privat`) and calculator category (see `_data/kategorier.yml`) |
+| `fasta_avgifter` | list of `{id, namn, kr_per_ar, valfri, utdrag}`; `valfri: true` marks a fee the producer can decline |
+| `minimiavgift` | `{kr, period: ar | kvartal, utdrag}`: the per-kilo fees for each period are topped up to `kr` |
+| `adminavgifter` | conditional charges (late reporting and the like), listed with their extract and not computed |
+| `bindning` | `{regel, uppsagningstid_manader, utdrag}`. `regel` is `kalenderaret_efter` (runs to the end of the calendar year after signing) or `tillsvidare` (notice runs whole calendar months after the month it is given) |
+
+`_data/statliga_avgifter.yml` holds the statutory fee paid to Naturvårdsverket, shown as its own line. The engine is `assets/js/kalkylator.js`; its tests run with `node --test test/` against invented schedules in `test/fixtures/`.
+
 ## Setup
 
 ```sh

@@ -1,0 +1,35 @@
+{
+  "_obs": "TEST DATA. Invented schedules for test/kalkylator.test.js; not any organisation's prices.",
+  "tariffer": [
+    {
+      "org": "alfa", "namn": "Alfa 2026", "giltig_fran": "2026-01-01", "giltig_till": "2026-12-31",
+      "source_id": "test",
+      "per_kg": { "privat": { "papper": 10, "plast": 20 }, "ej_privat": { "papper": 1 } },
+      "fasta_avgifter": [
+        { "id": "arsavgift", "namn": "Årsavgift", "kr_per_ar": 2000 },
+        { "id": "licens", "namn": "Licens", "kr_per_ar": 500, "valfri": true }
+      ],
+      "minimiavgift": { "kr": 500, "period": "ar" },
+      "adminavgifter": [],
+      "bindning": { "regel": "kalenderaret_efter", "uppsagningstid_manader": 6, "utdrag": "test#u01" }
+    },
+    {
+      "org": "alfa", "namn": "Alfa 2027", "giltig_fran": "2027-01-01",
+      "source_id": "test",
+      "per_kg": { "privat": { "papper": 12, "plast": 25 }, "ej_privat": { "papper": 2 } },
+      "fasta_avgifter": [ { "id": "arsavgift", "namn": "Årsavgift", "kr_per_ar": 2000 } ],
+      "minimiavgift": { "kr": 500, "period": "ar" },
+      "adminavgifter": [],
+      "bindning": { "regel": "kalenderaret_efter", "uppsagningstid_manader": 6, "utdrag": "test#u01" }
+    },
+    {
+      "org": "beta", "namn": "Beta 2026", "giltig_fran": "2026-01-01", "giltig_till": "2026-12-31",
+      "source_id": "test",
+      "per_kg": { "privat": { "papper": 8, "plast": 16 }, "ej_privat": { "papper": 1 } },
+      "fasta_avgifter": [],
+      "minimiavgift": { "kr": 1000, "period": "kvartal" },
+      "adminavgifter": [],
+      "bindning": { "regel": "tillsvidare", "uppsagningstid_manader": 6, "utdrag": "test#u02" }
+    }
+  ]
+}
