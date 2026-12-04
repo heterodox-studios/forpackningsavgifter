@@ -1,0 +1,19 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Rapporten, under rubriken om tillsynsbesökets syfte."
+  amnen: [provning-och-tillsyn, likabehandling]
+  text: |-
+    Följande delar i förordningen om producentansvar för förpackningar har granskats:
+    - rutiner för internkontroll,
+    - likabehandling av producenter,
+    - beräkning av förpackningsavgifter,
+    - behandling av förpackningsavfall,
+    - information som producentansvarsorganisationer ska göra tillgänglig.
+
+- id: u02
+  sida: "1–2"
+  sammanhang: "Rapporten, under rubriken ”Resultat”, den första av två brister."
+  amnen: [provning-och-tillsyn, publicering]
+  text: |-
+    1. Det saknades tillgänglig information på TMR:s webbplats gällande hur den ersättning som tas ut från en producent ska beräknas, angett i kronor per såld förpackning som ingår i ett retursystem och per kilogram för övriga förpackningar.
+    Enligt 5 kap. 11 § punkt 3 i förordning (2022:1274) om producentansvar för förpackningar ska producentansvarsorganisationen göra ovanstående information tillgänglig. I dagsläget finns denna information tillgänglig för befintliga kunder, som kan ta del av bedömningsgrunderna när de loggar in på TMR:s kundsida. Naturvårdsverket anser att information om vad som ingår i respektive förpackningskategori ska offentliggöras för att skapa transparens på marknaden.

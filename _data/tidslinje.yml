@@ -33,6 +33,22 @@
     NPA håller ett webbinarium om avgifter. Frågorna och svaren publiceras därefter i ett dokument.
   sources: [npa-faq-webbinarium-2024]
 
+- date: 2026-01-23
+  matter: "—"
+  spar: [godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket redovisar sitt tillsynsbesök hos TMR. Beräkningen av förpackningsavgifter och likabehandlingen av producenter hör till det som granskats. En av de två brister som noteras är att TMR:s webbplats saknade information om hur avgiften beräknas.
+  sources: [nv-25-052925-tillsynsrapport]
+
+- date: 2026-01-26
+  matter: "—"
+  spar: [godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket redovisar sitt tillsynsbesök hos NPA. Beräkningen av förpackningsavgifter och likabehandlingen av producenter hör till det som granskats. Den brist som noteras gäller information om val av avfallsaktörer.
+  sources: [nv-25-052932-inspektionsrapport]
+
 - date: 2026-05-08
   matter: "NV-26-047294"
   spar: [mina-begaranden, godkannande-och-tillsyn]
@@ -237,6 +253,14 @@
   sv: >-
     Skrivelsen har registrerats som ett eget ärende i stället för att läggas i ansökningsakten.
 
+- date: 2026-08-29
+  matter: "—"
+  spar: [godkannande-och-tillsyn, avgifter-och-villkor]
+  typ: handling
+  sv: >-
+    Naturvårdsverket frågar NPA och TMR om det finns en fast avgift per producent och om den beror på företagets storlek. NPA svarar samma dag att årsavgiften är 2 500 kronor, lika för alla. TMR svarar den 31 augusti att den lägsta debiteringen är 1 000 kronor per kvartal.
+  sources: [nv-26-113396-epost-npa, nv-26-113396-epost-tmr]
+
 - date: 2026-08-31
   matter: "NV-26-084512"
   spar: [mina-begaranden]
@@ -290,6 +314,14 @@
     Heterodox AB begär ut diariekortet för ärendet. Naturvårdsverket lämnar ut det samma dag.
   sources: [nv-26-047294-begaran-diariekort, nv-26-047294-diariekort-2026-10-05]
 
+- date: 2026-11-19
+  matter: "NV-26-113396"
+  spar: [mina-begaranden]
+  typ: begaran
+  sv: >-
+    Heterodox AB begär ut de handlingar som visar hur Naturvårdsverket bedömer om avgifternas uppbyggnad följer bland annat 5 kap. 5 och 6 §§ förordningen (2022:1274) och artikel 46.5 i förordning (EU) 2025/40.
+  sources: [nv-26-113396-begaran, nv-26-113396-mottagningsbekraftelse]
+
 - date: 2026-11-24
   matter: "KN2025/02333"
   spar: [mina-begaranden, lagstiftning]
@@ -297,3 +329,19 @@
   sv: >-
     Heterodox AB ger in en skrivelse till Klimat- och näringslivsdepartementet i ärende KN2025/02333, med kopia till Naturvårdsverket: förpackningsavgiften bör beräknas enbart efter mängd.
   sources: [kn-skrivelse-2026-11-24]
+
+- date: 2026-12-02
+  matter: "NV-26-113396"
+  spar: [mina-begaranden, handlingar]
+  typ: handling
+  sv: >-
+    Naturvårdsverket lämnar ut e-post med NPA och TMR, tillsynsrapporterna, tillsynsplanen för 2026 och Miljödepartementets promemoria från 2021. Verket skriver att det inte finns några rättsliga analyser eller föredragningar att lämna ut, och att tillsynen 2026 inte har haft fokus på avgifter. Beräkningar och analyser av avgifternas verkan avslås som potentiella handlingar.
+  sources: [nv-26-113396-svar, nv-26-113396-epost-producent, nv-26-113396-epost-npa, nv-26-113396-epost-tmr, nv-25-052932-inspektionsrapport, nv-25-052925-tillsynsrapport, nv-25-057734-tillsynsplan-2026, m2021-02118-promemoria]
+
+- date: 2026-12-04
+  matter: "NV-26-113396"
+  spar: [mina-begaranden]
+  typ: begaran
+  sv: >-
+    Heterodox AB ställer följdfrågor om svaret: om de delar av begäran som inte besvarats, om intern vägledning och om beräkningar och analyser som redan finns upprättade.
+  sources: [nv-26-113396-foljdfragor]

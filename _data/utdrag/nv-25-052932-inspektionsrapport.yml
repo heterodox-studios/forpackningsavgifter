@@ -1,0 +1,11 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Rapporten, under rubriken om tillsynsbesökets syfte."
+  amnen: [provning-och-tillsyn, likabehandling]
+  text: |-
+    Följande delar i förordningen har granskats:
+    - rutiner för internkontroll,
+    - likabehandling av producenter,
+    - beräkning av förpackningsavgifter,
+    - behandling av förpackningsavfall,
+    - information som producentansvarsorganisationer ska göra tillgänglig.

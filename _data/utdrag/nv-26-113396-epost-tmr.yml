@@ -1,0 +1,8 @@
+- id: u01
+  sida: "1"
+  sammanhang: "TMR:s svar den 31 augusti 2026 på samma fråga som ställdes till NPA, hela svaret utom hälsning och underskrift."
+  amnen: [minimiavgift, sma-producenter]
+  text: |-
+    Det stämmer att det finns en fast kostnad per producent, och den är volymberoende.
+    Vi har en minimidebitering, per kvartal, på 1000 kr. Vilket i princip finns för att täcka våra administrativa kostnader för de kunder som rapporterar väldigt små volymer.
+    Så, om man rapporterar för mer än 1000 kr under ett kvartal så blir det ingen extra fast kostnad men om man däremot rapporterar för mindre än 1000 kr per kvartal så räknas summan upp till 1000 kr.

@@ -466,3 +466,101 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Allmän handling.
 - **Status** filed in NV-26-080840
 
+## Begäran om allmänna handlingar – Naturvårdsverkets bedömning av PRO-avgifternas uppbyggnad
+
+- **id** `nv-26-113396-begaran`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-19
+- **SHA-256** `f5558a9ceff40d42e6f85ef625d7a2dd9043982d07c094eb178324c421623dd1`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-113396
+
+## Mottagningsbekräftelse
+
+- **id** `nv-26-113396-mottagningsbekraftelse`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-11-23
+- **SHA-256** `775ffc9a7f6ebd91ec2979901d8ac9271ed3ebbb7e38d3b487603af42dd7a95b`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-113396
+
+## Svar: handlingar lämnas ut delvis
+
+- **id** `nv-26-113396-svar`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-02
+- **SHA-256** `662b13d6fe62b51f694ba166eb6e807a7ead47f95b9c7dd7e035e2e9e26408a5`
+- **Terms** Allmän handling. Sex bilagor.
+- **Status** filed in NV-26-113396
+
+## E-postväxling mellan en producent, Naturvårdsverket och Regeringskansliet om avgiftsmodeller och mikroföretag, 28 augusti–7 september 2026
+
+- **id** `nv-26-113396-epost-producent`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-09-07
+- **SHA-256** `db285f279ea8d88132ed06e010aafdfb22037c5618cf352fb43cc4c9a56808ae`
+- **Terms** Allmän handling, bilaga till svaret den 2 december 2026. Producenten är en enskild person och namnges inte.
+- **Status** filed in NV-26-113396
+
+## E-postväxling mellan Naturvårdsverket och NPA om fast avgift per producent, 29 augusti 2026
+
+- **id** `nv-26-113396-epost-npa`
+- **Publisher** Naturvårdsverket och Näringslivets Producentansvar i Sverige AB
+- **Date** 2026-08-29
+- **SHA-256** `35789010fcfe6536216f37f2f2e446e14eb6fccd506c2979bf34b85e13b7baf9`
+- **Terms** Allmän handling, bilaga till svaret den 2 december 2026. Svaret är skrivet av NPA.
+- **Status** filed in NV-26-113396
+
+## E-postväxling mellan Naturvårdsverket och TMR om fast avgift per producent, 29–31 augusti 2026
+
+- **id** `nv-26-113396-epost-tmr`
+- **Publisher** Naturvårdsverket och TMResponsibility AB
+- **Date** 2026-08-31
+- **SHA-256** `295145d588ae079ea34a9e0294d01a2d26bd529d9570118ce78c91366a99f731`
+- **Terms** Allmän handling, bilaga till svaret den 2 december 2026. Svaret är skrivet av TMR.
+- **Status** filed in NV-26-113396
+
+## Inspektionsrapport från Naturvårdsverkets tillsynsbesök hos NPA (NV-25-052932)
+
+- **id** `nv-25-052932-inspektionsrapport`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-01-26
+- **SHA-256** `f69d224a32464bc5fb7971ba7749bcca50113530128bc18716450100eb7028cc`
+- **Terms** Allmän handling, bilaga till svaret den 2 december 2026.
+- **Status** filed in NV-26-113396
+
+## Rapport från Naturvårdsverkets tillsynsbesök hos TMR (NV-25-052925)
+
+- **id** `nv-25-052925-tillsynsrapport`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-01-23
+- **SHA-256** `d1f5220049582cffdad8cee2076f7cc2a85d042c8776b6da2f72a45721894240`
+- **Terms** Allmän handling, bilaga till svaret den 2 december 2026.
+- **Status** filed in NV-26-113396
+
+## Naturvårdsverkets tillsynsplan 2026, för tillsyn enligt miljöbalken (NV-25-057734)
+
+- **id** `nv-25-057734-tillsynsplan-2026`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-01-15
+- **SHA-256** `518159f8810526efa2d105899254fcded1932008afaa5faa83b6142ecb855155`
+- **Terms** Allmän handling, bilaga till svaret den 2 december 2026.
+- **Status** filed in NV-26-113396
+
+## En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (M2021/02118)
+
+- **id** `m2021-02118-promemoria`
+- **Publisher** Regeringskansliet, Miljödepartementet
+- **SHA-256** `0d28c45ebe1b13d8e0d2bd24fae993ab117b54618ea496a53e775c71c1d588eb`
+- **Terms** Departementspromemoria, 2021. Naturvårdsverkets exemplar, bilaga till svaret den 2 december 2026.
+- **Status** filed in NV-26-113396
+
+## Följdfrågor om svaret den 2 december 2026
+
+- **id** `nv-26-113396-foljdfragor`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-04
+- **SHA-256** `b1bdc2a6a093b6adffc94413227bbadfca4cda7b7db63f5a0cb63e4b54fa74db`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-113396
+
