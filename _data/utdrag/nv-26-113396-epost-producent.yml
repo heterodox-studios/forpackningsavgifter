@@ -23,3 +23,36 @@
     Instämmer.
     Nationella - vi håller på och tittar på det. Tror det är svårt att reglera de admin avgifterna PRO tar… Det finns ju visst arbete som PRO behöver göra lika för alla producenter, oavsett hur mycket de tillhandahåller och därför är det skäligt att denna kostnad är samma för alla producenter oavsett volymerna producenten tillhandahåller. (arbete såsom rapportera till NV kvartalsvis, lägga upp producenter i systemen mm).
   relaterat: [u01, u02]
+
+- id: u04
+  sida: "3"
+  sammanhang: "Producentens e-post den 28 augusti 2026 till Klimat- och näringslivsdepartementet och Naturvårdsverket, femte stycket. Producenten är en enskild person och namnges inte; namn, e-postadress och beskrivningen av verksamheten är utelämnade."
+  amnen: [arsavgift, sma-producenter]
+  text: |-
+    För att uppfylla kraven har jag anslutit mig till Näringslivets Producentansvar (NPA). NPA tar ut en fast årsavgift om 2 500 kr exkl. moms (3 125 kr inkl. moms) från samtliga producenter, utöver de mängdbaserade avgifterna. För ett nystartat företag utan intäkter utgör denna fasta avgift en stor del av det initiala startkapitalet.
+  relaterat: [u05, u06]
+
+- id: u05
+  sida: "4"
+  sammanhang: "Samma e-post: producentens frågor till Naturvårdsverket och till departementet."
+  amnen: [arsavgift, avgift-per-kg, likabehandling, sma-producenter, provning-och-tillsyn]
+  text: |-
+    Jag önskar ett klargörande av hur denna avgiftsmodell förhåller sig till förordning (2022:1274) om producentansvar för förpackningar:
+    Till Naturvårdsverket (Fråga 1–5):
+    1. Är NPA:s fasta årsavgift om 2 500 kr en del av den ”ersättning” som avses i 5 kap. 6 §? Om ja, på vilket sätt anses mängden förpackningar ha beaktats i den fasta delen när samma belopp tas ut oavsett om man tillhandahåller 2 kg eller 20 ton förpackningar?
+    2. Om den fasta avgiften inte omfattas av 5 kap. 6 §, vilka regler styr då en sådan obligatorisk fast avgift, och finns det krav på hur kostnaden får fördelas mellan olika stora producenter?
+    3. Hur ska en obligatorisk fast årsavgift förstås i förhållande till 5 kap. 11 §, där information om beräkningen av ersättningen ska anges per kilogram?
+    4. Hur bedömer Naturvårdsverket avgiftsmodellen i förhållande till 5 kap. 5 § (icke-diskriminerande villkor) samt 5 kap. 6 och 12 §§?
+    5. Har Naturvårdsverket i samband med godkännandet eller tillsynen av NPA prövat skäligheten eller lagligheten i en enhetlig fast årsavgift?
+    Till Klimat- och näringslivsdepartementet (Fråga 6–7):
+    6. Har regeringen eller Naturvårdsverket övervägt särskilda förenklingar för mikroproducenter (exempelvis mängdtrösklar, trappstegsmodeller eller reducerade avgifter under uppstartsskedet)?
+    7. Har regeringen uppmärksammat de kumulativa administrativa och ekonomiska hinder som uppstår för mikroföretag när liknande fasta avgifter krävs i flera EU-länder vid gränsöverskridande handel? Finns det pågående initiativ på nationell eller EU-nivå för att öka proportionaliteten?
+  relaterat: [u04, u06, u01]
+
+- id: u06
+  sida: "4"
+  sammanhang: "Samma e-post, sista stycket före hälsningen."
+  amnen: [sma-producenter]
+  text: |-
+    Jag efterfrågar inte ett undantag från miljöansvaret, utan ett regelverk och en tillsyn som säkerställer att kostnaden står i rimlig relation till faktiska förpackningsvolymer och inte skapar trösklar för nystartat företagande. Om ingen annan uppmärksammar detta, så vet jag iallafall att jag gjort det.
+  relaterat: [u04, u05]
