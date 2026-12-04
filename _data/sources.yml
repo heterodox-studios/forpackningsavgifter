@@ -370,3 +370,124 @@
   filed: true
   matter: "NV-26-047294"
   filed_on: 2026-10-05
+
+# --- NV-26-080836: NPA:s godkännandeakt (NV-02916-23)
+
+- id: nv-26-080836-begaran
+  title: "Begäran om utlämnande av allmänna handlingar i ärendet om NPA:s godkännande som producentansvarsorganisation för förpackningar"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-07-20
+  sha256: "4ad1b6baa9ad7be42e1293f50956708bbdc9a20f84678903e7026c04ecddb932"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "NV-26-080836"
+  filed_on: 2026-07-20
+
+- id: nv-02916-23-ansokan
+  title: "Ansökan om godkännande som producentansvarsorganisation för förpackningar, NPA (sekretessgranskad)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: ansökan
+  fran: "NPA, sökande i ärende NV-02916-23"
+  till: "Naturvårdsverket"
+  sha256: "0c224816000ee3b0521a8b36b10256aa6540b83c88893711f329cf0e8d51cbcf"
+  terms: "Handling i Naturvårdsverkets ärende NV-02916-23, diarieförd 2023-03-30, utlämnad delvis maskad. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "NV-26-080836"
+  filed_on: 2026-07-22
+
+- id: nv-02916-23-komplettering-2023-06-12
+  title: "Komplettering av ansökan, NPA, 12 juni 2023 (sekretessgranskad)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: komplettering
+  fran: "NPA"
+  till: "Naturvårdsverket"
+  date: 2023-06-12
+  sha256: "7eaa1bc92554c208665473e563bef61f7a5945746d72bdf01e7c57b153c089de"
+  terms: "Handling i Naturvårdsverkets ärende NV-02916-23, utlämnad delvis maskad. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "NV-26-080836"
+  filed_on: 2026-07-22
+
+- id: nv-02916-23-komplettering-2023-10-09
+  title: "Komplettering av ansökan, NPA, 9 oktober 2023"
+  publisher: "NPA"
+  upphov: foretag
+  kind: komplettering
+  fran: "NPA"
+  till: "Naturvårdsverket"
+  date: 2023-10-09
+  sha256: "1650b56d8a3cbe1f0c42a8dd332b82b275623ddd1dc297996d3f356f32f6fbce"
+  terms: "Handling i Naturvårdsverkets ärende NV-02916-23, utlämnad; kalkylen över kostnader och intäkter maskad i sin helhet. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "NV-26-080836"
+  filed_on: 2026-07-22
+
+- id: nv-02916-23-beslut
+  title: "Beslut om godkännande av Näringslivets Producentansvar i Sverige AB som producentansvarsorganisation för förpackningar"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: beslut
+  fran: "Naturvårdsverket"
+  till: "NPA"
+  date: 2023-10-24
+  sha256: "abb369847af3dfcad02d6697e9495965dc2319f4334fb72eebc4bb2e1db14900"
+  terms: "Beslut i ärende NV-02916-23, utlämnat med vissa delar bortredigerade. Myndighetsbeslut, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729)."
+  public: false
+  filed: true
+  matter: "NV-26-080836"
+  filed_on: 2026-07-22
+
+- id: nv-02916-23-diariekort
+  title: "Diariekort NV-02916-23, utskrivet 2026-07-21"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: diariekort
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-21
+  sha256: "80ada6c6ec351a510b8542fcae7147249acc662691e66943c79e975e42c3bc0b"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-080836"
+  filed_on: 2026-07-22
+
+- id: nv-26-080836-epost
+  title: "E-postväxling om utlämnande och följdfrågor om NPA:s avgifter, 22–31 juli 2026"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket, handläggare, och Heterodox AB"
+  till: "Heterodox AB och Naturvårdsverket"
+  date: 2026-07-31
+  sha256: "04bc8c757c3ff3a4cd041dbf357a9625ef5f958d62fd656841d1092f334219d0"
+  terms: "Allmänna handlingar. Tio meddelanden. Getts in som bilaga S i mål M 6211-26."
+  public: false
+  filed: true
+  matter: "NV-26-080836"
+  filed_on: 2026-07-31
+
+- id: nv-02916-23-bilaga-4
+  title: "Bilaga 4 till ansökan: NPA:s mall för anslutningsavtal med allmänna villkor, instruktioner, förpackningsavgifter och uppförandekod (2023-06-12, maskad)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: avtal
+  fran: "NPA"
+  till: "Naturvårdsverket"
+  date: 2023-06-12
+  sha256: "7d68f280f168abd24494489be4e3ed92f3608faf28044b6379f4229d61e93810"
+  terms: "Handling i Naturvårdsverkets ärende NV-02916-23, utlämnad efter ny sekretessprövning 2026-07-31, delvis maskad. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "NV-26-080836"
+  filed_on: 2026-07-31

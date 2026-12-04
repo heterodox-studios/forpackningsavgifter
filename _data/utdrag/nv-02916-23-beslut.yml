@@ -1,0 +1,24 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Under rubriken ”BESLUT”, första och andra stycket."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Naturvårdsverket godkänner Näringslivets Producentansvar i Sverige AB:s (med organisationsnummer 559420-2391) ansökan om godkännande av en producentansvarsorganisation enligt 5 kap. 20 § förordning (2022:1274) om producentansvar för förpackningar.
+    Detta godkännande gäller fram till den 23 oktober 2033.
+
+- id: u02
+  sida: "7"
+  sammanhang: "Under rubriken ”Intäkter och förpackningsavgifter”, hela avsnittet."
+  amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg, differentiering]
+  text: |-
+    NPA har på ett godtagbart sätt redovisat hur intäkter som verksamheten erhåller endast kommer att användas för verksamhet som har samband med organisationens skyldigheter eller utbetalas till anslutna producenter i enlighet med 5 kap. 4 § i förpackningsförordningen.
+    NPA har även angett att producenterna kommer att behandlas lika, i enlighet med kraven i 5 kap. 5 § förpackningsförordningen, vilket Naturvårdsverket inte finner skäl att ifrågasätta.
+    NPA har uppgett att NPA, i enlighet med 5 kap. 6 § förpackningsförordningen, vid beräkningen av den ersättning som bolaget tar ut från en producent (förpackningsavgiften) kommer att ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden samt beakta Naturvårdsverkets föreskrifter NFS 2022:11 om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet.
+    NPA har i ansökan också redogjort för på vilket sätt NPA kommer att se till att inte två producenter som har anlitat producentansvarsorganisationen kommer att betala full förpackningsavgift för samma förpackning. Naturvårdsverket gör utifrån lämnade uppgifter i ansökan sammanfattningsvis bedömningen att NPA får antas kunna uppfylla kraven i 6-7 §§ i förpackningsförordningen.
+
+- id: u03
+  sida: "11"
+  sammanhang: "Under rubriken ”Naturvårdsverkets föreskrift NFS 2022:11”."
+  amnen: [provning-och-tillsyn, differentiering]
+  text: |-
+    NPA har i sin ansökan angivit att när förpackningsavgifter beräknas kommer hänsyn bland annat att tas till förpackningarnas materialåtervinningsbarhet, minst i enlighet med gällande föreskrifter. NPA får enligt Naturvårdsverkets mening antas kunna uppfylla Naturvårdsverkets föreskrifter NFS 2022:11 om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet.

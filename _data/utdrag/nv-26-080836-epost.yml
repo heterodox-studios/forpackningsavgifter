@@ -1,0 +1,25 @@
+- id: u01
+  sida: "3"
+  sammanhang: "Heterodox AB:s följdfråga den 23 juli 2026, tredje stycket."
+  amnen: [arsavgift, minimiavgift, provning-och-tillsyn]
+  text: |-
+    Min fråga gäller endast följande: Framgår det av de handlingar som legat till grund för beslutet (ansökan jämte kompletteringarna) att NPA avser att ta ut någon avgift eller avgiftskomponent från anslutna producenter som helt eller delvis är oberoende av den mängd förpackningar producenten tillhandahåller på den svenska marknaden – exempelvis en årsavgift, grundavgift, minimiavgift eller minsta debitering – oavsett hur avgiften betecknas?
+  relaterat: [u02]
+
+- id: u02
+  sida: "4"
+  sammanhang: "Naturvårdsverkets svar den 27 juli 2026, hela meddelandet utom hälsning och underskrift."
+  amnen: [arsavgift, provning-och-tillsyn]
+  text: |-
+    Svaret på din fråga gällande NPA är ja.
+  relaterat: [u01, u03]
+
+- id: u03
+  sida: "6"
+  sammanhang: "Naturvårdsverkets svar den 31 juli 2026, de tre första styckena."
+  amnen: [arsavgift, grona-punkten, provning-och-tillsyn, avtalstid]
+  text: |-
+    Den avgift som inte är beroende av mängden förpackningsavfall avser en årsavgift. Det finns ingen närmare förklaring i handlingarna som beskriver hur årsavgiften är konstruerad. Årsavgiftens storlek är enligt handlingen 2500 kronor per år. I avgiften ingår även licensavgift för ”gröna punkten”.
+    Naturvårdsverket har gjort en ny sekretessprövning av den bilaga där uppgifter om årsavgiften framgår. Vi bedömer att viss information i handlingen fortsatt inte kan lämnas ut med stöd av 30 kap. 23 § offentlighets- och sekretesslagen (2009:400) och 9 § offentlighets- och sekretessförordningen (2009:641). De delar som vi bedömer att vi inte kan lämna ut has maskats.
+    Du bad om att få en förteckning över vad som har utelämnats. Följande uppgifter har maskats i handlingen: avtalsvillkor så som avtalstider och uppsägningstider, villkor vid felaktig redovisning av volymer, villkor vid höjning av avgifter och förtid upphörande av avtal.
+  relaterat: [u02]

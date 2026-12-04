@@ -107,6 +107,7 @@
   typ: begaran
   sv: >-
     Begäran om utlämnande av NPA:s godkännandeakt.
+  sources: [nv-26-080836-begaran]
 
 - date: 2026-07-20
   matter: "NV-26-080838"
@@ -128,6 +129,7 @@
   typ: handling
   sv: >-
     Akterna lämnas ut.
+  sources: [nv-02916-23-ansokan, nv-02916-23-komplettering-2023-06-12, nv-02916-23-komplettering-2023-10-09, nv-02916-23-beslut, nv-02916-23-diariekort, nv-26-080836-epost]
 
 - date: 2026-07-23
   matter: "NV-26-022147"
@@ -136,6 +138,14 @@
   sv: >-
     Diariesökningen visar en tredje ansökan: Plaståtervinning i Wermland AB. Ansökan begärs ut.
 
+- date: 2026-07-23
+  matter: "NV-26-080836"
+  spar: [mina-begaranden, godkannande-och-tillsyn]
+  typ: begaran
+  sv: >-
+    Heterodox AB frågar om underlaget till NPA:s godkännande visar att NPA tar ut någon avgift som helt eller delvis inte beror på mängden förpackningar.
+  sources: [nv-26-080836-epost]
+
 - date: 2026-07-27
   matter: "NV-26-080838"
   spar: [mina-begaranden, godkannande-och-tillsyn, handlingar]
@@ -143,12 +153,21 @@
   sv: >-
     På frågan om TMR:s minsta debitering någonsin prövats svarar Naturvårdsverket: nej.
 
+- date: 2026-07-27
+  matter: "NV-26-080836"
+  spar: [mina-begaranden, godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket svarar ja på frågan om NPA.
+  sources: [nv-26-080836-epost]
+
 - date: 2026-07-29
   matter: "NV-26-080836"
   spar: [mina-begaranden, handlingar, godkannande-och-tillsyn]
   typ: begaran
   sv: >-
     Begäran om vad avgiftskomponenterna faktiskt består av.
+  sources: [nv-26-080836-epost]
 
 - date: 2026-07-31
   matter: "NV-26-080836"
@@ -156,6 +175,7 @@
   typ: handling
   sv: >-
     Naturvårdsverket svarar ja på motsvarande fråga för NPA, och att handlingarna inte innehåller någon närmare förklaring av hur avgiften byggts.
+  sources: [nv-26-080836-epost, nv-02916-23-bilaga-4]
 
 - date: 2026-08-06
   matter: "NV-26-084512"

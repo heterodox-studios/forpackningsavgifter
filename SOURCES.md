@@ -254,3 +254,74 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Allmän handling.
 - **Status** filed in NV-26-047294
 
+## Begäran om utlämnande av allmänna handlingar i ärendet om NPA:s godkännande som producentansvarsorganisation för förpackningar
+
+- **id** `nv-26-080836-begaran`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-20
+- **SHA-256** `4ad1b6baa9ad7be42e1293f50956708bbdc9a20f84678903e7026c04ecddb932`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-080836
+
+## Ansökan om godkännande som producentansvarsorganisation för förpackningar, NPA (sekretessgranskad)
+
+- **id** `nv-02916-23-ansokan`
+- **Publisher** NPA
+- **SHA-256** `0c224816000ee3b0521a8b36b10256aa6540b83c88893711f329cf0e8d51cbcf`
+- **Terms** Handling i Naturvårdsverkets ärende NV-02916-23, diarieförd 2023-03-30, utlämnad delvis maskad. Citeras, sprids inte vidare.
+- **Status** filed in NV-26-080836
+
+## Komplettering av ansökan, NPA, 12 juni 2023 (sekretessgranskad)
+
+- **id** `nv-02916-23-komplettering-2023-06-12`
+- **Publisher** NPA
+- **Date** 2023-06-12
+- **SHA-256** `7eaa1bc92554c208665473e563bef61f7a5945746d72bdf01e7c57b153c089de`
+- **Terms** Handling i Naturvårdsverkets ärende NV-02916-23, utlämnad delvis maskad. Citeras, sprids inte vidare.
+- **Status** filed in NV-26-080836
+
+## Komplettering av ansökan, NPA, 9 oktober 2023
+
+- **id** `nv-02916-23-komplettering-2023-10-09`
+- **Publisher** NPA
+- **Date** 2023-10-09
+- **SHA-256** `1650b56d8a3cbe1f0c42a8dd332b82b275623ddd1dc297996d3f356f32f6fbce`
+- **Terms** Handling i Naturvårdsverkets ärende NV-02916-23, utlämnad; kalkylen över kostnader och intäkter maskad i sin helhet. Citeras, sprids inte vidare.
+- **Status** filed in NV-26-080836
+
+## Beslut om godkännande av Näringslivets Producentansvar i Sverige AB som producentansvarsorganisation för förpackningar
+
+- **id** `nv-02916-23-beslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2023-10-24
+- **SHA-256** `abb369847af3dfcad02d6697e9495965dc2319f4334fb72eebc4bb2e1db14900`
+- **Terms** Beslut i ärende NV-02916-23, utlämnat med vissa delar bortredigerade. Myndighetsbeslut, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729).
+- **Status** filed in NV-26-080836
+
+## Diariekort NV-02916-23, utskrivet 2026-07-21
+
+- **id** `nv-02916-23-diariekort`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-21
+- **SHA-256** `80ada6c6ec351a510b8542fcae7147249acc662691e66943c79e975e42c3bc0b`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-080836
+
+## E-postväxling om utlämnande och följdfrågor om NPA:s avgifter, 22–31 juli 2026
+
+- **id** `nv-26-080836-epost`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-31
+- **SHA-256** `04bc8c757c3ff3a4cd041dbf357a9625ef5f958d62fd656841d1092f334219d0`
+- **Terms** Allmänna handlingar. Tio meddelanden. Getts in som bilaga S i mål M 6211-26.
+- **Status** filed in NV-26-080836
+
+## Bilaga 4 till ansökan: NPA:s mall för anslutningsavtal med allmänna villkor, instruktioner, förpackningsavgifter och uppförandekod (2023-06-12, maskad)
+
+- **id** `nv-02916-23-bilaga-4`
+- **Publisher** NPA
+- **Date** 2023-06-12
+- **SHA-256** `7d68f280f168abd24494489be4e3ed92f3608faf28044b6379f4229d61e93810`
+- **Terms** Handling i Naturvårdsverkets ärende NV-02916-23, utlämnad efter ny sekretessprövning 2026-07-31, delvis maskad. Citeras, sprids inte vidare.
+- **Status** filed in NV-26-080836
+
