@@ -196,12 +196,23 @@ end
 #
 # Protects: the chronological record. Event dates live here, never in a
 # backdated publication date, and each entry must rest on something publishable.
+TYPER = %w[begaran handling beslut lagstiftning].freeze
+spar_ids = (data_file("spar.yml") || []).map { |t| t["id"] }
 if (timeline = data_file("tidslinje.yml"))
   timeline.each_with_index do |e, i|
     label = "_data/tidslinje.yml: entry #{i + 1}"
     err "#{label} has no valid date." unless e["date"].is_a?(Date)
     err "#{label} has no matter." if e["matter"].to_s.strip.empty?
     err "#{label} has no text (sv)." if e["sv"].to_s.strip.empty?
+    # Protects: the filtered views. Every entry is on at least one known
+    # track, so no entry silently drops out of every filtered page.
+    spar = e["spar"]
+    if !spar.is_a?(Array) || spar.empty?
+      err "#{label} has no spar (track)."
+    else
+      spar.each { |t| err "#{label}: unknown spar '#{t}'. Add it to _data/spar.yml first." unless spar_ids.include?(t) }
+    end
+    err "#{label}: typ '#{e['typ']}' is not one of #{TYPER.join(', ')}." unless TYPER.include?(e["typ"].to_s)
     (e["sources"] || []).each do |sid|
       err "#{label} cites unknown source '#{sid}'." unless sources.key?(sid)
     end

@@ -1,0 +1,16 @@
+# Timeline tracks. Each timeline entry belongs to at least one; each track
+# gets a static page at /tidslinje/<id>/ and a filter button on /tidslinje/.
+# The check refuses a track id that is not listed here.
+
+- id: mina-begaranden
+  namn: "Heterodox AB:s ärenden"
+  beskrivning: "Begäranden, skrivelser och överklaganden från Heterodox AB, och svaren på dem."
+- id: handlingar
+  namn: "Handlingar"
+  beskrivning: "Handlingar som har begärts ut, lämnats ut eller vägrats."
+- id: lagstiftning
+  namn: "Lagstiftning"
+  beskrivning: "Författningar, förarbeten och remisser."
+- id: godkannande-och-tillsyn
+  namn: "Godkännande och tillsyn"
+  beskrivning: "Naturvårdsverkets prövning av ansökningar om godkännande och tillsynen över producentansvarsorganisationerna."

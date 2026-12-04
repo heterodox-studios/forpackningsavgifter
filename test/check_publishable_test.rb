@@ -60,4 +60,33 @@ class CheckPublishableTest < Minitest::Test
     ok, = run_check("x.md" => page("title: X\npublished: #{'fal' + 'se'}"))
     refute ok
   end
+
+  TIMELINE_HEAD = "- id: handlingar\n  namn: H\n"
+
+  def timeline(spar, typ = "handling")
+    "- date: 2026-01-01\n  matter: X\n  spar: [#{spar}]\n  typ: #{typ}\n  sv: Text.\n"
+  end
+
+  def test_unknown_track_fails
+    ok, out = run_check("_data/spar.yml" => TIMELINE_HEAD, "_data/tidslinje.yml" => timeline("okand"))
+    refute ok
+    assert_match(/unknown spar 'okand'/, out)
+  end
+
+  def test_known_track_passes
+    ok, out = run_check("_data/spar.yml" => TIMELINE_HEAD, "_data/tidslinje.yml" => timeline("handlingar"))
+    assert ok, out
+  end
+
+  def test_entry_without_track_fails
+    ok, out = run_check("_data/spar.yml" => TIMELINE_HEAD, "_data/tidslinje.yml" => timeline(""))
+    refute ok
+    assert_match(/no spar/, out)
+  end
+
+  def test_unknown_type_fails
+    ok, out = run_check("_data/spar.yml" => TIMELINE_HEAD, "_data/tidslinje.yml" => timeline("handlingar", "brev"))
+    refute ok
+    assert_match(/typ 'brev'/, out)
+  end
 end

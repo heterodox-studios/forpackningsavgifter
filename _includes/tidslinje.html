@@ -1,0 +1,30 @@
+{%- comment -%}
+  The timeline, all entries or one track (include.spar). The filter links go
+  to the static track pages; assets/js/tidslinje.js turns them into in-page
+  filters when JavaScript is available.
+{%- endcomment -%}
+{%- assign typnamn = "begaran:Begäran,handling:Handling,beslut:Beslut,lagstiftning:Lagstiftning" | split: "," -%}
+<nav class="filter" aria-label="Filtrera tidslinjen">
+  <span class="muted">Spår:</span>
+  <a href="{{ '/tidslinje/' | relative_url }}" data-spar=""{% unless include.spar %} aria-current="page"{% endunless %}>Alla</a>
+  {%- for t in site.data.spar %}
+  <a href="{{ '/tidslinje/' | append: t.id | append: '/' | relative_url }}" data-spar="{{ t.id }}"{% if include.spar == t.id %} aria-current="page"{% endif %}>{{ t.namn }}</a>
+  {%- endfor %}
+</nav>
+{%- assign entries = site.data.tidslinje | sort: "date" | reverse -%}
+<ol class="tidslinje" reversed>
+{%- for e in entries -%}
+  {%- if include.spar == nil or e.spar contains include.spar -%}
+  {%- assign typ = e.typ -%}
+  {%- for pair in typnamn -%}{%- assign kv = pair | split: ":" -%}{%- if kv[0] == e.typ -%}{%- assign typ = kv[1] -%}{%- endif -%}{%- endfor %}
+  <li data-spar="{{ e.spar | join: ' ' }}">
+    <p class="meta"><time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time> · <span class="typ typ-{{ e.typ }}">{{ typ }}</span>{% if e.matter != "—" %} · {{ e.matter }}{% endif %}</p>
+    <p>{{ e.sv }}</p>
+    {%- if e.sources -%}
+    <p class="kallor">Källa:{% for sid in e.sources %} <a href="{{ '/referens/' | append: sid | append: '/' | relative_url }}">{{ sid }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}</p>
+    {%- endif %}
+  </li>
+  {%- endif -%}
+{%- endfor %}
+</ol>
+<script src="{{ '/assets/js/tidslinje.js' | relative_url }}" defer></script>
