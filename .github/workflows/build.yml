@@ -1,0 +1,76 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The extract-id rule compares against every earlier commit, so it
+          # needs the full history rather than a shallow clone.
+          fetch-depth: 0
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # The reason this repository builds in Actions rather than with the
+      # classic GitHub Pages build: that build cannot run this step, and this
+      # step is what keeps unfiled material off the site.
+      - name: Publishability check
+        run: ruby scripts/check_publishable.rb
+
+      - name: SOURCES.md is in step with _data/sources.yml
+        run: |
+          ruby scripts/gen_sources.rb
+          git diff --exit-code -- SOURCES.md \
+            || { echo "SOURCES.md is stale. Run: ruby scripts/gen_sources.rb"; exit 1; }
+
+      - name: Calculator tests
+        run: node --test test/
+
+  build:
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+      - uses: actions/configure-pages@v5
+      - name: Build
+        run: bundle exec jekyll build --trace
+        env:
+          JEKYLL_ENV: production
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
