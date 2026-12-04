@@ -9,6 +9,7 @@
 #   ruby scripts/check_links.rb --markdown FILE      # also write a report
 #   ruby scripts/check_links.rb --timeout SECONDS    # per request (default 30)
 #   ruby scripts/check_links.rb --sources FILE       # another register (tests)
+#   ruby scripts/check_links.rb --dokument FILE      # another store map (tests)
 #
 # Each source is put in one of these:
 #   Gone            404 or 410, or redirected to an unrelated page (another
@@ -20,6 +21,10 @@
 #   Could not check server error, timeout, or the site refuses automated
 #                   requests (401, 403, 429). Each is retried once.
 #   OK
+#
+# A Gone source also says what a reader can fall back on: the Wayback
+# capture, our archived copy (from _data/dokument.yml, available on request),
+# or nothing.
 #
 # This is a maintenance tool, not part of the publishability check or the
 # build: a source that has gone is news to act on, not a reason to refuse a
@@ -35,9 +40,10 @@ require "digest"
 require "optparse"
 
 ROOT = File.expand_path("..", __dir__)
-opts = { sources: File.join(ROOT, "_data", "sources.yml"), timeout: 30, only: nil, markdown: nil }
+opts = { sources: File.join(ROOT, "_data", "sources.yml"), dokument: File.join(ROOT, "_data", "dokument.yml"), timeout: 30, only: nil, markdown: nil }
 OptionParser.new do |o|
   o.on("--sources FILE") { |v| opts[:sources] = v }
+  o.on("--dokument FILE") { |v| opts[:dokument] = v }
   o.on("--timeout SECONDS", Float) { |v| opts[:timeout] = v }
   o.on("--only IDS") { |v| opts[:only] = v.split(",") }
   o.on("--markdown FILE") { |v| opts[:markdown] = v }
@@ -95,14 +101,24 @@ def unrelated?(from, to)
   deep && ["", "/"].include?(to.path.to_s)
 end
 
+COPIED = (File.exist?(opts[:dokument]) ? (YAML.safe_load_file(opts[:dokument], permitted_classes: [Date]) || []) : [])
+         .map { |d| d["source_id"].to_s }
+
+def fallback(s)
+  return "fallback: Wayback capture" unless s["wayback"].to_s.empty?
+  return "fallback: archived copy, on request" if COPIED.include?(s["id"].to_s)
+
+  "no fallback"
+end
+
 def check(s)
   id = s["id"]
   res, final, err = fetch_retry(s["url"])
   return Result.new(id, "Could not check", "#{s['url']}: #{err}") if err
 
   code = res.code.to_i
-  return Result.new(id, "Gone", "#{s['url']}: HTTP #{code}") if [404, 410].include?(code)
-  return Result.new(id, "Gone", "#{s['url']} now redirects to #{final}") if unrelated?(URI(s["url"]), final)
+  return Result.new(id, "Gone", "#{s['url']}: HTTP #{code}; #{fallback(s)}") if [404, 410].include?(code)
+  return Result.new(id, "Gone", "#{s['url']} now redirects to #{final}; #{fallback(s)}") if unrelated?(URI(s["url"]), final)
   return Result.new(id, "Could not check", "#{s['url']}: HTTP #{code}") unless code == 200
 
   warning = nil

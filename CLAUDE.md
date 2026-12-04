@@ -70,5 +70,8 @@ contradicted by this repository's own commit history.
 ## Adding a source
 
 Append to `_data/sources.yml`, then run `ruby scripts/gen_sources.rb`. A public
-source needs a Wayback capture; a filed one needs its matter, date and the
-SHA-256 of the filed copy. Nothing may cite a source until then.
+source needs a Wayback capture, or, where Save Page Now refuses it, a copy in
+the document store, which its page offers on request. A filed one needs its
+matter, date and the SHA-256 of the filed copy. Nothing may cite a source until
+then. Capture whenever it works: a stranger can follow a Wayback link without
+asking, and a private copy cannot be opened that way.

@@ -15,7 +15,9 @@
 #   url        where the original can be read, when it is public
 #   retrieved  the date the copy behind the extracts was taken
 #   sha256     checksum of that copy
-#   wayback    Internet Archive capture. Required when public is true.
+#   wayback    Internet Archive capture. Required when public is true, unless a
+#              copy of the source is listed in _data/dokument.yml; the page
+#              then offers that copy on request.
 #   terms      licence or terms the source was published under
 #   public     true when anyone can read it at url without asking
 #   filed      true when it was sent to, or received from, an authority or a

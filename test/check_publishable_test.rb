@@ -183,7 +183,24 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/on request but has a url/, out)
   end
 
-  # Removing a committed id without retiring it fails; retiring it passes.
+# A public source without a Wayback capture is allowed when a copy is held
+# in a document store: that copy is the fallback, available on request.
+PUBLIC = "- id: p1\n  title: T\n  publisher: P\n  terms: Fri\n  upphov: foretag\n" \
+         "  public: true\n  url: https://example.invalid/a.pdf\n  retrieved: 2026-12-04\n  sha256: #{'c' * 64}\n"
+COPY = "- key: p1/a.pdf\n  sha256: #{'c' * 64}\n  bytes: 1\n  source_id: p1\n  redacted: false\n  privat: true\n"
+
+def test_public_source_without_capture_or_copy_fails
+  ok, out = run_check("_data/sources.yml" => PUBLIC)
+  refute ok
+  assert_match(/public but has neither a wayback capture nor an archived copy/, out)
+end
+
+def test_public_source_without_capture_but_with_copy_passes
+  ok, out = run_check("_data/sources.yml" => PUBLIC, "_data/dokument.yml" => COPY)
+  assert ok, out
+end
+
+# Removing a committed id without retiring it fails; retiring it passes.
   def test_removed_id_must_be_retired
     Dir.mktmpdir do |dir|
       write = lambda do |files|

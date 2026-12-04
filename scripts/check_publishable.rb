@@ -185,6 +185,9 @@ end
 # a publisher and terms, and is public, filed in a matter, or on request.
 UPPHOV = %w[lagstiftare myndighet domstol foretag eu egen].freeze
 sources = {}
+# Sources with a copy in either document store; such a copy is the fallback
+# when the original goes and no Wayback capture exists.
+copied = (data_file("dokument.yml") || []).map { |d| d["source_id"].to_s }
 if (list = data_file("sources.yml"))
   list.each_with_index do |s, i|
     id = s["id"].to_s
@@ -214,10 +217,15 @@ if (list = data_file("sources.yml"))
       err "_data/sources.yml: '#{id}' is on request but has a url. Make it public instead." if s.key?("url")
     end
     # A public source must be reachable and archived: fee pages are revised
-    # quietly, and an unarchived citation rots.
+    # quietly, and an unarchived citation rots. The archive is a Wayback
+    # capture or, where none can be made, a copy in a document store, which
+    # the source page offers on request.
     if s["public"]
-      %w[url wayback retrieved].each do |f|
+      %w[url retrieved].each do |f|
         err "_data/sources.yml: '#{id}' is public but has no #{f}." if s[f].to_s.strip.empty?
+      end
+      if s["wayback"].to_s.strip.empty? && !copied.include?(id)
+        err "_data/sources.yml: '#{id}' is public but has neither a wayback capture nor an archived copy in _data/dokument.yml."
       end
     end
     # A filed source must be identifiable without a public copy: the matter it
