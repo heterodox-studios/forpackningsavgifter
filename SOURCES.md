@@ -448,3 +448,21 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Myndighetsbeslut, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Ingivet som bilaga till överklagandet i mål M 6211-26.
 - **Status** filed in NV-26-078676
 
+## Diariesökning – samtliga ansökningar om godkännande som producentansvarsorganisation för förpackningar
+
+- **id** `nv-26-080840-begaran`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-20
+- **SHA-256** `33447a0d5eece5c359a4a1291fbfaf0f4deacc36b42553d9f7bfc75c1c771545`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-080840
+
+## Svar: uppgifter om ansökningar om godkännande som producentansvarsorganisation
+
+- **id** `nv-26-080840-svar`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-22
+- **SHA-256** `60d68cfb9f8570c4deeb8bbe18f1cb350650b2871de1f6d8d8066c1cc5f681ed`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-080840
+

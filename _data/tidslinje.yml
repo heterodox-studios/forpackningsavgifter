@@ -134,6 +134,7 @@
   typ: begaran
   sv: >-
     Diariesökning efter övriga ansökningar om godkännande.
+  sources: [nv-26-080840-begaran]
 
 - date: 2026-07-22
   matter: "NV-26-080836"
@@ -150,6 +151,14 @@
   sv: >-
     Naturvårdsverket lämnar ut TMR:s ansökan, en komplettering, bilageförteckningen, beslutet om godkännande och diariekortet, delvis maskade. Övriga kompletteringar och bilagor om avgifterna bedöms omfattas av sekretess i sin helhet.
   sources: [nv-02952-23-ansokan, nv-02952-23-komplettering-2023-06-12, nv-02952-23-bilageforteckning, nv-02952-23-beslut, nv-02952-23-diariekort, nv-26-080838-epost]
+
+- date: 2026-07-22
+  matter: "NV-26-080840"
+  spar: [mina-begaranden, godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket svarar att två ansökningar har kommit in utöver NPA:s och TMR:s: Returpack Svenska AB för retursystem och Plaståtervinning i Wermland AB för förpackningar. Båda är under handläggning.
+  sources: [nv-26-080840-svar]
 
 - date: 2026-07-23
   matter: "NV-26-022147"

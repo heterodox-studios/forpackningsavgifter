@@ -703,3 +703,35 @@
   filed: true
   matter: "NV-26-078676"
   filed_on: 2026-07-09
+
+# --- NV-26-080840: diariesökning efter övriga ansökningar om godkännande
+
+- id: nv-26-080840-begaran
+  title: "Diariesökning – samtliga ansökningar om godkännande som producentansvarsorganisation för förpackningar"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-07-20
+  sha256: "33447a0d5eece5c359a4a1291fbfaf0f4deacc36b42553d9f7bfc75c1c771545"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "NV-26-080840"
+  filed_on: 2026-07-20
+
+- id: nv-26-080840-svar
+  title: "Svar: uppgifter om ansökningar om godkännande som producentansvarsorganisation"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-22
+  sha256: "60d68cfb9f8570c4deeb8bbe18f1cb350650b2871de1f6d8d8066c1cc5f681ed"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-080840"
+  filed_on: 2026-07-22
