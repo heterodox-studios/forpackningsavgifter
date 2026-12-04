@@ -1,0 +1,52 @@
+# Site configuration. Swedish only.
+
+title: "Förpackningsavgifter — källor, tidslinjer och siffror"
+description: "En neutral referens om avgifterna inom producentansvaret för förpackningar: källor med ordagranna utdrag, tidslinjer, ordlista och kalkylator."
+lang: sv
+locale: sv_SE
+url: "https://forpackningsavgifter.heterodox.se"
+baseurl: ""
+
+# Where the source of every page lives, for the footer links. The repository
+# is created on GitHub under this name.
+repository: "heterodox-studios/forpackningsavgifter-site"
+repository_branch: main
+
+# Public document store (see README, "Document store").
+store_url: "https://filer.forpackningsavgifter.heterodox.se/"
+
+timezone: Europe/Stockholm
+permalink: pretty
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+sass:
+  style: compressed
+
+plugins:
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      kind: referens
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - SOURCES.md
+  - LICENSE.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts/
+  - test/
+  - vendor/
+  - node_modules/
+  - package.json
+  - .githooks/
+  - .github/
