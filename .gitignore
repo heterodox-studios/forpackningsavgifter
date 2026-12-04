@@ -1,0 +1,17 @@
+# Build output and caches
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/bundle/
+node_modules/
+.DS_Store
+
+# Documents are never committed. Copies live in the document store and the
+# private archive, both outside this repository.
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
