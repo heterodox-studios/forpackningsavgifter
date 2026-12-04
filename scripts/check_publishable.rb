@@ -182,7 +182,7 @@ end
 # ------------------------------------------------------------------ sources
 #
 # Protects: citations that cannot be checked. Every source has an id, a title,
-# a publisher, a URL and terms, and is either public or filed in a matter.
+# a publisher and terms, and is public, filed in a matter, or on request.
 UPPHOV = %w[lagstiftare myndighet domstol foretag eu egen].freeze
 sources = {}
 if (list = data_file("sources.yml"))
@@ -200,8 +200,18 @@ if (list = data_file("sources.yml"))
     unless s["upphov"].to_s.empty? || UPPHOV.include?(s["upphov"])
       err "_data/sources.yml: '#{id}' has upphov '#{s['upphov']}', not one of #{UPPHOV.join(', ')}."
     end
-    unless s["public"] || s["filed"]
-      err "_data/sources.yml: '#{id}' is neither public nor filed. The sent-is-publishable rule forbids it."
+    unless s["public"] || s["filed"] || s["on_request"]
+      err "_data/sources.yml: '#{id}' is neither public, filed nor on request. The sent-is-publishable rule forbids it."
+    end
+    # An on-request source is a document that is not online and was not filed
+    # by us, such as a company's annual report from Bolagsverket. The copy is
+    # held privately and not published; the page must say where else it can be
+    # had, and the checksum lets anyone holding a copy confirm it is the same.
+    if s["on_request"]
+      %w[tillganglighet sha256 date].each do |f|
+        err "_data/sources.yml: '#{id}' is on request but has no #{f}." if s[f].to_s.strip.empty?
+      end
+      err "_data/sources.yml: '#{id}' is on request but has a url. Make it public instead." if s.key?("url")
     end
     # A public source must be reachable and archived: fee pages are revised
     # quietly, and an unarchived citation rots.

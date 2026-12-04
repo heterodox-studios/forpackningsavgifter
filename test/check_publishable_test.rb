@@ -161,6 +161,28 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/retired but in use again/, out)
   end
 
+  # A document neither online nor filed, held privately and available on
+  # request: it must say so, carry a checksum and a date.
+  ON_REQUEST = "- id: r1\n  title: T\n  publisher: Bolagsverket\n  terms: Fri\n  upphov: foretag\n" \
+               "  on_request: true\n  date: 2026-05-22\n  sha256: #{'b' * 64}\n"
+
+  def test_on_request_source_with_note_passes
+    ok, out = run_check("_data/sources.yml" => ON_REQUEST + "  tillganglighet: Kan beställas.\n")
+    assert ok, out
+  end
+
+  def test_on_request_source_without_note_fails
+    ok, out = run_check("_data/sources.yml" => ON_REQUEST)
+    refute ok
+    assert_match(/on request but has no tillganglighet/, out)
+  end
+
+  def test_on_request_source_with_url_fails
+    ok, out = run_check("_data/sources.yml" => ON_REQUEST + "  tillganglighet: Kan beställas.\n  url: https://example.invalid/\n")
+    refute ok
+    assert_match(/on request but has a url/, out)
+  end
+
   # Removing a committed id without retiring it fails; retiring it passes.
   def test_removed_id_must_be_retired
     Dir.mktmpdir do |dir|

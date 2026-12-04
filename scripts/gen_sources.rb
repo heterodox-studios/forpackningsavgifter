@@ -21,6 +21,8 @@ out = +<<~HEAD
   and archived, never committed here. A public source carries its Wayback
   capture; a filed one carries the matter, the date and the SHA-256 of the copy
   that was filed, so anyone holding a copy can confirm it is the same document.
+  An on-request source is held privately and not published; it says where else
+  it can be had.
 
 HEAD
 
@@ -37,6 +39,7 @@ list.each do |s|
   status = []
   status << "public" if s["public"]
   status << "filed in #{s['matter']}" if s["filed"]
+  status << "not published, on request: #{s['tillganglighet']}" if s["on_request"]
   out << "- **Status** #{status.join(' · ')}\n\n"
 end
 

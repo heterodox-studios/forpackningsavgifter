@@ -23,6 +23,9 @@ layout: default
     {%- if k.sha256 %}<dt>SHA-256</dt><dd><code class="hash">{{ k.sha256 }}</code></dd>{% endif %}
     <dt>Villkor</dt><dd>{{ k.terms }}</dd>
   </dl>
+  {%- if k.on_request %}
+  <p class="anmarkning"><span class="etikett">Tillgänglighet:</span> {{ k.tillganglighet | escape }}</p>
+  {%- endif %}
   {%- if page.utdrag.size > 0 %}
   <h2>Utdrag</h2>
   <p class="muted">Utdragen är ordagranna. Raden under varje rubrik säger var i källan stycket står.</p>

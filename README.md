@@ -4,7 +4,7 @@ Source for a neutral, Swedish-language reference site on the fees producers pay 
 
 ## The rule
 
-Anything already sent to an authority is publishable; anything not yet sent is not. A document is publishable when it is a public source, was sent to or received from an authority or court in a numbered matter, or was filed as a bilaga to such a submission. `scripts/check_publishable.rb` runs in the pre-commit hook and in CI and refuses the mechanical failures; `CLAUDE.md` holds the rest.
+Anything already sent to an authority is publishable; anything not yet sent is not. A document is publishable when it is a public source, was sent to or received from an authority or court in a numbered matter, or was filed as a bilaga to such a submission. A third kind, `on_request: true`, covers a document that is neither online nor filed by us, such as a company's annual report ordered from Bolagsverket: it carries `date`, `sha256` and `tillganglighet`, a Swedish note shown on its page saying that the copy is not published and where else it can be had. It never has a url. `scripts/check_publishable.rb` runs in the pre-commit hook and in CI and refuses the mechanical failures; `CLAUDE.md` holds the rest.
 
 ## Dates
 

@@ -2269,3 +2269,31 @@
   filed: true
   matter: "Uppföljning av NV-26-113396"
   filed_on: 2026-12-04
+
+# --- Årsredovisningar (kopior från Bolagsverket, publiceras inte här)
+
+- id: npa-arsredovisning-2025
+  title: "Årsredovisning för räkenskapsåret 2025 (Näringslivets Producentansvar i Sverige AB, 559420-2391)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: årsredovisning
+  date: 2026-05-21
+  sha256: "4267f22e0b4c9dd7c5f5afc6356062dae6bea03a57cb874e16b2dae0d7911f3f"
+  terms: "© NPA. Kopia från Bolagsverket. Citeras och arkiveras, sprids inte vidare."
+  public: false
+  filed: false
+  on_request: true
+  tillganglighet: "Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 559420-2391, och Heterodox AB lämnar ut sin kopia på begäran. Kontrollsumman ovan visar om en kopia är densamma."
+
+- id: tmr-arsredovisning-2025
+  title: "Årsredovisning för räkenskapsåret 2025 (TMResponsibility AB, 556685-2439)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: årsredovisning
+  date: 2026-04-23
+  sha256: "c009e67c9d5e9f3821a86fe5def40dee57b10b52f9914efb20aa9525f730453a"
+  terms: "© TMR. Kopia från Bolagsverket. Citeras och arkiveras, sprids inte vidare."
+  public: false
+  filed: false
+  on_request: true
+  tillganglighet: "Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 556685-2439, och Heterodox AB lämnar ut sin kopia på begäran. Kontrollsumman ovan visar om en kopia är densamma."

@@ -1,0 +1,10 @@
+- id: u01
+  sida: "4(11)"
+  sammanhang: "Resultaträkningen, rörelseintäkter. Den första kolumnen avser 2025-01-01–2025-12-31, den andra 2024-01-01–2024-12-31."
+  amnen: [avgiftssattning]
+  text: |-
+    Rörelseintäkter, lagerförändring m.m.
+  tabell:
+    - ["", "2025-01-01 2025-12-31", "2024-01-01 2024-12-31"]
+    - [Nettoomsättning, "631 909 411", "375 136 893"]
+  anmarkning: "Kopian är skannad och saknar textlager. Raden är läst ur sidbilden och kontrollerad mot den."

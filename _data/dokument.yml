@@ -8,6 +8,12 @@
 # url              public copies only
 # privat           true for the private archive; such an entry has no url
 
+- key: npa-arsredovisning-2025/npa-arsredovisning-2025.pdf
+  sha256: 4267f22e0b4c9dd7c5f5afc6356062dae6bea03a57cb874e16b2dae0d7911f3f
+  bytes: 735753
+  source_id: npa-arsredovisning-2025
+  redacted: false
+  privat: true
 - key: npa-faq-webbinarium-2024/npa-faq-webbinarium-2024.pdf
   sha256: 0fa70dd09b20c62768d0dd4c751f06b872a245eb0ce3f54d4069e30847c39b80
   bytes: 197504
@@ -24,6 +30,12 @@
   sha256: a710f021ef307afad3c8e96b45bf33911337ca0fad09240f24f008110bb0ae51
   bytes: 3774491
   source_id: npa-instruktioner-3-0
+  redacted: false
+  privat: true
+- key: tmr-arsredovisning-2025/tmr-arsredovisning-2025.pdf
+  sha256: c009e67c9d5e9f3821a86fe5def40dee57b10b52f9914efb20aa9525f730453a
+  bytes: 540478
+  source_id: tmr-arsredovisning-2025
   redacted: false
   privat: true
 - key: tmr-prislista-2026-08/tmr-prislista-2026-08.pdf

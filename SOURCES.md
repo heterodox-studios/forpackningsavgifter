@@ -6,6 +6,8 @@ Every source the site relies on. Third-party documents are cited, excerpted
 and archived, never committed here. A public source carries its Wayback
 capture; a filed one carries the matter, the date and the SHA-256 of the copy
 that was filed, so anyone holding a copy can confirm it is the same document.
+An on-request source is held privately and not published; it says where else
+it can be had.
 
 ## Förordning (2022:1274) om producentansvar för förpackningar
 
@@ -1407,4 +1409,22 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **SHA-256** `a2ba477fc04fed3113252e8c8f612e560033f3bf12aaf4848d83b619108c3dca`
 - **Terms** E-post till Naturvårdsverket.
 - **Status** filed in Uppföljning av NV-26-113396
+
+## Årsredovisning för räkenskapsåret 2025 (Näringslivets Producentansvar i Sverige AB, 559420-2391)
+
+- **id** `npa-arsredovisning-2025`
+- **Publisher** NPA
+- **Date** 2026-05-21
+- **SHA-256** `4267f22e0b4c9dd7c5f5afc6356062dae6bea03a57cb874e16b2dae0d7911f3f`
+- **Terms** © NPA. Kopia från Bolagsverket. Citeras och arkiveras, sprids inte vidare.
+- **Status** not published, on request: Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 559420-2391, och Heterodox AB lämnar ut sin kopia på begäran. Kontrollsumman ovan visar om en kopia är densamma.
+
+## Årsredovisning för räkenskapsåret 2025 (TMResponsibility AB, 556685-2439)
+
+- **id** `tmr-arsredovisning-2025`
+- **Publisher** TMR
+- **Date** 2026-04-23
+- **SHA-256** `c009e67c9d5e9f3821a86fe5def40dee57b10b52f9914efb20aa9525f730453a`
+- **Terms** © TMR. Kopia från Bolagsverket. Citeras och arkiveras, sprids inte vidare.
+- **Status** not published, on request: Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 556685-2439, och Heterodox AB lämnar ut sin kopia på begäran. Kontrollsumman ovan visar om en kopia är densamma.
 
