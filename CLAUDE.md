@@ -1,0 +1,73 @@
+# forpackningsavgifter.heterodox.se — instructions
+
+This file is committed on purpose: the site's claim is that its workings can be
+checked, and the instructions it is built under are part of the workings.
+Claude is used to draft, check and build here.
+
+## The rule everything else serves
+
+> Anything already sent to an authority is publishable.
+> Anything not yet sent is not.
+
+A document is publishable when it is (a) a public source, (b) sent to or
+received from an authority or court in a numbered matter, or (c) filed as a
+bilaga to such a submission. Anything else stays out, and when in doubt it
+stays out.
+
+## Hard rules
+
+1. **Every commit is publication.** Anything committed, on any branch, may be
+   pushed and read. Nothing committed contains drafts, switched-off pages,
+   to-do markers, placeholder or null figures, commented-out content, or notes
+   on what comes next. Unfinished work stays uncommitted or outside the
+   repository. `scripts/check_publishable.rb` and `.githooks/pre-commit`
+   enforce the mechanical part.
+2. **Never weaken a check to make something build.** If a check fails, the
+   content is wrong, not the check.
+3. **The private working repository is separate.** It has no remote and is
+   never pushed. Nothing is copied from it; material reaches this repository
+   only by being written again, here, on purpose: verbatim quotations with
+   page numbers and a neutral context line. No remote ever points at it.
+4. **Neutral.** Every page describes; none argues. No claims about the motive
+   of Naturvårdsverket or of the organisations. Analysis, when there is any,
+   carries `kind: analys` and its banner, and lives under `/analys/`.
+5. **Never backdate.** `date` is the real publication date. The event date goes
+   in `covers` and in `_data/tidslinje.yml`.
+6. **Names.** Content uses the short forms NPA, TMR and PiW. The glossary
+   (`_data/ordlista.yml`) carries the full legal name and organisationsnummer
+   and tags every occurrence. The two approved organisations are Näringslivets
+   Producentansvar i Sverige AB (559420-2391) and TMResponsibility AB
+   (556685-2439). Plaståtervinning i Wermland AB (556539-5695) has an
+   application pending; it has done nothing wrong, and anything touching it is
+   written with that in mind. No other spellings of the three names.
+7. **Personal data.** Private individuals are redacted unless they agree to be
+   named. People acting in a professional role are named with their title.
+   Direct phone numbers and personal e-mail addresses are removed for everyone.
+   Originals containing personal data never enter the public store.
+8. **Third-party copies.** No documents in git; the hook refuses them.
+   Company-authored documents are excerpted and linked, never hosted, and a
+   copy of each is kept in the private archive. Authority-authored documents
+   may be hosted, redacted, in the public store.
+9. **Language.** Swedish interface and content. Quotations stay verbatim in
+   Swedish. Repository documentation and code comments are in English.
+10. **Git.** Commits are authored `Edmund von der Burg <edmund@heterodox.se>`.
+
+## Writing Swedish for the site
+
+Short sentences. *Ni* when addressing the reader. No evaluative adjectives and
+no claims about intent. Context lines for extracts say where a passage sits,
+never what it means. Passages that cut against any position are extracted as
+readily as those that support it.
+
+## Dates
+
+The reasoning behind rule 5, so it is not relitigated: a publication date
+escapes the page into the sitemap, the indexed date and every share card, and a
+disclaimer in the body follows it into none of them. It would also be
+contradicted by this repository's own commit history.
+
+## Adding a source
+
+Append to `_data/sources.yml`, then run `ruby scripts/gen_sources.rb`. A public
+source needs a Wayback capture; a filed one needs its matter, date and the
+SHA-256 of the filed copy. Nothing may cite a source until then.
