@@ -1,0 +1,34 @@
+# Copies in the document stores, written by scripts/hash_store.rb. Do not edit.
+#
+# key              <source-id>/<filename>, as in the bucket
+# sha256, bytes    of the stored copy
+# source_id        the source in _data/sources.yml
+# redacted         true when personal data has been masked in this copy
+# original_sha256  checksum of the unredacted original, when redacted
+# url              public copies only
+# privat           true for the private archive; such an entry has no url
+
+- key: npa-faq-webbinarium-2024/npa-faq-webbinarium-2024.pdf
+  sha256: 0fa70dd09b20c62768d0dd4c751f06b872a245eb0ce3f54d4069e30847c39b80
+  bytes: 197504
+  source_id: npa-faq-webbinarium-2024
+  redacted: false
+  privat: true
+- key: npa-forpackningsavgifter-20260608-01/npa-forpackningsavgifter-20260608-01.pdf
+  sha256: 948968c9ab6d1629ab24ac7bc69e9612744cb08e76f7f1b237739cdb978f46b3
+  bytes: 452382
+  source_id: npa-forpackningsavgifter-20260608-01
+  redacted: false
+  privat: true
+- key: npa-instruktioner-3-0/npa-instruktioner-3-0.pdf
+  sha256: a710f021ef307afad3c8e96b45bf33911337ca0fad09240f24f008110bb0ae51
+  bytes: 3774491
+  source_id: npa-instruktioner-3-0
+  redacted: false
+  privat: true
+- key: tmr-prislista-2026-08/tmr-prislista-2026-08.pdf
+  sha256: 42d51f9a6b4e4b300ab54e7c862219ea6279f6a4a64fc2bdbb469c9d709ddd93
+  bytes: 169374
+  source_id: tmr-prislista-2026-08
+  redacted: false
+  privat: true

@@ -18,6 +18,26 @@ Private individuals are redacted unless they agree to be named; people acting in
 
 Extracts are verbatim, with page numbers and a one-line context that says where the passage sits, never what it means. Third-party documents are never committed. Company-authored documents are excerpted and linked, and a copy is kept in a private archive outside the repository; the site may show that copy's checksum, never its location. Authority-authored documents may be hosted, redacted, in a public document store outside the repository.
 
+### Extracts
+
+`_data/utdrag/<source-id>.yml` holds the extracts for one source. Each has `id` (`u01`, `u02` …), `sida` (a page, a page range, a provision or a section name), `sammanhang`, `text` (verbatim), `amnen` (ids from `_data/amnen.yml`), and optionally `tabell` (rows, header first) and `relaterat` (other ids in the same file). The id is the extract's permanent address, `/referens/<source-id>/#<id>`. An id is never removed or reused: to withdraw an extract, list `<source-id>#<id>` in `_data/utdrag-retired.yml`. The check reads the git history to enforce this.
+
+### Document stores
+
+Two folders outside the repository, each laid out exactly as its bucket: `<source-id>/<filename>`, with an optional sidecar `<filename>.meta.yml` holding `source_id`, `redacted` (true when personal data is masked) and `original_sha256` (of the unredacted original).
+
+| Folder | Bucket | Holds |
+|---|---|---|
+| `~/github/forpackningsavgifter-filer/` | public, served at `store_url` | redacted copies of documents that may be hosted |
+| `~/github/forpackningsavgifter-arkiv-privat/` | private: public access blocked, versioning, Object Lock | company-authored documents and unredacted originals |
+
+The map is `scripts/store.conf`. Putting a file in the public folder is the decision to publish it.
+
+- `ruby scripts/hash_store.rb` hashes both folders into `_data/dokument.yml`: `key`, `sha256`, `bytes`, `source_id`, `redacted`, `original_sha256`, and `url` for public copies or `privat: true` for private ones, which never get a url. A folder for a source not yet in `_data/sources.yml` is skipped with a warning.
+- `scripts/sync_store.sh <folder> <bucket>` shows what `aws s3 sync` would do; add `--apply` to write. It never deletes, refuses `--delete`, syncs a folder only to the bucket on its own line in `store.conf`, and refuses outright to send the private folder to a public bucket. Sidecars and `README.txt` stay local.
+
+The check refuses a public copy of a company-authored source, and a url on a private copy.
+
 ## Setup
 
 ```sh

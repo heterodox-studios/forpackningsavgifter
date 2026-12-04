@@ -240,6 +240,29 @@ if (timeline = data_file("tidslinje.yml"))
   end
 end
 
+# ----------------------------------------------------------------- documents
+#
+# Protects: hosting what must not be hosted. _data/dokument.yml lists copies in
+# the two stores. A company-authored source is excerpted, never hosted, so a
+# public copy of one is refused; a private copy never carries a url.
+(data_file("dokument.yml") || []).each_with_index do |d, i|
+  key = d["key"].to_s
+  label = "_data/dokument.yml: '#{key.empty? ? "entry #{i + 1}" : key}'"
+  src = sources[d["source_id"].to_s]
+  unless src
+    err "#{label} names no listed source ('#{d['source_id']}')."
+    next
+  end
+  err "#{label} is not under its source's folder." unless key.start_with?("#{d['source_id']}/")
+  err "#{label} has a malformed sha256." unless d["sha256"].to_s.match?(/\A[0-9a-f]{64}\z/)
+  if d["privat"]
+    err "#{label} is private but has a url." if d.key?("url")
+  else
+    err "#{label}: '#{src['id']}' is company-authored and may not be hosted; archive it privately." if src["upphov"] == "foretag"
+    err "#{label} is public but has no url." if d["url"].to_s.empty?
+  end
+end
+
 # ------------------------------------------------------------------ extracts
 #
 # Protects: verbatim extracts and their addresses. Every extract belongs to a
