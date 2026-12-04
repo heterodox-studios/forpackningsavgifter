@@ -1390,3 +1390,21 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Allmän handling hos Regeringskansliet, KN2026/01881-1. Rapporten är beställd av Förpacknings- och Tidningsinsamlingen AB.
 - **Status** filed in Förarbeten till 2022:1274
 
+## Begäran om allmänna handlingar – tillsynen av NPA och TMR och handlingar som nämns i NV-26-113396
+
+- **id** `nv-2026-12-04-begaran-tillsyn`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-04
+- **SHA-256** `fb036bcbb978f314955089671f607bd18bca20848fae189f86a4de58cac783e2`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Begäran om allmänna handlingar – skrivelser om producentansvarsorganisationernas avgifter
+
+- **id** `nv-2026-12-04-begaran-skrivelser`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-04
+- **SHA-256** `a2ba477fc04fed3113252e8c8f612e560033f3bf12aaf4848d83b619108c3dca`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in Uppföljning av NV-26-113396
+

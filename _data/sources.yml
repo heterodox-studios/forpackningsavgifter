@@ -2237,3 +2237,35 @@
   filed: true
   matter: "Förarbeten till 2022:1274"
   filed_on: 2026-11-27
+
+# --- Begäranden den 4 december 2026 efter NV-26-113396
+
+- id: nv-2026-12-04-begaran-tillsyn
+  title: "Begäran om allmänna handlingar – tillsynen av NPA och TMR och handlingar som nämns i NV-26-113396"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-12-04
+  sha256: "fb036bcbb978f314955089671f607bd18bca20848fae189f86a4de58cac783e2"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-04
+
+- id: nv-2026-12-04-begaran-skrivelser
+  title: "Begäran om allmänna handlingar – skrivelser om producentansvarsorganisationernas avgifter"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-12-04
+  sha256: "a2ba477fc04fed3113252e8c8f612e560033f3bf12aaf4848d83b619108c3dca"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-04
