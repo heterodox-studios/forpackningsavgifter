@@ -45,6 +45,9 @@ jobs:
       - name: Tests for the document store scripts
         run: ruby test/store_test.rb
 
+      - name: Tests for the link checker (local server only)
+        run: ruby test/check_links_test.rb
+
       - name: SOURCES.md is in step with _data/sources.yml
         run: |
           ruby scripts/gen_sources.rb

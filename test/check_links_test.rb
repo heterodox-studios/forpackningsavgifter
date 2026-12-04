@@ -1,0 +1,82 @@
+# frozen_string_literal: true
+#
+# Tests for scripts/check_links.rb against a local server: a page that has
+# gone, a file that has changed, a redirect to the front page, a request that
+# times out, a missing archive capture, and an unchanged file. No external
+# request is made.
+#
+# Run: ruby test/check_links_test.rb
+
+require "minitest/autorun"
+require "webrick"
+require "tmpdir"
+require "open3"
+require "digest"
+
+class CheckLinksTest < Minitest::Test
+  SCRIPT = File.expand_path("../scripts/check_links.rb", __dir__)
+  BODY = "%PDF test data\n"
+
+  def setup
+    @server = WEBrick::HTTPServer.new(Port: 0, BindAddress: "127.0.0.1",
+                                      Logger: WEBrick::Log.new(File::NULL), AccessLog: [])
+    pdf = ->(body) { ->(_q, r) { r.status = 200; r["Content-Type"] = "application/pdf"; r.body = body } }
+    @server.mount_proc("/ok.pdf", &pdf.call(BODY))
+    @server.mount_proc("/changed.pdf", &pdf.call("%PDF new version\n"))
+    @server.mount_proc("/page") { |_q, r| r.status = 200; r["Content-Type"] = "text/html"; r.body = "<p>new</p>" }
+    @server.mount_proc("/gone") { |_q, r| r.status = 404 }
+    @server.mount_proc("/docs/moved.pdf") { |_q, r| r.set_redirect(WEBrick::HTTPStatus::Found, "/") }
+    @server.mount_proc("/") { |_q, r| r.status = 200; r.body = "front page" }
+    @server.mount_proc("/slow") { |_q, r| sleep 3; r.status = 200; r.body = BODY }
+    @server.mount_proc("/archive/ok") { |_q, r| r.status = 200; r.body = "capture" }
+    @server.mount_proc("/archive/missing") { |_q, r| r.status = 404 }
+    @thread = Thread.new { @server.start }
+    @base = "http://127.0.0.1:#{@server.config[:Port]}"
+  end
+
+  def teardown
+    @server.shutdown
+    @thread.join
+  end
+
+  def entry(id, path, sha: Digest::SHA256.hexdigest(BODY), archive: "/archive/ok")
+    "- id: #{id}\n  url: #{@base}#{path}\n  sha256: #{sha}\n  wayback: #{@base}#{archive}\n"
+  end
+
+  def run_links(yaml)
+    Dir.mktmpdir do |dir|
+      f = File.join(dir, "sources.yml")
+      File.write(f, yaml)
+      md = File.join(dir, "report.md")
+      out, status = Open3.capture2e("ruby", SCRIPT, "--sources", f, "--timeout", "1", "--markdown", md)
+      [status.exitstatus, out.force_encoding("UTF-8"), File.read(md, encoding: "UTF-8")]
+    end
+  end
+
+  def test_each_outcome
+    yaml = entry("ok", "/ok.pdf") +
+           entry("gone", "/gone") +
+           entry("changed", "/changed.pdf") +
+           entry("page", "/page") +
+           entry("moved", "/docs/moved.pdf") +
+           entry("slow", "/slow") +
+           entry("noarchive", "/ok.pdf", archive: "/archive/missing")
+    code, out, md = run_links(yaml)
+
+    assert_equal 1, code
+    assert_match(/^OK\s+ok$/, out)
+    assert_match(/^Gone\s+gone .*HTTP 404/, out)
+    assert_match(/^Changed\s+changed .*differs/, out)
+    assert_match(/^OK\s+page\n\s+warning: .*HTML page; warning only/, out)
+    assert_match(/^Gone\s+moved .*redirects to/, out)
+    assert_match(/^Could not check\s+slow .*Timeout/, out)
+    assert_match(/^Archive missing\s+noarchive/, out)
+    assert_match(/^## Gone\n\n- `gone`/, md)
+    assert_match(/## Warnings/, md)
+  end
+
+  def test_all_well_exits_zero
+    code, out, = run_links(entry("ok", "/ok.pdf"))
+    assert_equal 0, code, out
+  end
+end

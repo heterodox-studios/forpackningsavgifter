@@ -38,6 +38,10 @@ The map is `scripts/store.conf`. Putting a file in the public folder is the deci
 
 The check refuses a public copy of a company-authored source, and a url on a private copy.
 
+### Checking links
+
+`ruby scripts/check_links.rb` fetches every source with a `url` and reports each as Gone (404/410, or redirected to an unrelated page), Changed (SHA-256 differs; a warning only for HTML pages), Archive missing (the Wayback capture does not load), Could not check (server error, timeout, or the site refuses automated requests; each retried once) or OK. `--markdown FILE` also writes a report; `--only ID,ID` narrows it. It is a maintenance tool, not part of the check or the build, and exits 1 when anything is Gone, Changed or missing its archive.
+
 ## Setup
 
 ```sh
