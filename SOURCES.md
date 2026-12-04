@@ -71,3 +71,132 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** © Naturvårdsverket. Citeras och arkiveras.
 - **Status** public
 
+## Förordning (1998:940) om avgifter för prövning och tillsyn enligt miljöbalken
+
+- **id** `forordning-1998-940`
+- **Publisher** Klimat- och näringslivsdepartementet
+- **Date** 1998-06-25
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=1998:940>
+- **Retrieved** 2026-12-04
+- **Archived** <https://web.archive.org/web/20261204180520/https://rkrattsbaser.gov.se/sfst?bet=1998:940>
+- **Terms** Författningstext, fri att återge (1 kap. 1 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Förordning (2012:259) om miljösanktionsavgifter
+
+- **id** `forordning-2012-259`
+- **Publisher** Klimat- och näringslivsdepartementet
+- **Date** 2012-05-10
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=2012:259>
+- **Retrieved** 2026-12-04
+- **Archived** <https://web.archive.org/web/20261204180546/https://rkrattsbaser.gov.se/sfst?bet=2012:259>
+- **Terms** Författningstext, fri att återge (1 kap. 1 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Förpackningsavgifter, version 20260608-01
+
+- **id** `npa-forpackningsavgifter-20260608-01`
+- **Publisher** NPA
+- **Date** 2026-06-08
+- **URL** <https://admin.npa.se/wp-content/uploads/2026/06/Forpackningsavgifter-2026-och-2027-version-20260608-01-SWE.pdf>
+- **Retrieved** 2026-12-04
+- **SHA-256** `948968c9ab6d1629ab24ac7bc69e9612744cb08e76f7f1b237739cdb978f46b3`
+- **Archived** <https://web.archive.org/web/20261119104915/https://admin.npa.se/wp-content/uploads/2026/06/Forpackningsavgifter-2026-och-2027-version-20260608-01-SWE.pdf>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
+- **Status** public · filed in M 6211-26
+
+## Förpackningsavgifter gällande fr.o.m. 2026-01-01, version 20251124-01
+
+- **id** `npa-forpackningsavgifter-20251124-01`
+- **Publisher** NPA
+- **Date** 2025-11-24
+- **SHA-256** `df5417d55935131ddea81826e296d009bdf520206c61b5b4c91f58ce29760c19`
+- **Terms** © NPA. Citeras, sprids inte vidare.
+- **Status** filed in M 6211-26
+
+## Instruktioner, version 3.0, uppdaterad 2026-08-12
+
+- **id** `npa-instruktioner-3-0`
+- **Publisher** NPA
+- **Date** 2026-08-12
+- **URL** <https://admin.npa.se/wp-content/uploads/2026/08/Instruktioner_NPA-ver-3.0.pdf>
+- **Retrieved** 2026-12-04
+- **SHA-256** `a710f021ef307afad3c8e96b45bf33911337ca0fad09240f24f008110bb0ae51`
+- **Archived** <https://web.archive.org/web/20261204181622/https://admin.npa.se/wp-content/uploads/2026/08/Instruktioner_NPA-ver-3.0.pdf>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Anslutningsavtal med bilaga 1 (ifyllt, inte undertecknat)
+
+- **id** `npa-anslutningsavtal`
+- **Publisher** NPA
+- **SHA-256** `545420dd321135f7b3302d6eea81a28ad1a063465db89e6ca835011467cff831`
+- **Terms** © NPA. Citeras, sprids inte vidare.
+- **Status** filed in M 6211-26
+
+## Allmänna villkor till anslutningsavtalet
+
+- **id** `npa-allmanna-villkor`
+- **Publisher** NPA
+- **SHA-256** `72d7dbf129118eae0cf73359da1536812a7cca3819a34538d4579744e4243121`
+- **Terms** © NPA. Citeras, sprids inte vidare.
+- **Status** filed in M 6211-26
+
+## Avtal om producentansvar för förpackningar (avtalsmall)
+
+- **id** `tmr-avtalsmall`
+- **Publisher** TMR
+- **SHA-256** `c722ca6714a4e932a5475210baff6417935d551af323a2f3265dd1c7dd690d88`
+- **Terms** © TMR. Citeras, sprids inte vidare.
+- **Status** filed in M 6211-26
+
+## E-postväxling med NPA:s producentservice 2–8 september 2026
+
+- **id** `npa-producentservice-2026-09`
+- **Publisher** NPA
+- **Date** 2026-09-08
+- **SHA-256** `725a553738989077df68c8f32269fe0b4bd830488d6fe94b9fee641a3af78e8e`
+- **Terms** Svar från NPA:s producentservice. Citeras, sprids inte vidare.
+- **Status** filed in M 6211-26
+
+## Frågor och svar från webbinarium om avgifter den 18 april 2024
+
+- **id** `npa-faq-webbinarium-2024`
+- **Publisher** NPA
+- **Date** 2024-05-07
+- **URL** <https://admin.npa.se/wp-content/uploads/2024/05/FAQ-webbinarium-om-avgifter-18-april-2024.pdf>
+- **Retrieved** 2026-12-04
+- **SHA-256** `0fa70dd09b20c62768d0dd4c751f06b872a245eb0ce3f54d4069e30847c39b80`
+- **Archived** <https://web.archive.org/web/20261204131844/https://admin.npa.se/wp-content/uploads/2024/05/FAQ-webbinarium-om-avgifter-18-april-2024.pdf>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## The Green Dot Trademark
+
+- **id** `pro-europe-green-dot`
+- **Publisher** PRO Europe
+- **URL** <https://www.pro-e.org/the-green-dot-trademark>
+- **Retrieved** 2026-12-04
+- **Archived** <https://web.archive.org/web/20261127035330/https://www.pro-e.org/the-green-dot-trademark>
+- **Terms** © PRO Europe. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Frequently asked questions
+
+- **id** `pro-europe-faq`
+- **Publisher** PRO Europe
+- **URL** <https://www.pro-e.org/frequently_asked_questions.html>
+- **Retrieved** 2026-12-04
+- **Archived** <https://web.archive.org/web/20261204131610/https://www.pro-e.org/frequently_asked_questions.html>
+- **Terms** © PRO Europe. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Skrivelse: Förpackningsavgiften bör beräknas enbart efter mängd
+
+- **id** `kn-skrivelse-2026-11-24`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-24
+- **SHA-256** `b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd`
+- **Terms** Skrivelse till Regeringskansliet, allmän handling.
+- **Status** filed in KN2025/02333
+

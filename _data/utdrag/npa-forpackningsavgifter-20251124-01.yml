@@ -1,0 +1,39 @@
+# Extracts from NPA, Förpackningsavgifter gällande fr.o.m. 2026-01-01, version
+# 20251124-01 (3 s.), as filed as bilaga P in M 6211-26. Spacing artefacts in
+# the PDF's text layer (for example "Grön a punkt en") are normalised.
+
+- id: u01
+  sida: "1"
+  sammanhang: "Första stycket under rubriken INFORMATION på s. 1."
+  amnen: [likabehandling, sma-producenter, avgiftssattning]
+  text: |-
+    Vår ambition är att varje förpackning ska bära sin egen kostnad. Prissättningen ska vara transparent och rättvis. Kostnaden för att samla in och behandla en förpackning från en liten producent är samma som för en stor producent, därför betalar alla producenter som är anslutna till oss samma förpackningsavgift enligt listan nedan.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Under rubriken INFORMATION på s. 1, om grunden för avgifterna och hur ofta de kan ändras."
+  amnen: [avgiftssattning, avgiftsandringar]
+  text: |-
+    Förpackningsavgifterna baseras på kända vägledningar från Naturvårdsverket som anger hur mycket den kommunala insamlingen kommer kosta samt förordningens nya reglering kring hur en producentansvarsorganisation (PRO) ska ta emot förpackningsavfall från verksamheter. Naturvårdsverket kommer kvartalsvis meddela nya förutsättningar kopplat till bl. a. utbyggnad av kommunal insamling och de så kallade marknadsandelarna. Även nivån på ersättning till respektive kommun för deras insamlingssystem (återvinningsstationer, fastighetsnära insamling o.d.) uppdateras.
+    Kostnaderna kan komma att ändras kvartalsvis och avgifterna kommer i så fall behöva anpassas. Då varje förpackning ska bära sin egen kostnad, skiljer sig avgifterna åt mellan olika materialslag baserat på den insamling, sortering och återvinning som sker för respektive material.
+
+- id: u03
+  sida: "1"
+  sammanhang: "Under rubriken INFORMATION på s. 1, om differentierade avgifter."
+  amnen: [differentiering]
+  text: |-
+    Differentierade avgifter innebär en lägre avgift för en förpackning som är designad för att kunna materialåtervinnas, än för en förpackning som är svår att materialåtervinna. En förpackning som är designad för att bli ny råvara ska ta del av den intäkt som den genererar efter sortering och återvinning.
+
+- id: u04
+  sida: "1"
+  sammanhang: "Stycket före avgiftstabellerna på s. 1."
+  amnen: [arsavgift, grona-punkten, avgift-per-kg]
+  text: |-
+    Alla producenter betalar en årsavgift på 2 500 kronor. Därefter tillkommer förpackningsavgifter baserade på redovisade kilogram. Alla priser anges exklusive moms. Årsavgift inkluderar licensavgift för Gröna punkten.
+
+- id: u05
+  sida: "1"
+  sammanhang: "Raden som följer direkt efter stycket om årsavgiften på s. 1."
+  amnen: [minimiavgift, sma-producenter]
+  text: |-
+    Minst 500 kronor per år debiteras i förpackningsavgift.

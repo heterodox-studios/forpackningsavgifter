@@ -1,0 +1,28 @@
+# Extracts from NPA, Anslutningsavtal med bilaga 1 (3 s.), as presented for
+# signature on 3 September 2026 and filed in bilaga O in M 6211-26. Words
+# hyphenated across lines in the PDF are joined.
+
+- id: u01
+  sida: "1"
+  sammanhang: "Punkt 3.1 under rubriken Avtalsdokument."
+  amnen: [avtalstid]
+  text: |-
+    3.1 Detta anslutningsavtal (”Anslutningsavtal/et”) omfattar följande dokument och resurser varvid samtliga ska vara en integrerad del av Anslutningsavtalet. Vid konflikt mellan ordalydelser ska dokumenten gälla i följande ordning:
+    a) Detta dokument inklusive bilagor
+    b) Allmänna Villkor
+    c) NPAs vid var tid utfärdade Instruktioner i gällande lydelse
+    d) Andra tillämpliga dokument
+
+- id: u02
+  sida: "2"
+  sammanhang: "Punkt 5.1 under rubriken Avtalstid."
+  amnen: [avtalstid]
+  text: |-
+    5.1 Anslutningsavtalet gäller från båda parters undertecknande till och med utgången av kalenderåret som infaller kalenderåret efter att Anslutningsavtalet undertecknats av båda parter. Om Anslutningsavtalet inte sägs upp av endera parten sex (6) månader före Anslutningsavtalets upphörande gäller Anslutningsavtalet tills vidare med en ömsesidig uppsägningstid om sex (6) månader. Anslutningsavtalets giltighet är från och med den 1 januari 2024 avhängigt att NPA är en godkänd producentansvarsorganisation och upphör automatiskt, utan ersättningsskyldighet för endera part, om sådant godkännande inte ges eller upphör.
+
+- id: u03
+  sida: "3"
+  sammanhang: "Bilaga 1, Avtalets omfattning, punkt 1.2."
+  amnen: [publicering]
+  text: |-
+    1.2 Producenten ska till NPA betala de avgifter som NPA debiterar och som framgår av NPAs webbplats, npa.se.

@@ -20,8 +20,10 @@
 #   public     true when anyone can read it at url without asking
 #   filed      true when it was sent to, or received from, an authority or a
 #              court in a numbered matter, or filed as a bilaga to such a
-#              submission. Requires matter, date and sha256.
+#              submission. Requires matter, filed_on and sha256.
 #   matter     the matter it was filed in, by name
+#   filed_on   the date it was sent, received or filed in that matter
+#   bilaga     the bilaga letter, when it was filed as one
 #
 # A source that is neither public nor filed cannot be listed.
 
@@ -100,3 +102,178 @@
   terms: "© Naturvårdsverket. Citeras och arkiveras."
   public: true
   filed: false
+
+- id: forordning-1998-940
+  title: "Förordning (1998:940) om avgifter för prövning och tillsyn enligt miljöbalken"
+  publisher: "Klimat- och näringslivsdepartementet"
+  upphov: lagstiftare
+  kind: förordning
+  date: 1998-06-25
+  url: "https://rkrattsbaser.gov.se/sfst?bet=1998:940"
+  retrieved: 2026-12-04
+  wayback: "https://web.archive.org/web/20261204180520/https://rkrattsbaser.gov.se/sfst?bet=1998:940"
+  terms: "Författningstext, fri att återge (1 kap. 1 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
+- id: forordning-2012-259
+  title: "Förordning (2012:259) om miljösanktionsavgifter"
+  publisher: "Klimat- och näringslivsdepartementet"
+  upphov: lagstiftare
+  kind: förordning
+  date: 2012-05-10
+  url: "https://rkrattsbaser.gov.se/sfst?bet=2012:259"
+  retrieved: 2026-12-04
+  wayback: "https://web.archive.org/web/20261204180546/https://rkrattsbaser.gov.se/sfst?bet=2012:259"
+  terms: "Författningstext, fri att återge (1 kap. 1 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
+- id: npa-forpackningsavgifter-20260608-01
+  title: "Förpackningsavgifter, version 20260608-01"
+  publisher: "NPA"
+  upphov: foretag
+  kind: prislista
+  date: 2026-06-08
+  url: "https://admin.npa.se/wp-content/uploads/2026/06/Forpackningsavgifter-2026-och-2027-version-20260608-01-SWE.pdf"
+  retrieved: 2026-12-04
+  sha256: "948968c9ab6d1629ab24ac7bc69e9612744cb08e76f7f1b237739cdb978f46b3"
+  wayback: "https://web.archive.org/web/20261119104915/https://admin.npa.se/wp-content/uploads/2026/06/Forpackningsavgifter-2026-och-2027-version-20260608-01-SWE.pdf"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: W
+
+- id: npa-forpackningsavgifter-20251124-01
+  title: "Förpackningsavgifter gällande fr.o.m. 2026-01-01, version 20251124-01"
+  publisher: "NPA"
+  upphov: foretag
+  kind: prislista
+  date: 2025-11-24
+  sha256: "df5417d55935131ddea81826e296d009bdf520206c61b5b4c91f58ce29760c19"
+  terms: "© NPA. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: P
+
+- id: npa-instruktioner-3-0
+  title: "Instruktioner, version 3.0, uppdaterad 2026-08-12"
+  publisher: "NPA"
+  upphov: foretag
+  kind: instruktioner
+  date: 2026-08-12
+  url: "https://admin.npa.se/wp-content/uploads/2026/08/Instruktioner_NPA-ver-3.0.pdf"
+  retrieved: 2026-12-04
+  sha256: "a710f021ef307afad3c8e96b45bf33911337ca0fad09240f24f008110bb0ae51"
+  wayback: "https://web.archive.org/web/20261204181622/https://admin.npa.se/wp-content/uploads/2026/08/Instruktioner_NPA-ver-3.0.pdf"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: npa-anslutningsavtal
+  title: "Anslutningsavtal med bilaga 1 (ifyllt, inte undertecknat)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: avtal
+  sha256: "545420dd321135f7b3302d6eea81a28ad1a063465db89e6ca835011467cff831"
+  terms: "© NPA. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: O
+
+- id: npa-allmanna-villkor
+  title: "Allmänna villkor till anslutningsavtalet"
+  publisher: "NPA"
+  upphov: foretag
+  kind: avtal
+  sha256: "72d7dbf129118eae0cf73359da1536812a7cca3819a34538d4579744e4243121"
+  terms: "© NPA. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: O
+
+- id: tmr-avtalsmall
+  title: "Avtal om producentansvar för förpackningar (avtalsmall)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: avtal
+  sha256: "c722ca6714a4e932a5475210baff6417935d551af323a2f3265dd1c7dd690d88"
+  terms: "© TMR. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: R
+
+- id: npa-producentservice-2026-09
+  title: "E-postväxling med NPA:s producentservice 2–8 september 2026"
+  publisher: "NPA"
+  upphov: foretag
+  kind: e-post
+  date: 2026-09-08
+  sha256: "725a553738989077df68c8f32269fe0b4bd830488d6fe94b9fee641a3af78e8e"
+  terms: "Svar från NPA:s producentservice. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: X
+
+- id: npa-faq-webbinarium-2024
+  title: "Frågor och svar från webbinarium om avgifter den 18 april 2024"
+  publisher: "NPA"
+  upphov: foretag
+  kind: frågor och svar
+  date: 2024-05-07
+  url: "https://admin.npa.se/wp-content/uploads/2024/05/FAQ-webbinarium-om-avgifter-18-april-2024.pdf"
+  retrieved: 2026-12-04
+  sha256: "0fa70dd09b20c62768d0dd4c751f06b872a245eb0ce3f54d4069e30847c39b80"
+  wayback: "https://web.archive.org/web/20261204131844/https://admin.npa.se/wp-content/uploads/2024/05/FAQ-webbinarium-om-avgifter-18-april-2024.pdf"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: pro-europe-green-dot
+  title: "The Green Dot Trademark"
+  publisher: "PRO Europe"
+  upphov: foretag
+  kind: webbsida
+  url: "https://www.pro-e.org/the-green-dot-trademark"
+  retrieved: 2026-12-04
+  wayback: "https://web.archive.org/web/20261127035330/https://www.pro-e.org/the-green-dot-trademark"
+  terms: "© PRO Europe. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: pro-europe-faq
+  title: "Frequently asked questions"
+  publisher: "PRO Europe"
+  upphov: foretag
+  kind: webbsida
+  url: "https://www.pro-e.org/frequently_asked_questions.html"
+  retrieved: 2026-12-04
+  wayback: "https://web.archive.org/web/20261204131610/https://www.pro-e.org/frequently_asked_questions.html"
+  terms: "© PRO Europe. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: kn-skrivelse-2026-11-24
+  title: "Skrivelse: Förpackningsavgiften bör beräknas enbart efter mängd"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: skrivelse
+  date: 2026-11-24
+  sha256: "b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd"
+  terms: "Skrivelse till Regeringskansliet, allmän handling."
+  public: false
+  filed: true
+  matter: "KN2025/02333"
+  filed_on: 2026-11-24

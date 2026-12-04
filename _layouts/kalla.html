@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{%- assign k = page.kalla -%}
+{%- assign upphov = "lagstiftare:Författning,myndighet:Myndighet,domstol:Domstol,foretag:Företag eller organisation,eu:Europeiska unionen,egen:Heterodox AB" | split: "," -%}
+<article class="page kalla">
+  <p class="meta"><a href="{{ '/referens/' | relative_url }}">Referens</a></p>
+  <h1>{{ k.title }}</h1>
+  <dl class="kalla-meta">
+    <dt>Utgivare</dt><dd>{{ k.publisher }}</dd>
+    <dt>Typ</dt><dd>{{ k.kind }}{% for p in upphov %}{% assign kv = p | split: ":" %}{% if kv[0] == k.upphov %} · {{ kv[1] }}{% endif %}{% endfor %}</dd>
+    {%- if k.date %}<dt>Datum</dt><dd>{{ k.date | date: "%Y-%m-%d" }}</dd>{% endif %}
+    {%- if k.filed %}<dt>Ingiven i</dt><dd>{{ k.matter }}{% if k.bilaga %}, bilaga {{ k.bilaga }}{% endif %}, {{ k.filed_on | date: "%Y-%m-%d" }}</dd>{% endif %}
+    {%- if k.url %}<dt>Original</dt><dd><a href="{{ k.url }}">{{ k.url | split: "/" | slice: 2 | first }}</a>{% if k.retrieved %} <span class="muted">(hämtad {{ k.retrieved | date: "%Y-%m-%d" }})</span>{% endif %}</dd>{% endif %}
+    {%- if k.wayback %}<dt>Arkiverad</dt><dd><a href="{{ k.wayback }}">Internet Archive</a></dd>{% endif %}
+    {%- assign kopior = site.data.dokument | where: "source_id", k.id -%}
+    {%- for d in kopior -%}
+      {%- if d.privat -%}<dt>Kopia</dt><dd>Kopia arkiverad, sha256 <code>{{ d.sha256 }}</code></dd>
+      {%- else -%}<dt>Kopia</dt><dd><a href="{{ d.url }}">{{ d.key | split: "/" | last }}</a>{% if d.redacted %} (maskerad){% endif %}</dd>{%- endif -%}
+    {%- endfor -%}
+    {%- if k.sha256 %}<dt>SHA-256</dt><dd><code class="hash">{{ k.sha256 }}</code></dd>{% endif %}
+    <dt>Villkor</dt><dd>{{ k.terms }}</dd>
+  </dl>
+  {%- if page.utdrag.size > 0 %}
+  <h2>Utdrag</h2>
+  <p class="muted">Utdragen är ordagranna. Raden under varje rubrik säger var i källan stycket står.</p>
+  {%- for u in page.utdrag %}
+  <section class="utdrag" id="{{ u.id }}">
+    <h3><a class="ankare" href="#{{ u.id }}">{{ u.id }}</a> · {% include sida.html sida=u.sida %} <button type="button" class="kopiera" data-id="{{ u.id }}" hidden>Kopiera länk</button></h3>
+    <p class="sammanhang">{{ u.sammanhang }}</p>
+    <blockquote class="citat" lang="{% if k.id contains 'pro-europe' %}en{% else %}sv{% endif %}">
+      {%- assign rader = u.text | newline_to_br | split: "<br />" -%}
+      {%- for r in rader %}{% assign t = r | strip %}{% if t != "" %}<p>{{ t | escape }}</p>{% endif %}{% endfor -%}
+      {%- if u.tabell %}
+      <div class="tabell"><table>
+        <thead><tr>{% for c in u.tabell[0] %}<th>{{ c | escape }}</th>{% endfor %}</tr></thead>
+        <tbody>{% for row in u.tabell offset: 1 %}<tr>{% for c in row %}<td{% if forloop.index > 1 and c contains "," and c.size < 8 %} class="num"{% endif %}>{{ c | escape }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+      </table></div>
+      {%- endif %}
+    </blockquote>
+    <p class="amnen">Ämnen:{% for a in u.amnen %}{% assign am = site.data.amnen | where: "id", a | first %} <a href="{{ '/referens/' | relative_url }}#amne-{{ a }}">{{ am.namn }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}{% if u.relaterat %} · Hör ihop med{% for r in u.relaterat %} <a href="#{{ r }}">{{ r }}</a>{% endfor %}{% endif %}</p>
+  </section>
+  {%- endfor %}
+  {%- endif %}
+</article>
+<script src="{{ '/assets/js/referens.js' | relative_url }}" defer></script>

@@ -1,0 +1,2 @@
+{%- comment -%} Where an extract sits: bare page numbers and ranges ("3", "2–3") get "s."; provisions and section names are shown as written. {%- endcomment -%}
+{%- assign s = include.sida | append: "" -%}{%- assign rest = s | remove: "0" | remove: "1" | remove: "2" | remove: "3" | remove: "4" | remove: "5" | remove: "6" | remove: "7" | remove: "8" | remove: "9" | remove: "–" | remove: "-" -%}{%- if rest == "" and s != "" -%}s. {{ s }}{%- else -%}{{ s }}{%- endif -%}

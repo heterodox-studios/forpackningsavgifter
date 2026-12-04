@@ -173,6 +173,7 @@ end
 #
 # Protects: citations that cannot be checked. Every source has an id, a title,
 # a publisher, a URL and terms, and is either public or filed in a matter.
+UPPHOV = %w[lagstiftare myndighet domstol foretag eu egen].freeze
 sources = {}
 if (list = data_file("sources.yml"))
   list.each_with_index do |s, i|
@@ -183,11 +184,31 @@ if (list = data_file("sources.yml"))
     end
     err "_data/sources.yml: duplicate id '#{id}'." if sources.key?(id)
     sources[id] = s
-    %w[title publisher url terms].each do |f|
+    %w[title publisher terms upphov].each do |f|
       err "_data/sources.yml: '#{id}' is missing #{f}." if s[f].to_s.strip.empty?
+    end
+    unless s["upphov"].to_s.empty? || UPPHOV.include?(s["upphov"])
+      err "_data/sources.yml: '#{id}' has upphov '#{s['upphov']}', not one of #{UPPHOV.join(', ')}."
     end
     unless s["public"] || s["filed"]
       err "_data/sources.yml: '#{id}' is neither public nor filed. The sent-is-publishable rule forbids it."
+    end
+    # A public source must be reachable and archived: fee pages are revised
+    # quietly, and an unarchived citation rots.
+    if s["public"]
+      %w[url wayback retrieved].each do |f|
+        err "_data/sources.yml: '#{id}' is public but has no #{f}." if s[f].to_s.strip.empty?
+      end
+    end
+    # A filed source must be identifiable without a public copy: the matter it
+    # was filed in, when, and the checksum of the copy that was filed.
+    if s["filed"]
+      %w[matter filed_on sha256].each do |f|
+        err "_data/sources.yml: '#{id}' is filed but has no #{f}." if s[f].to_s.strip.empty?
+      end
+    end
+    if s["sha256"] && !s["sha256"].to_s.match?(/\A[0-9a-f]{64}\z/)
+      err "_data/sources.yml: '#{id}' has a malformed sha256."
     end
   end
 end
@@ -216,6 +237,77 @@ if (timeline = data_file("tidslinje.yml"))
     (e["sources"] || []).each do |sid|
       err "#{label} cites unknown source '#{sid}'." unless sources.key?(sid)
     end
+  end
+end
+
+# ------------------------------------------------------------------ extracts
+#
+# Protects: verbatim extracts and their addresses. Every extract belongs to a
+# listed source, says where in the source it sits, and carries known topics.
+# Its id is its permanent address (/referens/<source>/#<id>): once committed,
+# an id either stays or is listed in _data/utdrag-retired.yml, and a retired
+# id is never used again.
+amnen_ids = (data_file("amnen.yml") || []).map { |a| a["id"] }
+retired   = data_file("utdrag-retired.yml") || []
+current   = []
+Dir.glob(File.join(ROOT, "_data", "utdrag", "*.yml")).sort.each do |path|
+  sid   = File.basename(path, ".yml")
+  label = rel(path)
+  err "#{label}: no source '#{sid}' in _data/sources.yml." unless sources.key?(sid)
+  list = load_yaml(path) || []
+  ids  = list.map { |u| u["id"].to_s }
+  list.each_with_index do |u, i|
+    id = u["id"].to_s
+    unless id.match?(/\Au\d{2,}\z/)
+      err "#{label}: extract #{i + 1} has id '#{id}', not of the form u01."
+      next
+    end
+    %w[sida sammanhang text].each do |f|
+      err "#{label}##{id}: missing #{f}." if u[f].to_s.strip.empty?
+    end
+    am = u["amnen"]
+    if !am.is_a?(Array) || am.empty?
+      err "#{label}##{id}: no amnen."
+    else
+      am.each { |a| err "#{label}##{id}: unknown amne '#{a}'." unless amnen_ids.include?(a) }
+    end
+    (u["relaterat"] || []).each do |r|
+      err "#{label}##{id}: relaterat '#{r}' is not an extract in this file." unless ids.include?(r.to_s)
+    end
+    if u["tabell"] && !(u["tabell"].is_a?(Array) && u["tabell"].all? { |row| row.is_a?(Array) })
+      err "#{label}##{id}: tabell must be a list of rows."
+    end
+    current << "#{sid}##{id}"
+  end
+  ids.tally.each { |id, n| err "#{label}: id '#{id}' is used #{n} times." if n > 1 }
+end
+
+(retired & current).each do |key|
+  err "_data/utdrag-retired.yml: '#{key}' is retired but in use again. Retired ids are never reused."
+end
+
+# Every id ever committed must still exist or be retired. The history is read
+# from git, so this also catches an id deleted in the same commit.
+if Dir.exist?(File.join(ROOT, ".git"))
+  ever = []
+  commits = `git -C "#{ROOT}" rev-list --all -- _data/utdrag 2>/dev/null`.split
+  commits.each do |c|
+    files = `git -C "#{ROOT}" ls-tree -r --name-only #{c} -- _data/utdrag/ 2>/dev/null`.split("\n")
+    files.each do |f|
+      next unless f.end_with?(".yml")
+
+      body = `git -C "#{ROOT}" show #{c}:#{f} 2>/dev/null`
+      begin
+        (YAML.safe_load(body, permitted_classes: [Date, Time]) || []).each do |u|
+          ever << "#{File.basename(f, '.yml')}##{u['id']}" if u.is_a?(Hash)
+        end
+      rescue Psych::SyntaxError
+        next
+      end
+    end
+  end
+  (ever.uniq - current - retired).each do |key|
+    err "extract id '#{key}' has disappeared. Restore it, or list it in _data/utdrag-retired.yml."
   end
 end
 

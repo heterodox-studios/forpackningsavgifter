@@ -89,4 +89,81 @@ class CheckPublishableTest < Minitest::Test
     refute ok
     assert_match(/typ 'brev'/, out)
   end
+
+  # ---------------------------------------------------------------- extracts
+
+  SOURCE = "- id: s1\n  title: T\n  publisher: P\n  terms: Fri\n  upphov: myndighet\n" \
+           "  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'a' * 64}\n"
+  AMNEN = "- id: avgift\n  namn: Avgift\n"
+
+  def extract(id, amne = "avgift", extra = "")
+    "- id: #{id}\n  sida: \"1\"\n  sammanhang: S.\n  amnen: [#{amne}]\n  text: |-\n    Citat.\n#{extra}"
+  end
+
+  def reference(extracts, retired = "[]\n")
+    { "_data/sources.yml" => SOURCE, "_data/amnen.yml" => AMNEN,
+      "_data/utdrag/s1.yml" => extracts, "_data/utdrag-retired.yml" => retired }
+  end
+
+  def test_valid_extracts_pass
+    ok, out = run_check(reference(extract("u01") + extract("u02", "avgift", "  relaterat: [u01]\n")))
+    assert ok, out
+  end
+
+  def test_extract_file_for_unknown_source_fails
+    files = reference(extract("u01"))
+    files["_data/utdrag/okand.yml"] = files.delete("_data/utdrag/s1.yml")
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/no source 'okand'/, out)
+  end
+
+  def test_malformed_and_duplicate_ids_fail
+    ok, out = run_check(reference(extract("x1") + extract("u01") + extract("u01")))
+    refute ok
+    assert_match(/not of the form u01/, out)
+    assert_match(/used 2 times/, out)
+  end
+
+  def test_unknown_topic_and_dangling_relation_fail
+    ok, out = run_check(reference(extract("u01", "okant", "  relaterat: [u09]\n")))
+    refute ok
+    assert_match(/unknown amne 'okant'/, out)
+    assert_match(/relaterat 'u09'/, out)
+  end
+
+  def test_reusing_a_retired_id_fails
+    ok, out = run_check(reference(extract("u01"), "- s1#u01\n"))
+    refute ok
+    assert_match(/retired but in use again/, out)
+  end
+
+  # Removing a committed id without retiring it fails; retiring it passes.
+  def test_removed_id_must_be_retired
+    Dir.mktmpdir do |dir|
+      write = lambda do |files|
+        files.each do |path, body|
+          full = File.join(dir, path)
+          FileUtils.mkdir_p(File.dirname(full))
+          File.write(full, body)
+        end
+      end
+      git = ->(*args) { Open3.capture2e("git", "-C", dir, *args) }
+      git.call("init", "-q")
+      git.call("config", "user.name", "Test")
+      git.call("config", "user.email", "test@example.invalid")
+      write.call(reference(extract("u01") + extract("u02")))
+      git.call("add", "-A")
+      git.call("commit", "-q", "-m", "extracts")
+
+      write.call("_data/utdrag/s1.yml" => extract("u01"))
+      out, status = Open3.capture2e("ruby", SCRIPT, dir)
+      refute status.success?
+      assert_match(/'s1#u02' has disappeared/, out)
+
+      write.call("_data/utdrag-retired.yml" => "- s1#u02\n")
+      out, status = Open3.capture2e("ruby", SCRIPT, dir)
+      assert status.success?, out
+    end
+  end
 end

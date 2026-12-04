@@ -1,0 +1,47 @@
+# Extracts from TMR, Avtal om producentansvar för förpackningar (avtalsmall,
+# 6 s. and bilaga 1), filed in bilaga R in M 6211-26.
+
+- id: u01
+  sida: "2–3"
+  sammanhang: "Punkt 3.1, inledningen och led g. Leden a–f, om organisationens övriga åtaganden, är utelämnade."
+  amnen: [grona-punkten]
+  text: |-
+    3.1 Kunden uppdrar härmed åt TMR, och TMR åtar sig, att (gemensamt ”Tjänsterna”):
+    […]
+    g) om Kunden så önskar, företräda Kunden i frågor som rör licensavtal avseende Gröna Punkten.
+
+- id: u02
+  sida: "3"
+  sammanhang: "Punkt 4.2.1 under rubriken PRIS."
+  amnen: [avgift-per-kg]
+  text: |-
+    4.2.1 För Tjänsterna debiterar TMR ett pris per kilo förpackningar fastställt i Bilaga 2 till detta avtal. Samtliga angivna priser är exkl. moms om inte annat anges. Övriga villkor för redovisning av förpackningsvolymer, fakturering och betalning framgår av Bilaga 2 till detta avtal.
+
+- id: u03
+  sida: "3"
+  sammanhang: "Punkt 4.2.2 under rubriken PRIS."
+  amnen: [avgiftssattning]
+  text: |-
+    4.2.2 De förpackningsavgifter som debiteras och faktureras Kunden av TMR är definitiva, med de uttryckliga undantag som framgår av Bilaga 2. Eventuella invändningar mot erhållna fakturor ska framställas skriftligen inom 30 dagar från fakturadatum. Efter ett kalenderårs utgång blir samtliga förpackningsavgifter som TMR har debiterat och fakturerat Kunden för det kalenderåret undantagslöst definitiva den sista dagen i februari året efter det föregående kalenderåret, och någon rätt till återbetalning av förpackningsavgift föreligger därefter inte (preskription).
+
+- id: u04
+  sida: "3–4"
+  sammanhang: "Punkterna 4.2.3 och 4.2.4 under rubriken PRIS."
+  amnen: [avgiftsandringar, avtalstid]
+  text: |-
+    4.2.3 TMR förbehåller sig rätten att löpande under avtalsperioden justera de i Bilaga 2 angivna priserna vid förändrade producentavgifter från Naturvårdsverket i enlighet med Förordningen och tillämpliga föreskrifter samt påförande av nya skatter och avgifter vilka inte var kända vid avtalets ingående. TMR ska i sådant fall tillsända Kunden en uppdaterad Bilaga 2 senast 30 dagar innan ändringen ska träda i kraft.
+    4.2.4 För den händelse TMR har meddelat Kunden om prisjustering enligt punkt 4.2.3 och Kunden inte accepterar prisjusteringen, har Kunden rätt att säga upp avtalet till upphörande dagen innan prisjusteringen träder i kraft. I sådant fall blir sista avtalsdag vid utgången av den sista kalendermånaden före prisjusteringen.
+
+- id: u05
+  sida: "4"
+  sammanhang: "Punkt 7.1, om avtalstid och uppsägning. Datumet är inte ifyllt i avtalsmallen."
+  amnen: [avtalstid]
+  text: |-
+    7.1 Avtalet gäller från och med XXXXXX och därefter tillsvidare med en ömsesidig uppsägningstid om sex kalendermånader. Sista avtalsdag vid en uppsägning blir därmed vid utgången av den sjätte kalendermånaden efter den kalendermånad under vilken uppsägning sker.
+
+- id: u06
+  sida: "5"
+  sammanhang: "Punkt 7.3, om uppsägning när förpackningsavgiften inte betalas."
+  amnen: [avtalstid]
+  text: |-
+    7.3 TMR har därutöver rätt att säga upp detta Avtal till omedelbart upphörande om Kunden inte betalar full förpackningsavgift inom föreskriven tid och Kunden inte vidtar full rättelse inom fem (5) arbetsdagar efter skriftligt påpekande därom.

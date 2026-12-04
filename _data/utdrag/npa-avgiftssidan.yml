@@ -1,0 +1,69 @@
+# Extracts from NPA's fee page, npa.se/producentansvaret/forpackningsavgifter,
+# as captured by the Internet Archive on 2026-12-04. A web page has no page
+# numbers; `sida` names the section the passage sits under.
+
+- id: u01
+  sida: "Ingressen under rubriken Förpackningsavgifter"
+  sammanhang: "Sidans inledande stycke."
+  amnen: [likabehandling, sma-producenter, avgiftssattning]
+  text: |-
+    Varje förpackning ska bära sin egen kostnad. Producenter finansierar kostnaden för den kommunala insamlingen samt återvinningen av förpackningar genom att betala förpackningsavgift. Prissättningen ska vara transparent och rättvis. Kostnaden är den samma oavsett om du är en stor eller liten producent. Alla producenter som är anslutna till Näringslivets Producentansvar betalar därför samma förpackningsavgift. Näringslivets Producentansvar delar inte ut någon vinst till sina ägare – det du betalar används för att öka återvinningen i Sverige.
+
+- id: u02
+  sida: "Avsnittet Våra avgifter"
+  sammanhang: "Första stycket i avsnittet."
+  amnen: [arsavgift, avgift-per-kg]
+  text: |-
+    Alla producenter betalar en årsavgift på 2 500 kronor/konto. Därefter tillkommer förpackningsavgifter baserade på redovisade kilo. Alla priser på denna sida anges exklusive moms.
+
+- id: u03
+  sida: "Avsnittet Våra avgifter"
+  sammanhang: "Andra stycket i avsnittet."
+  amnen: [avgiftsandringar, avgiftssattning]
+  text: |-
+    Naturvårdsverket meddelar kvartalsvis förändringar som påverkar kostnaderna och därmed avgiften. Framförallt avser det utbyggnaden av kommunal insamling, samt ändringar av ersättningsnivån för det kommunala insamlingssystemet (återvinningsstationer, fastighetsnära insamling m.m.). Kostnaderna är därmed föränderliga och vår ambition är att justera avgifterna årligen.
+
+- id: u04
+  sida: "Avsnittet Differentierade avgifter driver utvecklingen framåt"
+  sammanhang: "Avsnittets enda stycke."
+  amnen: [differentiering]
+  text: |-
+    Differentierade avgifter innebär en lägre avgift för en förpackning som är designad för att kunna materialåtervinnas, än för en förpackning som är svår att materialåtervinna. Tanken med differentierade förpackningsavgifter är också att skapa ett medel för att styra utvecklingen mot ökad materialåtervinningsbarhet.
+
+- id: u05
+  sida: "Avsnittet Grunden för våra förpackningsavgifter"
+  sammanhang: "Avsnittets två stycken."
+  amnen: [likabehandling, avgiftsandringar, avgiftssattning]
+  text: |-
+    Transparens och rättvisa är grundprinciperna för arbetet med våra förpackningsavgifter. Hos oss är avgiftsnivåerna samma för alla, vi gör ingen skillnad mellan anslutna producenter. Våra avgifter justeras i normala fall årligen, och då vid årets början. Vi har som princip att informera om förändringar så tidigt som möjligt, senast tre månader innan de träder i kraft.
+    Som producentansvarsorganisation (PRO) arbetar Näringslivets Producentansvar för transparens, både avseende cirkularitet och ekonomi. Näringslivets Producentansvar är inte vinstutdelande. Vi arbetar för att våra kostnader och intäkter ska gå jämt ut över tid.
+
+- id: u06
+  sida: "Avsnittet Så fungerar förpackningsavgiften"
+  sammanhang: "Sista stycket i avsnittet."
+  amnen: [avgiftssattning]
+  text: |-
+    Avgifterna som Näringslivets Producentansvar tar ut från dig som producent används för att täcka de kostnader som vi har som PRO. Förpackningsavgifterna utgör den absoluta merparten av våra intäkter, medan våra utgifter består av kostnader för insamling och återvinning, samt administrativa kostnader.
+
+- id: u07
+  sida: "Avsnittet Avgiften motsvarar förpackningens kostnader"
+  sammanhang: "Avsnittets två stycken."
+  amnen: [avgiftssattning, likabehandling]
+  text: |-
+    Förpackningsavgifterna ska belasta producenterna rättvist, så till vida att varje enskild förpackning ska beläggas med en förpackningsavgift. Vi arbetar efter principen att varje förpackning så långt som möjligt ska bära sina egen kostnader. Avgiften ska motsvara de kostnader förpackningen ger upphov till, minus de eventuella intäkter den genererar vid försäljning som återvunnen råvara.
+    Kostnader och intäkter som är direkt hänförliga till en specifik förpackning belastar alltså den förpackningen. Kostnader (och i undantagsfall intäkter) som inte är direkt hänförliga till den specifika förpackningen, till exempel för att insamlingen sker gemensamt för många förpackningar (exempelvis i fyrfackskärl) eller olika OH-kostnader, fördelas enligt en grundligt utarbetad modell.
+
+- id: u08
+  sida: "Avsnittet Kostnadsfördelningen för de parametrar som påverkar våra kostnader"
+  sammanhang: "Första stycket i avsnittet."
+  amnen: [avgiftssattning]
+  text: |-
+    Förpackningsavgifterna påverkas av flera olika parametrar, där finansieringen av den kommunala insamlingen av förpackningsavfall från hushållen utgör största delen och står för närmare 70 procent av förpackningsavgifterna för privat bruk. Resterande 30 procent utgörs till största delen (till 82 procent) av logistik- och återvinningskostnader för det förpackningsavfall vi som producentansvarsorganisation, PRO, hämtar från kommunerna.
+
+- id: u09
+  sida: "Avsnittet Vanliga frågor"
+  sammanhang: "Frågan om hur avgifterna räknas fram, med svaret."
+  amnen: [avgiftssattning]
+  text: |-
+    Hur räknas avgifterna fram och vad påverkar dem?
+    Avgifterna baseras på förpackningens nettokostnad för insamling och bearbetning. Avgifterna används till att ersätta kommunerna för deras kostnader för insamling av förpackningsavfall från hushåll och samlokaliserade verksamheter som valt kommunal insamling samt för kommunens informationsinsatser enligt förpackningsförordningen. Principen är att varje materialslag ska bära sina egna kostnader och ingen korssubventionering mellan materialslagen ska förekomma. Alla materialslag hanteras konkurrensneutralt. Näringslivets Producentansvar delar inte ut någon vinst till sina ägare – det du betalar används för att öka återvinningen i Sverige.

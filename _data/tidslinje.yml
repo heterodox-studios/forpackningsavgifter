@@ -23,6 +23,15 @@
   typ: lagstiftning
   sv: >-
     Regeringen beslutar förordning (2022:1274) om producentansvar för förpackningar.
+  sources: [forordning-2022-1274]
+
+- date: 2024-04-18
+  matter: "—"
+  spar: [avgifter-och-villkor]
+  typ: handling
+  sv: >-
+    NPA håller ett webbinarium om avgifter. Frågorna och svaren publiceras därefter i ett dokument.
+  sources: [npa-faq-webbinarium-2024]
 
 - date: 2026-05-08
   matter: "NV-26-047294"
@@ -30,6 +39,14 @@
   typ: begaran
   sv: >-
     Begäran om tillsyn av producentansvarsorganisationernas avgiftsstrukturer lämnas in till Naturvårdsverket.
+
+- date: 2026-06-08
+  matter: "—"
+  spar: [avgifter-och-villkor]
+  typ: beslut
+  sv: >-
+    NPA beslutar förpackningsavgifterna i version 20260608-01, gällande från den 1 januari 2027. Prislistan publiceras på npa.se den 16 juni 2026.
+  sources: [npa-forpackningsavgifter-20260608-01]
 
 - date: 2026-07-03
   matter: "NV-26-047294"
@@ -129,6 +146,14 @@
   sv: >-
     Upplysning om det rättsliga läget kring volymoberoende avgiftskomponenter ges in i den pågående prövningen av PiW:s ansökan, med kvantitativ bilaga.
 
+- date: 2026-08-12
+  matter: "—"
+  spar: [avgifter-och-villkor]
+  typ: handling
+  sv: >-
+    NPA uppdaterar sina instruktioner till version 3.0.
+  sources: [npa-instruktioner-3-0]
+
 - date: 2026-08-17
   matter: "NV-26-084512"
   spar: [mina-begaranden]
@@ -149,6 +174,7 @@
   typ: begaran
   sv: >-
     Ansökan om anslutning görs hos NPA. Avtalspaketet kommer samma eftermiddag, osignerat.
+  sources: [npa-anslutningsavtal, npa-allmanna-villkor]
 
 - date: 2026-09-04
   matter: "NV-26-084512"
@@ -163,6 +189,7 @@
   typ: begaran
   sv: >-
     Frågor till NPA före undertecknande: proportionering, avtalstid, och om Gröna Punkten kan väljas bort.
+  sources: [npa-producentservice-2026-09]
 
 - date: 2026-09-10
   matter: "M 6211-26"
@@ -170,6 +197,7 @@
   typ: begaran
   sv: >-
     Komplettering i målet ges in, med bilagorna M–Y.
+  sources: [npa-forpackningsavgifter-20251124-01, npa-anslutningsavtal, npa-allmanna-villkor, tmr-avtalsmall, npa-forpackningsavgifter-20260608-01, npa-producentservice-2026-09]
 
 - date: 2026-09-10
   matter: "NV-26-084512"
@@ -177,3 +205,11 @@
   typ: begaran
   sv: >-
     Rättelsenotis skickas in: bilagans siffror ligger lågt, eftersom den lägsta debiteringen om 500 kr inte var känd när den skrevs.
+
+- date: 2026-11-24
+  matter: "KN2025/02333"
+  spar: [mina-begaranden, lagstiftning]
+  typ: begaran
+  sv: >-
+    Heterodox AB ger in en skrivelse till Klimat- och näringslivsdepartementet i ärende KN2025/02333, med kopia till Naturvårdsverket: förpackningsavgiften bör beräknas enbart efter mängd.
+  sources: [kn-skrivelse-2026-11-24]

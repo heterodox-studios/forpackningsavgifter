@@ -1,0 +1,107 @@
+# Extracts from förordning (2022:1274), as amended t.o.m. SFS 2026:1462.
+# Verbatim text; line breaks inside a paragraph are not part of the source.
+
+- id: u01
+  sida: "5 kap. 4 §"
+  sammanhang: "Bestämmelsen om hur en producentansvarsorganisation får använda sina intäkter."
+  amnen: [avgiftssattning]
+  text: |-
+    En producentansvarsorganisation får använda sina intäkter endast för verksamhet som har samband med organisationens skyldigheter enligt denna förordning eller annan författning eller för att göra en utbetalning till de producenter som har anlitat organisationen.
+
+- id: u02
+  sida: "5 kap. 5 §"
+  sammanhang: "Bestämmelsen under rubriken Likabehandling av producenter."
+  amnen: [likabehandling, sma-producenter]
+  text: |-
+    En producentansvarsorganisation ska ge producenter oavsett storlek och ursprung möjlighet att uppfylla kravet i 4 kap. 1 § utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde enligt 2 eller 3 §.
+
+- id: u03
+  sida: "5 kap. 6 §"
+  sammanhang: "Bestämmelsen under rubriken Förpackningsavgifter."
+  amnen: [avgift-per-kg, avgiftssattning, likabehandling]
+  text: |-
+    Vid beräkningen av den ersättning som en producentansvarsorganisation tar ut från en producent (förpackningsavgiften) ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden.
+
+- id: u04
+  sida: "5 kap. 7 §"
+  sammanhang: "Bestämmelsen om förpackningar som har fler än en producent."
+  amnen: [avgift-per-kg]
+  text: |-
+    När en producentansvarsorganisation ska ta ut förpackningsavgift från en producent och det finns en annan producent för samma förpackning ska producentansvarsorganisationen se till att inte båda producenterna betalar full förpackningsavgift för den förpackningen.
+
+    Första stycket gäller endast om producenterna har anlitat samma producentansvarsorganisation.
+
+- id: u05
+  sida: "5 kap. 11 §"
+  sammanhang: "Bestämmelsen om vilken information en producentansvarsorganisation ska göra tillgänglig på sin webbplats."
+  amnen: [publicering, avgift-per-kg]
+  text: |-
+    En producentansvarsorganisation ska på sin webbplats tillgängliggöra information om
+
+    1. vilka som äger producentansvarsorganisationen,
+
+    2. vilka producenter som har anlitat producentansvarsorganisationen,
+
+    3. hur den ersättning som tas ut från en producent ska beräknas, angett i kronor per såld förpackning som ingår i ett retursystem och per kilogram för övriga förpackningar,
+
+    4. på vilka grunder producentansvarsorganisationen väljer att anlita aktörer för att hantera avfall, och
+
+    5. hur producentansvarsorganisationens verksamhet bidrar till att nå materialåtervinningsmålen och målet för minskad nedskräpning i 2 kap.
+
+- id: u06
+  sida: "5 kap. 12 §"
+  sammanhang: "Bestämmelsen om rutiner för intern kontroll."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    En producentansvarsorganisation ska ha rutiner för intern kontroll för att säkerställa
+
+    1. att den ersättning som tas ut av producenterna uppfyller de krav som anges i 6 § och de föreskrifter som har meddelats med stöd av 30 §,
+
+    2. kvaliteten på de uppgifter som ska samlas in och rapporteras till Naturvårdsverket enligt 11 kap. 5 och 6 §§, och
+
+    3. att kraven i Europaparlamentets och rådets förordning (EU) 2024/1157 av den 11 april 2024 om transport av avfall, om ändring av förordningarna (EU) nr 1257/2013 och (EU) 2020/1056 och om upphävande av förordning (EG) nr 1013/2006 uppfylls. Förordning (2026:364).
+
+- id: u07
+  sida: "5 kap. 18 §"
+  sammanhang: "Bestämmelsen om vad en ansökan om godkännande ska innehålla."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    En ansökan om godkännande av en producentansvarsorganisation ska innehålla
+
+    1. sökandens namn, kontaktuppgifter, organisationsnummer eller, om sådant inte finns, skatteregistreringsnummer,
+
+    2. uppgifter om hur producentansvarsorganisationen avser att uppfylla de tillämpliga kraven i 2-8, 10, 12 och 13-16 §§ och de föreskrifter som Naturvårdsverket har meddelat med stöd av 30 §, och
+
+    3. en redogörelse för på vilket sätt producentansvarsorganisationen har ekonomiska, tekniska och organisatoriska förutsättningar för att genomföra de uppgifter som en producentansvarsorganisation har enligt denna förordning.
+
+    Ansökan ska vara inlämnad senast den 31 mars året innan verksamheten ska påbörjas.
+
+- id: u08
+  sida: "5 kap. 20 §"
+  sammanhang: "Bestämmelsen om när ett godkännande får ges."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Ett godkännande får endast ges till en producentansvarsorganisation som
+
+    1. kan antas uppfylla de tillämpliga kraven i 2-8, 10, 12 och 13-16 §§ och de föreskrifter som Naturvårdsverket har meddelat med stöd av 30 §, och
+
+    2. har de ekonomiska, tekniska och organisatoriska förutsättningar som behövs för att genomföra de uppgifter som en producentansvarsorganisation har enligt denna förordning.
+
+    Ett godkännandes giltighet får göras beroende av att producentansvarsorganisationen ställer den säkerhet som anges i 8 § och att Naturvårdsverket godtar säkerheten.
+
+    Ett godkännande får förenas med de villkor som behövs och ska begränsas till att avse viss tid, dock längst till tio år.
+
+- id: u09
+  sida: "5 kap. 30 §"
+  sammanhang: "Bemyndigandet för Naturvårdsverket att meddela föreskrifter om förpackningsavgift."
+  amnen: [differentiering, avgiftssattning]
+  text: |-
+    Naturvårdsverket får meddela föreskrifter om att en producentansvarsorganisation, när den bestämmer förpackningsavgiften, ska ta hänsyn till
+
+    1. förpackningens återanvändbarhet,
+
+    2. förpackningens materialåtervinningsbarhet,
+
+    3. förpackningens innehåll av återvunnet material, eller
+
+    4. omständigheter utöver de som anges i 1-3 och som innebär att en förpacknings miljöpåverkan under dess livscykel beaktas.

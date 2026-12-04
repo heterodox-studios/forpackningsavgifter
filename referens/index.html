@@ -1,0 +1,58 @@
+---
+title: Referens
+permalink: /referens/
+ingress: "Källorna som webbplatsen bygger på, med ordagranna utdrag. Varje utdrag har en egen adress som inte ändras."
+source_path: _data/sources.yml
+---
+{%- assign grupper = "lagstiftare:Författningar,eu:Europeiska unionen,myndighet:Myndigheter,foretag:Organisationernas publicerade material" | split: "," -%}
+<nav class="filter" aria-label="Bläddra i referensdelen">
+  <a href="#arenden">Efter ärende</a>
+  <a href="#offentliga">Offentliga källor</a>
+  <a href="#amnen">Efter ämne</a>
+</nav>
+
+<h2 id="arenden">Efter ärende</h2>
+<p>Handlingar som har skickats till eller kommit från en myndighet eller domstol i ett ärende, eller getts in som bilaga. Alla ärenden redovisas på samma sätt.</p>
+{%- assign filed = site.data.sources | where: "filed", true -%}
+{%- assign arenden = filed | map: "matter" | uniq | sort -%}
+{%- for m in arenden %}
+<h3>{{ m }}</h3>
+<ul class="lista-kallor">
+  {%- assign i_arendet = filed | where: "matter", m | sort: "filed_on" -%}
+  {%- for s in i_arendet %}
+  {%- assign n = site.data.utdrag[s.id] | size %}
+  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }}{% if s.bilaga %} · bilaga {{ s.bilaga }}{% endif %} · {% if n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
+  {%- endfor %}
+</ul>
+{%- endfor %}
+
+<h2 id="offentliga">Offentliga källor</h2>
+<p>Källor som alla kan läsa på nätet. Var och en har en arkiverad kopia hos Internet Archive.</p>
+{%- assign publika = site.data.sources | where: "public", true -%}
+{%- for g in grupper %}
+{%- assign kv = g | split: ":" -%}
+{%- assign i_gruppen = publika | where: "upphov", kv[0] -%}
+{%- if i_gruppen.size > 0 %}
+<h3>{{ kv[1] }}</h3>
+<ul class="lista-kallor">
+  {%- for s in i_gruppen %}
+  {%- assign n = site.data.utdrag[s.id] | size %}
+  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }} · {% if n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
+  {%- endfor %}
+</ul>
+{%- endif %}
+{%- endfor %}
+
+<h2 id="amnen">Efter ämne</h2>
+{%- for a in site.data.amnen %}
+<h3 id="amne-{{ a.id }}">{{ a.namn }}</h3>
+<ul class="lista-kallor">
+  {%- for s in site.data.sources -%}
+    {%- for u in site.data.utdrag[s.id] -%}
+      {%- if u.amnen contains a.id %}
+  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}#{{ u.id }}">{{ s.title }}, {% include sida.html sida=u.sida %}</a> <span class="muted">· {{ s.publisher }}</span></li>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor %}
+</ul>
+{%- endfor %}

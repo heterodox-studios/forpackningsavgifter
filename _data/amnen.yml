@@ -1,0 +1,31 @@
+# Topics for extracts. Each extract in _data/utdrag/ lists one or more of
+# these ids under `amnen`; /referens/ lists extracts by topic.
+
+- id: avgift-per-kg
+  namn: "Avgift per kilo"
+- id: arsavgift
+  namn: "Årsavgift"
+- id: minimiavgift
+  namn: "Lägsta avgift"
+- id: grona-punkten
+  namn: "Gröna Punkten"
+- id: ovriga-avgifter
+  namn: "Övriga avgifter"
+- id: avgiftssattning
+  namn: "Hur avgifterna bestäms"
+- id: avgiftsandringar
+  namn: "Ändring av avgifter"
+- id: publicering
+  namn: "Publicering av avgifter"
+- id: differentiering
+  namn: "Differentierade avgifter"
+- id: likabehandling
+  namn: "Likabehandling och proportionalitet"
+- id: sma-producenter
+  namn: "Små producenter"
+- id: provning-och-tillsyn
+  namn: "Naturvårdsverkets prövning och tillsyn"
+- id: statliga-avgifter
+  namn: "Avgifter till staten"
+- id: avtalstid
+  namn: "Avtalstid och uppsägning"
