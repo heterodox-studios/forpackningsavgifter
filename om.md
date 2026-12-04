@@ -17,7 +17,7 @@ Skriven av Edmund von der Burg för Heterodox AB, som är part i ärendet. Heter
 
 ## Hur webbplatsen görs
 
-Texter och kod tas fram med hjälp av Claude, en AI-modell från Anthropic. Instruktionerna som arbetet följer finns i källkoden, i filen CLAUDE.md. Utdragen är ordagranna, och ni kan jämföra dem med källan genom länkarna på varje källsida.
+Texter och kod tas fram med hjälp av Claude, en AI-modell från Anthropic. Instruktionerna som arbetet följer finns i källkoden, i filen `CLAUDE.md`. Utdragen är ordagranna, och ni kan jämföra dem med källan genom länkarna på varje källsida.
 
 ## Fel och rättelser
 

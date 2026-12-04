@@ -1,0 +1,9 @@
+# Uppercase tokens of 2-6 letters that may appear in body text without a
+# glossary entry: common abbreviations a reader is assumed to know. Keep it
+# short; anything specific to this subject belongs in _data/ordlista.yml.
+- AB
+- AI
+- EG
+- EU
+- PDF
+- SEK

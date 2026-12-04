@@ -240,6 +240,21 @@ if (timeline = data_file("tidslinje.yml"))
   end
 end
 
+# ------------------------------------------------------------------ glossary
+#
+# Protects: the abbreviation tags. Every term has a full name and a neutral
+# line; a cited source must be listed. The rendered-text half of this rule
+# (undefined abbreviations, misspelt names) runs in _plugins/ordlista.rb and
+# fails the build.
+terms_seen = []
+(data_file("ordlista.yml") || []).each_with_index do |t, i|
+  label = "_data/ordlista.yml: '#{t['term'] || "entry #{i + 1}"}'"
+  %w[term full forklaring].each { |f| err "#{label} has no #{f}." if t[f].to_s.strip.empty? }
+  err "#{label} is listed twice." if terms_seen.include?(t["term"])
+  terms_seen << t["term"]
+  err "#{label} cites unknown source '#{t['kalla']}'." if t["kalla"] && !sources.key?(t["kalla"])
+end
+
 # ----------------------------------------------------------------- documents
 #
 # Protects: hosting what must not be hosted. _data/dokument.yml lists copies in

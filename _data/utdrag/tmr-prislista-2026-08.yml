@@ -2,7 +2,7 @@
 
 - id: u01
   sida: "1"
-  sammanhang: "Inledningen under rubriken FÖRPACKNINGSAVGIFTER."
+  sammanhang: "Inledningen under rubriken ”FÖRPACKNINGSAVGIFTER”."
   amnen: [avgift-per-kg, differentiering, avgiftssattning]
   text: |-
     Förpackningsavgift är den kostnad som producent betalar TMResponsibility AB (”TMR”) för insamling, sortering och behandling av uttjänta förpackningar. Förpackningsavgift beräknas per materialslag och tas ut som en kostnad per kilo förpackningsmaterial.
@@ -27,7 +27,7 @@
 
 - id: u04
   sida: "1"
-  sammanhang: "Tabellen för privat bruk under rubriken PRISLISTA FRÅN 1 JANUARI 2027."
+  sammanhang: "Tabellen för privat bruk under rubriken ”PRISLISTA FRÅN 1 JANUARI 2027”."
   amnen: [avgift-per-kg, differentiering]
   text: |-
     Privat bruk (hushållsförpackningar)

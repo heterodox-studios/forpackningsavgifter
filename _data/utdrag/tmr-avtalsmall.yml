@@ -12,21 +12,21 @@
 
 - id: u02
   sida: "3"
-  sammanhang: "Punkt 4.2.1 under rubriken PRIS."
+  sammanhang: "Punkt 4.2.1 under rubriken ”PRIS”."
   amnen: [avgift-per-kg]
   text: |-
     4.2.1 För Tjänsterna debiterar TMR ett pris per kilo förpackningar fastställt i Bilaga 2 till detta avtal. Samtliga angivna priser är exkl. moms om inte annat anges. Övriga villkor för redovisning av förpackningsvolymer, fakturering och betalning framgår av Bilaga 2 till detta avtal.
 
 - id: u03
   sida: "3"
-  sammanhang: "Punkt 4.2.2 under rubriken PRIS."
+  sammanhang: "Punkt 4.2.2 under rubriken ”PRIS”."
   amnen: [avgiftssattning]
   text: |-
     4.2.2 De förpackningsavgifter som debiteras och faktureras Kunden av TMR är definitiva, med de uttryckliga undantag som framgår av Bilaga 2. Eventuella invändningar mot erhållna fakturor ska framställas skriftligen inom 30 dagar från fakturadatum. Efter ett kalenderårs utgång blir samtliga förpackningsavgifter som TMR har debiterat och fakturerat Kunden för det kalenderåret undantagslöst definitiva den sista dagen i februari året efter det föregående kalenderåret, och någon rätt till återbetalning av förpackningsavgift föreligger därefter inte (preskription).
 
 - id: u04
   sida: "3–4"
-  sammanhang: "Punkterna 4.2.3 och 4.2.4 under rubriken PRIS."
+  sammanhang: "Punkterna 4.2.3 och 4.2.4 under rubriken ”PRIS”."
   amnen: [avgiftsandringar, avtalstid]
   text: |-
     4.2.3 TMR förbehåller sig rätten att löpande under avtalsperioden justera de i Bilaga 2 angivna priserna vid förändrade producentavgifter från Naturvårdsverket i enlighet med Förordningen och tillämpliga föreskrifter samt påförande av nya skatter och avgifter vilka inte var kända vid avtalets ingående. TMR ska i sådant fall tillsända Kunden en uppdaterad Bilaga 2 senast 30 dagar innan ändringen ska träda i kraft.

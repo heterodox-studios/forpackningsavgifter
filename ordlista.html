@@ -1,0 +1,15 @@
+---
+title: Ordlista
+permalink: /ordlista/
+ingress: "Förkortningar och namn som används på webbplatsen."
+source_path: _data/ordlista.yml
+---
+<dl class="ordlista">
+{%- for t in site.data.ordlista %}
+  <dt id="{{ t.term | downcase }}"><abbr title="{{ t.full | escape }}">{{ t.term }}</abbr></dt>
+  <dd>
+    <p><strong>{{ t.full }}</strong>{% if t.org_nr %} <span class="muted">· org.nr {{ t.org_nr }}</span>{% endif %}</p>
+    <p>{{ t.forklaring }}{% if t.kalla %}{% assign k = site.data.sources | where: "id", t.kalla | first %} <span class="muted">Källa: <a href="{{ '/referens/' | append: t.kalla | append: '/' | relative_url }}">{{ k.title }}</a>.</span>{% endif %}</p>
+  </dd>
+{%- endfor %}
+</dl>

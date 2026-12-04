@@ -1,0 +1,49 @@
+# The glossary, rendered at /ordlista/. Every occurrence of a term in a page's
+# body text is tagged as an abbreviation by _plugins/ordlista.rb, the first on
+# each page linked here. An uppercase abbreviation of 2-6 letters in body text
+# that is neither listed here nor in _data/versaler.yml fails the build.
+#
+# Fields
+#   term        the abbreviation, as written
+#   full        the full name; for a company, the registered name
+#   org_nr      organisationsnummer, for a company
+#   forklaring  one neutral line
+#   kalla       source id in _data/sources.yml, where one supports the line
+#   utom_fore   words after which the abbreviation means something else
+
+- term: NPA
+  full: Näringslivets Producentansvar i Sverige AB
+  org_nr: 559420-2391
+  forklaring: "En av de producentansvarsorganisationer för förpackningar som Naturvårdsverket har godkänt."
+  kalla: nv-producentansvarsorganisationer
+
+- term: TMR
+  full: TMResponsibility AB
+  org_nr: 556685-2439
+  forklaring: "En av de producentansvarsorganisationer för förpackningar som Naturvårdsverket har godkänt."
+  kalla: nv-producentansvarsorganisationer
+
+- term: PiW
+  full: Plaståtervinning i Wermland AB
+  org_nr: 556539-5695
+  forklaring: "Har ansökt hos Naturvårdsverket om godkännande som producentansvarsorganisation för förpackningar."
+
+- term: NV
+  full: Naturvårdsverket
+  forklaring: "Myndigheten som godkänner producentansvarsorganisationer för förpackningar."
+  kalla: forordning-2022-1274
+
+- term: MMD
+  full: Mark- och miljödomstolen
+  forklaring: "Domstolen som handlägger mål M 6211-26."
+
+- term: PRO
+  full: producentansvarsorganisation
+  forklaring: "En organisation som åtar sig att ta hand om producenters förpackningar när de blir avfall. Den ska vara godkänd av Naturvårdsverket."
+  kalla: forordning-2022-1274
+  utom_fore: [Europe]
+
+- term: PPWR
+  full: Europaparlamentets och rådets förordning (EU) 2025/40 om förpackningar och förpackningsavfall
+  forklaring: "EU:s förordning om förpackningar och förpackningsavfall."
+  kalla: ppwr-2025-40
