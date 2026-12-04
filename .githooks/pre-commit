@@ -1,0 +1,74 @@
+#!/usr/bin/env bash
+# Every commit to this repository is publication: anything committed, on any
+# branch, may be pushed and read, and a public history cannot be unpublished.
+# So the cheap checks run before the commit, not after the push.
+#
+# Enable once per clone:  git config core.hooksPath .githooks
+#
+# Written for the bash 3.2 that ships with macOS (no ${var,,}).
+
+set -uo pipefail
+fail=0
+staged=$(git diff --cached --name-only --diff-filter=ACMR)
+[ -z "$staged" ] && exit 0
+
+say() { printf '  %s\n' "$1"; fail=1; }
+lower() { printf '%s' "$1" | tr '[:upper:]' '[:lower:]'; }
+
+# 1. Protects: third-party copies. Documents are excerpted and linked, and
+#    copies live in the document store or the private archive, never in git.
+while IFS= read -r f; do
+  case "$(lower "$f")" in
+    *.pdf|*.doc|*.docx|*.xls|*.xlsx|*.tif|*.tiff|*.eml|*.msg|*.mhtml|*.zip)
+      say "$f: document formats are never committed. Put the copy in the store and cite it." ;;
+  esac
+done <<< "$staged"
+
+# 2. Protects: the private working repository. These path fragments exist only
+#    there; nothing crosses over except by being written again, here.
+while IFS= read -r f; do
+  case "$f" in
+    *"/Sent/"*|*"/Received/"*|*"/Working/"*|"0 "*|"1 "*|"2 "*|"3 "*|"4 "*|"5 "*)
+      say "$f: looks like a path from the working repository." ;;
+  esac
+done <<< "$staged"
+
+# 3. Protects: the working repository's own CLAUDE.md, which carries strategy.
+#    A CLAUDE.md written for this repository is wanted; check content, not name.
+while IFS= read -r f; do
+  case "$f" in CLAUDE.md|*/CLAUDE.md) ;; *) continue ;; esac
+  [ -f "$f" ] || continue
+  if grep -qE 'projekt.{1,2}vergripande|In flight/|Upcoming/|Next actions|Strategy — aim' "$f"; then
+    say "$f: this is the working repository's CLAUDE.md. Strategy stays private."
+  fi
+done <<< "$staged"
+
+# 4. Protects: documents disguised as something else. Anything over 1 MB is
+#    almost certainly a document rather than a page.
+while IFS= read -r f; do
+  [ -f "$f" ] || continue
+  sz=$(wc -c < "$f" | tr -d ' ')
+  [ "$sz" -gt 1048576 ] && say "$f: ${sz} bytes. Documents belong in the store, not here."
+done <<< "$staged"
+
+# 5. Protects: switched-off pages. Checked on the staged content itself, so a
+#    file cannot pass by differing from the working tree.
+while IFS= read -r f; do
+  case "$f" in *.md|*.html) ;; *) continue ;; esac
+  if git show ":$f" 2>/dev/null | grep -qE '^published:[[:space:]]*(false|no)[[:space:]]*$'; then
+    say "$f: \`published\` is false. Unfinished pages stay out of the repository."
+  fi
+done <<< "$staged"
+
+# 6. The full publishability check.
+if command -v ruby >/dev/null 2>&1; then
+  ruby scripts/check_publishable.rb || fail=1
+else
+  say "ruby not found: the publishability check could not run."
+fi
+
+if [ "$fail" -ne 0 ]; then
+  echo
+  echo "Commit refused. If a check fails, the content is wrong, not the check."
+  exit 1
+fi
