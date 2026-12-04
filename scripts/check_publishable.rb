@@ -255,6 +255,40 @@ terms_seen = []
   err "#{label} cites unknown source '#{t['kalla']}'." if t["kalla"] && !sources.key?(t["kalla"])
 end
 
+# ------------------------------------------------------------------- tariffs
+#
+# Protects: the calculator's figures. Every tariff names a listed source, has a
+# rate for every category in _data/kategorier.yml, and every extract it cites
+# exists. (Empty values are refused above.)
+kategorier = data_file("kategorier.yml") || {}
+extract_exists = lambda do |ref|
+  sid, uid = ref.to_s.split("#", 2)
+  list = data_file(File.join("utdrag", "#{sid}.yml")) || []
+  uid && list.any? { |u| u["id"] == uid }
+end
+Dir.glob(File.join(ROOT, "_data", "tariffer", "*.yml")).sort.each do |path|
+  label = rel(path)
+  t = load_yaml(path) || {}
+  %w[org namn giltig_fran source_id per_kg bindning].each { |f| err "#{label} has no #{f}." if t[f].nil? }
+  err "#{label}: unknown source '#{t['source_id']}'." if t["source_id"] && !sources.key?(t["source_id"])
+  kategorier.each do |bruk, list|
+    list.each do |k|
+      v = t.dig("per_kg", bruk, k["id"])
+      err "#{label}: no rate for #{bruk}/#{k['id']}." unless v.is_a?(Numeric) && v >= 0
+    end
+  end
+  refs = (t["fasta_avgifter"] || []).map { |a| a["utdrag"] } +
+         (t["adminavgifter"] || []).map { |a| a["utdrag"] } +
+         [t.dig("minimiavgift", "utdrag"), t.dig("bindning", "utdrag")]
+  refs.compact.each { |r| err "#{label}: extract '#{r}' does not exist." unless extract_exists.call(r) }
+  (t["utdrag"] || []).each do |u|
+    err "#{label}: extract '#{t['source_id']}##{u}' does not exist." unless extract_exists.call("#{t['source_id']}##{u}")
+  end
+end
+(data_file("statliga_avgifter.yml") || []).each do |a|
+  err "_data/statliga_avgifter.yml: extract '#{a['utdrag']}' does not exist." unless extract_exists.call(a["utdrag"])
+end
+
 # ----------------------------------------------------------------- documents
 #
 # Protects: hosting what must not be hosted. _data/dokument.yml lists copies in

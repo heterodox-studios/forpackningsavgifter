@@ -1,0 +1,7 @@
+# Statutory fees a producer pays to Naturvårdsverket directly, shown on
+# /kalkylator/ as their own line and never in an organisation's total.
+- id: tillsynsavgift_producent
+  namn: "Naturvårdsverkets tillsynsavgift"
+  grans_kg: 1000
+  kr_per_ar: 1250
+  utdrag: "forordning-1998-940#u03"

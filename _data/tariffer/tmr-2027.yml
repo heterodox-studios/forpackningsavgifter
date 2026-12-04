@@ -1,0 +1,49 @@
+# TMR 2027. Generated from the table extracts of tmr-prislista-2026-08
+# and cross-checked against an independent transcription. Schema: README, "Tariff files".
+org: tmr
+namn: TMR 2027
+giltig_fran: '2027-01-01'
+per_kg:
+  privat:
+    papper_forenlig: 8.48
+    papper_begransat_ej: 12.01
+    plast_forenlig: 15.45
+    plast_begransat: 21.4
+    plast_ej: 24.4
+    aluminium: 13.28
+    stal: 24.56
+    glas: 2.81
+    tra_engangs: 14.5
+    textil: 14.5
+    keramik: 14.5
+    ovrigt: 24.4
+  ej_privat:
+    papper_forenlig: 0.04
+    papper_begransat_ej: 0.2
+    plast_forenlig: 1.15
+    plast_ateranvandning: 0.05
+    plast_begransat_ej: 20.0
+    aluminium: 0.1
+    stal: 0.1
+    glas: 6.7
+    tra_engangs: 2.5
+    tra_ateranvandning: 0.05
+    textil: 0.23
+    keramik: 0.23
+    ovrigt: 0.23
+source_id: tmr-prislista-2026-08
+utdrag:
+- u04
+- u05
+fasta_avgifter: []
+minimiavgift:
+  kr: 1000
+  period: kvartal
+  utdrag: tmr-prislista-2026-08#u02
+adminavgifter:
+- namn: Dröjsmålsränta och förseningsavgift vid sen betalning
+  utdrag: tmr-prislista-2026-08#u03
+bindning:
+  regel: tillsvidare
+  uppsagningstid_manader: 6
+  utdrag: tmr-avtalsmall#u05

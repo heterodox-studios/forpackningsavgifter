@@ -112,7 +112,10 @@
     var m = tariff.minimiavgift;
     if (m && !opts.endastPerKilo) {
       if (m.period === "kvartal") {
-        for (var q = 0; q < 4; q++) min += paslagTillMinimum(Math.round(perKg / 4), m);
+        // Each quarter carries a quarter of the year's per-kilo fees; round
+        // once, at the end, so four floors sum to exactly four floors.
+        var minOre = Math.round(m.kr * 100);
+        min = Math.round(4 * Math.max(0, minOre - perKg / 4));
       } else {
         min = paslagTillMinimum(perKg, m);
       }

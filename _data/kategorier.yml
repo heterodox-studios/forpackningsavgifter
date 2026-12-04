@@ -1,0 +1,30 @@
+# The calculator's material categories, by use. Each tariff file must give a
+# rate for every category here. The two organisations name their categories
+# differently; the mapping is in the comments and stated on /kalkylator/.
+privat:
+  - {id: papper_forenlig,     namn: "Papper, förenligt med materialåtervinning"}           # NPA 3110, TMR Papper A
+  - {id: papper_begransat_ej, namn: "Papper, begränsat eller ej förenligt"}                  # NPA 3150, TMR Papper B
+  - {id: plast_forenlig,      namn: "Plast, förenlig med materialåtervinning"}               # NPA 4110, TMR Plast A
+  - {id: plast_begransat,     namn: "Plast, begränsat förenlig"}                             # NPA 4130, TMR Plast B
+  - {id: plast_ej,            namn: "Plast, ej förenlig"}                                    # NPA 4150, TMR Plast C
+  - {id: aluminium,           namn: "Aluminium"}                                             # NPA 5110
+  - {id: stal,                namn: "Stål"}                                                  # NPA 5120, TMR Stålplåt
+  - {id: glas,                namn: "Glas"}                                                  # NPA 6110
+  - {id: tra_engangs,         namn: "Trä, engångs"}                                          # NPA 7110
+  - {id: textil,              namn: "Textil"}                                                # NPA 8110
+  - {id: keramik,             namn: "Keramik"}                                               # NPA 8120
+  - {id: ovrigt,              namn: "Övrigt material"}                                       # NPA 8130
+ej_privat:
+  - {id: papper_forenlig,      namn: "Papper, förenligt med materialåtervinning"}          # NPA 3210, TMR Papper A
+  - {id: papper_begransat_ej,  namn: "Papper, begränsat eller ej förenligt"}                 # NPA 3250, TMR Papper B
+  - {id: plast_forenlig,       namn: "Plast, förenlig med materialåtervinning"}              # NPA 4210, TMR Plast A
+  - {id: plast_begransat_ej,   namn: "Plast, begränsat eller ej förenlig"}                   # NPA 4250, TMR Plast B
+  - {id: plast_ateranvandning, namn: "Plast i system för återanvändning"}                    # NPA 4215
+  - {id: aluminium,            namn: "Aluminium"}                                            # NPA 5210
+  - {id: stal,                 namn: "Stål"}                                                 # NPA 5220, TMR Stålplåt
+  - {id: glas,                 namn: "Glas"}                                                 # NPA 6210
+  - {id: tra_engangs,          namn: "Trä, engångs"}                                         # NPA 7210
+  - {id: tra_ateranvandning,   namn: "Trä i system för återanvändning"}                      # NPA 7215
+  - {id: textil,               namn: "Textil"}                                               # NPA 8210
+  - {id: keramik,              namn: "Keramik"}                                              # NPA 8220
+  - {id: ovrigt,               namn: "Övrigt material"}                                      # NPA 8230

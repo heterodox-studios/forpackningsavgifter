@@ -166,3 +166,24 @@ p > .fokus:first-child, p .fokus { margin-left: 0; }
 .vem { color: var(--muted); font-size: 0.95rem; }
 .ref { font-size: 0.85rem; white-space: nowrap; }
 .innehall { padding-left: 1.2rem; }
+
+// Calculator
+.kalkylator fieldset { border: 1px solid var(--rule); border-radius: 0.5rem; margin: 1rem 0; padding: 0.5rem 1rem 1rem; }
+.kalkylator legend { font-weight: 700; padding: 0 0.3rem; }
+.falt-rutnat { display: grid; grid-template-columns: 1fr 9rem; gap: 0.35rem 0.75rem; align-items: center; }
+.falt-rutnat input, .falt-rutnat select { font: inherit; padding: 0.2rem 0.4rem; border: 1px solid var(--muted); border-radius: 0.3rem; background: var(--paper); color: var(--ink); width: 100%; }
+.kalkylator details { margin-top: 0.75rem; }
+.kalkylator summary { cursor: pointer; color: var(--violet); }
+.info { font-size: 0.9rem; margin-left: 0.4rem; }
+.notis { background: var(--lavender-bg); padding: 0.5rem 1rem; border-radius: 0.4rem; }
+.org { border-top: 3px solid var(--violet); margin-top: 1.5rem; }
+.summa { font-size: 1.6rem; font-weight: 700; color: var(--raspberry); margin: 0.25rem 0; font-variant-numeric: tabular-nums; }
+.org-rad { display: grid; grid-template-columns: 1fr; gap: 0.5rem; align-items: center; }
+@media (min-width: 34rem) { .org-rad { grid-template-columns: 1fr 1fr; } }
+.uppdelning tfoot th, .uppdelning tfoot td { border-top: 2px solid var(--ink); border-bottom: 0; }
+.paj { width: 100%; max-width: 20rem; height: auto; justify-self: center; }
+.paj path, .paj circle { stroke: var(--paper); stroke-width: 0.02; }
+.paj-1 { fill: var(--c1); } .paj-2 { fill: var(--c2); } .paj-3 { fill: var(--c3); } .paj-4 { fill: var(--c4); } .paj-5 { fill: var(--c5); }
+.paj-text { font-size: 0.17px; fill: var(--ink); }
+.statlig { border-left: 4px solid var(--muted); padding-left: 0.75rem; margin-top: 1.5rem; }
+.antaganden li { margin: 0.4rem 0; }

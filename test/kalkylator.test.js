@@ -45,6 +45,12 @@ test("volume below the minimum is topped up to it", () => {
   assert.equal(b.totalOre, 400000);
 });
 
+test("a quarterly floor sums to exactly four floors, whatever the rounding", () => {
+  const b = K.arskostnad(beta26, { privat: { papper: 160.6875 } }); // 1 285,50 kr a year
+  assert.equal(b.perKiloOre, 128550);
+  assert.equal(b.totalOre, 400000);
+});
+
 test("volume above the minimum adds nothing", () => {
   const r = K.arskostnad(alfa26, { privat: { papper: 100 } }); // 1 000 kr
   assert.equal(r.minimiOre, 0);

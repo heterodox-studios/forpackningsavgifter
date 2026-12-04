@@ -1,0 +1,60 @@
+# NPA 2026, från april. Generated from the table extracts of npa-forpackningsavgifter-20260608-01
+# and cross-checked against an independent transcription. Schema: README, "Tariff files".
+org: npa
+namn: NPA 2026, från april
+giltig_fran: '2026-04-01'
+giltig_till: '2026-12-31'
+per_kg:
+  privat:
+    papper_forenlig: 6.67
+    papper_begransat_ej: 9.65
+    plast_forenlig: 13.4
+    plast_begransat: 18.02
+    plast_ej: 19.56
+    aluminium: 12.59
+    stal: 21.49
+    glas: 2.8
+    tra_engangs: 15.7
+    textil: 15.7
+    keramik: 15.7
+    ovrigt: 15.7
+  ej_privat:
+    papper_forenlig: 0.01
+    papper_begransat_ej: 0.05
+    plast_forenlig: 0.1
+    plast_ateranvandning: 0.05
+    plast_begransat_ej: 10.55
+    aluminium: 0.01
+    stal: 0.01
+    glas: 6.7
+    tra_engangs: 2.5
+    tra_ateranvandning: 0.05
+    textil: 0.23
+    keramik: 0.23
+    ovrigt: 0.23
+source_id: npa-forpackningsavgifter-20260608-01
+utdrag:
+- u02
+- u03
+fasta_avgifter:
+- id: arsavgift
+  namn: Årsavgift, utan licens för Gröna Punkten
+  kr_per_ar: 2000
+  valfri: false
+  utdrag: npa-producentservice-2026-09#u03
+- id: licens_grona_punkten
+  namn: Licens för Gröna Punkten, ingår i årsavgiften
+  kr_per_ar: 500
+  valfri: true
+  utdrag: npa-instruktioner-3-0#u06
+minimiavgift:
+  kr: 500
+  period: ar
+  utdrag: npa-forpackningsavgifter-20251124-01#u05
+adminavgifter:
+- namn: Förseningsavgift vid sen redovisning, lägst 60 kr per redovisningsperiod
+  utdrag: npa-instruktioner-3-0#u03
+bindning:
+  regel: kalenderaret_efter
+  uppsagningstid_manader: 6
+  utdrag: npa-anslutningsavtal#u02

@@ -1,0 +1,84 @@
+---
+title: Kalkylator
+permalink: /kalkylator/
+ingress: "Räkna ut vad en producent betalar till NPA och TMR under ett år, och fram till den första dag ett avtal kan upphöra. Beloppen anges utan moms."
+---
+<noscript><p class="notis">Kalkylatorn behöver JavaScript. Avgifterna finns beskrivna på <a href="{{ '/avgifterna/' | relative_url }}">Avgifterna</a>, med källa för varje uppgift.</p></noscript>
+
+<form id="kalkylator" class="kalkylator" hidden>
+  <fieldset>
+    <legend>Förpackningar per år, i kilo</legend>
+    <p class="muted">Ange hur många kilo förpackningar ni tillhandahåller per år. Tomma fält räknas som noll.</p>
+    <h3>Förpackningar för privat bruk</h3>
+    <div class="falt-rutnat">
+    {%- for k in site.data.kategorier.privat %}
+      <label for="privat-{{ k.id }}">{{ k.namn }}</label>
+      <input id="privat-{{ k.id }}" name="privat.{{ k.id }}" type="number" min="0" step="any" inputmode="decimal" value="">
+    {%- endfor %}
+    </div>
+    <details>
+      <summary>Förpackningar för annat än privat bruk</summary>
+      <div class="falt-rutnat">
+      {%- for k in site.data.kategorier.ej_privat %}
+        <label for="ej_privat-{{ k.id }}">{{ k.namn }}</label>
+        <input id="ej_privat-{{ k.id }}" name="ej_privat.{{ k.id }}" type="number" min="0" step="any" inputmode="decimal" value="">
+      {%- endfor %}
+      </div>
+    </details>
+  </fieldset>
+
+  <fieldset>
+    <legend>Avtal och priser</legend>
+    <div class="falt-rutnat">
+      <label for="start">Ansluter</label>
+      <input id="start" name="start" type="date" required>
+      <label for="pris-npa">Prisuppsättning NPA</label>
+      <select id="pris-npa" name="pris-npa"></select>
+      <label for="pris-tmr">Prisuppsättning TMR</label>
+      <select id="pris-tmr" name="pris-tmr"></select>
+    </div>
+    <p><label><input type="checkbox" id="grona-punkten" checked> Licens för Gröna Punkten (NPA)</label>
+      <a class="info" href="{{ '/avgifterna/' | relative_url }}#grona-punkten">Vad är det?</a></p>
+    <p class="muted">Utan licensen är NPA:s årsavgift 2 000 kronor i stället för 2 500. Valet påverkar inte TMR.</p>
+  </fieldset>
+</form>
+
+<div id="resultat" aria-live="polite"></div>
+
+<section id="antaganden" class="antaganden" hidden>
+  <h2>Antaganden</h2>
+  <ol>
+    <li>Hos NPA tas en lägsta förpackningsavgift om 500 kronor per år ut. Den står i prislistan 20251124-01 och i NPA:s frågor och svar från 2024, men inte i prislistan 20260608-01. {% include ref.html id="npa-forpackningsavgifter-20251124-01" u="u05" t="prislista 20251124-01" %} {% include ref.html id="npa-faq-webbinarium-2024" u="u03" t="frågor och svar 2024" %}</li>
+    <li>Hos NPA tas hela årsavgiften ut för varje kalenderår som avtalet gäller, också det år ni ansluter. NPA:s producentservice skrev så om den som ansluter under 2026. {% include ref.html id="npa-producentservice-2026-09" u="u03" t="NPA:s producentservice" %}</li>
+    <li>Hos TMR tas den lägsta debiteringen om 1 000 kronor ut också för ett kvartal utan förpackningar. Prislistan säger inte om den gör det. {% include ref.html id="tmr-prislista-2026-08" u="u02" t="TMR, prislista" %}</li>
+    <li>Förpackningarna antas fördelas jämnt över året.</li>
+    <li>Kostnaden fram till avtalets slut räknas med den valda prisuppsättningen för varje år.</li>
+    <li>NPA:s avtalstid räknas enligt anslutningsavtalet: avtalet gäller till utgången av kalenderåret efter det år det undertecknas. NPA:s producentservice skrev den 8 september 2026 att avtalet gäller tillsvidare. Kalkylatorn räknar med avtalstexten. {% include ref.html id="npa-anslutningsavtal" u="u02" t="anslutningsavtal 5.1" %} {% include ref.html id="npa-producentservice-2026-09" u="u03" t="NPA:s producentservice" %}</li>
+    <li>TMR:s avtal antas sägas upp samma dag som det börjar gälla. Uppsägningstiden är sex kalendermånader efter den månad uppsägningen görs. {% include ref.html id="tmr-avtalsmall" u="u05" t="TMR, avtal 7.1" %}</li>
+    <li>Organisationerna delar in förpackningar på olika sätt. Kalkylatorns kategorier motsvarar NPA:s artikelnummer och TMR:s kategorier; för annat än privat bruk räknas TMR:s plåtfat och stålband som stål. {% include ref.html id="npa-forpackningsavgifter-20260608-01" t="NPA, prislista" %} {% include ref.html id="tmr-prislista-2026-08" t="TMR, prislista" %}</li>
+    <li>Förseningsavgifter och dröjsmålsränta ingår inte. De tas bara ut vid sen redovisning eller betalning. {% include ref.html id="npa-instruktioner-3-0" u="u03" t="NPA, Instruktioner 3.0" %} {% include ref.html id="tmr-prislista-2026-08" u="u03" t="TMR, prislista" %}</li>
+  </ol>
+</section>
+
+<section id="per-kilo" class="per-kilo" hidden>
+  <p><label><input type="checkbox" id="visa-per-kilo"> Visa en jämförelse där allt tas ut per kilo</label></p>
+  <div id="per-kilo-innehall" hidden>
+    {% include analys-banner.html %}
+    <p>Jämförelsen visar vad avgiften skulle bli om organisationerna inte tog ut några fasta avgifter eller lägsta avgifter, och i stället höjde varje kilopris. Hos NPA höjs kilopriset med 1 procent och hos TMR med 0,4 procent.</p>
+    <p>Påslagen kommer från en uppskattning i Heterodox AB:s skrivelse den 24 november 2026 i ärende KN2025/02333. NPA hade 13 876 anslutna producenter i augusti 2026, och årsavgifterna blir då cirka 35 miljoner kronor, mot en nettoomsättning på 3,3 miljarder kronor 2025. För TMR blir den lägsta debiteringen högst 2,5 miljoner kronor, eller 0,4 procent av nettoomsättningen 2025 på 632 miljoner kronor. {% include ref.html id="kn-skrivelse-2026-11-24" u="u01" t="skrivelse, punkt 5" %}</p>
+    <p>Uppskattningen är ungefärlig. Den räknar med alla anslutna producenter och med hela nettoomsättningen.</p>
+    <div id="per-kilo-resultat"></div>
+  </div>
+</section>
+
+{%- assign kallor = site.data.sources | map: "id" -%}
+<script type="application/json" id="kalkylator-data">{
+  "tariffer": {{ site.data.tariffer | jsonify }},
+  "kategorier": {{ site.data.kategorier | jsonify }},
+  "statliga": {{ site.data.statliga_avgifter | jsonify }},
+  "kallor": { {%- for s in site.data.sources -%}{{ s.id | jsonify }}: {{ s.title | jsonify }}{% unless forloop.last %},{% endunless %}{%- endfor -%} },
+  "paslag": { "npa": 0.01, "tmr": 0.004 },
+  "bas": {{ '/referens/' | relative_url | jsonify }}
+}</script>
+<script src="{{ '/assets/js/kalkylator.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/kalkylator-sida.js' | relative_url }}" defer></script>
