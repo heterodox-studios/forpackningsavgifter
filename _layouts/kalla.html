@@ -9,6 +9,8 @@ layout: default
   <dl class="kalla-meta">
     <dt>Utgivare</dt><dd>{{ k.publisher }}</dd>
     <dt>Typ</dt><dd>{{ k.kind }}{% for p in upphov %}{% assign kv = p | split: ":" %}{% if kv[0] == k.upphov %} · {{ kv[1] }}{% endif %}{% endfor %}</dd>
+    {%- if k.fran %}<dt>Från</dt><dd>{{ k.fran }}</dd>{% endif %}
+    {%- if k.till %}<dt>Till</dt><dd>{{ k.till }}</dd>{% endif %}
     {%- if k.date %}<dt>Datum</dt><dd>{{ k.date | date: "%Y-%m-%d" }}</dd>{% endif %}
     {%- if k.filed %}<dt>Ingiven i</dt><dd>{{ k.matter }}{% if k.bilaga %}, bilaga {{ k.bilaga }}{% endif %}, {{ k.filed_on | date: "%Y-%m-%d" }}</dd>{% endif %}
     {%- if k.url %}<dt>Original</dt><dd><a href="{{ k.url }}">{{ k.url | split: "/" | slice: 2 | first }}</a>{% if k.retrieved %} <span class="muted">(hämtad {{ k.retrieved | date: "%Y-%m-%d" }})</span>{% endif %}</dd>{% endif %}

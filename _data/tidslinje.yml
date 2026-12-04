@@ -39,6 +39,15 @@
   typ: begaran
   sv: >-
     Begäran om tillsyn av producentansvarsorganisationernas avgiftsstrukturer lämnas in till Naturvårdsverket.
+  sources: [nv-26-047294-begaran]
+
+- date: 2026-05-12
+  matter: "NV-26-047294"
+  spar: [mina-begaranden, godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket bekräftar att begäran om tillsyn har kommit in och anger ärendenummer och handläggare.
+  sources: [nv-26-047294-epost-handlaggare]
 
 - date: 2026-06-08
   matter: "—"
@@ -48,12 +57,21 @@
     NPA beslutar förpackningsavgifterna i version 20260608-01, gällande från den 1 januari 2027. Prislistan publiceras på npa.se den 16 juni 2026.
   sources: [npa-forpackningsavgifter-20260608-01]
 
+- date: 2026-06-08
+  matter: "NV-26-047294"
+  spar: [mina-begaranden, godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    På en fråga om läget svarar handläggaren att ärendet ligger för bedömning hos jurist.
+  sources: [nv-26-047294-epost-handlaggare]
+
 - date: 2026-07-03
   matter: "NV-26-047294"
   spar: [godkannande-och-tillsyn, mina-begaranden]
   typ: beslut
   sv: >-
     Naturvårdsverket avslutar tillsynsärendet.
+  sources: [nv-26-047294-beslut, nv-26-047294-beslut-epost]
 
 - date: 2026-07-03
   matter: "NV-26-078676"
@@ -205,6 +223,14 @@
   typ: begaran
   sv: >-
     Rättelsenotis skickas in: bilagans siffror ligger lågt, eftersom den lägsta debiteringen om 500 kr inte var känd när den skrevs.
+
+- date: 2026-10-05
+  matter: "NV-26-047294"
+  spar: [mina-begaranden, handlingar]
+  typ: begaran
+  sv: >-
+    Heterodox AB begär ut diariekortet för ärendet. Naturvårdsverket lämnar ut det samma dag.
+  sources: [nv-26-047294-begaran-diariekort, nv-26-047294-diariekort-2026-10-05]
 
 - date: 2026-11-24
   matter: "KN2025/02333"

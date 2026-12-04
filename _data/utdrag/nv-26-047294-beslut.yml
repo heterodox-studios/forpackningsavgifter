@@ -1,0 +1,33 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Under rubriken ”Beslut”."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Naturvårdsverket avslutar ärendet utan ytterligare åtgärd.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Under rubriken ”Bakgrund”, andra och tredje stycket: verkets sammanfattning av begäran."
+  amnen: [arsavgift, minimiavgift, provning-och-tillsyn]
+  text: |-
+    Edmund von der Burg har anfört sammanfattningsvis följande.
+    Producentansvarsorganisationernas grundavgifter är inte förenliga med 5 kap. 5 och 6 §§ i förpackningsförordningen och inte heller i enlighet med artiklarna 45.2 och 46.5 i Europaparlamentets och rådets förordning (EU) 2025/40 om förpackningar och förpackningsavfall, PPWR. NPA tar ut en fast administrativ avgift och en volymbaserad förpackningsavgift av sina producenter. TMR tar ut en förpackningsavgift beräknad på volym, men med en minimiavgift. Edmund von der Burg anser att den fasta administrativa kostnaden som NPA tar ut per producent samt den minimiavgift som TMR tar ut per producent strider mot ovan nämnd lagstiftning och att producentansvarsorganisationerna ska avskaffa dessa kostnader.
+
+- id: u03
+  sida: "1–2"
+  sammanhang: "Under rubriken ”Aktuella bestämmelser”, efter rubriken för förordning (2022:1274)."
+  amnen: [likabehandling, avgift-per-kg]
+  text: |-
+    Enligt 5 kap 5 § ska en producentansvarsorganisation ge producenter oavsett storlek och ursprung möjlighet att uppfylla kravet i 4 kap. 1 § utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde enligt 2 eller 3 §.
+    Enligt 5 kap. 6 § ska vid beräkningen av den ersättning som en producentansvarsorganisation tar ut från en producent (förpackningsavgiften) producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden.
+  relaterat: [u04]
+
+- id: u04
+  sida: "2"
+  sammanhang: "Under rubriken ”Skäl”, hela avsnittet."
+  amnen: [provning-och-tillsyn, avgift-per-kg, arsavgift, likabehandling]
+  text: |-
+    Naturvårdsverket har ovan (se Aktuella bestämmelser) redogjort för aktuella bestämmelser i förpackningsförordningen. Artiklarna 45.2 och 46.5 i PPWR, som Edmund von der Burg här hänvisat till, gäller inte ännu varför denna lagstiftning inte beaktas i det aktuella beslutet.
+    Naturvårdsverket konstaterar att det av den anmälan som ingivits i ärendet har framkommit att såväl NPA som TMR beaktar mängden förpackningar som en producent tillhandahåller på marknaden, när producentansvarsorganisationen fastställer sina förpackningsavgifter. Naturvårdsverket kan därmed inte se att producentansvarsorganisationerna har en sådan avgiftssättning som strider mot 5 kap 6 §. Det finns ingenting som hindrar att en producentansvarsorganisation tar ut en administrativ avgift. Naturvårdsverket kan inte heller se att producentansvarsorganisationernas avgiftssättning strider mot diskrimineringsförbudet i 5 kap. 5 § i förpackningsförordningen.
+    Naturvårdsverket finner inte skäl att vidta närmare utredningsåtgärder utifrån vad som framkommit i ärendet. Ärendet avslutas därmed.
+  relaterat: [u03]

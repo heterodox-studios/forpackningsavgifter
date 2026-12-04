@@ -24,6 +24,7 @@
 #   matter     the matter it was filed in, by name
 #   filed_on   the date it was sent, received or filed in that matter
 #   bilaga     the bilaga letter, when it was filed as one
+#   fran, till sender and recipient, by role; for correspondence
 #
 # A source that is neither public nor filed cannot be listed.
 
@@ -277,3 +278,95 @@
   filed: true
   matter: "KN2025/02333"
   filed_on: 2026-11-24
+
+# --- NV-26-047294: begäran om tillsyn av avgiftsstrukturerna
+
+- id: nv-26-047294-begaran
+  title: "Begäran om tillsyn av producentansvarsorganisationers avgiftsstrukturer enligt SFS 2022:1274"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-05-08
+  sha256: "91a18a6a0a7f92b63bc20ffd06600f498bfaa175a9c447a0ec1d009af8b8a0b5"
+  terms: "Allmän handling hos Naturvårdsverket. Kontrollsumman avser Naturvårdsverkets diarieförda exemplar, handling 0001."
+  public: false
+  filed: true
+  matter: "NV-26-047294"
+  filed_on: 2026-05-08
+
+- id: nv-26-047294-epost-handlaggare
+  title: "E-postväxling med handläggaren: mottagningsbekräftelse och fråga om läget"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket, handläggare, och Heterodox AB"
+  till: "Heterodox AB och Naturvårdsverket"
+  date: 2026-06-08
+  sha256: "8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153"
+  terms: "Allmän handling, handlingarna 0002–0004 i ärendet. Tre meddelanden, 12 maj–8 juni 2026."
+  public: false
+  filed: true
+  matter: "NV-26-047294"
+  filed_on: 2026-06-08
+
+- id: nv-26-047294-beslut-epost
+  title: "E-post med beslut om avslut"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-03
+  sha256: "7bdde8954141e944f5f501e006242f54a7106516ad20a7b9ccf4e353a804d503"
+  terms: "Allmän handling, handling 0006 i ärendet."
+  public: false
+  filed: true
+  matter: "NV-26-047294"
+  filed_on: 2026-07-03
+
+- id: nv-26-047294-beslut
+  title: "Beslut om avslut av tillsynsärende"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: beslut
+  fran: "Naturvårdsverket, t.f. enhetschef vid enheten för producentansvarstillsyn och marknadskontroll"
+  till: "Heterodox AB"
+  date: 2026-07-03
+  sha256: "abefb415c3ecad13dc6c05ef177ea6fad7d0949f6c69b850df61d42dbb267213"
+  terms: "Allmän handling, handling 0005 i ärendet. Myndighetsbeslut, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729)."
+  public: false
+  filed: true
+  matter: "NV-26-047294"
+  filed_on: 2026-07-03
+
+- id: nv-26-047294-begaran-diariekort
+  title: "Begäran om utlämnande av diariekortet"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-10-05
+  sha256: "7b8d683874d2ee0ac42f4123de28bfec289c2a3aa464eac0ac6fdd154d99f6d9"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "NV-26-047294"
+  filed_on: 2026-10-05
+
+- id: nv-26-047294-diariekort-2026-10-05
+  title: "Diariekort NV-26-047294, utskrivet 2026-10-05"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: diariekort
+  fran: "Naturvårdsverket, registrator"
+  till: "Heterodox AB"
+  date: 2026-10-05
+  sha256: "1eb38fcc494fd96c347cd5225ce05f55b257d2f27cbf8b697f87a8e504296ad7"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-047294"
+  filed_on: 2026-10-05

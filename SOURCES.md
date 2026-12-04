@@ -200,3 +200,57 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Skrivelse till Regeringskansliet, allmän handling.
 - **Status** filed in KN2025/02333
 
+## Begäran om tillsyn av producentansvarsorganisationers avgiftsstrukturer enligt SFS 2022:1274
+
+- **id** `nv-26-047294-begaran`
+- **Publisher** Heterodox AB
+- **Date** 2026-05-08
+- **SHA-256** `91a18a6a0a7f92b63bc20ffd06600f498bfaa175a9c447a0ec1d009af8b8a0b5`
+- **Terms** Allmän handling hos Naturvårdsverket. Kontrollsumman avser Naturvårdsverkets diarieförda exemplar, handling 0001.
+- **Status** filed in NV-26-047294
+
+## E-postväxling med handläggaren: mottagningsbekräftelse och fråga om läget
+
+- **id** `nv-26-047294-epost-handlaggare`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-06-08
+- **SHA-256** `8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153`
+- **Terms** Allmän handling, handlingarna 0002–0004 i ärendet. Tre meddelanden, 12 maj–8 juni 2026.
+- **Status** filed in NV-26-047294
+
+## E-post med beslut om avslut
+
+- **id** `nv-26-047294-beslut-epost`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-03
+- **SHA-256** `7bdde8954141e944f5f501e006242f54a7106516ad20a7b9ccf4e353a804d503`
+- **Terms** Allmän handling, handling 0006 i ärendet.
+- **Status** filed in NV-26-047294
+
+## Beslut om avslut av tillsynsärende
+
+- **id** `nv-26-047294-beslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-03
+- **SHA-256** `abefb415c3ecad13dc6c05ef177ea6fad7d0949f6c69b850df61d42dbb267213`
+- **Terms** Allmän handling, handling 0005 i ärendet. Myndighetsbeslut, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729).
+- **Status** filed in NV-26-047294
+
+## Begäran om utlämnande av diariekortet
+
+- **id** `nv-26-047294-begaran-diariekort`
+- **Publisher** Heterodox AB
+- **Date** 2026-10-05
+- **SHA-256** `7b8d683874d2ee0ac42f4123de28bfec289c2a3aa464eac0ac6fdd154d99f6d9`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-047294
+
+## Diariekort NV-26-047294, utskrivet 2026-10-05
+
+- **id** `nv-26-047294-diariekort-2026-10-05`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-05
+- **SHA-256** `1eb38fcc494fd96c347cd5225ce05f55b257d2f27cbf8b697f87a8e504296ad7`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-047294
+
