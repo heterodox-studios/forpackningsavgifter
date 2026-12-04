@@ -1,0 +1,19 @@
+---
+title: Rättelser
+permalink: /rattelser/
+---
+<p>Här redovisas varje fel som har rättats på webbplatsen: vad som stod, vad som står nu och varför. Nyaste rättelsen står först.</p>
+{% if site.data.rattelser.size > 0 %}
+<ol class="rattelser">
+{% for r in site.data.rattelser %}
+  <li>
+    <p class="meta"><time datetime="{{ r.date | date: '%Y-%m-%d' }}">{{ r.date | date: '%Y-%m-%d' }}</time> · {{ r.where }}</p>
+    <p><strong>Stod:</strong> {{ r.was }}</p>
+    <p><strong>Står nu:</strong> {{ r.now }}</p>
+    <p><strong>Varför:</strong> {{ r.why }}</p>
+  </li>
+{% endfor %}
+</ol>
+{% else %}
+<p>Inga rättelser har gjorts ännu.</p>
+{% endif %}

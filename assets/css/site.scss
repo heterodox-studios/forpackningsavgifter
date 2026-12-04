@@ -1,0 +1,113 @@
+---
+---
+// Site stylesheet. Readability first: system fonts, a ~38rem measure, and
+// colour used for links, labels and highlights rather than decoration.
+//
+// Palette: raspberry and violet on white, chosen to stay clear of the brand
+// colours of the organisations the site describes (measured 2026-12-04 from
+// their live sites, computed styles weighted by area):
+//   NPA        olive and khaki on cream   #444603 #d2c977 #e9e6bc #fcfbe4
+//   TMR        warm grey and coral        #dcd7d0 #ff8563, sage #8a947b
+//   Pantamera  teal-blue and navy, with yellow and orange
+//              #017ba7 #113266 #ffffdc #ffce44 #f2a94f
+// So: no cream, yellow, orange, coral, olive, teal or navy anywhere.
+//
+// Contrast (WCAG), light:  ink on paper 16.9:1, raspberry 5.9:1, violet 7.3:1,
+//   slate 7.6:1, raspberry on pale pink 5.0:1, violet on pale lavender 6.1:1.
+// Contrast, dark:          ink on paper 15.3:1, raspberry 8.2:1, violet 8.7:1,
+//   muted 7.5:1, raspberry on dark pink 7.6:1, violet on dark lavender 7.7:1.
+
+:root {
+  --paper: #ffffff;
+  --ink: #1f1a2e;
+  --raspberry: #c2185b;
+  --violet: #5b3cc4;
+  --muted: #475569;
+  --pink-bg: #fde7f0;
+  --lavender-bg: #ece8fb;
+  --rule: #ddd6ee;
+  // Chart categories, always used with text labels.
+  --c1: #c2185b;
+  --c2: #5b3cc4;
+  --c3: #475569;
+  --c4: #f06292;
+  --c5: #9a86e6;
+  --measure: 38rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #16131f;
+    --ink: #ece9f6;
+    --raspberry: #f48fb1;
+    --violet: #b8a9f0;
+    --muted: #a8a3bd;
+    --pink-bg: #2a1622;
+    --lavender-bg: #231d36;
+    --rule: #3a3350;
+    --c1: #f48fb1;
+    --c2: #b8a9f0;
+    --c3: #a8a3bd;
+    --c4: #c2185b;
+    --c5: #7b61d6;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.wrap { max-width: var(--measure); margin: 0 auto; padding: 0 1rem; }
+
+a { color: var(--raspberry); text-underline-offset: 0.15em; }
+a:hover { color: var(--violet); }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid var(--violet);
+  outline-offset: 2px;
+}
+
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: 1.9rem; margin: 1.5rem 0 1rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+
+.ingress { font-size: 1.15rem; }
+.meta, .muted { color: var(--muted); font-size: 0.95rem; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 0.5rem; background: var(--paper); padding: 0.25rem 0.5rem; }
+
+// Header and navigation
+.site-header { border-bottom: 3px solid var(--raspberry); margin-bottom: 1rem; }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; padding-top: 0.75rem; padding-bottom: 0.5rem; }
+.site-title { font-weight: 700; color: var(--ink); text-decoration: none; margin-right: auto; }
+.site-header ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.1rem 0.9rem; }
+.site-header nav a { text-decoration: none; }
+.site-header nav a[aria-current="page"] { color: var(--ink); border-bottom: 2px solid var(--violet); }
+
+// Landing
+.hero h1 span { display: block; font-size: 1.15rem; font-weight: 400; color: var(--muted); }
+.cards { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.card { display: block; height: 100%; padding: 1rem; border-radius: 0.5rem; background: var(--lavender-bg); color: var(--ink); text-decoration: none; border-left: 5px solid var(--violet); }
+.card:hover { background: var(--pink-bg); border-left-color: var(--raspberry); color: var(--ink); }
+.card strong { display: block; font-size: 1.15rem; color: var(--raspberry); margin-bottom: 0.25rem; }
+
+// Tables
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+// Lists of records
+.rattelser { padding-left: 1.2rem; }
+
+abbr[title] { text-decoration: underline dotted; text-underline-offset: 0.2em; cursor: help; }
+a abbr[title] { text-decoration: none; }
+
+code { font-size: 0.92em; }

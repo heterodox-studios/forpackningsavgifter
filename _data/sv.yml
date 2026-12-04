@@ -1,0 +1,29 @@
+# Interface text, Swedish. Navigation items are shown only when their page
+# exists, so a section appears in the menu the day its page is committed.
+
+nav:
+  - title: Start
+    url: /
+  - title: Referens
+    url: /referens/
+    beskrivning: "Källor med ordagranna utdrag, sorterade efter ärende och ämne."
+  - title: Tidslinjer
+    url: /tidslinje/
+    beskrivning: "Händelserna i datumordning, med ett filter per spår."
+  - title: Avgifterna
+    url: /avgifterna/
+    beskrivning: "Vilka avgifter en producent kan betala, och vem som tar ut dem."
+  - title: Kalkylator
+    url: /kalkylator/
+    beskrivning: "Räkna fram avgifterna hos NPA och TMR för era mängder."
+  - title: Ordlista
+    url: /ordlista/
+    beskrivning: "Förkortningar och begrepp, med fullständiga namn."
+  - title: Om
+    url: /om/
+    beskrivning: "Vem som står bakom webbplatsen och hur den görs."
+  - title: Rättelser
+    url: /rattelser/
+
+skip_link: "Till innehållet"
+nav_label: "Huvudmeny"

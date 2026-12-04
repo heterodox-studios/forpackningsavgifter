@@ -1,0 +1,7 @@
+{%- comment -%} Emits the nav items whose page exists. {%- endcomment -%}
+{%- assign existing = site.pages | map: "url" -%}
+{%- for item in site.data.sv.nav -%}
+  {%- if existing contains item.url -%}
+    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+  {%- endif -%}
+{%- endfor -%}
