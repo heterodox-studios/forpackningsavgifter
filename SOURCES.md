@@ -663,3 +663,209 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Allmän handling. Beslutet kan överklagas till mark- och miljödomstolen.
 - **Status** filed in NV-26-084512
 
+## Begäran om utlämnande av handlingar i NV-26-022147
+
+- **id** `nv-26-022147-begaran`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-23
+- **SHA-256** `3ab64ceca539e3d8b3b1ac56b4fd3c68e0fb26415f2aa076f1f782ebadc050af`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-022147
+
+## E-postväxling om utlämnande och sekretessprövning, 27–28 juli 2026
+
+- **id** `nv-26-022147-epost-2026-07`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-28
+- **SHA-256** `13230566415069cfa4ec980b8d2f64fc7e77a45e748e391739eaa81d4dd77978`
+- **Terms** Allmänna handlingar. Sju meddelanden.
+- **Status** filed in NV-26-022147
+
+## Ansökan om godkännande som producentansvarsorganisation för förpackningar, PiW
+
+- **id** `piw-ansokan-2026-03-24`
+- **Publisher** Plaståtervinning i Wermland AB
+- **Date** 2026-03-24
+- **SHA-256** `c1d63cb1b8049cd8f8c9f4f7db81de2fda1355c4d40034ff91be05e90989f9b6`
+- **Terms** Allmän handling i NV-26-022147, utlämnad den 27 juli 2026.
+- **Status** filed in NV-26-022147
+
+## PiW:s inskick av ansökan med bilagor 1–5
+
+- **id** `piw-inskick-2026-03-24`
+- **Publisher** Plaståtervinning i Wermland AB
+- **Date** 2026-03-24
+- **SHA-256** `130ab6662c54c394a7a450c19d590180bb78fe8d333a2454309a80e70ab1ea54`
+- **Terms** Allmänna handlingar i NV-26-022147: e-post, ansökan och bilagorna 1–5 (årsredovisning, avsättning och behandlingskedjor, huvudprocesskarta, förteckning av processer, bolagsstyrning). Utlämnade den 28 juli 2026.
+- **Status** filed in NV-26-022147
+
+## Begäran om komplettering till PiW
+
+- **id** `nv-26-022147-kompletteringsbegaran`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-05-21
+- **SHA-256** `24b47e38310b1dd7207c3735596372411b105b952b314421563e29569e72f957`
+- **Terms** Allmän handling, utlämnad den 27 juli 2026.
+- **Status** filed in NV-26-022147
+
+## Diariekort NV-26-022147, 27 juli 2026
+
+- **id** `nv-26-022147-diariekort-2026-07-27`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-27
+- **SHA-256** `133fbcecf7fdd048fcfc5003c2e5438613d5c4c08a55f1501c5e6a4683a4a68e`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-022147
+
+## Utlämnande av PiW:s komplettering, med förteckning över det som maskats
+
+- **id** `nv-26-022147-utlamnande-komplettering`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-29
+- **SHA-256** `5429decb564051c3da18cf6356abbdf1da42efa09df187bbdc9a4e25cf6bfd18`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-022147
+
+## PiW:s kompletteringssvar (maskat)
+
+- **id** `piw-kompletteringssvar`
+- **Publisher** Plaståtervinning i Wermland AB
+- **SHA-256** `648b42a656b9646656c60751ff2f44ba4451dd5b9c98e5b8479214adfdeedf48`
+- **Terms** Allmän handling i NV-26-022147, utlämnad maskad den 29 juli 2026 efter sekretessprövning. Handlingen är inskannad utan textlager.
+- **Status** filed in NV-26-022147
+
+## Begäran om diariekort för NV-26-022147
+
+- **id** `nv-26-022147-begaran-diariekort-2026-10-05`
+- **Publisher** Heterodox AB
+- **Date** 2026-10-05
+- **SHA-256** `99eda5059c00c3b4db459ae9c33a771fea3fb055c5ffffe0ccb989be622f2a69`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-022147
+
+## Diariekort NV-26-022147, 5 oktober 2026
+
+- **id** `nv-26-022147-diariekort-2026-10-05`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-05
+- **SHA-256** `9d12c1aae902bdef894422ea76427af3d499db076d89fd8f2d6cd3f39985296f`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-022147
+
+## Begäran om utlämnande av handlingarna 0008, 0009, 0010, 0013 och 0015 i NV-26-022147
+
+- **id** `nv-26-022147-begaran-0008-0015`
+- **Publisher** Heterodox AB
+- **Date** 2026-10-05
+- **SHA-256** `032e114b4bc8afe124190867daab484af1e54a7a93a4a7c1eb688d6614a1c2cd`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-022147
+
+## Mottagningsbekräftelse, utlämnandeärende NV-26-100419
+
+- **id** `nv-26-100419-mottagningsbekraftelse`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-07
+- **SHA-256** `9ad13249a1e472448456d0b6c1919bc8445272339e1e994a85048accb4c86f3d`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-022147
+
+## Beslut i NV-26-100419, följebrev
+
+- **id** `nv-26-100419-beslut-epost`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-15
+- **SHA-256** `7e275a422ad0ec74c737fb55e2fe834027977ad1675d4eca0d1581552a321d42`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-022147
+
+## Beslut om utlämnande av allmän handling, NV-26-100419
+
+- **id** `nv-26-100419-beslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-14
+- **SHA-256** `c93e032ca02211590250c464935bb6965291366d6cf3f69579c677a45945c53e`
+- **Terms** Allmän handling. Begäran bifalls delvis.
+- **Status** filed in NV-26-022147
+
+## Handling 0009: Begäran om ytterligare komplettering till PiW (maskad)
+
+- **id** `nv-26-022147-handling-0009`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-08-28
+- **SHA-256** `15e91c59f0730594c15794f14a959ae2306c8202476bdfd6e66990be78b9c3df`
+- **Terms** Allmän handling, utlämnad maskad genom beslutet i NV-26-100419.
+- **Status** filed in NV-26-022147
+
+## Frågor om datum för handlingarna 0008 och 0010 i NV-26-022147
+
+- **id** `nv-26-104338-begaran`
+- **Publisher** Heterodox AB
+- **Date** 2026-10-16
+- **SHA-256** `bbe65e7e4d8f268d327eb058ba4f3954a0c1ffeffcd16c8d16be939b04cb97dc`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-022147
+
+## Svar på frågor om handlingarna 0008 och 0010, NV-26-104338
+
+- **id** `nv-26-104338-svar`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-20
+- **SHA-256** `08015f2fceca9b81a4d9a3b332d1a727e1dea31e702d13a84d3338915df4eb10`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-022147
+
+## Kontrollfråga om datumet för NPA:s skrivelse
+
+- **id** `nv-26-104338-kontrollfraga`
+- **Publisher** Heterodox AB
+- **Date** 2026-10-21
+- **SHA-256** `351368d7f903ee2e0c664291c652865e2bc7c2760e7db530932a323dcd0e21e9`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-022147
+
+## Svar på kontrollfrågan om datumet för NPA:s skrivelse
+
+- **id** `nv-26-104338-svar-kontrollfraga`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-21
+- **SHA-256** `96c6f2129cf00231c808a9b0ebf016ec64ab1723930d6caeb3f6dc2f02800f00`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-022147
+
+## Begäran om diariekort och beslut i NV-26-022147
+
+- **id** `nv-26-022147-begaran-2026-11-02`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-02
+- **SHA-256** `7c3a775bb92daf1838fd705eaeb3cd9c05c4cee68107278c2a84f05c1c98421f`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-022147
+
+## Diariekortet skickas, beslutet sekretessprövas, NV-26-109787
+
+- **id** `nv-26-109787-svar`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-11-02
+- **SHA-256** `ca75901a7014f67354f16dc1590718f7cfd2791551ea6b7f2d76809f6caeb301`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-022147
+
+## Diariekort NV-26-022147, 2 november 2026
+
+- **id** `nv-26-022147-diariekort-2026-11-02`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-11-02
+- **SHA-256** `3600fb7ed0dc9cf1a756b20f29a2ff409f9aa233499c12265763d1f85760010c`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-022147
+
+## Beslut: Ansökan om godkännande av en producentansvarsorganisation för förpackningar (maskat)
+
+- **id** `nv-26-022147-beslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-26
+- **SHA-256** `ec2fc2e5e8908632d40d7fff81432b313467f12fd47a09c7ba8f8dcaf16e97b5`
+- **Terms** Allmän handling, utlämnad maskad den 3 november 2026. Sidorna 2–8 är maskade.
+- **Status** filed in NV-26-022147
+

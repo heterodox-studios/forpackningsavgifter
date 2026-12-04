@@ -1,0 +1,13 @@
+- id: u01
+  sida: "2"
+  sammanhang: "Under rubriken ”Beräkning av förpackningsavgiften”."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    Komplettera er ansökan med en redogörelse för den metod eller det beräkningssätt som PiW avser att tillämpa för att fastställa förpackningsavgifterna per materialslag, det vill säga hur avgifterna konkret ska beräknas. Redogörelsen ska avse förpackningar avsedda för privat bruk.
+
+- id: u02
+  sida: "4"
+  sammanhang: "Under rubriken ”5 kap. 12 § punkt 1”."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    Komplettera er ansökan med en redogörelse för de rutiner ni avser att tillämpa för intern kontroll för att säkerställa att den ersättning som kommer att tas ut från era anslutna producenter uppfyller de krav som anges i 5 kap. 6 § och de föreskrifter som har meddelats med stöd av 5 kap. 30 § förpackningsförordningen. Ge konkreta exempel.

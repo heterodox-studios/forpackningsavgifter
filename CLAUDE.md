@@ -37,9 +37,10 @@ stays out.
    (`_data/ordlista.yml`) carries the full legal name and organisationsnummer
    and tags every occurrence. The two approved organisations are Näringslivets
    Producentansvar i Sverige AB (559420-2391) and TMResponsibility AB
-   (556685-2439). Plaståtervinning i Wermland AB (556539-5695) has an
-   application pending; it has done nothing wrong, and anything touching it is
-   written with that in mind. No other spellings of the three names.
+   (556685-2439). Plaståtervinning i Wermland AB (556539-5695) applied for approval;
+   NV refused the application on 26 October 2026, with the grounds masked.
+   PiW has done nothing wrong, and anything touching it is written with that
+   in mind. No other spellings of the three names.
 7. **Personal data.** Private individuals are redacted unless they agree to be
    named. People acting in a professional role are named with their title.
    Direct phone numbers and personal e-mail addresses are removed for everyone.
