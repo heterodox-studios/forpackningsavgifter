@@ -564,3 +564,102 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** E-post till Naturvårdsverket.
 - **Status** filed in NV-26-113396
 
+## Upplysning i ärende NV-26-022147
+
+- **id** `nv-26-084512-upplysning`
+- **Publisher** Heterodox AB
+- **Date** 2026-08-06
+- **SHA-256** `ee72e3171b6a72a829aa381d77131270da702305be61dc8a07fd669c935a981b`
+- **Terms** Skrivelse till Naturvårdsverket.
+- **Status** filed in NV-26-084512
+
+## Bilaga: Avgifternas effekt vid olika volymer
+
+- **id** `nv-26-084512-bilaga`
+- **Publisher** Heterodox AB
+- **Date** 2026-08-06
+- **SHA-256** `dae3c277d2de057a1d6d0c197f4abcc2dea68e00c74d2c23fcce5cfef2e12a79`
+- **Terms** Bilaga till upplysningen. Siffrorna rättades den 10 september 2026.
+- **Status** filed in NV-26-084512
+
+## E-postväxling om inlämnande och registrering, 6–28 augusti 2026
+
+- **id** `nv-26-084512-epost-inlamnande`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-08-28
+- **SHA-256** `dfce9c26100ef157c00bdd2ec18925088c2aaf783d69c016761689f342eaffce`
+- **Terms** Allmänna handlingar. Sju meddelanden.
+- **Status** filed in NV-26-084512
+
+## Diariekort NV-26-084512, 17 augusti 2026
+
+- **id** `nv-26-084512-diariekort-2026-08-17`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-08-17
+- **SHA-256** `8debf92b54e5958d37483f43f13e1d0dc252e5a170e0600d07621b92054cf336`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-084512
+
+## E-posttråd om upplysningen och rättelsenotisen, 6 augusti–11 september 2026
+
+- **id** `nv-26-084512-epost-rattelse`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-09-11
+- **SHA-256** `7c057b6be9b229071d274db3b0a7f0c49c7723667f195bea64f462b00f79a79e`
+- **Terms** Allmänna handlingar. Nio meddelanden.
+- **Status** filed in NV-26-084512
+
+## E-posttråd om skrivelsens placering och begäran om beslut, 17 augusti–9 november 2026
+
+- **id** `nv-26-084512-epost`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-11-09
+- **SHA-256** `1e71e3fcc2c9bc2174f1182f8ce88563e5d81b218c9babd7a1080f295825bb82`
+- **Terms** Allmänna handlingar. Nio meddelanden; de tidigare utskrifterna av samma tråd ingår i denna.
+- **Status** filed in NV-26-084512
+
+## Begäran om diariekort för NV-26-084512
+
+- **id** `nv-26-084512-begaran-diariekort`
+- **Publisher** Heterodox AB
+- **Date** 2026-10-05
+- **SHA-256** `4e96d5c846f8a32bd51ecbdc0c12309e36759c7dd7822cbea0ba4655749b19e8`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-084512
+
+## Diariekort NV-26-084512, 5 oktober 2026
+
+- **id** `nv-26-084512-diariekort-2026-10-05`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-05
+- **SHA-256** `7a1710a99da3a959032f88a14a73ac80b0530f1a9f2b529278218968591790f2`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-084512
+
+## Registrator om handling 0008 i NV-26-084512
+
+- **id** `nv-26-084512-registrator-2026-10-06`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-06
+- **SHA-256** `a35aa1c88bfac2caa976a75fb0b63212625d465f245ef4c4a50edddd7dcd6e41`
+- **Terms** Allmän handling, med skärmklipp ur diariet.
+- **Status** filed in NV-26-084512
+
+## Beslut i ärende NV-26-084512, följebrev
+
+- **id** `nv-26-084512-beslut-epost`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-11-17
+- **SHA-256** `a97e4225be8ea60af6b1530b539f441c38c22263ea694b4906221f2b6bcb78e8`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-084512
+
+## Beslut: Fråga om ingivna handlingar ska tillföras ärende om godkännande av en producentansvarsorganisation
+
+- **id** `nv-26-084512-beslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-11-17
+- **SHA-256** `1966f871fbf3c2b3e9e334e9cd23951f7ff001fb1e7ff3f621b1d04ef92a6964`
+- **Terms** Allmän handling. Beslutet kan överklagas till mark- och miljödomstolen.
+- **Status** filed in NV-26-084512
+

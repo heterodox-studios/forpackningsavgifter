@@ -237,6 +237,7 @@
   typ: begaran
   sv: >-
     Upplysning om det rättsliga läget kring volymoberoende avgiftskomponenter ges in i den pågående prövningen av PiW:s ansökan, med kvantitativ bilaga.
+  sources: [nv-26-084512-upplysning, nv-26-084512-bilaga, nv-26-084512-epost-inlamnande]
 
 - date: 2026-08-12
   matter: "—"
@@ -252,6 +253,15 @@
   typ: handling
   sv: >-
     Skrivelsen har registrerats som ett eget ärende i stället för att läggas i ansökningsakten.
+  sources: [nv-26-084512-diariekort-2026-08-17, nv-26-084512-epost-inlamnande]
+
+- date: 2026-08-28
+  matter: "NV-26-084512"
+  spar: [mina-begaranden, godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket svarar att skrivelsen inte läggs upp i ansökningsärendet NV-26-022147 och inte kommuniceras med sökanden. Verket hänvisar till sitt utredningsansvar enligt 23 § förvaltningslagen.
+  sources: [nv-26-084512-epost]
 
 - date: 2026-08-29
   matter: "—"
@@ -267,6 +277,7 @@
   typ: begaran
   sv: >-
     Svar till handläggaren om skrivelsens placering, med tre frågor och en synpunkt enligt 23 § och 26 § förvaltningslagen.
+  sources: [nv-26-084512-epost]
 
 - date: 2026-09-03
   matter: "Joining a PRO"
@@ -282,6 +293,7 @@
   typ: handling
   sv: >-
     Enhetschefen bekräftar att skrivelsen kommit fram och utlovar återkoppling. Ingen av de tre frågorna besvaras.
+  sources: [nv-26-084512-epost]
 
 - date: 2026-09-07
   matter: "Joining a PRO"
@@ -313,6 +325,23 @@
   typ: begaran
   sv: >-
     Rättelsenotis skickas in: bilagans siffror ligger lågt, eftersom den lägsta debiteringen om 500 kr inte var känd när den skrevs.
+  sources: [nv-26-084512-epost-rattelse]
+
+- date: 2026-09-11
+  matter: "NV-26-084512"
+  spar: [mina-begaranden, godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    Enhetschefen svarar på frågorna: skrivelsen ingår inte i underlaget för prövningen, och ingen hänvisning till den finns i NV-26-022147. Verket står fast vid sin bedömning av utredningsansvaret. Samma dag bekräftar handläggaren rättelsenotisen.
+  sources: [nv-26-084512-epost, nv-26-084512-epost-rattelse]
+
+- date: 2026-09-18
+  matter: "NV-26-084512"
+  spar: [mina-begaranden]
+  typ: begaran
+  sv: >-
+    Heterodox AB begär beslut i NV-26-084512 om att skrivelsen ska ingå i underlaget för prövningen i NV-26-022147, och ställer åtta frågor.
+  sources: [nv-26-084512-epost]
 
 - date: 2026-10-05
   matter: "NV-26-047294"
@@ -321,6 +350,38 @@
   sv: >-
     Heterodox AB begär ut diariekortet för ärendet. Naturvårdsverket lämnar ut det samma dag.
   sources: [nv-26-047294-begaran-diariekort, nv-26-047294-diariekort-2026-10-05]
+
+- date: 2026-10-05
+  matter: "NV-26-084512"
+  spar: [mina-begaranden, handlingar]
+  typ: begaran
+  sv: >-
+    Påminnelse om begäran om beslut. Enhetschefen svarar samma dag att verket inte kan säga när ett eventuellt beslut kommer, eller om det kommer före eller efter beslutet om ansökan. Diariekortet begärs ut och lämnas ut samma dag.
+  sources: [nv-26-084512-epost, nv-26-084512-begaran-diariekort, nv-26-084512-diariekort-2026-10-05]
+
+- date: 2026-10-06
+  matter: "NV-26-084512"
+  spar: [handlingar]
+  typ: handling
+  sv: >-
+    Registrator uppger att handling 0008 i ärendet har makulerats på grund av dubbelregistrering och därför inte kan lämnas ut.
+  sources: [nv-26-084512-registrator-2026-10-06]
+
+- date: 2026-11-09
+  matter: "NV-26-084512"
+  spar: [mina-begaranden]
+  typ: begaran
+  sv: >-
+    Heterodox AB frågar om Naturvårdsverket i NV-26-022147 prövade om sökanden kan antas uppfylla 5 kap. 5 och 6 §§ förordningen (2022:1274), och om någon av dem var ett skäl till avslaget.
+  sources: [nv-26-084512-epost]
+
+- date: 2026-11-17
+  matter: "NV-26-084512"
+  spar: [mina-begaranden, godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket avslutar ärendet. Skrivelsen registreras inte i NV-26-022147, och sökanden ombeds inte komplettera med uppgifter om den fasta årsavgiften. Verket skriver att ansökan i NV-26-022147 avslogs den 26 oktober på andra grunder, så att 5 kap. 6 § inte prövades, och att det inte ställer upp närmare krav på hur förpackningsavgiften beräknas.
+  sources: [nv-26-084512-beslut, nv-26-084512-beslut-epost]
 
 - date: 2026-11-19
   matter: "NV-26-113396"

@@ -1,0 +1,26 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Naturvårdsverkets handläggare den 28 augusti 2026, svar på frågan om skrivelsen kan flyttas till NV-26-022147."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Naturvårdsverket bedömer inte, inom ramen för sitt utredningsansvar (se 23 § förvaltningslagen) att det material som du har gett in till myndigheten och som nu finns i ärende dnr NV-26-084512 ska läggas upp i dnr NV-26-022147 och kommuniceras med Plaståtervinning i Wermland (jfr 25 § förvaltningslagen) . Din skrivelse kommer således att ligga kvar i dnr NV-26-084512.
+    Hur vi kommer att hantera ditt ärende med dnr NV-26-084512 kommer att kommuniceras med dig. Vi kan i nuläget inte bedöma vad som kommer att kommuniceras eller när.
+
+- id: u02
+  sida: "3–4"
+  sammanhang: "Enhetschefens svar den 11 september 2026. Svaren är inskrivna under Heterodox AB:s tre frågor av den 31 augusti; frågorna citeras här med svaren."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Vi har läst dina efterföljande synpunkter rörande tolkningen av 23 § förvaltningslagen i detta fall. Vi står fast vid vår bedömning av utredningsansvaret, se vårt tidigare mailsvar den 28 augusti.
+    * Kommer skrivelsen att ingå i underlaget för prövningen i NV-26-022147? Ja eller nej räcker, båda svaren är till hjälp för mig.
+    Nej.
+    * Finns hänvisningen till NV-26-084512 registrerad även i NV-26-022147?
+    Nej.
+  relaterat: [u01]
+
+- id: u03
+  sida: "6"
+  sammanhang: "Enhetschefens svar den 5 oktober 2026 på påminnelsen samma dag, andra stycket."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Du haft efterfrågat ett beslut. Vi hanterar ditt ärende. Vi kan i nuläget inte säga när ett eventuellt beslut kommer. Vi kan inte heller svara på om det kommer ett beslut i detta ärende före eller efter beslutet kopplat till ansökan om att bedriva en godkänd producentansvarsorganisation.
