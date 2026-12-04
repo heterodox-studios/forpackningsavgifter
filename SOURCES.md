@@ -1085,3 +1085,308 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Allmän handling. Ärendet gäller troligen frågorna den 2 december 2026.
 - **Status** filed in NV-26-114281
 
+## Begäran om diarieförteckningar – förordningen (2022:1274) om producentansvar för förpackningar
+
+- **id** `kn-forarbeten-begaran-diarieforteckningar`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-26
+- **SHA-256** `a1e2ad722275d380876ddd38ef24c67b2b03a3843e560bbb5eca2234ca6178c1`
+- **Terms** E-post till Regeringskansliet.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Svar med diarieförteckningar
+
+- **id** `kn-forarbeten-svar-diarieforteckningar`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-26
+- **SHA-256** `4a0e1912271827ee50f9959ad5310098ac6e56d13cb80c05f7381e33936e3868`
+- **Terms** Allmän handling, med sex dagboksblad.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Dagboksblad M2021/01423
+
+- **id** `m2021-01423-dagboksblad`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-26
+- **SHA-256** `fb30b817d140bc84b5a46e903600bc8a7c46ea16805d69a6f5d4f4cbf5ef1822`
+- **Terms** Allmän handling.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Dagboksblad M2021/02118 (numera KN2023/01167)
+
+- **id** `m2021-02118-dagboksblad`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-26
+- **SHA-256** `91685f5d0834d7bf874d44b94415a351514244e94fccb3e6ef1e5ad99e2fef1c`
+- **Terms** Allmän handling, 38 sidor.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Dagboksblad M2022/00664
+
+- **id** `m2022-00664-dagboksblad`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-26
+- **SHA-256** `6560ed584c7253604edc9e2b7cc8702f92d4363fe7691f1c658eb3238f59ad5a`
+- **Terms** Allmän handling.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Dagboksblad M2022/01296
+
+- **id** `m2022-01296-dagboksblad`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-26
+- **SHA-256** `0e2dd0ee71a90c58ae681c4a7ad4bc7693356c52eeb44816e8f62092a3a9b958`
+- **Terms** Allmän handling.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Dagboksblad M2022/01447
+
+- **id** `m2022-01447-dagboksblad`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-26
+- **SHA-256** `1db0f752b667805908fe2741d861524592b35970a64a5bbe85fc90b77cb3477a`
+- **Terms** Allmän handling.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Dagboksblad M2022/01451
+
+- **id** `m2022-01451-dagboksblad`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-26
+- **SHA-256** `c34acf5c930ef73969fd05f201047661cebe8228cd95884ec7b60e43baa9fd24`
+- **Terms** Allmän handling.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Begäran om sju handlingar ur diarieförteckningarna
+
+- **id** `kn-forarbeten-begaran-handlingar`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-26
+- **SHA-256** `8385a91cec6998d7f52fbfc6b64ecf291f389fb25b4f2429ca950cd95a988896`
+- **Terms** E-post till Regeringskansliet.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Svar från Regeringskansliets arkiv med fyra av sju handlingar
+
+- **id** `kn-forarbeten-rk-arkiv-2026-11-26`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-26
+- **SHA-256** `5445e0c56afebc7631843aa210b51e700d2e8f4c6055e80fea651205a1c17b7d`
+- **Terms** Allmän handling.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Regeringsbeslut 2021-07-22: Uppdrag om genomförande av avfallsdirektivets minimikrav om differentierad ersättning (M2021/01423)
+
+- **id** `m2021-01423-regeringsbeslut`
+- **Publisher** Regeringen
+- **Date** 2021-07-22
+- **SHA-256** `8f2872f10b95c0f9c0a8fe3dc4468bcecb9f874d6ebdb25490553f6f887b70d8`
+- **Terms** Allmän handling, utlämnad av Regeringskansliet den 26 november 2026.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Naturvårdsverkets e-post 2022-03-25 med redovisningen av uppdraget om differentierade avgifter (M2022/00664)
+
+- **id** `nv-06086-21-epost`
+- **Publisher** Naturvårdsverket
+- **Date** 2022-03-25
+- **SHA-256** `eb45c7e1eb6ff695147638aaa09b51f2905275f31462445a4a3502d8fbe9bce2`
+- **Terms** Allmän handling, utlämnad av Regeringskansliet den 26 november 2026.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Naturvårdsverkets beslut 2022-03-24 om redovisningen (NV-06086-21)
+
+- **id** `nv-06086-21-beslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2022-03-24
+- **SHA-256** `8db3d2137b91a91c00e71cabe9a12ed5f0477ce6e9b77a0150aa4d0b363c925a`
+- **Terms** Allmän handling, utlämnad av Regeringskansliet den 26 november 2026.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Differentierade producentansvarsavgifter: redovisning av Naturvårdsverkets regeringsuppdrag (NV-06086-21)
+
+- **id** `nv-06086-21-skrivelse`
+- **Publisher** Naturvårdsverket
+- **Date** 2022-03-24
+- **SHA-256** `6ba093cc4d42207d4ae94dcc46e9e18c992ba5da9b24bf0471d83c38fdaab160`
+- **Terms** Allmän handling, utlämnad av Regeringskansliet den 26 november 2026. Regeringskansliet lämnade den 27 november ut ytterligare tre exemplar med samma text.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Naturvårdsverkets e-post 2022-06-13 med redovisningen av planen för förpackningsdirektivet (M2022/01296)
+
+- **id** `nv-09900-21-epost`
+- **Publisher** Naturvårdsverket
+- **Date** 2022-06-13
+- **SHA-256** `10437363eb06db308d4bad14a8af5582729f054456347db1fb0d7ef5d14e5aed`
+- **Terms** Allmän handling, utlämnad av Regeringskansliet den 26 november 2026.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Naturvårdsverkets beslut 2022-06-09 om planen (NV-09900-21)
+
+- **id** `nv-09900-21-beslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2022-06-09
+- **SHA-256** `cf0635a534ab122f101be25a8484088dc706a8a49b2c785b1ea40a7155e7233f`
+- **Terms** Allmän handling, utlämnad av Regeringskansliet den 26 november 2026.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Naturvårdsverkets plan 2022-06-09 för genomförandet av nya bestämmelser i förpackningsdirektivet (NV-09900-21)
+
+- **id** `nv-09900-21-plan`
+- **Publisher** Naturvårdsverket
+- **Date** 2022-06-09
+- **SHA-256** `2cbeff53ef1fe0c7e443cb9a79601df4451616e6e1b908eea30a8684618484e8`
+- **Terms** Allmän handling, utlämnad av Regeringskansliet den 26 november 2026.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Regeringsbeslut 2022-06-30: Uppdrag till Naturvårdsverket om producentansvaret för förpackningar (M2022/01451)
+
+- **id** `m2022-01451-regeringsbeslut`
+- **Publisher** Regeringen
+- **Date** 2022-06-30
+- **SHA-256** `fb351a43909258d576db5eb241aff55a6971bab8a1598add21ca58e9f54adfd5`
+- **Terms** Allmän handling, inskannad, utlämnad av Regeringskansliet den 26 november 2026.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Svar från Klimat- och näringslivsdepartementet med tre handlingar ur M2021/02118
+
+- **id** `kn-forarbeten-kn-2026-11-27`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-27
+- **SHA-256** `c760f8de67f60f2ede9912b3148a3805056054eba354a59b4cd10ce963a973f1`
+- **Terms** Allmän handling.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Protokollsutdrag, regeringssammanträde 2022-06-30: förordningarna om producentansvar för förpackningar
+
+- **id** `m2022-01447-protokollsutdrag`
+- **Publisher** Regeringen
+- **Date** 2022-06-30
+- **SHA-256** `f5b25ecf07780873402d9df24c14698ca200bc9ac00ccb89c1b010237110c084`
+- **Terms** Allmän handling, M2021/02118-237. Regeringskansliet lämnade ut fler exemplar ur andra ärenden.
+- **Status** filed in Förarbeten till 2022:1274
+
+## E-post från Svenskt Producentansvar till Miljödepartementet 2022-03-25, Förpackningsinsamling
+
+- **id** `m2021-02118-233-epost`
+- **Publisher** Svenskt Producentansvar
+- **Date** 2022-03-25
+- **SHA-256** `9f4af821e8b268d9043d12b598ed46980a76eb8c23e57fb1c081e116be46e9b6`
+- **Terms** Allmän handling, M2021/02118-233.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Möte med Miljödepartementet om framtida förpackningsinsamling 2022-03-25 (presentation från Svenskt Producentansvar)
+
+- **id** `m2021-02118-233-presentation`
+- **Publisher** Svenskt Producentansvar
+- **Date** 2022-03-25
+- **SHA-256** `eb8ce1100731e3fc38ce59773a57c6e8e8737fb96f19dbd31652b1ca66fa32bb`
+- **Terms** Allmän handling, bilaga till M2021/02118-233.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Kompletterande underlag till Miljödepartementet 2022-03-25 (Svenskt Producentansvar)
+
+- **id** `m2021-02118-233-underlag`
+- **Publisher** Svenskt Producentansvar
+- **Date** 2022-03-25
+- **SHA-256** `c359a6d360c228937b0cb72429059859d45105eb83708fb48afb4267ddcd72ad`
+- **Terms** Allmän handling, bilaga till M2021/02118-233.
+- **Status** filed in Förarbeten till 2022:1274
+
+## E-post från Svenskt Producentansvar till Miljödepartementet 2022-03-10, Remissammanställning
+
+- **id** `m2021-02118-234-epost`
+- **Publisher** Svenskt Producentansvar
+- **Date** 2022-03-10
+- **SHA-256** `5045cbd6b33702932b26a97128cbe10a08fd3c4667647a6ecf1c3dece67ea438`
+- **Terms** Allmän handling, M2021/02118-234.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Remissammanställning 2022-03-10 (Svenskt Producentansvar)
+
+- **id** `m2021-02118-234-remissammanstallning`
+- **Publisher** Svenskt Producentansvar
+- **Date** 2022-03-10
+- **SHA-256** `a1a62d1d0d5bc4e19f2547359a2c2ee01b6d9236ead92a814a6034bdabad16c4`
+- **Terms** Allmän handling, bilaga till M2021/02118-234.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Följdfråga om arbetsmaterial om avgifterna
+
+- **id** `kn-forarbeten-foljdfraga`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-27
+- **SHA-256** `7781dde0915a6d7af8a4be6f30e406687278bf3f2b2c273115dec695e02a7a5e`
+- **Terms** E-post till Regeringskansliet.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Svar på följdfrågan om arbetsmaterial om avgifterna
+
+- **id** `kn-forarbeten-svar-foljdfraga`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-27
+- **SHA-256** `ee134751df4516af10c14bceded648530221d221514b94f361604b9991a4b197`
+- **Terms** Allmän handling.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Svar från Regeringskansliets arkiv med tretton handlingar
+
+- **id** `kn-forarbeten-rk-arkiv-2026-11-27`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-27
+- **SHA-256** `71927439dfa3d170ed4539e962947d341d469aa2a7b1116e8b01415fa4c6cceb`
+- **Terms** Allmän handling. Tio av de tretton handlingarna är dubbletter av sådana som redan lämnats ut.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Protokollsutdrag, regeringssammanträde 2022-06-30: förordningar om elutrustning m.fl. (M2022/01446)
+
+- **id** `m2022-00664-protokollsutdrag-elutrustning`
+- **Publisher** Regeringen
+- **Date** 2022-06-30
+- **SHA-256** `d499c802a3b528d3d0ec649533762efcf44cd5c56a4ad45b6b59c984dc6ed645`
+- **Terms** Allmän handling, M2022/00664-2.
+- **Status** filed in Förarbeten till 2022:1274
+
+## SFS 2022:1274 som utfärdad 2022-06-30
+
+- **id** `sfs-2022-1274-utfardad`
+- **Publisher** Regeringen
+- **Date** 2022-06-30
+- **SHA-256** `6ba2f316379bcdd6399dd74b62a8335b17b013a23b0db9db3ce2e606c955d898`
+- **Terms** Allmän handling, M2022/01447-1.
+- **Status** filed in Förarbeten till 2022:1274
+
+## SFS 2022:1275 som utfärdad 2022-06-30
+
+- **id** `sfs-2022-1275-utfardad`
+- **Publisher** Regeringen
+- **Date** 2022-06-30
+- **SHA-256** `73ba955f36c532ca638236e12bd72f367a8dd87496cf009086c4a445b7688827`
+- **Terms** Allmän handling, M2022/01447-1.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Begäran om rapporten från Roland Berger 2019
+
+- **id** `kn-forarbeten-begaran-rapport`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-27
+- **SHA-256** `6689793cb26b2b3105a4dead59b03f3cb67f54f461e544e3e7cf3bbaf82c6baf`
+- **Terms** E-post till Regeringskansliet. Kontrollsumman avser källtexten.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Svar med rapporten från Roland Berger, ärendet avslutat
+
+- **id** `kn-forarbeten-svar-rapport`
+- **Publisher** Regeringskansliet
+- **Date** 2026-11-27
+- **SHA-256** `3795deb841f791ff37b082785c2f72417ec5e7002e05efb895e26eff055d218c`
+- **Terms** Allmän handling.
+- **Status** filed in Förarbeten till 2022:1274
+
+## Beräkning av kostnader och miljönytta med fastighetsnära insamling (Roland Berger, april 2019)
+
+- **id** `roland-berger-2019`
+- **Publisher** Roland Berger
+- **SHA-256** `1cab7c020ecc9d6df698a17702421880fa02b8cac83bc57f65ef090e20e935c6`
+- **Terms** Allmän handling hos Regeringskansliet, KN2026/01881-1. Rapporten är beställd av Förpacknings- och Tidningsinsamlingen AB.
+- **Status** filed in Förarbeten till 2022:1274
+

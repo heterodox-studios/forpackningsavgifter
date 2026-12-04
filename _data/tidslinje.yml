@@ -17,13 +17,29 @@
 #   sv       one or two neutral sentences describing the event
 #   sources  optional list of source ids from _data/sources.yml
 
+- date: 2021-07-22
+  matter: "Förarbeten till 2022:1274"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Regeringen ger Naturvårdsverket i uppdrag att förbereda föreskrifter om kriterier för hur den ersättning som en producentansvarsorganisation tar ut från producenterna ska bestämmas, så att avfallsdirektivets minimikrav uppfylls. Beslutet återger kravet på likabehandling av producenter oavsett ursprung och storlek.
+  sources: [m2021-01423-regeringsbeslut]
+
+- date: 2022-03-24
+  matter: "Förarbeten till 2022:1274"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Naturvårdsverket redovisar uppdraget om differentierade producentansvarsavgifter till regeringen.
+  sources: [nv-06086-21-skrivelse, nv-06086-21-beslut, nv-06086-21-epost]
+
 - date: 2022-06-30
   matter: "—"
   spar: [lagstiftning]
   typ: lagstiftning
   sv: >-
     Regeringen beslutar förordning (2022:1274) om producentansvar för förpackningar.
-  sources: [forordning-2022-1274]
+  sources: [forordning-2022-1274, m2022-01447-protokollsutdrag, sfs-2022-1274-utfardad]
 
 - date: 2024-04-18
   matter: "—"
@@ -528,6 +544,22 @@
   sv: >-
     Heterodox AB begär ut de förpackningsmängder för 2025 som producenterna har rapporterat till Naturvårdsverket, utan namn men så att varje producents mängder går att föra samman, tillsammans med vilken organisation producenten har anlitat.
   sources: [nv-26-114281-begaran]
+
+- date: 2026-11-26
+  matter: "Förarbeten till 2022:1274"
+  spar: [mina-begaranden, handlingar, lagstiftning]
+  typ: begaran
+  sv: >-
+    Heterodox AB begär ut diarieförteckningarna för de ärenden hos Regeringskansliet som hör till beredningen av förordningen (2022:1274), och därefter sju handlingar ur dem. Diarieförteckningarna och fyra av handlingarna lämnas ut samma dag.
+  sources: [kn-forarbeten-begaran-diarieforteckningar, kn-forarbeten-svar-diarieforteckningar, m2021-02118-dagboksblad, kn-forarbeten-begaran-handlingar, kn-forarbeten-rk-arkiv-2026-11-26]
+
+- date: 2026-11-27
+  matter: "Förarbeten till 2022:1274"
+  spar: [mina-begaranden, handlingar, lagstiftning]
+  typ: handling
+  sv: >-
+    Regeringskansliet lämnar ut de återstående handlingarna. På en följdfråga om material om avgifterna hänvisar departementet till promemorian från 2021 och skriver att det inte känner till någon annan allmän handling om vad regeringen har tyckt i frågan. En rapport från 2019 som departementet nämner lämnas ut samma dag, och ärendet avslutas.
+  sources: [kn-forarbeten-kn-2026-11-27, kn-forarbeten-foljdfraga, kn-forarbeten-svar-foljdfraga, kn-forarbeten-rk-arkiv-2026-11-27, kn-forarbeten-begaran-rapport, kn-forarbeten-svar-rapport, roland-berger-2019, m2021-02118-promemoria]
 
 - date: 2026-12-01
   matter: "NV-26-114281"
