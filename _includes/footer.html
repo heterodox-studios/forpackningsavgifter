@@ -1,0 +1,18 @@
+{%- comment -%}
+  Footer on every page: the page's source file on GitHub, and the correction
+  form with the page's address filled in. Generated pages set `source_path`
+  to the data file they are built from.
+{%- endcomment -%}
+{%- assign repo = "https://github.com/" | append: site.repository -%}
+{%- assign src = page.source_path | default: page.path -%}
+<footer class="site-footer">
+  <div class="wrap">
+    <ul>
+      <li><a href="{{ repo }}/blob/{{ site.repository_branch }}/{{ src }}">Källfil för sidan</a></li>
+      <li><a href="{{ repo }}/issues/new?template=rattelse.yml&amp;sida={{ page.url | absolute_url | url_encode }}">Rapportera ett fel</a></li>
+      <li><a href="{{ repo }}/issues">Ärendelista</a></li>
+      <li><a href="{{ '/om/' | relative_url }}">Om webbplatsen</a></li>
+    </ul>
+    <p class="muted">Text CC BY-SA 4.0, data CC BY 4.0, kod MIT. Citerade utdrag tillhör sina upphovspersoner.</p>
+  </div>
+</footer>

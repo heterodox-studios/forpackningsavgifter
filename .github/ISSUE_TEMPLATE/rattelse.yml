@@ -1,0 +1,31 @@
+name: Rapportera ett fel
+description: Något på webbplatsen stämmer inte med källan.
+title: "Rättelse: "
+labels: ["rättelse"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tack för att ni hör av er. Beskriv vad som är fel och ange gärna en källa för det rätta. Rättade fel redovisas på sidan Rättelser.
+  - type: input
+    id: sida
+    attributes:
+      label: Sidans adress
+      description: Fylls i automatiskt när ni kommer hit från länken längst ned på en sida.
+      placeholder: https://forpackningsavgifter.heterodox.se/...
+    validations:
+      required: true
+  - type: textarea
+    id: fel
+    attributes:
+      label: Vad är fel?
+      description: Citera gärna det som står på sidan.
+    validations:
+      required: true
+  - type: textarea
+    id: kalla
+    attributes:
+      label: Källa för rättelsen
+      description: Länk till eller hänvisning till en handling som visar det rätta.
+    validations:
+      required: false
