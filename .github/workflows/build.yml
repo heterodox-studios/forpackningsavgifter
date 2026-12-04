@@ -39,6 +39,9 @@ jobs:
       - name: Publishability check
         run: ruby scripts/check_publishable.rb
 
+      - name: Tests for the publishability check
+        run: ruby test/check_publishable_test.rb
+
       - name: SOURCES.md is in step with _data/sources.yml
         run: |
           ruby scripts/gen_sources.rb

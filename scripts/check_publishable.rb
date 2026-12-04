@@ -101,6 +101,23 @@ pages.each do |path|
   err "#{r}: status: blocked. Blocked material is not committed." if fm["status"].to_s == "blocked"
 end
 
+# ----------------------------------------------------------- analysis marker
+#
+# Protects: the line between reference and argument. Every page is either
+# `kind: referens` (the default) or `kind: analys`, and anything published
+# under /analys/ must say it is analysis, so that it carries the banner.
+KINDS = %w[referens analys].freeze
+pages.each do |path|
+  fm = load_front_matter(path)
+  next if fm.nil? || fm["__yaml_error"]
+
+  r = rel(path)
+  kind = fm.fetch("kind", "referens").to_s
+  err "#{r}: kind '#{kind}' is not one of #{KINDS.join(', ')}." unless KINDS.include?(kind)
+  under_analys = r.start_with?("analys/") || fm["permalink"].to_s.start_with?("/analys/")
+  err "#{r}: lives under /analys/ but is not `kind: analys`." if under_analys && kind != "analys"
+end
+
 # ---------------------------------------------------------- unfinished text
 #
 # Protects: notes on what comes next. A to-do marker in a public page or data

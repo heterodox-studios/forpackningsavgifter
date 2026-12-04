@@ -1,7 +1,8 @@
 ---
 layout: default
 ---
-<article class="page">
+<article class="page{% if page.kind == 'analys' %} analys{% endif %}">
+  {% if page.kind == "analys" %}{% include analys-banner.html %}{% endif %}
   <h1>{{ page.title }}</h1>
   {% if page.ingress %}<p class="ingress">{{ page.ingress }}</p>{% endif %}
   {{ content }}
