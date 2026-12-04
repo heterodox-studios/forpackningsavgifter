@@ -151,6 +151,7 @@
   typ: begaran
   sv: >-
     Överklagande av beslutet ges in, på processuella grunder: upphävande och återförvisning.
+  sources: [m-6211-26-overklagande, m-6211-26-avgifternas-effekt-2026-07]
 
 - date: 2026-07-20
   matter: "NV-26-080836"
@@ -175,6 +176,14 @@
   sv: >-
     Diariesökning efter övriga ansökningar om godkännande.
   sources: [nv-26-080840-begaran]
+
+- date: 2026-07-21
+  matter: "M 6211-26"
+  spar: [mina-begaranden]
+  typ: handling
+  sv: >-
+    Naturvårdsverket finner inte skäl att ändra beslutet och lämnar över överklagandet till mark- och miljödomstolen, som tar emot det samma dag. Två bilagor som saknas i myndighetens sammanställning skickas direkt till domstolen.
+  sources: [nv-26-080803-foljebrev, nv-26-080803-kopia, nv-26-047294-diariekort-2026-07-21, m-6211-26-aktbilaga-23, m-6211-26-epost-2026-07-21, m-6211-26-bilagor-h-l]
 
 - date: 2026-07-22
   matter: "NV-26-080836"
@@ -366,7 +375,7 @@
   typ: begaran
   sv: >-
     Komplettering i målet ges in, med bilagorna M–Y.
-  sources: [npa-forpackningsavgifter-20251124-01, npa-anslutningsavtal, npa-allmanna-villkor, tmr-avtalsmall, npa-forpackningsavgifter-20260608-01, npa-producentservice-2026-09]
+  sources: [npa-forpackningsavgifter-20251124-01, npa-anslutningsavtal, npa-allmanna-villkor, tmr-avtalsmall, npa-forpackningsavgifter-20260608-01, npa-producentservice-2026-09, m-6211-26-komplettering, m-6211-26-bilaga-m, m-6211-26-bilaga-y]
 
 - date: 2026-09-10
   matter: "NV-26-084512"
@@ -383,6 +392,22 @@
   sv: >-
     Enhetschefen svarar på frågorna: skrivelsen ingår inte i underlaget för prövningen, och ingen hänvisning till den finns i NV-26-022147. Verket står fast vid sin bedömning av utredningsansvaret. Samma dag bekräftar handläggaren rättelsenotisen.
   sources: [nv-26-084512-epost, nv-26-084512-epost-rattelse]
+
+- date: 2026-09-11
+  matter: "M 6211-26"
+  spar: [mina-begaranden]
+  typ: handling
+  sv: >-
+    Domstolens föredragande jurist ber om telefonkontakt i målet. Samtalet hålls samma dag.
+  sources: [m-6211-26-epost-2026-09-11]
+
+- date: 2026-09-15
+  matter: "M 6211-26"
+  spar: [mina-begaranden]
+  typ: begaran
+  sv: >-
+    Skrivelse till domstolen om producentfrågan och sakfrågan, på eget initiativ efter telefonsamtalet, med bilaga Z. Inga nya yrkanden.
+  sources: [m-6211-26-skrivelse-2026-09-15, m-6211-26-bilaga-z]
 
 - date: 2026-09-18
   matter: "NV-26-084512"
@@ -415,6 +440,14 @@
   sv: >-
     Heterodox AB begär ut diariekortet, som lämnas ut samma dag, och handlingarna 0008, 0009, 0010, 0013 och 0015.
   sources: [nv-26-022147-begaran-diariekort-2026-10-05, nv-26-022147-diariekort-2026-10-05, nv-26-022147-begaran-0008-0015]
+
+- date: 2026-10-05
+  matter: "M 6211-26"
+  spar: [mina-begaranden, handlingar]
+  typ: begaran
+  sv: >-
+    Heterodox AB begär diariekortet för NV-26-080803 och en förteckning över ärenden med samband med M 6211-26 eller NV-26-047294. Registrator skickar fyra diariekort samma dag och svarar dagen efter att inga fler ärenden har hittats.
+  sources: [nv-26-080803-begaran-2026-10-05, nv-26-080803-diariekort-2026-10-05, nv-26-080803-registrator-2026-10, nv-26-084512-registrator-2026-10-06]
 
 - date: 2026-10-06
   matter: "NV-26-084512"
@@ -463,6 +496,14 @@
   sv: >-
     Naturvårdsverket avslutar ärendet. Skrivelsen registreras inte i NV-26-022147, och sökanden ombeds inte komplettera med uppgifter om den fasta årsavgiften. Verket skriver att ansökan i NV-26-022147 avslogs den 26 oktober på andra grunder, så att 5 kap. 6 § inte prövades, och att det inte ställer upp närmare krav på hur förpackningsavgiften beräknas.
   sources: [nv-26-084512-beslut, nv-26-084512-beslut-epost]
+
+- date: 2026-11-18
+  matter: "M 6211-26"
+  spar: [mina-begaranden]
+  typ: handling
+  sv: >-
+    På en fråga om målets status svarar domstolen att målet är under beredning.
+  sources: [m-6211-26-status-2026-11-18, m-6211-26-dagboksblad-2026-11-18]
 
 - date: 2026-11-19
   matter: "NV-26-113396"

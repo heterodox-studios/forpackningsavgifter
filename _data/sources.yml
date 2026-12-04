@@ -1410,3 +1410,290 @@
   filed: true
   matter: "NV-26-022147"
   filed_on: 2026-11-03
+
+# --- M 6211-26: överklagandet av beslutet i NV-26-047294
+
+- id: m-6211-26-overklagande
+  title: "Överklagande av Naturvårdsverkets beslut i NV-26-047294"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: överklagande
+  fran: "Heterodox AB och Edmund von der Burg"
+  till: "Mark- och miljödomstolen, genom Naturvårdsverket"
+  date: 2026-07-20
+  sha256: "9ede24fe427cac8fd2571ad4c8c812497744dee68262ca42db7dd8ab3a6b10a2"
+  terms: "Ingiven handling. Innehåller personnummer och adress och publiceras därför inte här."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-20
+
+- id: m-6211-26-avgifternas-effekt-2026-07
+  title: "Bilaga: Avgifternas effekt vid olika volymer (juli 2026)"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: skrivelse
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen, genom Naturvårdsverket"
+  date: 2026-07-20
+  sha256: "7c1b918ec58bca4c60428aece05dc088f12172e5a9f31597b5617f756dd9b309"
+  terms: "Bilaga till överklagandet. Siffrorna rättades i kompletteringen den 10 september 2026, bilaga M."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-20
+
+- id: nv-26-080803-kopia
+  title: "Kopia på överlämnande av överklagande, NV-26-080803"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-21
+  sha256: "22fe780dd559816e2d4e2e154376d24d8c4392f3dccacfaf06e3f4dc49957926"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-21
+
+- id: nv-26-080803-foljebrev
+  title: "Följebrev till mark- och miljödomstolen, NV-26-080803"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: skrivelse
+  fran: "Naturvårdsverket"
+  till: "Mark- och miljödomstolen vid Nacka tingsrätt"
+  date: 2026-07-21
+  sha256: "2cb6795704fceb78e6ad759a8239168804abe3891f54f644e4af897969b2d114"
+  terms: "Allmän handling, kopia till Heterodox AB."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-21
+
+- id: nv-26-047294-diariekort-2026-07-21
+  title: "Diariekort NV-26-047294, 21 juli 2026"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: diariekort
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-21
+  sha256: "6fc46cbe9172f29b3cde6b8a05c688dcf0d0ebfb29e25511ffc3b1b98ada9e7f"
+  terms: "Allmän handling, bilaga till kopian på överlämnandet."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-21
+
+- id: m-6211-26-epost-2026-07-21
+  title: "E-post från Nacka tingsrätt i M 6211-26, 21 juli 2026"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: e-post
+  fran: "Nacka tingsrätt"
+  till: "Heterodox AB"
+  date: 2026-07-21
+  sha256: "96aec1113572086c92f4664dbbcad601e7653fa0aec5c483710cfcaf79206463"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-21
+
+- id: m-6211-26-aktbilaga-23
+  title: "Meddelande, aktbilaga 23: överklagandet mottaget"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: meddelande
+  fran: "Mark- och miljödomstolen"
+  till: "Heterodox AB"
+  date: 2026-07-21
+  sha256: "0574a058c66a5ef75605baa9eebd2877221f2aa0b490119c5faf46f5f1ba9765"
+  terms: "Allmän handling, med informationsblad om förenklad delgivning."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-21
+
+- id: m-6211-26-bilagor-h-l
+  title: "E-post till domstolen med bilagorna H och L"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen"
+  date: 2026-07-21
+  sha256: "568d5d29db31c548853fcc9fa4614d37c842314766793d1510ecfb706e555ec0"
+  terms: "Ingiven handling. Bilagorna är två av Naturvårdsverkets webbsidor som inte fanns med i myndighetens sammanställning."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-21
+
+- id: m-6211-26-komplettering
+  title: "Komplettering i mål M 6211-26"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: komplettering
+  fran: "Heterodox AB och Edmund von der Burg"
+  till: "Mark- och miljödomstolen"
+  date: 2026-09-10
+  sha256: "c4f10657815184fd7a4c4931dc15527f5ad693a40d7b655cc65bc4e47b395c44"
+  terms: "Ingiven handling, med bilagorna M–Y. Innehåller personnummer och adress och publiceras därför inte här."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+
+- id: m-6211-26-bilaga-m
+  title: "Bilaga M: Avgifternas effekt vid olika volymer (rättad lydelse)"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: skrivelse
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen"
+  date: 2026-09-10
+  sha256: "736c8b2d5798620ce3b335f33c5765cbf9bb42edeb7186484905a1e87686e748"
+  terms: "Bilaga till kompletteringen."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+
+- id: m-6211-26-bilaga-y
+  title: "Bilaga Y: NPA:s villkor enligt fyra källor (jämförelse)"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: skrivelse
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen"
+  date: 2026-09-10
+  sha256: "5b3e493fc44f6743a5b82831681e11d4e5adeda57ba917d175169f7d27dabe82"
+  terms: "Bilaga till kompletteringen."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+
+- id: m-6211-26-epost-2026-09-11
+  title: "E-post med domstolens föredragande om telefonkontakt, 11 september 2026"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: e-post
+  fran: "Mark- och miljödomstolen, föredragande jurist, och Heterodox AB"
+  till: "Heterodox AB och mark- och miljödomstolen"
+  date: 2026-09-11
+  sha256: "213767ebb8db491a22ab8da993a4afa2a4581efbed19d3b07d77de79cb2c53b7"
+  terms: "Allmänna handlingar. Två meddelanden."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-11
+
+- id: m-6211-26-skrivelse-2026-09-15
+  title: "Skrivelse om producentfrågan och sakfrågan i mål M 6211-26"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: skrivelse
+  fran: "Heterodox AB och Edmund von der Burg"
+  till: "Mark- och miljödomstolen"
+  date: 2026-09-15
+  sha256: "4d73de06c13aee73cbc0583616772722629b7dafb68fd2c05398e01f7e8019d0"
+  terms: "Ingiven handling, med bilaga Z. Innehåller personnummer och adress och publiceras därför inte här."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-15
+
+- id: m-6211-26-bilaga-z
+  title: "Bilaga Z: E-postväxling med en förpackningsleverantör, 14 september 2026"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  fran: "Heterodox AB och PacsOn Öst AB"
+  till: "Mark- och miljödomstolen"
+  date: 2026-09-14
+  sha256: "58fb3611ca82a0955fc2913919c1ec3be080cedf207d76300b31491c21138c27"
+  terms: "Bilaga till skrivelsen den 15 september 2026. Innehåller ett företags svar; inga utdrag."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-14
+
+- id: nv-26-080803-begaran-2026-10-05
+  title: "Begäran om diariekort och förteckning över ärenden med samband med M 6211-26 eller NV-26-047294"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-10-05
+  sha256: "eb6b7f073def1f45f3ecb21bcd0ce0f5646bb54e03f016befebef55cb3a02c4f"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-10-05
+
+- id: nv-26-080803-diariekort-2026-10-05
+  title: "Diariekort NV-26-080803, 5 oktober 2026"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: diariekort
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-10-05
+  sha256: "8f11ef9f1f4176f5d819f5ec32f5f641630f78033d8f62765b228f55d943e57f"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-10-05
+
+- id: nv-26-080803-registrator-2026-10
+  title: "E-posttråd med registrator om diariekort och förteckning, 5–6 oktober 2026"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket, registrator, och Heterodox AB"
+  till: "Heterodox AB och Naturvårdsverket"
+  date: 2026-10-06
+  sha256: "3686168e082e9703d228a9837900e4ae97cd25b4a2c99f6583717c64d0b1b6d2"
+  terms: "Allmänna handlingar. Tre meddelanden."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-10-06
+
+- id: m-6211-26-status-2026-11-18
+  title: "Fråga om målets status och domstolens svar, 18 november 2026"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: e-post
+  fran: "Heterodox AB och mark- och miljödomstolen"
+  till: "Mark- och miljödomstolen och Heterodox AB"
+  date: 2026-11-18
+  sha256: "05717e4d92a77c0e0a8c19ad155e72d350377dc130933097eb48014d74541429"
+  terms: "Allmänna handlingar. Två meddelanden."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-11-18
+
+- id: m-6211-26-dagboksblad-2026-11-18
+  title: "Dagboksblad M 6211-26, 18 november 2026"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: dagboksblad
+  fran: "Mark- och miljödomstolen"
+  till: "Heterodox AB"
+  date: 2026-11-18
+  sha256: "3c8685436cb9d9f19176c48d161e0d449cf37aba3ab4443fdb6866d17c35e4b0"
+  terms: "Allmän handling, bilaga till domstolens svar."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-11-18

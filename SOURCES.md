@@ -869,3 +869,174 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Allmän handling, utlämnad maskad den 3 november 2026. Sidorna 2–8 är maskade.
 - **Status** filed in NV-26-022147
 
+## Överklagande av Naturvårdsverkets beslut i NV-26-047294
+
+- **id** `m-6211-26-overklagande`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-20
+- **SHA-256** `9ede24fe427cac8fd2571ad4c8c812497744dee68262ca42db7dd8ab3a6b10a2`
+- **Terms** Ingiven handling. Innehåller personnummer och adress och publiceras därför inte här.
+- **Status** filed in M 6211-26
+
+## Bilaga: Avgifternas effekt vid olika volymer (juli 2026)
+
+- **id** `m-6211-26-avgifternas-effekt-2026-07`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-20
+- **SHA-256** `7c1b918ec58bca4c60428aece05dc088f12172e5a9f31597b5617f756dd9b309`
+- **Terms** Bilaga till överklagandet. Siffrorna rättades i kompletteringen den 10 september 2026, bilaga M.
+- **Status** filed in M 6211-26
+
+## Kopia på överlämnande av överklagande, NV-26-080803
+
+- **id** `nv-26-080803-kopia`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-21
+- **SHA-256** `22fe780dd559816e2d4e2e154376d24d8c4392f3dccacfaf06e3f4dc49957926`
+- **Terms** Allmän handling.
+- **Status** filed in M 6211-26
+
+## Följebrev till mark- och miljödomstolen, NV-26-080803
+
+- **id** `nv-26-080803-foljebrev`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-21
+- **SHA-256** `2cb6795704fceb78e6ad759a8239168804abe3891f54f644e4af897969b2d114`
+- **Terms** Allmän handling, kopia till Heterodox AB.
+- **Status** filed in M 6211-26
+
+## Diariekort NV-26-047294, 21 juli 2026
+
+- **id** `nv-26-047294-diariekort-2026-07-21`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-21
+- **SHA-256** `6fc46cbe9172f29b3cde6b8a05c688dcf0d0ebfb29e25511ffc3b1b98ada9e7f`
+- **Terms** Allmän handling, bilaga till kopian på överlämnandet.
+- **Status** filed in M 6211-26
+
+## E-post från Nacka tingsrätt i M 6211-26, 21 juli 2026
+
+- **id** `m-6211-26-epost-2026-07-21`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-07-21
+- **SHA-256** `96aec1113572086c92f4664dbbcad601e7653fa0aec5c483710cfcaf79206463`
+- **Terms** Allmän handling.
+- **Status** filed in M 6211-26
+
+## Meddelande, aktbilaga 23: överklagandet mottaget
+
+- **id** `m-6211-26-aktbilaga-23`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-07-21
+- **SHA-256** `0574a058c66a5ef75605baa9eebd2877221f2aa0b490119c5faf46f5f1ba9765`
+- **Terms** Allmän handling, med informationsblad om förenklad delgivning.
+- **Status** filed in M 6211-26
+
+## E-post till domstolen med bilagorna H och L
+
+- **id** `m-6211-26-bilagor-h-l`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-21
+- **SHA-256** `568d5d29db31c548853fcc9fa4614d37c842314766793d1510ecfb706e555ec0`
+- **Terms** Ingiven handling. Bilagorna är två av Naturvårdsverkets webbsidor som inte fanns med i myndighetens sammanställning.
+- **Status** filed in M 6211-26
+
+## Komplettering i mål M 6211-26
+
+- **id** `m-6211-26-komplettering`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-10
+- **SHA-256** `c4f10657815184fd7a4c4931dc15527f5ad693a40d7b655cc65bc4e47b395c44`
+- **Terms** Ingiven handling, med bilagorna M–Y. Innehåller personnummer och adress och publiceras därför inte här.
+- **Status** filed in M 6211-26
+
+## Bilaga M: Avgifternas effekt vid olika volymer (rättad lydelse)
+
+- **id** `m-6211-26-bilaga-m`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-10
+- **SHA-256** `736c8b2d5798620ce3b335f33c5765cbf9bb42edeb7186484905a1e87686e748`
+- **Terms** Bilaga till kompletteringen.
+- **Status** filed in M 6211-26
+
+## Bilaga Y: NPA:s villkor enligt fyra källor (jämförelse)
+
+- **id** `m-6211-26-bilaga-y`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-10
+- **SHA-256** `5b3e493fc44f6743a5b82831681e11d4e5adeda57ba917d175169f7d27dabe82`
+- **Terms** Bilaga till kompletteringen.
+- **Status** filed in M 6211-26
+
+## E-post med domstolens föredragande om telefonkontakt, 11 september 2026
+
+- **id** `m-6211-26-epost-2026-09-11`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-09-11
+- **SHA-256** `213767ebb8db491a22ab8da993a4afa2a4581efbed19d3b07d77de79cb2c53b7`
+- **Terms** Allmänna handlingar. Två meddelanden.
+- **Status** filed in M 6211-26
+
+## Skrivelse om producentfrågan och sakfrågan i mål M 6211-26
+
+- **id** `m-6211-26-skrivelse-2026-09-15`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-15
+- **SHA-256** `4d73de06c13aee73cbc0583616772722629b7dafb68fd2c05398e01f7e8019d0`
+- **Terms** Ingiven handling, med bilaga Z. Innehåller personnummer och adress och publiceras därför inte här.
+- **Status** filed in M 6211-26
+
+## Bilaga Z: E-postväxling med en förpackningsleverantör, 14 september 2026
+
+- **id** `m-6211-26-bilaga-z`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-14
+- **SHA-256** `58fb3611ca82a0955fc2913919c1ec3be080cedf207d76300b31491c21138c27`
+- **Terms** Bilaga till skrivelsen den 15 september 2026. Innehåller ett företags svar; inga utdrag.
+- **Status** filed in M 6211-26
+
+## Begäran om diariekort och förteckning över ärenden med samband med M 6211-26 eller NV-26-047294
+
+- **id** `nv-26-080803-begaran-2026-10-05`
+- **Publisher** Heterodox AB
+- **Date** 2026-10-05
+- **SHA-256** `eb6b7f073def1f45f3ecb21bcd0ce0f5646bb54e03f016befebef55cb3a02c4f`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in M 6211-26
+
+## Diariekort NV-26-080803, 5 oktober 2026
+
+- **id** `nv-26-080803-diariekort-2026-10-05`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-05
+- **SHA-256** `8f11ef9f1f4176f5d819f5ec32f5f641630f78033d8f62765b228f55d943e57f`
+- **Terms** Allmän handling.
+- **Status** filed in M 6211-26
+
+## E-posttråd med registrator om diariekort och förteckning, 5–6 oktober 2026
+
+- **id** `nv-26-080803-registrator-2026-10`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-06
+- **SHA-256** `3686168e082e9703d228a9837900e4ae97cd25b4a2c99f6583717c64d0b1b6d2`
+- **Terms** Allmänna handlingar. Tre meddelanden.
+- **Status** filed in M 6211-26
+
+## Fråga om målets status och domstolens svar, 18 november 2026
+
+- **id** `m-6211-26-status-2026-11-18`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-11-18
+- **SHA-256** `05717e4d92a77c0e0a8c19ad155e72d350377dc130933097eb48014d74541429`
+- **Terms** Allmänna handlingar. Två meddelanden.
+- **Status** filed in M 6211-26
+
+## Dagboksblad M 6211-26, 18 november 2026
+
+- **id** `m-6211-26-dagboksblad-2026-11-18`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-11-18
+- **SHA-256** `3c8685436cb9d9f19176c48d161e0d449cf37aba3ab4443fdb6866d17c35e4b0`
+- **Terms** Allmän handling, bilaga till domstolens svar.
+- **Status** filed in M 6211-26
+
