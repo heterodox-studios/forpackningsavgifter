@@ -385,3 +385,66 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Allmänna handlingar. Fem meddelanden.
 - **Status** filed in NV-26-080838
 
+## Begäran om dagboksblad och fråga – ärende NV-26-047294
+
+- **id** `nv-26-078676-begaran`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-03
+- **SHA-256** `966c383eddd7e7af8a3e19e48aa4a25a409ca5f2b9805c5293488c576437d4d4`
+- **Terms** E-post till Naturvårdsverket. Ingiven som bilaga till överklagandet i mål M 6211-26.
+- **Status** filed in NV-26-078676
+
+## Automatiskt svar från registrator
+
+- **id** `nv-26-078676-autosvar`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-03
+- **SHA-256** `ee211c638ce685760631ab38af1886ad12a23680f4cbd9f019174e77a0c849f9`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-078676
+
+## Utlämnande av allmän handling: diariekort och besked om intern kommunikation
+
+- **id** `nv-26-078676-utlamnande`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-07
+- **SHA-256** `7a916c21c51542d823e97347430299933f691937b51bd77cf6ba4543d52da918`
+- **Terms** Allmänna handlingar. Tre meddelanden, 6–7 juli 2026.
+- **Status** filed in NV-26-078676
+
+## Gällande er begäran: förfrågan om begärans omfattning och förtydligad begäran
+
+- **id** `nv-26-078676-forfragan`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-08
+- **SHA-256** `e1c8038673c12ae6a0f6a5f2bc071d913acfe4d0753d6ec46671f2884d8934ce`
+- **Terms** Allmänna handlingar. Två meddelanden, 7–8 juli 2026.
+- **Status** filed in NV-26-078676
+
+## Översändande av diarieförda handlingar i NV-26-047294
+
+- **id** `nv-26-078676-oversandande`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-08
+- **SHA-256** `b8acb2c5e0a2187bf1d90d243233a19f98cc1dce35465db43fac0f4104c128c0`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-078676
+
+## E-post med beslut om utlämnande av allmän handling
+
+- **id** `nv-26-078676-foljebrev`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-09
+- **SHA-256** `e20b188cc541d082579f47c063b7dce23051999660c0f857302c86b63bec0187`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-078676
+
+## Beslut om utlämnande av allmän handling
+
+- **id** `nv-26-078676-beslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-09
+- **SHA-256** `e83cc3bb9590dd0435e69bf40c14426b32638a37fb3d56b74654a985f29b71eb`
+- **Terms** Myndighetsbeslut, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Ingivet som bilaga till överklagandet i mål M 6211-26.
+- **Status** filed in NV-26-078676
+

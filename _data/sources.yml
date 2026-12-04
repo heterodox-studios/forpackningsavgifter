@@ -595,3 +595,111 @@
   filed: true
   matter: "NV-26-080838"
   filed_on: 2026-07-27
+
+
+# --- NV-26-078676: begäran om handlingar om den juridiska bedömningen i NV-26-047294
+
+- id: nv-26-078676-begaran
+  title: "Begäran om dagboksblad och fråga – ärende NV-26-047294"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-07-03
+  sha256: "966c383eddd7e7af8a3e19e48aa4a25a409ca5f2b9805c5293488c576437d4d4"
+  terms: "E-post till Naturvårdsverket. Ingiven som bilaga till överklagandet i mål M 6211-26."
+  public: false
+  filed: true
+  matter: "NV-26-078676"
+  filed_on: 2026-07-03
+
+- id: nv-26-078676-autosvar
+  title: "Automatiskt svar från registrator"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket, registrator"
+  till: "Heterodox AB"
+  date: 2026-07-03
+  sha256: "ee211c638ce685760631ab38af1886ad12a23680f4cbd9f019174e77a0c849f9"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-078676"
+  filed_on: 2026-07-03
+
+- id: nv-26-078676-utlamnande
+  title: "Utlämnande av allmän handling: diariekort och besked om intern kommunikation"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-07
+  sha256: "7a916c21c51542d823e97347430299933f691937b51bd77cf6ba4543d52da918"
+  terms: "Allmänna handlingar. Tre meddelanden, 6–7 juli 2026."
+  public: false
+  filed: true
+  matter: "NV-26-078676"
+  filed_on: 2026-07-07
+
+- id: nv-26-078676-forfragan
+  title: "Gällande er begäran: förfrågan om begärans omfattning och förtydligad begäran"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket och Heterodox AB"
+  till: "Heterodox AB och Naturvårdsverket"
+  date: 2026-07-08
+  sha256: "e1c8038673c12ae6a0f6a5f2bc071d913acfe4d0753d6ec46671f2884d8934ce"
+  terms: "Allmänna handlingar. Två meddelanden, 7–8 juli 2026."
+  public: false
+  filed: true
+  matter: "NV-26-078676"
+  filed_on: 2026-07-08
+
+- id: nv-26-078676-oversandande
+  title: "Översändande av diarieförda handlingar i NV-26-047294"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-08
+  sha256: "b8acb2c5e0a2187bf1d90d243233a19f98cc1dce35465db43fac0f4104c128c0"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-078676"
+  filed_on: 2026-07-08
+
+- id: nv-26-078676-foljebrev
+  title: "E-post med beslut om utlämnande av allmän handling"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-09
+  sha256: "e20b188cc541d082579f47c063b7dce23051999660c0f857302c86b63bec0187"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-078676"
+  filed_on: 2026-07-09
+
+- id: nv-26-078676-beslut
+  title: "Beslut om utlämnande av allmän handling"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: beslut
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-09
+  sha256: "e83cc3bb9590dd0435e69bf40c14426b32638a37fb3d56b74654a985f29b71eb"
+  terms: "Myndighetsbeslut, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Ingivet som bilaga till överklagandet i mål M 6211-26."
+  public: false
+  filed: true
+  matter: "NV-26-078676"
+  filed_on: 2026-07-09
