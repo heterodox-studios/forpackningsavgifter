@@ -1,0 +1,25 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Under rubriken ”BESLUT”, första och andra stycket."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Naturvårdsverket godkänner TMResponsibility AB:s (med organisationsnummer 556685-2439) ansökan om godkännande av en producentansvarsorganisation enligt 5 kap. 20 § förordning (2022:1274) om producentansvar för förpackningar.
+    Detta godkännande gäller fram till den 23 oktober 2033.
+
+- id: u02
+  sida: "7–8"
+  sammanhang: "Under rubriken ”Intäkter och förpackningsavgifter”, hela avsnittet."
+  amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg, differentiering]
+  text: |-
+    TMR har på ett godtagbart sätt förklarat hur TMR avser att organisera verksamheten så att intäkter som verksamheten erhåller endast kommer att användas för verksamhet som har samband med organisationens skyldigheter eller utbetalas till anslutna producenter i enlighet med 5 kap. 4 § i förpackningsförordningen.
+    TMR har även angett att producenterna kommer att behandlas lika, i enlighet med kraven i 5 kap. 5 § förpackningsförordningen, vilket Naturvårdsverket inte finner skäl att ifrågasätta.
+    TMR har uppgett att TMR, i enlighet med 5 kap. 6 § förpackningsförordningen, kommer att beräkna förpackningsavgifter baserat på de kostnader TMR har för respektive förpackningsmaterial. Förpackningsavgifterna kommer att erläggas per kilo material som producenten satt på marknaden. Förpackningsavgifterna kommer att differentieras i enlighet med Naturvårdsverkets föreskrifter NFS 2022:11 om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet. TMR har förklarat hur TMR kommer att säkerställa att inte två producenter som har anlitat producentansvarsorganisationen kommer att betala full förpackningsavgift för samma förpackning.
+    Naturvårdsverket bedömer sammanfattningsvis, utifrån TMR:s redovisade uppgifter, att bolaget får antas kunna uppfylla kraven i 5 kap. 6-7 §§ förpackningsförordningen.
+
+- id: u03
+  sida: "11"
+  sammanhang: "Under rubriken ”Naturvårdsverkets föreskrift NFS 2022:11”."
+  amnen: [provning-och-tillsyn, differentiering]
+  text: |-
+    I ansökan har TMR angett att förpackningsavgifterna ska differentieras med hänsyn till materialåtervinningsbarhet i enlighet med Naturvårdsverkets föreskrifter NFS 2022:11 vilka Naturvårdsverket har tagit fram med stöd av 5 kap. 30 § förpackningsförordningen.
+    Naturvårdsverket gör utifrån ovan bedömningen att TMR får antas kunna uppfylla kraven i 5 kap. 30 § förpackningsförordningen.

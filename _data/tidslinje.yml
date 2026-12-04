@@ -115,6 +115,7 @@
   typ: begaran
   sv: >-
     Begäran om utlämnande av TMR:s godkännandeakt.
+  sources: [nv-26-080838-begaran]
 
 - date: 2026-07-20
   matter: "NV-26-080840"
@@ -131,6 +132,14 @@
     Akterna lämnas ut.
   sources: [nv-02916-23-ansokan, nv-02916-23-komplettering-2023-06-12, nv-02916-23-komplettering-2023-10-09, nv-02916-23-beslut, nv-02916-23-diariekort, nv-26-080836-epost]
 
+- date: 2026-07-22
+  matter: "NV-26-080838"
+  spar: [mina-begaranden, handlingar, godkannande-och-tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket lämnar ut TMR:s ansökan, en komplettering, bilageförteckningen, beslutet om godkännande och diariekortet, delvis maskade. Övriga kompletteringar och bilagor om avgifterna bedöms omfattas av sekretess i sin helhet.
+  sources: [nv-02952-23-ansokan, nv-02952-23-komplettering-2023-06-12, nv-02952-23-bilageforteckning, nv-02952-23-beslut, nv-02952-23-diariekort, nv-26-080838-epost]
+
 - date: 2026-07-23
   matter: "NV-26-022147"
   spar: [mina-begaranden, handlingar, godkannande-och-tillsyn]
@@ -146,12 +155,21 @@
     Heterodox AB frågar om underlaget till NPA:s godkännande visar att NPA tar ut någon avgift som helt eller delvis inte beror på mängden förpackningar.
   sources: [nv-26-080836-epost]
 
+- date: 2026-07-23
+  matter: "NV-26-080838"
+  spar: [mina-begaranden, godkannande-och-tillsyn]
+  typ: begaran
+  sv: >-
+    Heterodox AB frågar om underlaget till TMR:s godkännande visar att TMR tar ut någon avgift som helt eller delvis inte beror på mängden förpackningar.
+  sources: [nv-26-080838-epost]
+
 - date: 2026-07-27
   matter: "NV-26-080838"
   spar: [mina-begaranden, godkannande-och-tillsyn, handlingar]
   typ: handling
   sv: >-
     På frågan om TMR:s minsta debitering någonsin prövats svarar Naturvårdsverket: nej.
+  sources: [nv-26-080838-epost]
 
 - date: 2026-07-27
   matter: "NV-26-080836"

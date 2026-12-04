@@ -491,3 +491,107 @@
   filed: true
   matter: "NV-26-080836"
   filed_on: 2026-07-31
+
+# --- NV-26-080838: TMR:s godkännandeakt (NV-02952-23)
+
+- id: nv-26-080838-begaran
+  title: "Begäran om utlämnande av allmänna handlingar i ärendet om TMR:s godkännande som producentansvarsorganisation för förpackningar"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-07-20
+  sha256: "5ab319f49038630d96596a7868dcef08f7fc1efb9a5b94bc5d1aa2eff83b7663"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "NV-26-080838"
+  filed_on: 2026-07-20
+
+- id: nv-02952-23-ansokan
+  title: "Ansökan om godkännande som producentansvarsorganisation för förpackningar, TMR (sekretessgranskad)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: ansökan
+  fran: "TMR, sökande i ärende NV-02952-23"
+  till: "Naturvårdsverket"
+  sha256: "e639d22a6bdbcff767d5a3b97357d49cad3393b5b5144fc49a5bb5293821121d"
+  terms: "Handling i Naturvårdsverkets ärende NV-02952-23, utlämnad delvis maskad. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "NV-26-080838"
+  filed_on: 2026-07-22
+
+- id: nv-02952-23-komplettering-2023-06-12
+  title: "Komplettering av ansökan, TMR, 12 juni 2023 (sekretessgranskad)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: komplettering
+  fran: "TMR"
+  till: "Naturvårdsverket"
+  date: 2023-06-12
+  sha256: "f550833658309a6f17ceddd38c673e0221740cf369cefda8519278ccbe8b53c5"
+  terms: "Handling i Naturvårdsverkets ärende NV-02952-23, utlämnad delvis maskad. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "NV-26-080838"
+  filed_on: 2026-07-22
+
+- id: nv-02952-23-bilageforteckning
+  title: "Bilageförteckning till ansökan, TMR (sekretessgranskad)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: förteckning
+  fran: "TMR"
+  till: "Naturvårdsverket"
+  sha256: "17d0c0dc56fc6c926a2205e93f557be4b0bf849e5a6a608e7e9151133c8f131d"
+  terms: "Handling i Naturvårdsverkets ärende NV-02952-23, utlämnad delvis maskad. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "NV-26-080838"
+  filed_on: 2026-07-22
+
+- id: nv-02952-23-beslut
+  title: "Beslut om godkännande av TMResponsibility AB som producentansvarsorganisation för förpackningar"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: beslut
+  fran: "Naturvårdsverket"
+  till: "TMR"
+  sha256: "efda5a920e7385bb73a2021196d3a5c4d3fba1f3f8c29390cae2058bbbd69d86"
+  date: 2023-10-24
+  terms: "Beslut i ärende NV-02952-23, utlämnat med vissa delar bortredigerade. Myndighetsbeslut, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729)."
+  public: false
+  filed: true
+  matter: "NV-26-080838"
+  filed_on: 2026-07-22
+
+- id: nv-02952-23-diariekort
+  title: "Diariekort NV-02952-23"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: diariekort
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  sha256: "3c181415c473f1914b8ad6580cf828e0d1a45b91f666bd561a8dfb65968d2521"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-080838"
+  filed_on: 2026-07-22
+
+- id: nv-26-080838-epost
+  title: "E-postväxling om utlämnande och följdfråga om TMR:s avgifter, 22–27 juli 2026"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket, handläggare, och Heterodox AB"
+  till: "Heterodox AB och Naturvårdsverket"
+  date: 2026-07-27
+  sha256: "690ab45f40456372b967dc1e31b72a2618d1f694e17300a41211e2c27fc04395"
+  terms: "Allmänna handlingar. Fem meddelanden."
+  public: false
+  filed: true
+  matter: "NV-26-080838"
+  filed_on: 2026-07-27

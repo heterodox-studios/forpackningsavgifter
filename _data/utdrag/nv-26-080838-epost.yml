@@ -1,0 +1,15 @@
+- id: u01
+  sida: "3"
+  sammanhang: "Heterodox AB:s följdfråga den 23 juli 2026, tredje stycket."
+  amnen: [minimiavgift, arsavgift, provning-och-tillsyn]
+  text: |-
+    Min fråga gäller endast följande: Framgår det av de handlingar som legat till grund för beslutet (ansökan jämte inkommen komplettering samt övriga kompletteringar enligt diariekortet) att TMR avser att ta ut någon avgift eller avgiftskomponent från anslutna producenter som helt eller delvis är oberoende av den mängd förpackningar producenten tillhandahåller på den svenska marknaden – exempelvis en lägsta avgift/minsta debitering, årsavgift, grundavgift eller minimiavgift – oavsett hur avgiften betecknas?
+  relaterat: [u02]
+
+- id: u02
+  sida: "4"
+  sammanhang: "Naturvårdsverkets svar den 27 juli 2026, hela meddelandet utom hälsning och underskrift."
+  amnen: [minimiavgift, provning-och-tillsyn]
+  text: |-
+    Svaret på din fråga är nej.
+  relaterat: [u01]

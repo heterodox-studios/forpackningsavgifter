@@ -325,3 +325,63 @@ that was filed, so anyone holding a copy can confirm it is the same document.
 - **Terms** Handling i Naturvårdsverkets ärende NV-02916-23, utlämnad efter ny sekretessprövning 2026-07-31, delvis maskad. Citeras, sprids inte vidare.
 - **Status** filed in NV-26-080836
 
+## Begäran om utlämnande av allmänna handlingar i ärendet om TMR:s godkännande som producentansvarsorganisation för förpackningar
+
+- **id** `nv-26-080838-begaran`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-20
+- **SHA-256** `5ab319f49038630d96596a7868dcef08f7fc1efb9a5b94bc5d1aa2eff83b7663`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-080838
+
+## Ansökan om godkännande som producentansvarsorganisation för förpackningar, TMR (sekretessgranskad)
+
+- **id** `nv-02952-23-ansokan`
+- **Publisher** TMR
+- **SHA-256** `e639d22a6bdbcff767d5a3b97357d49cad3393b5b5144fc49a5bb5293821121d`
+- **Terms** Handling i Naturvårdsverkets ärende NV-02952-23, utlämnad delvis maskad. Citeras, sprids inte vidare.
+- **Status** filed in NV-26-080838
+
+## Komplettering av ansökan, TMR, 12 juni 2023 (sekretessgranskad)
+
+- **id** `nv-02952-23-komplettering-2023-06-12`
+- **Publisher** TMR
+- **Date** 2023-06-12
+- **SHA-256** `f550833658309a6f17ceddd38c673e0221740cf369cefda8519278ccbe8b53c5`
+- **Terms** Handling i Naturvårdsverkets ärende NV-02952-23, utlämnad delvis maskad. Citeras, sprids inte vidare.
+- **Status** filed in NV-26-080838
+
+## Bilageförteckning till ansökan, TMR (sekretessgranskad)
+
+- **id** `nv-02952-23-bilageforteckning`
+- **Publisher** TMR
+- **SHA-256** `17d0c0dc56fc6c926a2205e93f557be4b0bf849e5a6a608e7e9151133c8f131d`
+- **Terms** Handling i Naturvårdsverkets ärende NV-02952-23, utlämnad delvis maskad. Citeras, sprids inte vidare.
+- **Status** filed in NV-26-080838
+
+## Beslut om godkännande av TMResponsibility AB som producentansvarsorganisation för förpackningar
+
+- **id** `nv-02952-23-beslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2023-10-24
+- **SHA-256** `efda5a920e7385bb73a2021196d3a5c4d3fba1f3f8c29390cae2058bbbd69d86`
+- **Terms** Beslut i ärende NV-02952-23, utlämnat med vissa delar bortredigerade. Myndighetsbeslut, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729).
+- **Status** filed in NV-26-080838
+
+## Diariekort NV-02952-23
+
+- **id** `nv-02952-23-diariekort`
+- **Publisher** Naturvårdsverket
+- **SHA-256** `3c181415c473f1914b8ad6580cf828e0d1a45b91f666bd561a8dfb65968d2521`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-080838
+
+## E-postväxling om utlämnande och följdfråga om TMR:s avgifter, 22–27 juli 2026
+
+- **id** `nv-26-080838-epost`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-27
+- **SHA-256** `690ab45f40456372b967dc1e31b72a2618d1f694e17300a41211e2c27fc04395`
+- **Terms** Allmänna handlingar. Fem meddelanden.
+- **Status** filed in NV-26-080838
+
