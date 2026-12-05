@@ -11,7 +11,12 @@ SPEC is a YAML list. Each entry:
     source: <source-id>          # names the store folder and the file
     original: <path to PDF>      # the original, as received or sent
     mask: [text, ...]            # optional: exact strings to mask, e.g. a
-                                 # private individual's name
+                                 # private individual's name. An item may
+                                 # instead be {lines: [text, ...], label: ...}:
+                                 # a passage, one string per text line, masked
+                                 # as one block that carries the label once,
+                                 # saying what the passage was about without
+                                 # giving any of it
     public: false                # optional: archive the original only. For
                                  # company-authored sources, never hosted.
 
@@ -114,13 +119,34 @@ def personnummer_hits(text):
     return hits
 
 
-def label_for(rect):
+def label_for(rect, label=LABEL):
     """The label's arguments for a box, or none if it does not fit."""
     size = min(8.0, rect.height * 0.7)
-    if size < 4 or pymupdf.get_text_length(LABEL, "helv", size) > rect.width - 2:
+    while size >= 4 and pymupdf.get_text_length(label, "helv", size) > rect.width - 4:
+        size -= 0.5
+    if size < 4:
         return {}
-    return {"text": LABEL, "fontname": "helv", "fontsize": size,
+    return {"text": label, "fontname": "helv", "fontsize": size,
             "align": pymupdf.TEXT_ALIGN_CENTER, "text_color": LABEL_COLOR}
+
+
+def split_masks(masks):
+    """Plain strings, and (lines, label) blocks, from a spec's mask list."""
+    plain, blocks = [], []
+    for m in masks:
+        if isinstance(m, dict):
+            lines, label = m["lines"], "maskerat: " + m["label"]
+            if any(t in label for t in lines):
+                sys.exit(f"label repeats masked text: {label}")
+            blocks.append((lines, label))
+        else:
+            plain.append(m)
+    return plain, blocks
+
+
+def all_strings(masks):
+    plain, blocks = split_masks(masks)
+    return plain + [t for lines, _ in blocks for t in lines]
 
 
 def page_targets(text, masks):
@@ -140,7 +166,7 @@ def dry_run(entry):
     doc = pymupdf.open(os.path.expanduser(entry["original"]))
     text = "".join(p.get_text() for p in doc)
     doc.close()
-    masked = sorted(set(page_targets(text, entry.get("mask") or [])))
+    masked = sorted(set(page_targets(text, all_strings(entry.get("mask") or []))))
     shown = sorted({e for e in EMAIL.findall(text) if kept(e)})
     print(f"{sid}:")
     print("  masked: " + (", ".join(masked) if masked else "nothing"))
@@ -150,7 +176,8 @@ def dry_run(entry):
 def redact(entry):
     sid = entry["source"]
     original = os.path.expanduser(entry["original"])
-    masks = entry.get("mask") or []
+    plain, blocks = split_masks(entry.get("mask") or [])
+    masks = all_strings(entry.get("mask") or [])
     priv = os.path.join(PRIVATE, sid, f"{sid}.pdf")
     pub = os.path.join(PUBLIC, sid, f"{sid}.pdf")
     os.makedirs(os.path.dirname(priv), exist_ok=True)
@@ -163,10 +190,19 @@ def redact(entry):
     doc = pymupdf.open(original)
     targets_all = []
     for page in doc:
-        targets = page_targets(page.get_text(), masks)
+        text = page.get_text()
+        targets = page_targets(text, plain)
         for t in set(targets):
             for rect in page.search_for(t):
                 page.add_redact_annot(rect, fill=FILL, **label_for(rect))
+        for lines, label in blocks:
+            rects = [r for t in lines if t in text for r in page.search_for(t)]
+            if not rects:
+                continue
+            widest = max(rects, key=lambda r: r.width)
+            for rect in rects:
+                page.add_redact_annot(rect, fill=FILL, **(label_for(widest, label) if rect is widest else {}))
+            targets += [t for t in lines if t in text]
         for link in page.get_links():
             uri = link.get("uri", "") or ""
             if uri.startswith("mailto:") and not kept(uri[7:].split("?")[0]):
