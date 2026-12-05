@@ -33,10 +33,10 @@ layout: default
   {%- if page.utdrag.size > 0 %}
   {%- if k.omfattning == "hel" %}
   <h2>Handlingen</h2>
-  <p class="muted">Handlingen återges i sin helhet, ordagrant och i avsnitt. Hälsningsfraser, underskrifter, kontaktuppgifter och personuppgifter om enskilda är utelämnade. Raden under varje rubrik säger var i handlingen avsnittet står.</p>
+  <p class="muted">Handlingen återges i sin helhet, ordagrant och i avsnitt. Hälsningsfraser, underskrifter, kontaktuppgifter och personuppgifter om enskilda är utelämnade. Raden under varje rubrik säger var i handlingen avsnittet står. Ärendenummer är länkade till ärendets sida här på webbplatsen; länkarna finns inte i handlingen.</p>
   {%- else %}
   <h2>Utdrag</h2>
-  <p class="muted">Utdrag ur handlingen, valda för att de rör avgifterna eller små producenter. Utdragen är ordagranna. Raden under varje rubrik säger var i källan stycket står.</p>
+  <p class="muted">Utdrag ur handlingen, valda för att de rör avgifterna eller små producenter. Utdragen är ordagranna. Raden under varje rubrik säger var i källan stycket står. Ärendenummer är länkade till ärendets sida här på webbplatsen; länkarna finns inte i källan.</p>
   {%- endif %}
   {%- for u in page.utdrag %}
   <section class="utdrag" id="{{ u.id }}">
