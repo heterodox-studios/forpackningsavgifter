@@ -58,7 +58,7 @@ source_path: _data/sources.yml
   {%- for s in site.data.sources -%}
     {%- for u in site.data.utdrag[s.id] -%}
       {%- if u.amnen contains a.id %}
-  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}#{{ u.id }}">{{ s.title }}, {% include sida.html sida=u.sida %}</a> <span class="muted">· {{ s.publisher }}</span></li>
+  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}#{{ u.id }}">{{ s.title }}, {% include sida.html sida=u.sida %}</a> <span class="muted">· {{ s.publisher }}</span><br><span class="muted">{{ u.id }} · ”{{ u.text | markdownify | strip_html | normalize_whitespace | remove: "”" | remove: "“" | truncatewords: 10, " …" }}”</span></li>
       {%- endif -%}
     {%- endfor -%}
   {%- endfor %}
