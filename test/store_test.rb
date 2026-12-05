@@ -143,6 +143,16 @@ class StoreTest < Minitest::Test
     assert_match(/company-authored and may not be hosted/, text)
   end
 
+  def test_public_copy_of_mixed_authority_and_company_document_passes
+    Dir.mktmpdir do |dir|
+      FileUtils.mkdir_p(File.join(dir, "_data"))
+      File.write(File.join(dir, "_data", "sources.yml"), SOURCES.sub("upphov: foretag", "upphov: blandad"))
+      File.write(File.join(dir, "_data", "dokument.yml"), entry("  url: https://filer.example/f1/x.pdf\n"))
+      text, status = Open3.capture2e("ruby", CHECK, dir)
+      assert status.success?, text
+    end
+  end
+
   def test_private_copy_with_url_fails
     ok, text = check(entry("  privat: true\n  url: https://filer.example/f1/x.pdf\n"))
     refute ok

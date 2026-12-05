@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Redact a PDF for the public document store, and check that nothing leaked.
 
-    ~/.venvs/redact/bin/python scripts/redact.py SPEC.yml
+    ~/.venvs/redact/bin/python scripts/redact.py [--dry-run] SPEC.yml
+
+--dry-run lists, per source, what would be masked and which addresses would
+stay visible, and writes nothing. Run it before every real run.
 
 SPEC is a YAML list. Each entry:
 
@@ -16,7 +19,8 @@ For each entry the original is copied unchanged to the private archive and a
 redacted copy is written to the public store, both as <source-id>/<source-id>.pdf.
 Besides the listed strings, every page is masked for:
 
-  - e-mail addresses, except the functional addresses in KEEP_EMAILS;
+  - e-mail addresses, except the functional addresses in KEEP_EMAILS and
+    individual addresses at KEEP_DOMAINS;
   - phone numbers, except the switchboards in KEEP_PHONES;
   - anything shaped like a personnummer.
 
@@ -41,7 +45,12 @@ import yaml
 PUBLIC = os.path.expanduser("~/github/forpackningsavgifter-filer")
 PRIVATE = os.path.expanduser("~/github/forpackningsavgifter-arkiv-privat")
 
-# Functional addresses of authorities and courts: not personal data.
+# Addresses shown in full. Functional addresses of authorities and courts are
+# not personal data. Individual addresses at KEEP_DOMAINS are shown because the
+# people writing from them act in a professional role in the matters on the
+# site: the authorities and courts, the European Parliament, and the two
+# approved producentansvarsorganisationer, which are parties. Every other
+# address, private ones included, is masked. Decided 5 December 2026.
 KEEP_EMAILS = {
     "registrator@naturvardsverket.se",
     "arende@naturvardsverket.se",
@@ -50,7 +59,22 @@ KEEP_EMAILS = {
     "mmd.nacka@dom.se",
     "nacka.tingsratt@dom.se",
 }
+KEEP_DOMAINS = {
+    "heterodox.se",
+    "naturvardsverket.se",
+    "regeringskansliet.se",
+    "dom.se",
+    "europarl.europa.eu",
+    "npa.se",
+    "tmr.se",
+}
+# Phone numbers are masked for everyone except switchboards.
 KEEP_PHONES = {"010-698 10 00"}
+
+
+def kept(email):
+    e = email.lower()
+    return e in KEEP_EMAILS or e.rsplit("@", 1)[-1] in KEEP_DOMAINS
 
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 PHONE = re.compile(r"(?:\+46\s?\(0\)\s?|\b0)\d{1,3}[\s-]\d{2,3}[\s-]?\d{2}[\s-]?\d{2}\b")
@@ -79,6 +103,30 @@ def personnummer_hits(text):
     return hits
 
 
+def page_targets(text, masks):
+    targets = list(masks)
+    targets += [e for e in EMAIL.findall(text) if not kept(e)]
+    targets += [p for p in PHONE.findall(text) if p not in KEEP_PHONES]
+    targets += personnummer_hits(text)
+    return targets
+
+
+def dry_run(entry):
+    """Print what would be masked and what would stay visible; write nothing."""
+    sid = entry["source"]
+    if entry.get("public", True) is False:
+        print(f"{sid}: archive only, not hosted")
+        return
+    doc = pymupdf.open(os.path.expanduser(entry["original"]))
+    text = "".join(p.get_text() for p in doc)
+    doc.close()
+    masked = sorted(set(page_targets(text, entry.get("mask") or [])))
+    shown = sorted({e for e in EMAIL.findall(text) if kept(e)})
+    print(f"{sid}:")
+    print("  masked: " + (", ".join(masked) if masked else "nothing"))
+    print("  shown:  " + (", ".join(shown) if shown else "no addresses"))
+
+
 def redact(entry):
     sid = entry["source"]
     original = os.path.expanduser(entry["original"])
@@ -95,17 +143,13 @@ def redact(entry):
     doc = pymupdf.open(original)
     targets_all = []
     for page in doc:
-        text = page.get_text()
-        targets = list(masks)
-        targets += [e for e in EMAIL.findall(text) if e.lower() not in KEEP_EMAILS]
-        targets += [p for p in PHONE.findall(text) if p not in KEEP_PHONES]
-        targets += personnummer_hits(text)
+        targets = page_targets(page.get_text(), masks)
         for t in set(targets):
             for rect in page.search_for(t):
                 page.add_redact_annot(rect, fill=(0, 0, 0))
         for link in page.get_links():
             uri = link.get("uri", "") or ""
-            if uri.startswith("mailto:") and uri[7:].lower() not in KEEP_EMAILS:
+            if uri.startswith("mailto:") and not kept(uri[7:].split("?")[0]):
                 page.delete_link(link)
         page.apply_redactions()
         targets_all += targets
@@ -118,10 +162,7 @@ def redact(entry):
     check = pymupdf.open(pub)
     text = "".join(p.get_text() for p in check)
     check.close()
-    left = [m for m in masks if m in text]
-    left += [e for e in EMAIL.findall(text) if e.lower() not in KEEP_EMAILS]
-    left += [p for p in PHONE.findall(text) if p not in KEEP_PHONES]
-    left += personnummer_hits(text)
+    left = [m for m in masks if m in text] + page_targets(text, [])
     if left:
         os.remove(pub)
         sys.exit(f"{sid}: still in the copy after redaction: {sorted(set(left))}")
@@ -137,7 +178,9 @@ def redact(entry):
 
 
 if __name__ == "__main__":
-    for path in sys.argv[1:]:
+    args = sys.argv[1:]
+    dry = "--dry-run" in args
+    for path in [a for a in args if a != "--dry-run"]:
         with open(path) as f:
             for entry in yaml.safe_load(f):
-                redact(entry)
+                (dry_run if dry else redact)(entry)

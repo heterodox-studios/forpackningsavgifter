@@ -183,7 +183,7 @@ end
 #
 # Protects: citations that cannot be checked. Every source has an id, a title,
 # a publisher and terms, and is public, filed in a matter, or on request.
-UPPHOV = %w[lagstiftare myndighet domstol foretag eu egen].freeze
+UPPHOV = %w[lagstiftare myndighet domstol foretag blandad eu egen].freeze
 sources = {}
 # Sources with a copy in either document store; such a copy is the fallback
 # when the original goes and no Wayback capture exists.

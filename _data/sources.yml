@@ -859,7 +859,7 @@
 - id: nv-26-113396-epost-npa
   title: "E-postväxling mellan Naturvårdsverket och NPA om fast avgift per producent, 29 augusti 2026"
   publisher: "Naturvårdsverket och Näringslivets Producentansvar i Sverige AB"
-  upphov: foretag
+  upphov: blandad
   kind: e-post
   omfattning: hel
   fran: "Naturvårdsverket, handläggare, och NPA"
@@ -875,7 +875,7 @@
 - id: nv-26-113396-epost-tmr
   title: "E-postväxling mellan Naturvårdsverket och TMR om fast avgift per producent, 29–31 augusti 2026"
   publisher: "Naturvårdsverket och TMResponsibility AB"
-  upphov: foretag
+  upphov: blandad
   kind: e-post
   omfattning: hel
   fran: "Naturvårdsverket, handläggare, och TMR"
