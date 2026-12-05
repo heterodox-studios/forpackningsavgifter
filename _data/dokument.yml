@@ -253,6 +253,55 @@
   redacted: true
   original_sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
   url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-epost-handlaggare/nv-26-047294-epost-handlaggare.pdf
+- key: nv-26-078676-autosvar/nv-26-078676-autosvar.pdf
+  sha256: 4ce281f8f8826a4e3ab1dd9a7fd6e87f12ca7ffc51937b3492bde56fd58b8a2c
+  bytes: 142883
+  source_id: nv-26-078676-autosvar
+  redacted: false
+  original_sha256: ee211c638ce685760631ab38af1886ad12a23680f4cbd9f019174e77a0c849f9
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-078676-autosvar/nv-26-078676-autosvar.pdf
+- key: nv-26-078676-begaran/nv-26-078676-begaran.pdf
+  sha256: ded9103d0d9cc247d2bf6ed56796db36a720f99356de2c5d6907a601aec2be46
+  bytes: 64400
+  source_id: nv-26-078676-begaran
+  redacted: false
+  original_sha256: 966c383eddd7e7af8a3e19e48aa4a25a409ca5f2b9805c5293488c576437d4d4
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-078676-begaran/nv-26-078676-begaran.pdf
+- key: nv-26-078676-beslut/nv-26-078676-beslut.pdf
+  sha256: 22b86e5d8ca961867987481a94c558f13cd119a6e00db144a8bb094f2fa046fb
+  bytes: 170544
+  source_id: nv-26-078676-beslut
+  redacted: false
+  original_sha256: e83cc3bb9590dd0435e69bf40c14426b32638a37fb3d56b74654a985f29b71eb
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-078676-beslut/nv-26-078676-beslut.pdf
+- key: nv-26-078676-foljebrev/nv-26-078676-foljebrev.pdf
+  sha256: 2258ada9140691b9e7152eaf403b0299e6bd7cec1dd20e357df37c56e4f87830
+  bytes: 76095
+  source_id: nv-26-078676-foljebrev
+  redacted: false
+  original_sha256: e20b188cc541d082579f47c063b7dce23051999660c0f857302c86b63bec0187
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-078676-foljebrev/nv-26-078676-foljebrev.pdf
+- key: nv-26-078676-forfragan/nv-26-078676-forfragan.pdf
+  sha256: bbd96415fd739cff9822ad45a3b86da6faec16739c8e7916ce48687481974059
+  bytes: 87593
+  source_id: nv-26-078676-forfragan
+  redacted: false
+  original_sha256: e1c8038673c12ae6a0f6a5f2bc071d913acfe4d0753d6ec46671f2884d8934ce
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-078676-forfragan/nv-26-078676-forfragan.pdf
+- key: nv-26-078676-oversandande/nv-26-078676-oversandande.pdf
+  sha256: ea0ec2b7c0d81acfe6977ffde462dcd91213bace2cf8b71ca1fbef1a88dc57c7
+  bytes: 112047
+  source_id: nv-26-078676-oversandande
+  redacted: false
+  original_sha256: b8acb2c5e0a2187bf1d90d243233a19f98cc1dce35465db43fac0f4104c128c0
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-078676-oversandande/nv-26-078676-oversandande.pdf
+- key: nv-26-078676-utlamnande/nv-26-078676-utlamnande.pdf
+  sha256: 4a1082f11c667d8dd79e0d2b3177d5175f6918eef24eb0371b65e7cd3589c685
+  bytes: 93875
+  source_id: nv-26-078676-utlamnande
+  redacted: false
+  original_sha256: 7a916c21c51542d823e97347430299933f691937b51bd77cf6ba4543d52da918
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-078676-utlamnande/nv-26-078676-utlamnande.pdf
 - key: nv-26-080803-begaran-2026-10-05/nv-26-080803-begaran-2026-10-05.pdf
   sha256: 803456af90886a971e64f223fe352c590117c9b95af954768ce5873c354801a5
   bytes: 65235
@@ -781,6 +830,48 @@
   sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
   bytes: 166854
   source_id: nv-26-047294-epost-handlaggare
+  redacted: false
+  privat: true
+- key: nv-26-078676-autosvar/nv-26-078676-autosvar.pdf
+  sha256: ee211c638ce685760631ab38af1886ad12a23680f4cbd9f019174e77a0c849f9
+  bytes: 144071
+  source_id: nv-26-078676-autosvar
+  redacted: false
+  privat: true
+- key: nv-26-078676-begaran/nv-26-078676-begaran.pdf
+  sha256: 966c383eddd7e7af8a3e19e48aa4a25a409ca5f2b9805c5293488c576437d4d4
+  bytes: 65367
+  source_id: nv-26-078676-begaran
+  redacted: false
+  privat: true
+- key: nv-26-078676-beslut/nv-26-078676-beslut.pdf
+  sha256: e83cc3bb9590dd0435e69bf40c14426b32638a37fb3d56b74654a985f29b71eb
+  bytes: 164781
+  source_id: nv-26-078676-beslut
+  redacted: false
+  privat: true
+- key: nv-26-078676-foljebrev/nv-26-078676-foljebrev.pdf
+  sha256: e20b188cc541d082579f47c063b7dce23051999660c0f857302c86b63bec0187
+  bytes: 77362
+  source_id: nv-26-078676-foljebrev
+  redacted: false
+  privat: true
+- key: nv-26-078676-forfragan/nv-26-078676-forfragan.pdf
+  sha256: e1c8038673c12ae6a0f6a5f2bc071d913acfe4d0753d6ec46671f2884d8934ce
+  bytes: 88975
+  source_id: nv-26-078676-forfragan
+  redacted: false
+  privat: true
+- key: nv-26-078676-oversandande/nv-26-078676-oversandande.pdf
+  sha256: b8acb2c5e0a2187bf1d90d243233a19f98cc1dce35465db43fac0f4104c128c0
+  bytes: 113772
+  source_id: nv-26-078676-oversandande
+  redacted: false
+  privat: true
+- key: nv-26-078676-utlamnande/nv-26-078676-utlamnande.pdf
+  sha256: 7a916c21c51542d823e97347430299933f691937b51bd77cf6ba4543d52da918
+  bytes: 95451
+  source_id: nv-26-078676-utlamnande
   redacted: false
   privat: true
 - key: nv-26-080803-begaran-2026-10-05/nv-26-080803-begaran-2026-10-05.pdf

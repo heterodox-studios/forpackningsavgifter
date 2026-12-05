@@ -1,0 +1,56 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Under rubriken ”Beslut”. Beslutet har rubriken ”Beslut om utlämnande av allmän handling”."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Naturvårdsverket beslutar att avslå din begäran om utlämnande av e-postmeddelanden.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Under rubriken ”Bakgrund”."
+  amnen: [handlaggning]
+  text: |-
+    Naturvårdsverket beslutade den 3 juli 2026 att avsluta det av dig initierade tillsynsärendet NV-26-047294 utan ytterligare åtgärd.
+    Du tog därefter kontakt med Naturvårdsverket och begärde information om handlingar från den kontakt med jurist som skett i ärendet, exempelvis korrespondens mellan enhet och juristfunktion.
+    Du fick information om att det finns intern korrespondens per e-post mellan handläggare och jurist men att det inte bedöms utgöra allmänna handlingar. Du har därefter återkommit med en begäran om att ta del av samtliga e-postmeddelanden och andra handlingar i ärendet som rör den juridiska bedömningen i ärendet, inklusive sådana handlingar som inte är diarieförda. Du har begärt ett överklagbart beslut om handlingarna inte lämnas ut. Naturvårdsverket prövar nu din begäran.
+
+- id: u03
+  sida: "1–2"
+  sammanhang: "Under rubrikerna ”Skäl” och ”Aktuella bestämmelser”: beslutet återger bestämmelser i 2 kap. tryckfrihetsförordningen."
+  amnen: [handlaggning]
+  text: |-
+    En handling är allmän, om den förvaras hos en myndighet och enligt 9 eller 10 § tryckfrihetsförordningen, TF, är att anse som inkommen till eller upprättad hos en myndighet (2 kap. 4 § TF).
+    En handling anses ha upprättats hos en myndighet, när den har expedierats. En handling som inte har expedierats anses upprättad när det ärende som den hänför sig till har slutbehandlats hos myndigheten eller, om handlingen inte hänför sig till ett visst ärende, när den har justerats av myndigheten eller färdigställts på annat sätt (2 kap. 10 § första stycket TF).
+    Har ett organ som ingår i eller är knutet till en myndighet lämnat över en handling till något annat organ inom samma myndighet, anses handlingen som inkommen eller upprättad därigenom endast om organen uppträder som självständiga i förhållande till varandra (2 kap. 11 § första stycket TF).
+    En minnesanteckning som har gjorts hos en myndighet och som inte har expedierats ska inte heller efter den tidpunkt då den enligt 10 § är att anse som upprättad anses som allmän handling hos myndigheten. Minnesanteckningen anses dock som upprättad om den har tagits om hand för arkivering. Med minnesanteckning avses promemorior och andra uppteckningar eller upptagningar som har kommit till endast för föredragning eller beredning av ett ärende, dock inte till den del de har tillfört ärendet någon sakuppgift. (2 kap. 12 § första stycket TF)
+    Utkast eller koncept till en myndighets beslut eller skrivelse och andra därmed jämställda handlingar som inte har expedierats anses inte som allmänna. Handlingen anses dock vara allmän om den tas om hand för arkivering (2 kap. 12 § andra stycket TF)
+
+- id: u04
+  sida: "2"
+  sammanhang: "Under rubriken ”De handlingar som Naturvårdsverket har identifierat”."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    E-post mellan handläggare och jurist;
+    2026-05-18 Förslag till bedömning och beredning diskuteras
+    2026-05-27 Förslag till bedömning och beredning diskuteras
+    2026-05-28 Förslag till bedömning och beredning diskuteras
+    2026-05-29 Förslag till bedömning och beredning diskuteras
+    2026-06-03 Förslag till bedömning och beredning diskuteras
+    2026-06-11 Delning av beslutsutkast
+    2026-06-23 Kommentarer på beslutsutkast
+
+- id: u05
+  sida: "2–3"
+  sammanhang: "Under rubriken ”Naturvårdsverkets bedömning”."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Inför beslutet i ärende NV-26-047294 har det skickats viss korrespondens per e-post mellan handläggare och jurist, där Naturvårdsverket har kunnat identifiera ett antal e-postmeddelanden, se listan ovan. E-postmeddelandena är inte diarieförda i ärendet.
+    Den enhet (Enheten för Producentansvarstillsyn och Marknadskontroll) inom Naturvårdsverket som beslutar i tillsynsärenden som det nu aktuella har möjlighet att få juridiskt stöd hos Naturvårdsverkets miljöjurister. Miljöjuristerna finns på en annan enhet hos Naturvårdsverket men tillhör inte ett sådant organ som uppträder självständigt i förhållande till Enheten för Producentansvarstillsyn och Marknadskontroll, se 2 kap. 11 § första stycket TF. E-post som skickas mellan enheterna blir därför varken inkomna eller upprättade hos någon av enheterna.
+    I de aktuella e-postmeddelandena diskuteras förslag till bedömning och beredningen av ärendet och utkast till beslut i ärendet delas. Innehållet i e-postmeddelandena tillför inte ärendet sakuppgifter. Naturvårdsverkets bedömning är att det rör sig om minnesanteckningar som kommit till för ärendets beredning enligt 2 kap. 12 § första stycket TF och utkast till beslut, s.k. mellanprodukter, enligt 2 kap. 12 § andra stycket TF. E-postmeddelandena har inte justerats, tagits omhand för arkivering eller färdigställs på något annat sätt. (jfr även Högsta förvaltningsdomstolens dom den 3 juni 2020 i mål nr 1662-20). E-postmeddelandena är därmed inte att betrakta som allmänna handlingar och lämnas därför inte ut.
+
+- id: u06
+  sida: "3"
+  sammanhang: "Uppgiften om vilka som deltog i beslutet."
+  amnen: [handlaggning]
+  text: |-
+    Det här beslutet har fattats av avdelningschef Ingela Hiltula efter föredragning av handläggaren Linnéa Thunberg.
