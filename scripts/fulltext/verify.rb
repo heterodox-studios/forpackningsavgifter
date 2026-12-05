@@ -20,7 +20,9 @@ ARGV.each do |spec|
   sp = YAML.load_file(spec)
   path = sp["dir"] ? File.join(sp["dir"], sp["file"]) : sp["file"]
   raw = path.end_with?(".pdf") ? IO.popen(["pdftotext", "-layout", path, "-"], &:read) : File.read(path)
-  src = norm.(raw.force_encoding("UTF-8"))
+  # Page footers ("2/6") are dropped, as paras.rb drops them, so a sentence
+  # that runs over a page break is still found.
+  src = norm.(raw.force_encoding("UTF-8").gsub(/^[ \t]*\d+\/\d+[ \t]*$/, ""))
   (YAML.load_file("_data/utdrag/#{sp['source']}.yml") || []).each do |u|
     u["text"].lines.map(&:strip).reject(&:empty?).each do |l|
       next if src.include?(norm.(l))

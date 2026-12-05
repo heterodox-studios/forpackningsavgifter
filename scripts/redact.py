@@ -77,7 +77,10 @@ def kept(email):
     return e in KEEP_EMAILS or e.rsplit("@", 1)[-1] in KEEP_DOMAINS
 
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
-PHONE = re.compile(r"(?:\+46\s?\(0\)\s?|\b0)\d{1,3}[\s-]\d{2,3}[\s-]?\d{2}[\s-]?\d{2}\b")
+# Separators are spaces, tabs and hyphens, never a line break: in a register
+# a row number ("0001") at the end of one text line and a date on the next
+# would otherwise read as a phone number.
+PHONE = re.compile(r"(?:\+46[ \t]?\(0\)[ \t]?|\b0)\d{1,3}[ \t-]\d{2,3}[ \t-]?\d{2}[ \t-]?\d{2}\b")
 PERSONNUMMER = re.compile(r"\b(?:19|20)?\d{6}[-+ ]?\d{4}\b")
 
 

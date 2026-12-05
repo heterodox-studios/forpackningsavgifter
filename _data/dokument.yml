@@ -50,6 +50,48 @@
   redacted: false
   original_sha256: 518159f8810526efa2d105899254fcded1932008afaa5faa83b6142ecb855155
   url: https://filer.forpackningsavgifter.heterodox.se/nv-25-057734-tillsynsplan-2026/nv-25-057734-tillsynsplan-2026.pdf
+- key: nv-26-047294-begaran/nv-26-047294-begaran.pdf
+  sha256: 19a6f0567fecffdd96743acc41a8da847a5c43bc636a565fcaaf5c3f69a0a8fe
+  bytes: 133272
+  source_id: nv-26-047294-begaran
+  redacted: false
+  original_sha256: 91a18a6a0a7f92b63bc20ffd06600f498bfaa175a9c447a0ec1d009af8b8a0b5
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-begaran/nv-26-047294-begaran.pdf
+- key: nv-26-047294-begaran-diariekort/nv-26-047294-begaran-diariekort.pdf
+  sha256: 416221fb2c16af28ebca085e67aeb26cb3f99604ababa9bd53bb3464fc0ed4dd
+  bytes: 66602
+  source_id: nv-26-047294-begaran-diariekort
+  redacted: false
+  original_sha256: 7b8d683874d2ee0ac42f4123de28bfec289c2a3aa464eac0ac6fdd154d99f6d9
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-begaran-diariekort/nv-26-047294-begaran-diariekort.pdf
+- key: nv-26-047294-beslut/nv-26-047294-beslut.pdf
+  sha256: 9905077818aac54fd72d982ad89b7f4e55f202a9a761751b16518a9dc6bce6e7
+  bytes: 141250
+  source_id: nv-26-047294-beslut
+  redacted: false
+  original_sha256: abefb415c3ecad13dc6c05ef177ea6fad7d0949f6c69b850df61d42dbb267213
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-beslut/nv-26-047294-beslut.pdf
+- key: nv-26-047294-beslut-epost/nv-26-047294-beslut-epost.pdf
+  sha256: 8b279b6a8709e3c4635bfeb105b5120301bbefd0cf76922eae6f265dec007245
+  bytes: 76569
+  source_id: nv-26-047294-beslut-epost
+  redacted: false
+  original_sha256: 7bdde8954141e944f5f501e006242f54a7106516ad20a7b9ccf4e353a804d503
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-beslut-epost/nv-26-047294-beslut-epost.pdf
+- key: nv-26-047294-diariekort-2026-10-05/nv-26-047294-diariekort-2026-10-05.pdf
+  sha256: 2c083296f5320b1795dcb2d1cf7515f18155911c405b098409760ed33ce6df4a
+  bytes: 63623
+  source_id: nv-26-047294-diariekort-2026-10-05
+  redacted: false
+  original_sha256: 1eb38fcc494fd96c347cd5225ce05f55b257d2f27cbf8b697f87a8e504296ad7
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-diariekort-2026-10-05/nv-26-047294-diariekort-2026-10-05.pdf
+- key: nv-26-047294-epost-handlaggare/nv-26-047294-epost-handlaggare.pdf
+  sha256: 3c282f178a7d2c98823f649f8d86734c8cecdbf354c3b35a97845857a40c4a79
+  bytes: 153599
+  source_id: nv-26-047294-epost-handlaggare
+  redacted: true
+  original_sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-epost-handlaggare/nv-26-047294-epost-handlaggare.pdf
 - key: nv-26-113396-begaran/nv-26-113396-begaran.pdf
   sha256: 16a98691ced01cf4386bc20db0d5da874434fce081470f8c2e47a805621a8657
   bytes: 71944
@@ -157,6 +199,42 @@
   sha256: 518159f8810526efa2d105899254fcded1932008afaa5faa83b6142ecb855155
   bytes: 331038
   source_id: nv-25-057734-tillsynsplan-2026
+  redacted: false
+  privat: true
+- key: nv-26-047294-begaran/nv-26-047294-begaran.pdf
+  sha256: 91a18a6a0a7f92b63bc20ffd06600f498bfaa175a9c447a0ec1d009af8b8a0b5
+  bytes: 125558
+  source_id: nv-26-047294-begaran
+  redacted: false
+  privat: true
+- key: nv-26-047294-begaran-diariekort/nv-26-047294-begaran-diariekort.pdf
+  sha256: 7b8d683874d2ee0ac42f4123de28bfec289c2a3aa464eac0ac6fdd154d99f6d9
+  bytes: 67684
+  source_id: nv-26-047294-begaran-diariekort
+  redacted: false
+  privat: true
+- key: nv-26-047294-beslut/nv-26-047294-beslut.pdf
+  sha256: abefb415c3ecad13dc6c05ef177ea6fad7d0949f6c69b850df61d42dbb267213
+  bytes: 137949
+  source_id: nv-26-047294-beslut
+  redacted: false
+  privat: true
+- key: nv-26-047294-beslut-epost/nv-26-047294-beslut-epost.pdf
+  sha256: 7bdde8954141e944f5f501e006242f54a7106516ad20a7b9ccf4e353a804d503
+  bytes: 78172
+  source_id: nv-26-047294-beslut-epost
+  redacted: false
+  privat: true
+- key: nv-26-047294-diariekort-2026-10-05/nv-26-047294-diariekort-2026-10-05.pdf
+  sha256: 1eb38fcc494fd96c347cd5225ce05f55b257d2f27cbf8b697f87a8e504296ad7
+  bytes: 60874
+  source_id: nv-26-047294-diariekort-2026-10-05
+  redacted: false
+  privat: true
+- key: nv-26-047294-epost-handlaggare/nv-26-047294-epost-handlaggare.pdf
+  sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
+  bytes: 166854
+  source_id: nv-26-047294-epost-handlaggare
   redacted: false
   privat: true
 - key: nv-26-113396-begaran/nv-26-113396-begaran.pdf

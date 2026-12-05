@@ -1,0 +1,37 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Diariekortets huvud, utskrivet den 5 oktober 2026. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Diariekort 2026-10-05
+    Ärendemening: Begäran om tillsyn av producentansvarsorganisationers avgiftsstrukturer enligt SFS 2022:1274
+  tabell:
+    - [Fält, Uppgift]
+    - [Processtillhörighet, 4.4.01 Hantera tillsynsfrågor]
+    - [Ärendenr, NV-26-047294]
+    - ["Registrerat:", "2026-05-08"]
+    - ["Startat:", "2026-05-08"]
+    - ["Sekretess:", Ingen sekretess]
+    - ["Avdelning:", ""]
+    - ["Enhet:", ""]
+    - ["Ansvarig:", Anna Baggström]
+    - ["Status:", Öppet]
+    - ["Avslutat:", ""]
+  anmarkning: "Fälten Avdelning, Enhet och Avslutat är tomma på diariekortet."
+
+- id: u02
+  sida: "1"
+  sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Nr Datum Riktn. Avsändare/Mottagare Beskrivning
+  tabell:
+    - [Nr, Datum, Riktn., Avsändare/Mottagare, Beskrivning]
+    - ["0001", "2026-05-08", IN, Heterodox AB, Begäran om tillsyn]
+    - ["0002", "2026-05-12", UT, edmund@heterodox.se, "E-post, bekräftelse på mottaget ärende"]
+    - ["0003", "2026-06-08", IN, Heterodox, E-post från Heterodox]
+    - ["0004", "2026-06-08", UT, Heterodox, Svar till Heterodox (e-post)]
+    - ["0005", "2026-07-03", UPP, "", Beslut om avslut]
+    - ["0006", "2026-07-03", UT, "Johan Edmund von der Burg <edmund@heterodox.se>", "Exp av Beslut om avslut gällande begäran om tillsyn av producentansvarsorganisationers avgiftsstrukturer enligt SFS 2022:1274"]
+    - ["0007", "2026-07-21", UPP, "", Tjänsteanteckning angående överklagande]
+  lankar: [nv-26-047294-begaran, nv-26-047294-epost-handlaggare, nv-26-047294-epost-handlaggare, nv-26-047294-epost-handlaggare, nv-26-047294-beslut, nv-26-047294-beslut-epost, ""]
