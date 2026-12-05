@@ -13,18 +13,22 @@ source_path: _data/sources.yml
 
 <h2 id="arenden">Efter ärende</h2>
 <p>Handlingar som har skickats till eller kommit från en myndighet eller domstol i ett ärende, eller getts in som bilaga. Alla ärenden redovisas på samma sätt.</p>
+<p class="muted">Klicka på ett ärende eller ämne för att visa innehållet.</p>
 {%- assign filed = site.data.sources | where: "filed", true -%}
 {%- assign arenden = filed | map: "matter" | uniq | sort -%}
 {%- for m in arenden %}
 {%- assign mslug = m | slugify: 'latin' %}
-<h3><a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">{{ m }}</a></h3>
+{%- assign i_arendet = filed | where: "matter", m | sort: "filed_on" -%}
+<details class="grupp" id="arende-{{ mslug }}">
+<summary><span class="grupp-namn">{{ m }}</span> <span class="muted">· {{ i_arendet.size }} {% if i_arendet.size == 1 %}handling{% else %}handlingar{% endif %}</span></summary>
+<p class="muted"><a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">Ärendets sida, med tidslinjen</a></p>
 <ul class="lista-kallor">
-  {%- assign i_arendet = filed | where: "matter", m | sort: "filed_on" -%}
   {%- for s in i_arendet %}
   {%- assign n = site.data.utdrag[s.id] | size %}
   <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }}{% if s.bilaga %} · bilaga {{ s.bilaga }}{% endif %} · {% if n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
   {%- endfor %}
 </ul>
+</details>
 {%- endfor %}
 
 <h2 id="offentliga">Offentliga källor</h2>
@@ -46,7 +50,10 @@ source_path: _data/sources.yml
 
 <h2 id="amnen">Efter ämne</h2>
 {%- for a in site.data.amnen %}
-<h3 id="amne-{{ a.id }}">{{ a.namn }}</h3>
+{%- assign antal = 0 -%}
+{%- for s in site.data.sources -%}{%- for u in site.data.utdrag[s.id] -%}{%- if u.amnen contains a.id -%}{%- assign antal = antal | plus: 1 -%}{%- endif -%}{%- endfor -%}{%- endfor %}
+<details class="grupp" id="amne-{{ a.id }}">
+<summary><span class="grupp-namn">{{ a.namn }}</span> <span class="muted">· {{ antal }} utdrag</span></summary>
 <ul class="lista-kallor">
   {%- for s in site.data.sources -%}
     {%- for u in site.data.utdrag[s.id] -%}
@@ -56,4 +63,6 @@ source_path: _data/sources.yml
     {%- endfor -%}
   {%- endfor %}
 </ul>
+</details>
 {%- endfor %}
+<script src="{{ '/assets/js/referens.js' | relative_url }}" defer></script>

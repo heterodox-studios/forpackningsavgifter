@@ -32,3 +32,17 @@
     });
   });
 })();
+
+// Collapsible groups on /referens/. A link to a group (#amne-…, #arende-…) or
+// to something inside one opens it, on load and on later hash changes.
+(function () {
+  "use strict";
+  function open() {
+    if (!location.hash) return;
+    var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var d = t && t.closest("details.grupp");
+    if (d) { d.open = true; t.scrollIntoView(); }
+  }
+  open();
+  window.addEventListener("hashchange", open);
+})();
