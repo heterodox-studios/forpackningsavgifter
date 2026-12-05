@@ -6,13 +6,15 @@ Claude is used to draft, check and build here.
 
 ## The rule everything else serves
 
-> Anything already sent to an authority is publishable.
+> Anything already sent — to an authority, a court, a producentansvarsorganisation
+> or a member of a legislature — is publishable, together with the replies.
 > Anything not yet sent is not.
 
 A document is publishable when it is (a) a public source, (b) sent to or
-received from an authority or court in a numbered matter, or (c) filed as a
-bilaga to such a submission. Anything else stays out, and when in doubt it
-stays out.
+received from an authority or court in a numbered matter, (c) filed as a
+bilaga to such a submission, or (d) a letter from Heterodox AB to a
+producentansvarsorganisation or a member of a legislature, or the reply to
+one. Anything else stays out, and when in doubt it stays out.
 
 ## Hard rules
 
@@ -42,9 +44,15 @@ stays out.
    PiW has done nothing wrong, and anything touching it is written with that
    in mind. No other spellings of the three names.
 7. **Personal data.** Private individuals are redacted unless they agree to be
-   named. People acting in a professional role are named with their title.
-   Direct phone numbers and personal e-mail addresses are removed for everyone.
-   Originals containing personal data never enter the public store.
+   named. People acting in a professional role are named with their title where
+   the documents name them; the site's own text refers to them by role. Phone
+   numbers are removed for everyone except switchboards. E-mail addresses are
+   removed except functional addresses and individual addresses at the domains
+   listed in `scripts/redact.py` — the authorities and courts, the European
+   Parliament, NPA, TMR and Heterodox AB — whose people write in a professional
+   role in the matters on the site. Personnummer and private postal addresses
+   are always removed. Originals containing personal data never enter the
+   public store.
 8. **Third-party copies.** No documents in git; the hook refuses them.
    Company-authored documents are excerpted and linked, never hosted, and a
    copy of each is kept in the private archive. Authority-authored documents

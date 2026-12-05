@@ -4,7 +4,9 @@
 # The publishability gate. Runs in the pre-commit hook and in CI, before the
 # site is built.
 #
-#   Anything already sent to an authority is publishable.
+#   Anything already sent -- to an authority, a court, a producentansvars-
+#   organisation or a member of a legislature -- is publishable, together
+#   with the replies.
 #   Anything not yet sent is not.
 #
 # Every commit to this repository is publication: a branch can be pushed and a

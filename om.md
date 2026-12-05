@@ -15,6 +15,35 @@ Webbplatsen är inte en myndighet och ger inte juridisk rådgivning. Den företr
 
 Webbplatsen görs av Edmund von der Burg för Heterodox AB, ett litet företag som omfattas av producentansvaret för förpackningar. Heterodox AB anser att förpackningsavgiften ska beräknas enbart efter den mängd förpackningar en producent tillhandahåller, utan fasta avgifter eller lägsta avgifter, och att dagens avgifter inte följer förordningen (2022:1274). Argumenten finns i [skrivelsen till Regeringskansliet](/referens/kn-skrivelse-2026-11-24/). Heterodox AB har egna ärenden hos Naturvårdsverket och ett mål vid Mark- och miljödomstolen som rör avgifterna. Handlingarna i de ärendena finns i referensdelen på samma villkor som alla andra handlingar.
 
+## Urval, nedladdning och maskering {#urval}
+
+Webbplatsen ska göra det möjligt att kontrollera hur avgifterna är uppbyggda och hur frågor om dem har hanterats. Därför återges handlingar ordagrant, med sidhänvisning, och varje källsida visar var originalet finns.
+
+### Vad som tas med
+
+Offentliga källor, och handlingar som har skickats till eller kommit från en myndighet, en domstol, en producentansvarsorganisation eller en ledamot av en lagstiftande församling. Handlingar som inte har skickats tas inte med.
+
+### I sin helhet eller i urval
+
+Handlingar som har skrivits i ett ärende återges i sin helhet: e-post, begäranden, svar, beslut, inlagor och diariekort. Hälsningsfraser, underskrifter och kontaktuppgifter utelämnas. Handlingar som har skrivits för andra ändamål, som författningar, promemorior, rapporter, prislistor, avtal och ansökningar, återges bara i de avsnitt som rör avgifterna. Varje källsida anger vilket som gäller.
+
+### Vad som går att ladda ned
+
+Handlingar från myndigheter och domstolar, och Heterodox AB:s egna handlingar, kan laddas ned. Där det behövs är personuppgifter maskerade. Handlingar som ett företag har skrivit läggs inte ut som filer. De citeras, och källsidan anger var de finns. Heterodox AB arkiverar ett oförändrat original av varje handling. Källsidan visar originalets kontrollsumma (SHA-256), så att den som har en egen kopia kan se om den är densamma.
+
+### Vad som maskeras
+
+- Namn och kontaktuppgifter för privatpersoner, om de inte har gått med på att nämnas.
+- Personnummer och privata adresser.
+- Telefonnummer, utom växelnummer.
+- E-postadresser, utom de som hör till myndigheter och domstolar, Europaparlamentet, NPA, TMR och Heterodox AB. Där skriver avsändaren i sin yrkesroll.
+
+Den som skriver i sin yrkesroll står med namn i de återgivna handlingarna. I webbplatsens egna texter beskrivs de efter roll. Maskeringen tar bort texten, den täcker den inte bara. Varje fil kontrolleras automatiskt efteråt.
+
+### Om något bör tas bort
+
+Finns det något i en handling som borde ha maskerats? Skriv till edmund@heterodox.se. Vi svarar och rättar så snart vi kan.
+
 ## Hur webbplatsen görs
 
 Claude, en AI-modell från Anthropic, arkiverar källorna, tar fram utdragen och kontrollerar att varje rad stämmer mot originalet, maskerar personuppgifter och bygger webbplatsen. Claude skriver också utkast till de beskrivande texterna, som raderna om var ett utdrag står, ordlistan och tidslinjen. Edmund von der Burg granskar och godkänner dem. Ståndpunkter, slutsatser och analys skrivs av Edmund von der Burg. Instruktionerna som arbetet följer finns i källkoden, i filen `CLAUDE.md`. Utdragen är ordagranna, och ni kan jämföra dem med källan genom länkarna på varje källsida.

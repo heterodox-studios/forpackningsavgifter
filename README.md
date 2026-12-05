@@ -4,7 +4,7 @@ Source for a neutral, Swedish-language reference site on the fees producers pay 
 
 ## The rule
 
-Anything already sent to an authority is publishable; anything not yet sent is not. A document is publishable when it is a public source, was sent to or received from an authority or court in a numbered matter, or was filed as a bilaga to such a submission. A third kind, `on_request: true`, covers a document that is neither online nor filed by us, such as a company's annual report ordered from Bolagsverket: it carries `date`, `sha256` and `tillganglighet`, a Swedish note shown on its page saying that the copy is not published and where it can be had. It never has a url. A public source needs a Wayback capture or, where none can be made, a copy in a document store; the source page shows the checksum of every privately archived copy and says where the document can be had, but the archive does not hand out copies. `scripts/check_publishable.rb` runs in the pre-commit hook and in CI and refuses the mechanical failures; `CLAUDE.md` holds the rest.
+Anything already sent — to an authority, a court, a producentansvarsorganisation or a member of a legislature — is publishable, together with the replies; anything not yet sent is not. A document is publishable when it is a public source, was sent to or received from an authority or court in a numbered matter, was filed as a bilaga to such a submission, or is a letter from Heterodox AB to a producentansvarsorganisation or a member of a legislature, or the reply to one. A third kind, `on_request: true`, covers a document that is neither online nor filed by us, such as a company's annual report ordered from Bolagsverket: it carries `date`, `sha256` and `tillganglighet`, a Swedish note shown on its page saying that the copy is not published and where it can be had. It never has a url. A public source needs a Wayback capture or, where none can be made, a copy in a document store; the source page shows the checksum of every privately archived copy and says where the document can be had, but the archive does not hand out copies. `scripts/check_publishable.rb` runs in the pre-commit hook and in CI and refuses the mechanical failures; `CLAUDE.md` holds the rest.
 
 ## Dates
 
@@ -12,7 +12,7 @@ Anything already sent to an authority is publishable; anything not yet sent is n
 
 ## Personal data
 
-Private individuals are redacted unless they agree to be named; people acting in a professional role are named with their title; direct phone numbers and personal e-mail addresses are removed for everyone.
+Private individuals are redacted unless they agree to be named. People acting in a professional role are named with their title where the documents name them; the site's own text refers to them by role. Phone numbers are removed for everyone except switchboards. E-mail addresses are removed except functional addresses and individual addresses at the domains listed in `scripts/redact.py` — the authorities and courts, the European Parliament, NPA, TMR and Heterodox AB — whose people write in a professional role in the matters on the site. Personnummer and private postal addresses are always removed. Originals containing personal data never enter the public store.
 
 ## Reference section and document store
 
