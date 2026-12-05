@@ -1,0 +1,50 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Diariekortets huvud, utskrivet den 2 november 2026. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Diariekort 2026-11-02
+    Ärendemening: Ansökan om godkännande av PRO enligt förordning (2022:1274) om producentansvar för förpackningar
+  tabell:
+    - [Fält, Uppgift]
+    - [Processtillhörighet, 4.3.02 Hantera ansökan om tillstånd]
+    - [Ärendenr, NV-26-022147]
+    - ["Registrerat:", "2026-03-24"]
+    - ["Startat:", "2026-03-24"]
+    - ["Sekretess:", Sekretess]
+    - ["Avdelning:", ""]
+    - ["Enhet:", ""]
+    - ["Ansvarig:", Nina Avdagic Lam]
+    - ["Status:", Öppet]
+    - ["Avslutat:", ""]
+    - ["Kommentar:", ""]
+  anmarkning: "Fälten Avdelning, Enhet, Avslutat och Kommentar är tomma på diariekortet."
+
+- id: u02
+  sida: "1"
+  sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Nr Datum Riktn. Avsändare/Mottagare Beskrivning
+  tabell:
+    - ["Nr", "Datum", "Riktn.", "Avsändare/Mottagare", "Beskrivning", ""]
+    - ["0001", "2026-03-24", "IN", "Plaståtervinning i Wermland AB", "Ansökan om godkännande", ""]
+    - ["0002", "2026-03-25", "UT", "Plaståtervinning i Wermland AB", "Information om avi för utskick av prövningsavgift", ""]
+    - ["0003", "2026-05-26", "UPP", "Naturvårdsverket, Plaståtervinning i Wemland", "Begäran om komplettering", ""]
+    - ["0004", "2026-05-28", "IN", "Plaståtervinning i Wermland", "Svar från PiW gällande komplettering", ""]
+    - ["0005", "2026-05-29", "UT", "Plaståtervinning i Wermland", "E-post till frågeställaren", ""]
+    - ["0006", "2026-06-30", "UPP", "", "Digitalt möte 30 juni 2026", ""]
+    - ["0007", "2026-07-08", "IN", "Plaståtervinning i Wermland", "Komplettering 2026-07-08", ""]
+    - ["0008", "2026-08-28", "UPP", "Näringslivets Producentansvar i Sverige AB, Naturvårdsverket", "Information från Näringslivets Producentansvar", "Sekretess"]
+    - ["0009", "2026-08-28", "UT", "Plaståtervinning i Wermland AB", "Begäran om ytterligare komplettering", "Sekretess"]
+    - ["0010", "2026-08-28", "UT", "Naturvårdsverket", "PiWs möjlighet att yttra sig om inkomna handlingar i ärendet", "Sekretess"]
+    - ["0011", "2026-09-02", "IN", "Plaståtervinning i Wermland", "Bekräftelse på mottagen begäran om komplettering", "Sekretess"]
+    - ["0012", "2026-09-01", "UT", "Plaståtervinning i Wermland AB", "Fråga om Plaståtervinning i Wermland mottagit begäran om komplettering", "Sekretess"]
+    - ["0013", "2026-09-01", "IN", "Arvika kommun", "Inkomna handlingar från miljöenheten i Arvika", "Sekretess"]
+    - ["0014", "2026-09-01", "UPP", "", "Kontakt med miljöenheten i Arvika kommun", "Sekretess"]
+    - ["0015", "2026-09-04", "UT", "Plaståtervinning i Wermland AB", "PiWs möjlighet att yttra sig över handlingar från miljöenheten i Arvika kommun samt Naturvårdsverkets tjänsteanteckning", "Sekretess"]
+    - ["0016", "2026-09-21", "IN", "Plaståtervinning i Wermland", "Komplettering 2026-09-20", "Sekretess"]
+    - ["0017", "2026-09-28", "IN", "Plaståtervinning i Wermland", "Komplettering 2026-09-26", "Sekretess"]
+    - ["0018", "2026-10-26", "UPP", "", "BESLUT", "Sekretess"]
+  anmarkning: "Avsändare och mottagare står som på diariekortet. Bolagets registrerade namn är Plaståtervinning i Wermland AB (556539-5695); diariekortet skriver på några rader ”Plaståtervinning i Wermland” utan AB och på en rad ”Plaståtervinning i Wemland”. Beskrivningen av handling 0008 anger inte organisationens fullständiga namn, som står i kolumnen till vänster. Kolumnen längst till höger saknar rubrik på diariekortet; den anger att handlingen är sekretessmarkerad."
+  lankar: [piw-ansokan-2026-03-24, ej-begard, nv-26-022147-kompletteringsbegaran, "", ej-begard, ej-begard, piw-kompletteringssvar, sekretess, nv-26-022147-handling-0009, sekretess, ej-begard, ej-begard, sekretess, ej-begard, sekretess, ej-begard, ej-begard, nv-26-022147-beslut]

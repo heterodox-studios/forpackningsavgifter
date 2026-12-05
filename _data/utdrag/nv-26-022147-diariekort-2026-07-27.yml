@@ -1,0 +1,39 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Diariekortets huvud, utskrivet den 27 juli 2026. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Diariekort 2026-07-27
+    Ärendemening: Ansökan om godkännande av PRO enligt förordning (2022:1274) om producentansvar för förpackningar
+  tabell:
+    - [Fält, Uppgift]
+    - [Processtillhörighet, 4.3.02 Hantera ansökan om tillstånd]
+    - [Ärendenr, NV-26-022147]
+    - ["Registrerat:", "2026-03-24"]
+    - ["Startat:", "2026-03-24"]
+    - ["Sekretess:", Sekretess]
+    - ["Avdelning:", ""]
+    - ["Enhet:", ""]
+    - ["Ansvarig:", Nina Avdagic Lam]
+    - ["Status:", Öppet]
+    - ["Avslutat:", ""]
+    - ["Kommentar:", ""]
+  anmarkning: "Fälten Avdelning, Enhet, Avslutat och Kommentar är tomma på diariekortet."
+
+- id: u02
+  sida: "1"
+  sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Nr Datum Riktn. Avsändare/Mottagare Beskrivning
+  tabell:
+    - ["Nr", "Datum", "Riktn.", "Avsändare/Mottagare", "Beskrivning"]
+    - ["0001", "2026-03-24", "IN", "Plaståtervinning i Wermland AB", "Ansökan om godkännande"]
+    - ["0002", "2026-03-25", "UT", "Plaståtervinning i Wermland AB", "Information om avi för utskick av prövningsavgift"]
+    - ["0003", "2026-05-26", "UPP", "Naturvårdsverket, Plaståtervinning i Wemland", "Begäran om komplettering"]
+    - ["0004", "2026-05-28", "IN", "Plaståtervinning i Wermland", "Svar från PiW gällande komplettering"]
+    - ["0005", "2026-05-29", "UT", "Plaståtervinning i Wermland", "E-post till Leif Andersson"]
+    - ["0006", "2026-06-30", "UPP", "", "Digitalt möte 30 juni 2026"]
+    - ["0007", "2026-07-08", "IN", "Plaståtervinning i Wermland", "Komplettering 2026-07-08"]
+  anmarkning: "Avsändare och mottagare står som på diariekortet. Bolagets registrerade namn är Plaståtervinning i Wermland AB (556539-5695); diariekortet skriver på några rader ”Plaståtervinning i Wermland” utan AB och på en rad ”Plaståtervinning i Wemland”. På de senare diariekorten står ”E-post till frågeställaren” på rad 0005."
+  lankar: [piw-ansokan-2026-03-24, ej-begard, nv-26-022147-kompletteringsbegaran, "", ej-begard, ej-begard, piw-kompletteringssvar]

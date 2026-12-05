@@ -134,6 +134,76 @@
   redacted: false
   original_sha256: 518159f8810526efa2d105899254fcded1932008afaa5faa83b6142ecb855155
   url: https://filer.forpackningsavgifter.heterodox.se/nv-25-057734-tillsynsplan-2026/nv-25-057734-tillsynsplan-2026.pdf
+- key: nv-26-022147-begaran/nv-26-022147-begaran.pdf
+  sha256: f5de09c87609a0f9357143a5742500bb010e26720d8e090112092618fcbd9e43
+  bytes: 100448
+  source_id: nv-26-022147-begaran
+  redacted: false
+  original_sha256: 3ab64ceca539e3d8b3b1ac56b4fd3c68e0fb26415f2aa076f1f782ebadc050af
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-begaran/nv-26-022147-begaran.pdf
+- key: nv-26-022147-begaran-0008-0015/nv-26-022147-begaran-0008-0015.pdf
+  sha256: 0ca9af47bd5b786a300b4765d6bb83730a4fc6c4d6a4f8a3463754471f985928
+  bytes: 66245
+  source_id: nv-26-022147-begaran-0008-0015
+  redacted: false
+  original_sha256: 032e114b4bc8afe124190867daab484af1e54a7a93a4a7c1eb688d6614a1c2cd
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-begaran-0008-0015/nv-26-022147-begaran-0008-0015.pdf
+- key: nv-26-022147-begaran-2026-11-02/nv-26-022147-begaran-2026-11-02.pdf
+  sha256: c9bde877177a010b987d2c477e67f06556815cdf7951e23d09efb524561b4e3f
+  bytes: 63125
+  source_id: nv-26-022147-begaran-2026-11-02
+  redacted: false
+  original_sha256: 7c3a775bb92daf1838fd705eaeb3cd9c05c4cee68107278c2a84f05c1c98421f
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-begaran-2026-11-02/nv-26-022147-begaran-2026-11-02.pdf
+- key: nv-26-022147-begaran-diariekort-2026-10-05/nv-26-022147-begaran-diariekort-2026-10-05.pdf
+  sha256: '0099621f17b2953941312cc4c07237f35669ceed3a4ff9623650bc9bf7d32368'
+  bytes: 66854
+  source_id: nv-26-022147-begaran-diariekort-2026-10-05
+  redacted: false
+  original_sha256: 99eda5059c00c3b4db459ae9c33a771fea3fb055c5ffffe0ccb989be622f2a69
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-begaran-diariekort-2026-10-05/nv-26-022147-begaran-diariekort-2026-10-05.pdf
+- key: nv-26-022147-beslut/nv-26-022147-beslut.pdf
+  sha256: 69590dfe87edf5ea7fdb46adb79030f53b767f60c2988c14a73e9fffb2b7c010
+  bytes: 427963
+  source_id: nv-26-022147-beslut
+  redacted: true
+  original_sha256: ec2fc2e5e8908632d40d7fff81432b313467f12fd47a09c7ba8f8dcaf16e97b5
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-beslut/nv-26-022147-beslut.pdf
+- key: nv-26-022147-diariekort-2026-07-27/nv-26-022147-diariekort-2026-07-27.pdf
+  sha256: 7067082f909f9753ce5a3063cf3bd451537d97d38f140e034d14a030b4d4c75f
+  bytes: 61897
+  source_id: nv-26-022147-diariekort-2026-07-27
+  redacted: false
+  original_sha256: 133fbcecf7fdd048fcfc5003c2e5438613d5c4c08a55f1501c5e6a4683a4a68e
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-diariekort-2026-07-27/nv-26-022147-diariekort-2026-07-27.pdf
+- key: nv-26-022147-diariekort-2026-10-05/nv-26-022147-diariekort-2026-10-05.pdf
+  sha256: c83c675b6d0b85908bb184a3a9fdc7393ed0ce12069cebc26b75b9e082e5abd3
+  bytes: 66529
+  source_id: nv-26-022147-diariekort-2026-10-05
+  redacted: false
+  original_sha256: 9d12c1aae902bdef894422ea76427af3d499db076d89fd8f2d6cd3f39985296f
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-diariekort-2026-10-05/nv-26-022147-diariekort-2026-10-05.pdf
+- key: nv-26-022147-diariekort-2026-11-02/nv-26-022147-diariekort-2026-11-02.pdf
+  sha256: 60264b34f5d127582fe5a734c882f28765a31f75463f3c7c14c8c46380e75009
+  bytes: 66572
+  source_id: nv-26-022147-diariekort-2026-11-02
+  redacted: false
+  original_sha256: 3600fb7ed0dc9cf1a756b20f29a2ff409f9aa233499c12265763d1f85760010c
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-diariekort-2026-11-02/nv-26-022147-diariekort-2026-11-02.pdf
+- key: nv-26-022147-epost-2026-07/nv-26-022147-epost-2026-07.pdf
+  sha256: bcc1b5be0706c936fda26219f89ce693dfd85cd13df9f45bcd60cbe0641760e3
+  bytes: 236160
+  source_id: nv-26-022147-epost-2026-07
+  redacted: false
+  original_sha256: 13230566415069cfa4ec980b8d2f64fc7e77a45e748e391739eaa81d4dd77978
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-epost-2026-07/nv-26-022147-epost-2026-07.pdf
+- key: nv-26-022147-utlamnande-komplettering/nv-26-022147-utlamnande-komplettering.pdf
+  sha256: a159020b2b0634af8ef4734282adf113279df6a7e1f504249f39c0c407a8999e
+  bytes: 137169
+  source_id: nv-26-022147-utlamnande-komplettering
+  redacted: false
+  original_sha256: 5429decb564051c3da18cf6356abbdf1da42efa09df187bbdc9a4e25cf6bfd18
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-022147-utlamnande-komplettering/nv-26-022147-utlamnande-komplettering.pdf
 - key: nv-26-047294-begaran/nv-26-047294-begaran.pdf
   sha256: 19a6f0567fecffdd96743acc41a8da847a5c43bc636a565fcaaf5c3f69a0a8fe
   bytes: 133272
@@ -295,6 +365,62 @@
   redacted: false
   original_sha256: ee72e3171b6a72a829aa381d77131270da702305be61dc8a07fd669c935a981b
   url: https://filer.forpackningsavgifter.heterodox.se/nv-26-084512-upplysning/nv-26-084512-upplysning.pdf
+- key: nv-26-100419-beslut/nv-26-100419-beslut.pdf
+  sha256: 3fd94e27162c964172246cd882eec6f6bfd8ed245c38b640a1d3cf6e6002c73e
+  bytes: 171772
+  source_id: nv-26-100419-beslut
+  redacted: false
+  original_sha256: c93e032ca02211590250c464935bb6965291366d6cf3f69579c677a45945c53e
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-100419-beslut/nv-26-100419-beslut.pdf
+- key: nv-26-100419-beslut-epost/nv-26-100419-beslut-epost.pdf
+  sha256: 3b2c11aaeada0273ab6e15594f101a650ced9e75bb40ba25591fe725c0270828
+  bytes: 121042
+  source_id: nv-26-100419-beslut-epost
+  redacted: false
+  original_sha256: 7e275a422ad0ec74c737fb55e2fe834027977ad1675d4eca0d1581552a321d42
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-100419-beslut-epost/nv-26-100419-beslut-epost.pdf
+- key: nv-26-100419-mottagningsbekraftelse/nv-26-100419-mottagningsbekraftelse.pdf
+  sha256: 87c3cb904d4f24e2286de66a35a7be8cd0d7372719383ed594f33acc24e986cb
+  bytes: 120823
+  source_id: nv-26-100419-mottagningsbekraftelse
+  redacted: true
+  original_sha256: 9ad13249a1e472448456d0b6c1919bc8445272339e1e994a85048accb4c86f3d
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-100419-mottagningsbekraftelse/nv-26-100419-mottagningsbekraftelse.pdf
+- key: nv-26-104338-begaran/nv-26-104338-begaran.pdf
+  sha256: 01aeac085e0064c67dbd6363692bec362b3cd4534acb1c503fdd05b737be35e8
+  bytes: 65670
+  source_id: nv-26-104338-begaran
+  redacted: false
+  original_sha256: bbe65e7e4d8f268d327eb058ba4f3954a0c1ffeffcd16c8d16be939b04cb97dc
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-104338-begaran/nv-26-104338-begaran.pdf
+- key: nv-26-104338-kontrollfraga/nv-26-104338-kontrollfraga.pdf
+  sha256: 6158d5d14db591b4334586297632568b662868b9e69ca873cd5dfbbbf19f0488
+  bytes: 93657
+  source_id: nv-26-104338-kontrollfraga
+  redacted: false
+  original_sha256: 351368d7f903ee2e0c664291c652865e2bc7c2760e7db530932a323dcd0e21e9
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-104338-kontrollfraga/nv-26-104338-kontrollfraga.pdf
+- key: nv-26-104338-svar/nv-26-104338-svar.pdf
+  sha256: e1bb0383108db1eef71c0e0f577343a90fe7fbb56faf48c1a3ebf87d3622d56f
+  bytes: 79182
+  source_id: nv-26-104338-svar
+  redacted: false
+  original_sha256: '08015f2fceca9b81a4d9a3b332d1a727e1dea31e702d13a84d3338915df4eb10'
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-104338-svar/nv-26-104338-svar.pdf
+- key: nv-26-104338-svar-kontrollfraga/nv-26-104338-svar-kontrollfraga.pdf
+  sha256: cd2225152b5a8cb32ddaa963be80631e4e41f1f20ad7f2c3fe846ab86303b6c3
+  bytes: 74206
+  source_id: nv-26-104338-svar-kontrollfraga
+  redacted: false
+  original_sha256: 96c6f2129cf00231c808a9b0ebf016ec64ab1723930d6caeb3f6dc2f02800f00
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-104338-svar-kontrollfraga/nv-26-104338-svar-kontrollfraga.pdf
+- key: nv-26-109787-svar/nv-26-109787-svar.pdf
+  sha256: 4e529439b7b031d6ab057c059ff06b184fbe3d28abfa9ff4070d2f4bf24ab55d
+  bytes: 118234
+  source_id: nv-26-109787-svar
+  redacted: false
+  original_sha256: ca75901a7014f67354f16dc1590718f7cfd2791551ea6b7f2d76809f6caeb301
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-109787-svar/nv-26-109787-svar.pdf
 - key: nv-26-113396-begaran/nv-26-113396-begaran.pdf
   sha256: 16a98691ced01cf4386bc20db0d5da874434fce081470f8c2e47a805621a8657
   bytes: 71944
@@ -506,6 +632,66 @@
   source_id: nv-25-057734-tillsynsplan-2026
   redacted: false
   privat: true
+- key: nv-26-022147-begaran/nv-26-022147-begaran.pdf
+  sha256: 3ab64ceca539e3d8b3b1ac56b4fd3c68e0fb26415f2aa076f1f782ebadc050af
+  bytes: 102017
+  source_id: nv-26-022147-begaran
+  redacted: false
+  privat: true
+- key: nv-26-022147-begaran-0008-0015/nv-26-022147-begaran-0008-0015.pdf
+  sha256: 032e114b4bc8afe124190867daab484af1e54a7a93a4a7c1eb688d6614a1c2cd
+  bytes: 67258
+  source_id: nv-26-022147-begaran-0008-0015
+  redacted: false
+  privat: true
+- key: nv-26-022147-begaran-2026-11-02/nv-26-022147-begaran-2026-11-02.pdf
+  sha256: 7c3a775bb92daf1838fd705eaeb3cd9c05c4cee68107278c2a84f05c1c98421f
+  bytes: 64137
+  source_id: nv-26-022147-begaran-2026-11-02
+  redacted: false
+  privat: true
+- key: nv-26-022147-begaran-diariekort-2026-10-05/nv-26-022147-begaran-diariekort-2026-10-05.pdf
+  sha256: 99eda5059c00c3b4db459ae9c33a771fea3fb055c5ffffe0ccb989be622f2a69
+  bytes: 67937
+  source_id: nv-26-022147-begaran-diariekort-2026-10-05
+  redacted: false
+  privat: true
+- key: nv-26-022147-beslut/nv-26-022147-beslut.pdf
+  sha256: ec2fc2e5e8908632d40d7fff81432b313467f12fd47a09c7ba8f8dcaf16e97b5
+  bytes: 424685
+  source_id: nv-26-022147-beslut
+  redacted: false
+  privat: true
+- key: nv-26-022147-diariekort-2026-07-27/nv-26-022147-diariekort-2026-07-27.pdf
+  sha256: 133fbcecf7fdd048fcfc5003c2e5438613d5c4c08a55f1501c5e6a4683a4a68e
+  bytes: 59157
+  source_id: nv-26-022147-diariekort-2026-07-27
+  redacted: false
+  privat: true
+- key: nv-26-022147-diariekort-2026-10-05/nv-26-022147-diariekort-2026-10-05.pdf
+  sha256: 9d12c1aae902bdef894422ea76427af3d499db076d89fd8f2d6cd3f39985296f
+  bytes: 62106
+  source_id: nv-26-022147-diariekort-2026-10-05
+  redacted: false
+  privat: true
+- key: nv-26-022147-diariekort-2026-11-02/nv-26-022147-diariekort-2026-11-02.pdf
+  sha256: 3600fb7ed0dc9cf1a756b20f29a2ff409f9aa233499c12265763d1f85760010c
+  bytes: 61989
+  source_id: nv-26-022147-diariekort-2026-11-02
+  redacted: false
+  privat: true
+- key: nv-26-022147-epost-2026-07/nv-26-022147-epost-2026-07.pdf
+  sha256: 13230566415069cfa4ec980b8d2f64fc7e77a45e748e391739eaa81d4dd77978
+  bytes: 239586
+  source_id: nv-26-022147-epost-2026-07
+  redacted: false
+  privat: true
+- key: nv-26-022147-utlamnande-komplettering/nv-26-022147-utlamnande-komplettering.pdf
+  sha256: 5429decb564051c3da18cf6356abbdf1da42efa09df187bbdc9a4e25cf6bfd18
+  bytes: 138653
+  source_id: nv-26-022147-utlamnande-komplettering
+  redacted: false
+  privat: true
 - key: nv-26-047294-begaran/nv-26-047294-begaran.pdf
   sha256: 91a18a6a0a7f92b63bc20ffd06600f498bfaa175a9c447a0ec1d009af8b8a0b5
   bytes: 125558
@@ -644,6 +830,54 @@
   source_id: nv-26-084512-upplysning
   redacted: false
   privat: true
+- key: nv-26-100419-beslut/nv-26-100419-beslut.pdf
+  sha256: c93e032ca02211590250c464935bb6965291366d6cf3f69579c677a45945c53e
+  bytes: 165700
+  source_id: nv-26-100419-beslut
+  redacted: false
+  privat: true
+- key: nv-26-100419-beslut-epost/nv-26-100419-beslut-epost.pdf
+  sha256: 7e275a422ad0ec74c737fb55e2fe834027977ad1675d4eca0d1581552a321d42
+  bytes: 122635
+  source_id: nv-26-100419-beslut-epost
+  redacted: false
+  privat: true
+- key: nv-26-100419-mottagningsbekraftelse/nv-26-100419-mottagningsbekraftelse.pdf
+  sha256: 9ad13249a1e472448456d0b6c1919bc8445272339e1e994a85048accb4c86f3d
+  bytes: 122229
+  source_id: nv-26-100419-mottagningsbekraftelse
+  redacted: false
+  privat: true
+- key: nv-26-104338-begaran/nv-26-104338-begaran.pdf
+  sha256: bbe65e7e4d8f268d327eb058ba4f3954a0c1ffeffcd16c8d16be939b04cb97dc
+  bytes: 66746
+  source_id: nv-26-104338-begaran
+  redacted: false
+  privat: true
+- key: nv-26-104338-kontrollfraga/nv-26-104338-kontrollfraga.pdf
+  sha256: 351368d7f903ee2e0c664291c652865e2bc7c2760e7db530932a323dcd0e21e9
+  bytes: 95081
+  source_id: nv-26-104338-kontrollfraga
+  redacted: false
+  privat: true
+- key: nv-26-104338-svar/nv-26-104338-svar.pdf
+  sha256: '08015f2fceca9b81a4d9a3b332d1a727e1dea31e702d13a84d3338915df4eb10'
+  bytes: 80437
+  source_id: nv-26-104338-svar
+  redacted: false
+  privat: true
+- key: nv-26-104338-svar-kontrollfraga/nv-26-104338-svar-kontrollfraga.pdf
+  sha256: 96c6f2129cf00231c808a9b0ebf016ec64ab1723930d6caeb3f6dc2f02800f00
+  bytes: 75410
+  source_id: nv-26-104338-svar-kontrollfraga
+  redacted: false
+  privat: true
+- key: nv-26-109787-svar/nv-26-109787-svar.pdf
+  sha256: ca75901a7014f67354f16dc1590718f7cfd2791551ea6b7f2d76809f6caeb301
+  bytes: 119733
+  source_id: nv-26-109787-svar
+  redacted: false
+  privat: true
 - key: nv-26-113396-begaran/nv-26-113396-begaran.pdf
   sha256: f5558a9ceff40d42e6f85ef625d7a2dd9043982d07c094eb178324c421623dd1
   bytes: 73105
@@ -684,6 +918,24 @@
   sha256: 662b13d6fe62b51f694ba166eb6e807a7ead47f95b9c7dd7e035e2e9e26408a5
   bytes: 146247
   source_id: nv-26-113396-svar
+  redacted: false
+  privat: true
+- key: piw-ansokan-2026-03-24/piw-ansokan-2026-03-24.pdf
+  sha256: c1d63cb1b8049cd8f8c9f4f7db81de2fda1355c4d40034ff91be05e90989f9b6
+  bytes: 494099
+  source_id: piw-ansokan-2026-03-24
+  redacted: false
+  privat: true
+- key: piw-inskick-2026-03-24/piw-inskick-2026-03-24.pdf
+  sha256: 130ab6662c54c394a7a450c19d590180bb78fe8d333a2454309a80e70ab1ea54
+  bytes: 2168914
+  source_id: piw-inskick-2026-03-24
+  redacted: false
+  privat: true
+- key: piw-kompletteringssvar/piw-kompletteringssvar.pdf
+  sha256: 648b42a656b9646656c60751ff2f44ba4451dd5b9c98e5b8479214adfdeedf48
+  bytes: 3398059
+  source_id: piw-kompletteringssvar
   redacted: false
   privat: true
 - key: tmr-arsredovisning-2025/tmr-arsredovisning-2025.pdf

@@ -1,10 +1,58 @@
 - id: u01
   sida: "1"
-  sammanhang: "Under rubriken ”Bakgrund”: de handlingar i NV-26-022147 som begärdes ut."
-  amnen: [provning-och-tillsyn]
+  sammanhang: "Under rubriken ”Beslut”. Beslutet har rubriken ”Beslut om utlämnande av allmän handling”."
+  amnen: [handlaggning]
   text: |-
+    Naturvårdsverket beslutar att delvis bevilja din begäran om utlämnande av allmän handling. Begäran avslås i de delar handlingarna innehåller uppgifter som omfattas av sekretess.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Under rubriken ”Bakgrund”: de handlingar i NV-26-022147 som begärdes ut."
+  amnen: [handlaggning]
+  text: |-
+    Du har begärt att få ta del av följande handlingar i ärendet NV-26-022147
     0008, 2026-08-28, Information från Näringslivets Producentansvar
     0009, 2026-08-28, Begäran om ytterligare komplettering
     0010, 2026-08-28, PiWs möjlighet att yttra sig om inkomna handlingar i ärendet
     0013, 2026-09-01, Inkomna handlingar från miljöenheten i Arvika
     0015, 2026-09-04, PiWs möjlighet att yttra sig över handlingar från miljöenheten i Arvika kommun samt Naturvårdsverkets tjänsteanteckning.
+    Du har begärt myndighetens prövning av begäran för det fall handlingarna omfattas av sekretess.
+  anmarkning: "Beskrivningen anger inte organisationens registrerade namn. Det är Näringslivets Producentansvar i Sverige AB (559420-2391)."
+
+- id: u03
+  sida: "1–2"
+  sammanhang: "Under rubrikerna ”Skälen för beslutet” och ”Rättslig grund och tillämpliga bestämmelser”."
+  amnen: [handlaggning]
+  text: |-
+    Enligt 30 kap. 23 § offentlighets- och sekretesslagen (2009:400) och 9 § offentlighets- och sekretessförordningen (2009:641) samt punkt 155 i bilagan till den förordningen gäller sekretess i Naturvårdsverkets verksamhet som består i utredning och tillståndsgivning enligt Europaparlamentets och rådets förordning (EU) 2025/40 av den 19 december 2024 om förpackningar och förpackningsavfall, om ändring av förordning (EU) 2019/1020 och direktiv (EU) 2019/904 och om upphävande av direktiv 94/62/EG och förordningen (2022:1274) om producentansvar för förpackningar eller enligt motsvarande äldre föreskrifter för uppgift om en enskilds affärs- eller driftsförhållanden, uppfinningar eller forskningsresultat, om det kan antas att den enskilde lider skada om uppgifterna röjs.
+    Sekretessen enligt 9 § första stycket 1 gäller inte om intresset av allmän kännedom om något förhållande som rör människors hälsa, miljön, redligheten i handeln eller ett liknande allmänintresse har sådan vikt att uppgiften bör lämnas ut.
+
+- id: u04
+  sida: "2"
+  sammanhang: "Under rubriken ”Handlingarna i ärendet”."
+  amnen: [handlaggning]
+  text: |-
+    Under nummer 008 finns en skrivelse med 7 bilagor från Näringslivets Producentansvar (8 handlingar totalt)
+    Under nummer 009 finns en begäran om ytterligare komplettering (2 handlingar, ett mejl med bifogad skrivelse)
+    Under nummer 0010 finns Naturvårdsverkets kommunicering av de handlingar som registrerats under nummer 008 (2 mejl från myndigheten med 8 handlingarna i 008 bifogade)
+    Under nummer 0013 finns handlingar som kommit in till Naturvårdsverket från miljöenheten i Arvika (5 handlingar).
+    Under nummer 0015 finns Naturvårdsverkets kommunicering av de handlingar som registrerats under 0013 tillsammans med en tjänsteanteckning (7 handlingar, mejl med bifogade handlingar i 0013 samt tjänsteanteckning).
+  anmarkning: "Beskrivningen anger inte organisationens registrerade namn. Det är Näringslivets Producentansvar i Sverige AB (559420-2391)."
+
+- id: u05
+  sida: "2"
+  sammanhang: "Under rubriken ”Naturvårdsverkets ställningstagande”."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Företaget Plaståtervinning i Wermland AB har ansökt om att bli godkänd som producentansvarsorganisation för förpackningar enligt förordningen (2022:1274) om producentansvar för förpackningar.
+    Naturvårdsverket handlägger för närvarande ärendet och har inte fattat något beslut.
+    De handlingar som nu begärs ut innehåller till stora delar uppgifter om Plaståtervinning i Wermland AB:s affärs- och driftsförhållanden. Det gäller t.ex. produktionsförhållanden, tillstånd, bedömningar av andra myndigheter m.m. Naturvårdsverket har ännu inte tagit ställning till i vilken mån, om någon, uppgifterna i aktuella handlingar kommer att ligga till grund för något kommande beslut. Plaståtervinning i Wermland AB har i skrivande stund fått tillfälle att yttra sig över innehållet i vissa handlingar.
+    Naturvårdsverket bedömer mot bakgrund av att handläggningen pågår och myndigheten ännu inte har tagit ställning till innehållet i handlingarna att det för närvarande kan antas att ett utlämnande kommer att leda till skada för Plaståtervinning i Wermland AB. Det är Naturvårdsverkets bedömning att redan omständigheterna att en viss handling kommit in i ärendet kan antas leda till sådan skada och vissa handlingar bör därför inte lämnas ut alls. Eftersom du inte är part i ärendet har du inte rätt att ta del av handlingarna på den grunden och Naturvårdsverket anser att det inte heller att det finns något sådant allmänintresse av vikt att uppgifterna ändå bör lämnas ut. Uppgifterna i handlingarna som registrerats under 008, 0010, 0013 och 0015 omfattas enligt Naturvårdsverkets mening helt av sekretess medan handlingarna i 009 lämnas kan lämnas ut i maskad form.
+
+- id: u06
+  sida: "3"
+  sammanhang: "Uppgiften om vilka som deltog i beslutet."
+  amnen: [handlaggning]
+  text: |-
+    Detta beslut om har fattats av enhetschef Elin Hagberg efter föredragning av handläggare Nina Avdagic Lam.
+    Vid den slutliga handläggningen har i övrigt deltagit verksjuristen Anna Christer-Nilsson.
