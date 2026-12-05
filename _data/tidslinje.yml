@@ -134,7 +134,7 @@
   spar: [mina-begaranden, handlingar]
   typ: begaran
   sv: >-
-    Begäran om dagboksblad och lista över juristhandlingar, 67 minuter efter att beslutet delgivits.
+    Begäran om dagboksblad och lista över juristhandlingar, samma dag som beslutet delgavs.
   sources: [nv-26-078676-begaran, nv-26-078676-autosvar]
 
 - date: 2026-07-06
@@ -254,7 +254,7 @@
   spar: [mina-begaranden, godkannande-och-tillsyn, handlingar]
   typ: handling
   sv: >-
-    På frågan om TMR:s minsta debitering någonsin prövats svarar Naturvårdsverket: nej.
+    Naturvårdsverket svarar nej på frågan om underlaget till TMR:s godkännande visar någon avgift som inte beror på mängden.
   sources: [nv-26-080838-epost]
 
 - date: 2026-07-27
@@ -294,7 +294,7 @@
   spar: [mina-begaranden, godkannande-och-tillsyn, handlingar]
   typ: handling
   sv: >-
-    Naturvårdsverket svarar ja på motsvarande fråga för NPA, och att handlingarna inte innehåller någon närmare förklaring av hur avgiften byggts.
+    Naturvårdsverket uppger att den avgift för NPA som inte beror på mängden är en årsavgift på 2 500 kronor, där licensavgiften för Gröna Punkten ingår, och att handlingarna inte närmare förklarar hur den är konstruerad. En bilaga sekretessprövas på nytt.
   sources: [nv-26-080836-epost, nv-02916-23-bilaga-4]
 
 - date: 2026-08-06
