@@ -1,11 +1,130 @@
-# Extracts from Heterodox AB, skrivelse i ärende KN2025/02333, 2026-11-24 (7 s.).
-
 - id: u01
-  sida: "4"
-  sammanhang: "Punkt 5 i skrivelsen, de tre första styckena."
+  sida: "1"
+  sammanhang: "Skrivelsens inledning. Skrivelsen är ställd till Klimat- och näringslivsdepartementet, ärende KN2025/02333, med kopia till Naturvårdsverket."
+  amnen: [avgiftssattning, sma-producenter]
+  text: |-
+    Jag driver Heterodox AB, ett litet företag som avser att tillhandahålla förpackningar i små mängder. Jag skriver om förpackningsavgiften i förslaget till förordning med kompletterande bestämmelser till EU-förordningen om förpackningar, i Naturvårdsverkets delredovisning den 20 november 2025 (NV-25-004563), som remitterades i ärende KN2025/02333.
+    Remisstiden gick ut den 3 april 2026. Jag blev uppmärksam på hur förpackningsavgifterna är uppbyggda först efter den dagen. Jag skriver ändå nu, eftersom förordningen ännu inte är beslutad och ingen remissinstans tog upp frågan.
+    Min utgångspunkt: Producenter ska betala för producentansvaret, och det är rätt. Men förpackningen är producentens enda variabel, så den bör vara det enda som avgiften beräknas på. Ett kilo är ett kilo, oavsett vem som släpper ut det.
+    Jag ber därför om en enda ändring: att förpackningsavgiften i den nya förordningen beräknas i direkt proportion till den mängd förpackningar som producenten tillhandahåller, utan fasta delar.
+
+- id: u02
+  sida: "1–2"
+  sammanhang: "Punkt 1, ”Vad förslaget säger om avgiften”."
+  amnen: [avgiftssattning, arsavgift, minimiavgift, statliga-avgifter, sma-producenter]
+  text: |-
+    1. Vad förslaget säger om avgiften
+    Förslaget till 5 kap. 12 § lyder: "Förpackningsavgiften bestäms av den anlitade producentansvarsorganisationen. Vid beräkningen av förpackningsavgiften ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden." Den andra meningen är dagens 5 kap. 6 § förordningen (2022:1274), i sak oförändrad.
+    "Ta hänsyn till" klargör inte att avgiften inte får innehålla delar som inte beror på mängden. Båda de godkända producentansvarsorganisationerna har sådana delar i dag:
+    Näringslivets Producentansvar i Sverige AB (559420-2391), NPA: "Alla producenter betalar en årsavgift på 2 500 kronor." och "Minst 500 kronor per år debiteras i förpackningsavgift." (Förpackningsavgifter, version 20251124-01, gällande från 2026-01-01.) Den lägsta årskostnaden blir 3 000 kronor.
+    TMResponsibility AB (556685-2439), TMR: "Minsta debitering per kvartal är 1000 kr." (Prislista på tmr.se, gällande 2026 och 2027.) Den lägsta årskostnaden blir 4 000 kronor.
+    Ett exempel: en producent som släpper ut 10 kg pappersförpackningar för privat bruk om året. Med NPA:s kilopris för 2026, 6,67 kronor, blir den mängdberoende delen 67 kronor. Producenten betalar 3 000 kronor, ungefär 300 kronor per kilo. Med TMR:s kilopris för 2026, 6,38 kronor, blir den mängdberoende delen 64 kronor. Producenten betalar 4 000 kronor, 400 kronor per kilo.
+    I bilagan visas vad producenter med olika årsmängder betalar med 2026 års avgifter. Hos båda organisationerna betalar en producent med upp till 75 kg om året samma belopp som en producent med 1 kg. Hos TMR gäller det upp till omkring 627 kg. En lägsta debitering betalas bara av den som tillhandahåller lite, och den blir större ju mindre man tillhandahåller.
+    Staten undantar själv de minsta producenterna. Den årliga tillsynsavgiften till Naturvårdsverket för producenter av förpackningar, 1 250 kronor, tas bara ut om producenten tillhandahåller mer än 1 000 kilogram förpackningar om året (7 kap. 8 s § förordningen (1998:940) om avgifter för prövning och tillsyn enligt miljöbalken). Den som släpper ut mindre betalar ingen avgift till staten, men betalar minst 3 000 kronor till NPA eller 4 000 kronor till TMR.
+
+- id: u03
+  sida: "2"
+  sammanhang: "Punkt 2, ”Mängden är redan grunden i svensk rätt och i EU-rätten”."
+  amnen: [avgift-per-kg, likabehandling]
+  text: |-
+    2. Mängden är redan grunden i svensk rätt och i EU-rätten
+    Att avgiften ska följa mängden är inte en ny tanke. Det är den riktning som gällande regler redan pekar ut.
+    Förordningen (2022:1274) säger i 5 kap. 6 § att avgiften ska beräknas med hänsyn till "den mängd förpackningar som producenten tillhandahåller på den svenska marknaden". Enligt 5 kap. 11 § 3 ska organisationerna publicera hur ersättningen beräknas, "angett i kronor per såld förpackning som ingår i ett retursystem och per kilogram för övriga förpackningar". Enligt 5 kap. 5 § ska producenter "oavsett storlek och ursprung" kunna uppfylla sina skyldigheter "utan villkor som diskriminerar någon producent".
+    Avfallsdirektivet (2008/98/EG) säger i artikel 8a.4 a att producentens ekonomiska bidrag ska täcka kostnaderna "för de produkter som producenten släpper ut på den berörda medlemsstatens marknad", inklusive kostnaderna för att samla in och rapportera uppgifter. Enligt artikel 8a.3 e ii ska bidragen redovisas "per såld enhet eller per ton av produkten som släpps ut på marknaden". Enligt artikel 8a.1 d ska Sverige "säkerställa likabehandling av produkters producenter oavsett deras ursprung eller storlek, utan att lägga en oproportionerlig regelbörda på producenter, inbegripet små och medelstora företag, av små mängder produkter".
+    EU-förordningen om förpackningar säger i artikel 45.2 att kostnaderna "ska fastställas på ett öppet, proportionellt, icke-diskriminerande och effektivt sätt", och i artikel 46.5:
+    "Producentansvarsorganisationerna ska säkerställa likabehandling av producenter oavsett ursprung eller storlek, utan att lägga en oproportionell börda på producenter av små mängder förpackningar, inbegripet förpackningar till förpackade produkter, inbegripet små och medelstora företag."
+    Där bestämmelserna anger en enhet är det ett kilo, ett ton eller en förpackning. Ingen av dem anger producenten som enhet. En årsavgift eller en lägsta debitering är en avgift per producent.
+
+- id: u04
+  sida: "2–3"
+  sammanhang: "Punkt 3, ”Varför regeln måste stå i förordningen”."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    3. Varför regeln måste stå i förordningen
+    "Ta hänsyn till" räcker inte. Det säger att mängden ska påverka avgiften, men inte att avgiften bara får bero på mängden.
+    Dagens 5 kap. 5 § finns inte med i förslaget. Jag förstår det som att den anses ersatt av artikel 46.5. Men artikel 46.5 nämns inte i förslaget. Den finns inte bland det som en ansökan om godkännande ska redovisa (6 kap. 17 §), inte bland det som ett godkännande förutsätter (6 kap. 18 §) och inte bland det som organisationens interna kontroll ska säkerställa (6 kap. 9 §). Den avgiftsregel som prövas och kontrolleras är 5 kap. 12 §. Det är därför där proportionaliteten behöver stå.
+    Förslagets 5 kap. 12 § första meningen lägger dessutom uttryckligen fastställandet av avgiften hos producentansvarsorganisationen. Naturvårdsverket kan då bara pröva avgiften mot det som förordningen kräver, vid godkännandet och i tillsynen. Med "ta hänsyn till" finns det inget att pröva en årsavgift eller en lägsta debitering mot. Naturvårdsverket skriver själv i ett beslut den 17 november 2026 (NV-26-084512) att detaljerna i hur en producentansvarsorganisation beräknar förpackningsavgiften "utifrån en sådan hållpunkt som 5 kap. 6 § anger" är "ingenting som Naturvårdsverket ställer upp närmare krav för".
+    Naturvårdsverket kan inte heller ställa sådana krav i föreskrifter. Bemyndigandet i dagens 5 kap. 30 §, som förs över till den nya förordningen, gäller bara att avgiften ska ta hänsyn till förpackningens återanvändbarhet, materialåtervinningsbarhet, innehåll av återvunnet material och miljöpåverkan under livscykeln. Hur avgiften är uppbyggd kan alltså bara regleras i förordningen. Konkurrensverket avstyrker i sitt remissvar att producenterna ska betala "en förpackningsavgift som producentansvarsorganisationen ensidigt bestämmer nivån på", och påpekar att den största organisationen har en marknadsandel på drygt 90 procent.
+    Regeln behöver stå i förordningen och gälla alla organisationer. De största producenterna står för merparten av organisationernas intäkter. En organisation som på egen hand går över till en ren avgift per kilogram höjer kilopriset något för dem, omkring en procent hos NPA och högst 0,4 procent hos TMR (punkt 5), och sänker kostnaden kraftigt för de minsta. Om andra organisationer behåller sina fasta delar kan de största producenterna då få lägre kostnader genom att byta organisation. Så länge det är upp till varje organisation finns det alltså inget som driver avgifterna mot proportionalitet. Bara en regel som gäller alla ger samma villkor för alla.
+
+- id: u05
+  sida: "3–4"
+  sammanhang: "Punkt 4, ”Förslag till ändring”."
+  amnen: [avgift-per-kg, avgiftssattning, ovriga-avgifter]
+  text: |-
+    4. Förslag till ändring
+    Andra meningen i 5 kap. 12 § ersätts med:
+    "Förpackningsavgiften ska endast beräknas per kilogram förpackningar som producenten tillhandahåller på den svenska marknaden, eller per såld förpackning för förpackningar som ingår i ett retursystem. Avgiften får inte innehålla någon del som tas ut oberoende av den mängden, såsom en årsavgift, grundavgift eller lägsta debitering. Avgiften per kilogram och per förpackning ska vara densamma för alla producenter, vid alla mängder, för förpackningar av samma material och slag."
+    Och som ett nytt stycke i samma paragraf:
+    "Producentansvarsorganisationen får inte ta ut någon annan avgift av producenten för att fullgöra producentens skyldigheter avseende utökat producentansvar. Det hindrar inte ränta eller avgift vid försenad redovisning eller betalning."
+    Den sista meningen i första stycket gör uttryckligt att samma pris per kilogram gäller för alla producenter vid alla mängder. Avgiften får skilja sig mellan material, mellan förpackningar för privat bruk och andra förpackningar och, enligt artikel 6.8 i EU-förordningen om förpackningar, efter materialåtervinningsbarhet. Men den får inte bero på hur mycket producenten tillhandahåller, till exempel genom mängdrabatter eller lägre pris över en viss nivå. Det motsvarar vad NPA självt skriver på sin webbplats: "Kostnaden är den samma oavsett om du är en stor eller liten producent."
+    Det andra stycket behövs för att samma sak inte ska kunna tas ut under ett annat namn, till exempel som administrativ avgift eller anslutningsavgift. Tjänster som producenten frivilligt köper av organisationen omfattas inte.
+    Ändringen stämmer med det som organisationerna redan ska publicera enligt förslagets 6 kap. 7 § 3: hur ersättningen beräknas, "angett i kronor per såld förpackning som ingår i ett retursystem och per kilogram för övriga förpackningar". Den gör också prövningen enkel: en avgift som bara beräknas per kilogram, med samma pris för alla, behöver ingen särskild bedömning mot artikel 46.5.
+
+- id: u06
+  sida: "4–5"
+  sammanhang: "Punkt 5, ”En avgift per kilogram flyttar inga pengar från organisationerna”."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, avgiftssattning]
   text: |-
     5. En avgift per kilogram flyttar inga pengar från organisationerna
     Det som i dag tas ut som fasta avgifter kan tas ut i kilopriset i stället. Naturvårdsverket skriver i delredovisningen (s. 123): "Naturvårdsverket bedömer att producentansvarsorganisationens administrativa kostnader utgör en del av den avgift som producenten ska betala."
     Storleksordningen är liten. NPA hade 13 876 anslutna producenter i augusti 2026. Årsavgifterna blir då cirka 35 miljoner kronor. NPA:s nettoomsättning var 3,3 miljarder kronor 2025. Ett kilopris som är ungefär en procent högre täcker alltså årsavgiften.
     TMR har ingen årsavgift, men en lägsta debitering om 1 000 kronor per kvartal. TMR hade omkring 630 anslutna producenter i augusti 2026. Även om alla betalade hela golvet, 4 000 kronor om året, blir det högst 2,5 miljoner kronor, eller 0,4 procent av TMR:s nettoomsättning 2025 på 632 miljoner kronor. I praktiken är det mindre, eftersom golvet bara tar ut mellanskillnaden upp till 1 000 kronor.
+    En rent mängdbaserad avgift finns redan i Sverige. Returpack skriver i sina avgifter för 2026: "Producenter och importörer anslutna till retursystemet betalar in pant och förpackningsavgifter för varje förpackning som släpps ut på svenska marknaden." Förpackningsavgiften består av en administrationsavgift, till exempel 0,24 kronor för en PET-flaska under en liter, och i vissa fall en tilläggsavgift. "Administrationsavgiften används för att täcka kostnaden för att administrera och driva pantsystemet." Returpack tar inte ut någon årsavgift eller anslutningsavgift. Returpack skriver i sitt remissvar att avgifterna baseras "på kostnader för hantering, administration samt relevanta informationsinsatser".
+    Förändringen är också liten jämfört med de ändringar som producenterna redan möter. En höjning av kilopriset med omkring en procent hos NPA, och högst 0,4 procent hos TMR, kan jämföras med höjningar av omkring 30 procent enligt 2027 års prislistor: NPA:s kilopris för pappersförpackningar för privat bruk som är förenliga med materialåtervinning höjs från 6,67 till 8,76 kronor, och TMR:s motsvarande pris från 6,38 till 8,48 kronor.
+    En höjning av kilopriset betyder inte en högre kostnad för alla producenter. Den som betalar mest i kiloavgifter betalar lite mer, och den som betalar minst betalar betydligt mindre. Hos NPA går gränsen ungefär där kiloavgifterna är 250 000 kronor om året. En producent som betalar 10 miljoner kronor om året betalar omkring en procent mer. En producent med 10 kg papper om året betalar omkring 70 kronor i stället för 3 000. Hos TMR, som inte har någon årsavgift, betalar de producenter som i dag ligger över golvet högst 0,4 procent mer, medan en producent med 10 kg papper om året betalar omkring 64 kronor i stället för 4 000. Det totala belopp som organisationerna tar in är detsamma.
+
+- id: u07
+  sida: "5"
+  sammanhang: "Punkt 6, ”Avgiften ska anpassas efter materialåtervinningsbarhet”."
+  amnen: [differentiering]
+  text: |-
+    6. Avgiften ska anpassas efter materialåtervinningsbarhet
+    Enligt artikel 6.8 i EU-förordningen om förpackningar ska de ekonomiska bidragen anpassas efter förpackningens klass för materialåtervinningsbarhet, 18 månader efter att kommissionens delegerade akter enligt artikel 6.4 har trätt i kraft. En fast avgift per producent kan inte anpassas efter någon klass. För de minsta producenterna är den fasta delen nästan hela avgiften, så styrsignalen når dem inte. Artikel 6 ingår i Naturvårdsverkets delredovisning den 1 december 2026, och jag kommer att ta upp frågan igen när den remitteras.
+
+- id: u08
+  sida: "5"
+  sammanhang: "Punkt 7, ”Avgiften spelar större roll när tillsynen skärps”."
+  amnen: [provning-och-tillsyn, sma-producenter]
+  text: |-
+    7. Avgiften spelar större roll när tillsynen skärps
+    Jag välkomnar att tillsynen skärps. Producenter som inte tar sitt ansvar ska inte få en konkurrensfördel. Naturvårdsverket har sedan 2025 en satsning på tillsyn av producentansvaren. I remissvaren på delredovisningen föreslår NPA att sanktionsavgiften, i dag 30 000 kronor (11 kap. 20 a § förordningen (2012:259) om miljösanktionsavgifter), ska höjas och kopplas till omsättning eller förpackningsmängd.
+    Men för en liten producent gör det fasta avgifter viktigare, inte mindre viktiga. När det inte längre går att stå utanför systemet är valet att betala minst 3 000 eller 4 000 kronor om året oavsett mängd, riskera en sanktionsavgift, eller sluta sälja. Den lilla producenten pressas då från två håll. De fasta delarna blir i praktiken en avgift för att över huvud taget få sälja förpackade varor i Sverige, och den slår hårdast mot den som släpper ut minst förpackningar.
+    NPA skriver själv i sitt remissvar, om sanktionsavgiften, att den bör kopplas till omsättningen "så att effekten blir lika kännbar för större företag som för de mindre", och att det finns "möjlighet att sätta en beloppsgräns för till exempel mikroföretag och små företag, för att säkerställa att små företag inte drabbas av höga avgifter". Samma resonemang gäller förpackningsavgiften.
+    Avgiften träffar också verksamheter där förpackningarna är försumbara. Även en hantverksbutik som fäster prislappar av papper med snöre på sina varor är producent, eftersom etiketter som hängs på en vara är förpackningar (bilaga I till EU-förordningen om förpackningar). Den tillhandahåller kanske något kilo förpackningar om året och betalar minst 3 000 kronor.
+    De fasta delarna gör det också dyrt för små utländska säljare att sälja till Sverige. Ett litet företag i ett annat land som bara säljer enstaka varor till svenska kunder betalar minst 3 000 eller 4 000 kronor om året, oavsett mängd. Det är svårt att motivera för en liten försäljning. Den som därför avstår från den svenska marknaden minskar svenska konsumenters möjlighet att välja var de handlar.
+    En avgift som står i direkt proportion till mängden gör också tillsynen enklare. Då kan ingen producent, svensk eller utländsk, hävda att anslutningen kostar mer än vad de egna förpackningarna motsvarar. Kostnaden blir då inget skäl att stå utanför, och det blir lättare att kräva att alla är med.
+
+- id: u09
+  sida: "6"
+  sammanhang: "Punkt 8, ”Vad jag ber om”."
+  amnen: [avgift-per-kg, avgiftssattning]
+  text: |-
+    8. Vad jag ber om
+    Jag ber departementet att, innan förordningen beslutas, ändra 5 kap. 12 § så att förpackningsavgiften beräknas enbart per kilogram, eller per förpackning i retursystem, med samma pris för alla producenter och utan fasta delar (punkt 4).
+    Jag svarar gärna på frågor per e-post och skickar underlaget bakom siffrorna.
+
+- id: u10
+  sida: "7"
+  sammanhang: "Bilagan till skrivelsen, med tabellen."
+  amnen: [arsavgift, minimiavgift, sma-producenter]
+  text: |-
+    Bilaga: Förpackningsavgiften vid olika årsmängder
+    Tabellen visar vad en producent betalar under ett år för pappersförpackningar för privat bruk som är förenliga med materialåtervinning, med 2026 års avgifter. NPA: årsavgift 2 500 kronor och 6,67 kronor per kilo, minst 500 kronor. TMR: 6,38 kronor per kilo, minst 1 000 kronor per kvartal. Moms ingår inte.
+  tabell:
+    - ["Årsmängd", "NPA, kr / år", "NPA, kr / kilo", "TMR, kr / år", "TMR, kr / kilo"]
+    - ["1 kg", "3 000", "3 000", "4 000", "4 000"]
+    - ["10 kg", "3 000", "300", "4 000", "400"]
+    - ["75 kg", "3 000", "40", "4 000", "53"]
+    - ["100 kg", "3 167", "32", "4 000", "40"]
+    - ["500 kg", "5 835", "11,67", "4 000", "8,00"]
+    - ["1 000 kg", "9 170", "9,17", "6 380", "6,38"]
+    - ["10 000 kg", "69 200", "6,92", "63 800", "6,38"]
+
+- id: u11
+  sida: "7"
+  sammanhang: "Bilagan, texten efter tabellen."
+  amnen: [arsavgift, minimiavgift, sma-producenter]
+  text: |-
+    Den som släpper ut minst betalar mest per kilo. Hos NPA betalar alla med upp till 75 kg om året samma belopp, 3 000 kronor. Hos TMR gäller det upp till omkring 627 kg, 4 000 kronor. Inom de spannen påverkar mängden inte avgiften alls, trots att avgiften enligt 5 kap. 6 § förordningen (2022:1274) ska beräknas med hänsyn till "den mängd förpackningar som producenten tillhandahåller på den svenska marknaden".
+    En producent med 10 kg betalar 300 kronor per kilo hos NPA och 400 kronor hos TMR. En producent med 10 ton betalar 6,92 respektive 6,38 kronor. Med en avgift som bara beräknas per kilo skulle alla betala samma kilopris, marginellt högre än dagens: omkring en procent hos NPA och under en halv procent hos TMR (punkt 5).

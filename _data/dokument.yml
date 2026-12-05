@@ -8,6 +8,13 @@
 # url              public copies only
 # privat           true for the private archive; such an entry has no url
 
+- key: kn-skrivelse-2026-11-24/kn-skrivelse-2026-11-24.pdf
+  sha256: 1cc4c0567a2d5315ddd1a356eb2a672481ffe69f0ec56f77a833093094c28c54
+  bytes: 239994
+  source_id: kn-skrivelse-2026-11-24
+  redacted: false
+  original_sha256: b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-skrivelse-2026-11-24/kn-skrivelse-2026-11-24.pdf
 - key: m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf
   sha256: ad6c68aa8561288dc2c1158bd9c37506937de667644afe094eaa62bed9994045
   bytes: 339070
@@ -624,6 +631,12 @@
   redacted: false
   original_sha256: 59156b94a5a7d4e8fa05bc824e06135a87919e96375fb30b81f2c01a7070d664
   url: https://filer.forpackningsavgifter.heterodox.se/nv-26-116359-bekraftelse/nv-26-116359-bekraftelse.pdf
+- key: kn-skrivelse-2026-11-24/kn-skrivelse-2026-11-24.pdf
+  sha256: b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd
+  bytes: 246268
+  source_id: kn-skrivelse-2026-11-24
+  redacted: false
+  privat: true
 - key: m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf
   sha256: 0574a058c66a5ef75605baa9eebd2877221f2aa0b490119c5faf46f5f1ba9765
   bytes: 339398
