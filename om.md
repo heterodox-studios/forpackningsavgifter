@@ -17,7 +17,7 @@ Webbplatsen görs av Edmund von der Burg för Heterodox AB, ett litet företag s
 
 ## Hur webbplatsen görs
 
-Texter och kod tas fram med hjälp av Claude, en AI-modell från Anthropic. Instruktionerna som arbetet följer finns i källkoden, i filen `CLAUDE.md`. Utdragen är ordagranna, och ni kan jämföra dem med källan genom länkarna på varje källsida.
+Claude, en AI-modell från Anthropic, arkiverar källorna, tar fram utdragen och kontrollerar att varje rad stämmer mot originalet, maskerar personuppgifter och bygger webbplatsen. Claude skriver också utkast till de beskrivande texterna, som raderna om var ett utdrag står, ordlistan och tidslinjen. Edmund von der Burg granskar och godkänner dem. Ståndpunkter, slutsatser och analys skrivs av Edmund von der Burg. Instruktionerna som arbetet följer finns i källkoden, i filen `CLAUDE.md`. Utdragen är ordagranna, och ni kan jämföra dem med källan genom länkarna på varje källsida.
 
 ## Fel och rättelser
 
