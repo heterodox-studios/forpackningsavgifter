@@ -16,9 +16,12 @@ layout: default
     {%- if k.url %}<dt>Original</dt><dd><a href="{{ k.url }}">{{ k.url | split: "/" | slice: 2 | first }}</a>{% if k.retrieved %} <span class="muted">(hämtad {{ k.retrieved | date: "%Y-%m-%d" }})</span>{% endif %}</dd>{% endif %}
     {%- if k.wayback %}<dt>Arkiverad</dt><dd><a href="{{ k.wayback }}">Internet Archive</a></dd>{% endif %}
     {%- assign kopior = site.data.dokument | where: "source_id", k.id -%}
+    {%- assign publika_kopior = kopior | where_exp: "d", "d.privat != true" -%}
+    {%- for d in publika_kopior -%}
+      <dt>Ladda ned</dt><dd><a href="{{ site.store_url | append: d.key }}">{{ d.key | split: "/" | last }}</a>{% if d.redacted %} (personuppgifter maskerade){% endif %}</dd>
+    {%- endfor -%}
     {%- for d in kopior -%}
-      {%- if d.privat -%}<dt>Kopia</dt><dd>Arkiverad hos Heterodox AB och lämnas ut på begäran. sha256 <code>{{ d.sha256 }}</code></dd>
-      {%- else -%}<dt>Kopia</dt><dd><a href="{{ d.url }}">{{ d.key | split: "/" | last }}</a>{% if d.redacted %} (maskerad){% endif %}</dd>{%- endif -%}
+      {%- if d.privat -%}<dt>Original</dt><dd>Arkiverat hos Heterodox AB{% if publika_kopior.size == 0 %} och lämnas ut på begäran{% endif %}. sha256 <code>{{ d.sha256 }}</code></dd>{%- endif -%}
     {%- endfor -%}
     <dt>Återges</dt><dd>{% if k.omfattning == "hel" %}i sin helhet{% else %}i urval{% endif %}{% if page.utdrag.size == 0 %} · inga avsnitt ur handlingen återges här{% endif %}</dd>
     {%- if k.sha256 %}<dt>SHA-256</dt><dd><code class="hash">{{ k.sha256 }}</code></dd>{% endif %}
