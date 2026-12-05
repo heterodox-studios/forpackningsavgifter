@@ -1,26 +1,148 @@
 - id: u01
   sida: "1"
-  sammanhang: "Naturvårdsverkets handläggare den 28 augusti 2026, svar på frågan om skrivelsen kan flyttas till NV-26-022147."
-  amnen: [provning-och-tillsyn]
+  sammanhang: "Heterodox AB:s e-post den 17 augusti 2026 till handläggaren, med kopia till enhetschefen: frågor om vad som händer med skrivelsen."
+  amnen: [handlaggning]
   text: |-
+    Hej Nina (och Maria),
+    Den 6 augusti skickade jag in en skrivelse om Plaståtervinning i
+    Wermlands ansökan i ärende NV-26-022147. Registrator har idag meddelat
+    att den lagts upp som ett eget ärende, NV-26-084512, med en hänvisning
+    till ansökningsärendet.
+    Jag har några frågor om vad som händer med den nu.
+    Går det att flytta över skrivelsen till NV-26-022147? Den handlar bara
+    om den ansökan, och min tanke var att den skulle ligga tillsammans med
+    resten av materialet där. Jag antar att det var registrator som gjorde
+    bedömningen vid diarieföringen, och att det är ni som avgör var den
+    hör hemma.
+    Om den blir kvar i sitt eget ärende — kommer den ändå att läsas och
+    vägas in när ni tar ställning till ansökan?
+    Kommer NV-26-084512 (om skrivelsen inte flyttas) att stängas med ett
+    svar till mig, eller ligga kvar öppet tills ansökan är klar?
+    Kan ni säga något om hur och när PiW får se skrivelsen? Jag frågar av
+    två skäl: dels tycker jag att de bör känna till något som rör deras
+    egen ansökan, dels behöver de tid att svara på den om det behövs, så
+    att ansökan inte blir liggande på grund av min upplysning. Jag ber
+    inte om något svar på sakfrågan — den hör hemma i beslutet.
+    Tack på förhand!
+
+- id: u02
+  sida: "1"
+  sammanhang: "Handläggarens svar den 28 augusti 2026 på frågan om skrivelsen kan flyttas till NV-26-022147."
+  amnen: [provning-och-tillsyn, handlaggning]
+  text: |-
+    Hej Edmund
+    Ursäkta att vårt svar har dröjt!
     Naturvårdsverket bedömer inte, inom ramen för sitt utredningsansvar (se 23 § förvaltningslagen) att det material som du har gett in till myndigheten och som nu finns i ärende dnr NV-26-084512 ska läggas upp i dnr NV-26-022147 och kommuniceras med Plaståtervinning i Wermland (jfr 25 § förvaltningslagen) . Din skrivelse kommer således att ligga kvar i dnr NV-26-084512.
     Hur vi kommer att hantera ditt ärende med dnr NV-26-084512 kommer att kommuniceras med dig. Vi kan i nuläget inte bedöma vad som kommer att kommuniceras eller när.
 
-- id: u02
-  sida: "3–4"
-  sammanhang: "Enhetschefens svar den 11 september 2026. Svaren är inskrivna under Heterodox AB:s tre frågor av den 31 augusti; frågorna citeras här med svaren."
-  amnen: [provning-och-tillsyn]
+- id: u03
+  sida: "2"
+  sammanhang: "Heterodox AB:s e-post den 31 augusti 2026: tre frågor och en synpunkt på utredningsansvaret enligt 23 § förvaltningslagen."
+  amnen: [provning-och-tillsyn, handlaggning]
   text: |-
+    Hej Nina,
+    Tack för dina mejl på fredag.
+    Jag har tre frågor och därefter en synpunkt.
+    Frågorna:
+    * Kommer skrivelsen att ingå i underlaget för prövningen i NV-26-022147? Ja eller nej räcker, båda svaren är till hjälp för mig.
+    * Finns hänvisningen till NV-26-084512 registrerad även i NV-26-022147?
+    * Jag förstår att ni ännu inte kan säga vad eller när. Kan jag ändå räkna med att höra från er om NV-26-084512 innan ansökan i NV-26-022147 avgörs?
+    Om den andra frågan: jag ställde den till registrator den 17 augusti men har inte fått svar. På diariekortet för NV-26-084512 nämns NV-26-022147 inte alls — ärendemeningen anger ansökan om godkännande utan ärendenummer, och kommentarsfältet är tomt. Jag befarar därför att en sökning på NV-26-022147 inte ger träff på skrivelsen. Om numret inte är registrerat i något av ärendena vore jag tacksam om det kunde föras in, så att ärendena går att hitta från varandra.
+    Så till synpunkten. Ni hänvisar till ert utredningsansvar enligt 23 § förvaltningslagen. Jag läser bestämmelsen på ett annat sätt och redovisar det här, om det skulle ge anledning att tänka om.
+    I 23 § står att en myndighet ska se till att ett ärende blir utrett i den omfattning som dess beskaffenhet kräver. Vad som krävs i ett godkännandeärende framgår av 5 kap. 20 § förordningen (2022:1274): godkännande får bara ges till en organisation som kan antas uppfylla bland annat 5 kap. 5 och 6 §§ — att producenter oavsett storlek ska kunna fullgöra skyldigheten i 4 kap. 1 § utan villkor som diskriminerar någon producent, och att förpackningsavgiften ska beräknas med hänsyn till den mängd producenten tillhandahåller på den svenska marknaden. Hur mycket som behöver utredas styrs alltså av vad ni måste kunna anta, och skrivelsen gäller båda dessa punkter direkt: den handlar om en avgiftskomponent som bestäms utan att mängden inverkar, och om vad den innebär för producenter av olika storlek. Vad som är material av betydelse för beslutet är dessutom något man kommer fram till genom utredningen. Det är inte ett krav för att materialet ska få ingå i den.
+    Att material från en enskild kan ingå i utredningen framgår av 26 §. Där står att myndigheten inom ramen för sitt utredningsansvar enligt 23 § kan begära ett yttrande från en annan myndighet eller från någon enskild. Sådant material hör alltså hemma i ett ärende. Hade ni begärt ett yttrande är det detta jag hade skickat in. Det enda som skiljer min skrivelse från ett sådant yttrande är att ni inte bett om den, och jag menar inte att ni borde ha gjort det. Men jag ser inte varför det skulle utesluta den.
+    Det får störst betydelse i ett ärende som detta. NV-26-022147 har bara en part. Godkännandet bestämmer samtidigt villkoren för de producenter som enligt 4 kap. 1 § är skyldiga att anlita en godkänd organisation, och de är inte parter i ärendet. I ett ärende där ingen part har ett motsatt intresse tycker jag att sakligheten (5 § andra stycket förvaltningslagen) kräver att det framgår direkt av ansökningsärendet att sådan information kommit in — oavsett vad ni sedan anser om den.
+    Var en handling diarieförs bestämmer ni. Men skrivelsen kom till för att ansökan i NV-26-022147 finns, och den handlar inte om något annat: den bygger på handlingar i det ärendet, den gäller en fråga som ska prövas där, och jag hade inte skrivit den om ansökan inte funnits. Att den ändå ligger för sig själv tycker jag verkar konstigt. Följden blir också att skrivelsen kan bli svår att hitta för den som läser akten i NV-26-022147 — det handlar inte om hur mycket vikt ni lägger vid den, utan om att den alls går att se för den som senare tar del av ansökningsärendet.
+    Tack på förhand!
+
+- id: u04
+  sida: "3"
+  sammanhang: "Enhetschefens e-post den 4 september 2026."
+  amnen: [handlaggning]
+  text: |-
+    Hej Edmund,
+    Jag vill bekräfta att ditt mail kommit fram och att du kommer att få en återkoppling från oss på det. Jag ber om förståelse för att vi inte hunnit det under veckan.
+
+- id: u05
+  sida: "3"
+  sammanhang: "Enhetschefens svar den 11 september 2026."
+  amnen: [provning-och-tillsyn, handlaggning]
+  text: |-
+    Hej Edmund,
+    Nedan ser du svar på dina tre frågor nedan. Se våra svar i gult i ditt mail nedan.
     Vi har läst dina efterföljande synpunkter rörande tolkningen av 23 § förvaltningslagen i detta fall. Vi står fast vid vår bedömning av utredningsansvaret, se vårt tidigare mailsvar den 28 augusti.
+  relaterat: [u06]
+
+- id: u06
+  sida: "4"
+  sammanhang: "Enhetschefens svar den 11 september 2026, inskrivna under Heterodox AB:s tre frågor av den 31 augusti. I e-posten är svaren markerade med gult."
+  amnen: [provning-och-tillsyn, handlaggning]
+  text: |-
     * Kommer skrivelsen att ingå i underlaget för prövningen i NV-26-022147? Ja eller nej räcker, båda svaren är till hjälp för mig.
     Nej.
     * Finns hänvisningen till NV-26-084512 registrerad även i NV-26-022147?
     Nej.
-  relaterat: [u01]
+    * Jag förstår att ni ännu inte kan säga vad eller när. Kan jag ändå räkna med att höra från er om NV-26-084512 innan ansökan i NV-26-022147 avgörs?
+    Vi kan inte ge några besked i frågan om NV-26-084512 kommer att behandlas innan ansökan i NV-26-022147. I övrigt hänvisar vi till tidigare mailsvar till dig den 28 augusti, dvs hur och när vi kommer att hantera ärende NV-26-084512 kommer att kommuniceras med dig
+  relaterat: [u05]
 
-- id: u03
-  sida: "6"
-  sammanhang: "Enhetschefens svar den 5 oktober 2026 på påminnelsen samma dag, andra stycket."
-  amnen: [provning-och-tillsyn]
+- id: u07
+  sida: "5–6"
+  sammanhang: "Heterodox AB:s e-post den 18 september 2026: begäran om beslut i NV-26-084512, och åtta frågor."
+  amnen: [provning-och-tillsyn, arsavgift, likabehandling, handlaggning]
   text: |-
+    Hej Maria,
+    Tack för dina svar den 11 september.
+    Den 6 augusti skickade jag in en skrivelse som bad om två saker i ärende NV-26-022147: att ansökan kompletteras med uppgifter om den fasta årsavgiften — hur den bestäms och vilka kostnader den ska täcka — och att bedömningen enligt 5 kap. 20 § omfattar den volymoberoende komponenten, med skäl i beslutet.
+    Jag begärde inget beslut. Jag räknade med att ni skulle ta ställning till frågorna i beslutet om ansökan.
+    Så blir det inte. Skrivelsen ingår inte i underlaget, och det finns ingen hänvisning till den från NV-26-022147. Då är NV-26-084512 det enda stället där ni kan ta ställning till den.
+    Jag ber därför att ni i NV-26-084512 fattar beslut om min begäran att skrivelsen ska ingå i underlaget för prövningen i NV-26-022147. Om ni anser att något beslut inte ska fattas, ber jag er skriva det och säga varför.
+    Det brådskar. Skrivelsen gäller frågor som ska bedömas i en prövning som pågår nu. Behandlar ni NV-26-084512 först när ansökan är avgjord, har skrivelsen i praktiken inte behandlats alls, oavsett vad som då sägs om den. Det anser jag inte är godtagbart. Ett ärende ska handläggas så snabbt som möjligt utan att rättssäkerheten eftersätts (9 § förvaltningslagen), och här avgör tidpunkten om handläggningen får någon verkan.
+    Jag ber om beslut, eller om ert besked enligt ovan, snarast och senast den 2 oktober 2026, och i vart fall innan ansökan avgörs. Om det inte går ber jag er säga varför och när jag kan vänta mig besked (jfr 11 § förvaltningslagen).
+    Jag ber inte om att ni ska hålla med mig. Anser ni att avgiftsstrukturen uppfyller kraven räcker det att det står i beslutet, med den grund ni stöder er på. Det förutsätter att skrivelsen läses, men inte mer än så. Då är frågan prövad och jag kan förhålla mig till svaret.
+    Det skulle också hjälpa mig om beslutet, eller ert svar, tar upp följande. Korta svar räcker.
+    1. Känner de som bereder ansökan i NV-26-022147, och den som ska fatta beslut i ärendet, till skrivelsen och bilagan?
+    2. Har de läst dem?
+    3. Vem bestämde att skrivelsen inte ska ingå i underlaget i NV-26-022147 — de som bereder ärendet, den som ska fatta beslut i det, eller någon annan, till exempel vid registreringen? Vilken funktion det var räcker, jag behöver inget namn.
+    4. Uppfattar ni att skrivelsen gäller frågan om den avgiftsstruktur som Plaståtervinning i Wermland AB ansökt om kan antas uppfylla 5 kap. 5 och 6 §§ förordningen (2022:1274) och artikel 46.5 i förordning (EU) 2025/40, som kräver likabehandling av producenter oavsett storlek utan oproportionell börda för producenter av små mängder? Om ni uppfattar skrivelsen på något annat sätt vill jag gärna veta hur.
+    5. Kommer de frågor skrivelsen tar upp att bedömas innan eller när ansökan avgörs, med eller utan stöd av skrivelsen? Det gäller dels hur den fasta årsavgiften bestäms och vilka kostnader den ska täcka, dels om den volymoberoende komponenten kan antas uppfylla 5 kap. 5 och 6 §§ och artikel 46.5.
+    6. Om svaret på fråga 5 är nej: vad är skälet? Vilka av följande stämmer?
+    a) Frågorna är redan tillräckligt utredda i NV-26-022147.
+    b) Frågorna har inte betydelse för prövningen enligt 5 kap. 20 §.
+    c) Avgiftsstrukturen granskas i stället inom tillsynen, efter ett godkännande. d) Material från någon som inte är part beaktas inte i ett ansökningsärende. e) Något annat skäl, och i så fall vilket.
+    7. Oavsett svaret på fråga 5: bygger er syn på den fasta årsavgiften, helt eller delvis, på att en liknande avgiftskonstruktion redan förekommer hos godkända organisationer eller har godtagits tidigare? Om ja, vilket stöd i regelverket har ni för att den jämförelsen kan ligga till grund för bedömningen?
+    8. Ger en sökning på NV-26-022147 i diariet träff på NV-26-084512? Jag undrar både för er egen del och för en
+    utomstående som begär ut handlingarna i ansökningsärendet.
+    Tack på förhand!
+
+- id: u08
+  sida: "6"
+  sammanhang: "Heterodox AB:s påminnelse den 5 oktober 2026."
+  amnen: [handlaggning]
+  text: |-
+    Hej Maria,
+    Jag har inte fått något svar på mitt mejl den 18 september, där jag bad om ett beslut i NV-26-084512, eller ett besked om varför inget beslut fattas, senast den 2 oktober.
+    Kan du senast fredag den 9 oktober säga när jag kan vänta mig svaret? Om ni inte avser att fatta något beslut, eller inte kommer att göra det innan ansökan i NV-26-022147 avgörs, ber jag er skriva det och säga varför.
+
+- id: u09
+  sida: "6"
+  sammanhang: "Enhetschefens svar den 5 oktober 2026."
+  amnen: [handlaggning]
+  text: |-
+    Hej Edmund,
+    Tack för ditt mail. Vi har tagit del av ditt mail från 18 september och kommer att återkoppla till dig gällande dina frågor så snart vi kan.
     Du haft efterfrågat ett beslut. Vi hanterar ditt ärende. Vi kan i nuläget inte säga när ett eventuellt beslut kommer. Vi kan inte heller svara på om det kommer ett beslut i detta ärende före eller efter beslutet kopplat till ansökan om att bedriva en godkänd producentansvarsorganisation.
+
+- id: u10
+  sida: "7"
+  sammanhang: "Heterodox AB:s e-post den 9 november 2026, efter beslutet i NV-26-022147: tre frågor om vad som prövades."
+  amnen: [provning-och-tillsyn, handlaggning]
+  text: |-
+    Hej Maria,
+    Ni fattade beslut i NV-26-022147 den 26 oktober, och jag har fått beslutet maskat. Maskningen är så omfattande att jag inte kan se vad ni prövade eller vad som var skälen till avslaget.
+    Mitt intresse gäller förpackningsavgifterna, och därför har jag följande frågor. De motsvarar fråga 5 i mitt mejl den 18 september, som nu kan besvaras i efterhand:
+    1. Prövade ni i NV-26-022147 om bolaget kan antas uppfylla 5 kap. 5 § förordningen (2022:1274)?
+    2. Prövade ni om bolaget kan antas uppfylla 5 kap. 6 §?
+    3. Var 5 § eller 6 § ett av skälen till avslaget?
+    Ett ja eller nej räcker. Mina övriga frågor från den 18 september står kvar.
+  anmarkning: "Under underskriften står ett telefonnummer. Det återges inte."

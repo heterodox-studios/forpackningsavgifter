@@ -1,30 +1,74 @@
 - id: u01
   sida: "1"
-  sammanhang: "Under rubriken ”Beslut”."
-  amnen: [provning-och-tillsyn]
+  sammanhang: "Under rubriken ”Beslut”. Beslutet har rubriken ”Fråga om ingivna handlingar ska tillföras ärende om godkännande av en producentansvarsorganisation”."
+  amnen: [provning-och-tillsyn, handlaggning]
   text: |-
     Naturvårdsverket beslutar att avsluta ärendet.
 
 - id: u02
+  sida: "1–2"
+  sammanhang: "Under rubriken ”Bakgrund”."
+  amnen: [handlaggning]
+  text: |-
+    Edmund von der Burg inkom den 6 augusti 2026 till Naturvårdsverket med skrivelser som i huvudsak berör beräkningen av den förpackningsavgift som en producentansvarsorganisation ska ta ut från en producent enligt 5 kap. 6 § förordningen (2022:1274) om producentansvar för förpackningar. Edmund von der Burg har i ingivna skrivelser bl.a. redogjort för avgifternas effekt vid olika volymer och har uppgivit att han vill att de aktuella handlingarna registreras i Naturvårdsverkets ärende NV-26-022147, som rör en ansökan om godkännande av producentansvarsorganisation. Han har framfört att han vill att handlingarna ska ingå i underlaget för prövningen i ärende NV-26-022147 och vill att dessa kommuniceras med sökanden i det ärendet. Han vill även att Naturvårdsverket ska be sökanden komplettera sin ansökan i ärende NV-26-022147 med närmare uppgifter om den fasta årsavgiften.
+    Efter att Naturvårdsverket meddelat Edmund von der Burg att hans ingivna handlingar inte kommer att registreras i Naturvårdsverkets ärende NV-26-022147 och inte kommuniceras med sökanden har Edmund von der Burg ställt en rad frågor till Naturvårdsverket samt begärt ett beslut i ärendet. Han har bl.a. frågat om de som bereder ansökan om godkännande känner till hans skrivelse och har läst den och vem eller vilka (funktioner räcker) som bestämde att hans skrivelse inte skulle ingå i det ärendet. Han undrar också om de frågor skrivelsen tar upp kommer att bedömas innan eller när ansökan avgörs samt har närmare frågor om hur den fasta årsavgiften bestäms.
+    Han undrar också om en sökning på NV-26-022147 i diariet ger träff på NV-26-084512.
+  anmarkning: "Avsnittet löper över sidbrytningen mellan sidan 1 och 2."
+
+- id: u03
+  sida: "2"
+  sammanhang: "Under rubriken ”Aktuella bestämmelser”: beslutet återger 23 och 25 §§ förvaltningslagen och 5 kap. 17 § förordningen (2022:1274)."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Förvaltningslagen (2017:900)
+    23 § En myndighet ska se till att ett ärende blir utrett i den omfattning som dess beskaffenhet kräver.
+    En enskild part som inleder ett ärende ska medverka genom att så långt som möjligt ge in den utredning som parten vill åberopa till stöd för sin framställning.
+    Om det behövs ska myndigheten genom frågor och påpekanden verka för att parten förtydligar eller kompletterar framställningen.
+    25 §
+    Innan en myndighet fattar ett beslut i ett ärende ska den, om det inte är uppenbart obehövligt, underrätta den som är part om allt material av betydelse för beslutet och ge parten tillfälle att inom en bestämd tid yttra sig över materialet. Myndigheten får dock avstå från sådan kommunikation, om
+    1. ärendet gäller anställning av någon och det inte är fråga om prövning i högre instans efter överklagande,
+    2. det kan befaras att det annars skulle bli avsevärt svårare att genomföra beslutet, eller
+    3. ett väsentligt allmänt eller enskilt intresse kräver att beslutet meddelas omedelbart.
+    Myndigheten bestämmer hur underrättelse ska ske. Underrättelse får ske genom delgivning.
+    Underrättelseskyldigheten gäller med de begränsningar som följer av 10 kap. 3 § offentlighets- och sekretesslagen
+    Förordningen (2022:1274) om producentansvar för förpackningar 5 kap. 17 §
+    Frågor om godkännande av en producentansvarsorganisation prövas av Naturvårdsverket.
+
+- id: u04
+  sida: "2"
+  sammanhang: "Under rubriken ”Skäl”, första stycket."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Naturvårdsverket beslutar i ärenden om godkännande av en producentansvarsorganisation, se 5 kap. 17 § förordningen (2022:1274) om producentansvar för förpackningar. Det framgår av 5 kap. 20 § i nämnda förordning att ett av de krav som ställs på producentansvarsorganisation är att den ska antas kunna uppfylla kravet i 5 kap. 6 § som rör beräkningen av förpackningsavgiften.
+
+- id: u05
   sida: "2–3"
   sammanhang: "Under rubriken ”Skäl”, andra stycket."
   amnen: [provning-och-tillsyn]
   text: |-
     Naturvårdsverket ska se till att de ärenden som myndigheten handlägger, b.la dylika ärenden om godkännande av en producentansvarsorganisation, blir utredda i den omfattning som dess beskaffenhet kräver ( se 23 § förvaltningslagen (2017:900). Naturvårdsverket förfogar över sin utredningsskyldighet och gör självständigt en bedömning av vilka handlingar som är relevanta att kommunicera med parter i ärenden (se 25 § förvaltningslagen). Naturvårdsverket har i det aktuella fallet bedömt att det inte finns skäl att registrera de av Edmund von der Burg ingivna handlignarna i ärendet NV-26-022147 eller att kommunicera dessa med sökanden i det ärendet. Naturvårdsverket har inte heller funnit skäl att be sökanden komplettera sin ansökan i ärende NV-26-022147 med närmare uppgifter om den fasta årsavgiften. Det är ärendets handläggare som i egenskap av ansvarig för beredningen av ärendet, som tar beslut i dylika frågor. När det gäller de nu aktuella frågorna har avstämning även skett med jurist på Naturvårdsverket. Såväl handläggare som jurist har tagit del av Edmund von der Burgs handlingar i ärende NV-26-084512. Naturvårdsverket har vidare bedömt att de båda ärendena NV-26-022147 och NV-26-084512 får betraktas som fristående från varandra och att de inte ska ha något samband i diariet.
-  relaterat: [u03]
+  relaterat: [u06]
 
-- id: u03
+- id: u06
   sida: "3"
   sammanhang: "Under rubriken ”Skäl”, tredje stycket."
   amnen: [provning-och-tillsyn, avgift-per-kg]
   text: |-
     Generellt kan informeras om att när Naturvårdsverket gör en bedömning av om ett godkännande får ges till en producentansvarsorganisation så ska myndigheten bl.a. göra en bedömning av om sökanden kan antas uppfylla kravet i 5 kap 6 § i förpackningsförordningen som rör beräkningen av förpackningsavgiften. I nu aktuellt ärende NV-26-022147 om godkännande av en producentansvarsorganisation så avslogs ansökan i beslut den 2026-10-26 redan på andra grunder och det fanns därmed inte skäl att göra en prövning av om sökanden kunde antas uppfylla 5 kap. 6 § i förpackningsförordningen.
-  relaterat: [u02, u04]
+  relaterat: [u05, u07]
 
-- id: u04
+- id: u07
   sida: "3"
   sammanhang: "Under rubriken ”Skäl”, fjärde stycket."
   amnen: [provning-och-tillsyn, avgift-per-kg, avgiftssattning]
   text: |-
     5 kap. 6 § i förpackningsförordningen tydliggör att en producentansvarsorganisationen ska ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden vid beräkning av förpackningsavgiften. Detaljerna i hur en producentansvarsorganisationen, utifrån en sådan hållpunkt som 5 kap. 6 § anger, sedan beräknar förpackningsavgiften är ingenting som Naturvårdsverket ställer upp närmare krav för.
-  relaterat: [u03]
+  relaterat: [u06]
+
+- id: u08
+  sida: "3"
+  sammanhang: "Beslutets sista stycke och uppgiften om vilka som deltog i beslutet."
+  amnen: [handlaggning]
+  text: |-
+    Naturvårdsverket finner med det ovan sagda inte skäl att vidta ytterligare åtgärder med anledning av ärendet, som därmed avslutas.
+    Beslutet har fattats av enhetschef Elin Hagberg efter föredragning av handläggare Nina Avdagic Lam. I beslutet har även jurist Lisa Grill deltagit.

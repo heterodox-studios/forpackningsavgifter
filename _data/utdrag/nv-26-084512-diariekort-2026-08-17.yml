@@ -1,0 +1,32 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Diariekortets huvud, utskrivet den 17 augusti 2026. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
+  amnen: [handlaggning]
+  text: |-
+    Diariekort 2026-08-17
+    Ärendemening: Upplysning i ärende gällande ansökan om godkännande som producentansvarsorganisation
+  tabell:
+    - [Fält, Uppgift]
+    - [Processtillhörighet, 4.2.04 Hantera externa frågor]
+    - [Ärendenr, NV-26-084512]
+    - ["Registrerat:", "2026-08-07"]
+    - ["Startat:", "2026-08-07"]
+    - ["Sekretess:", Ingen sekretess]
+    - ["Avdelning:", ""]
+    - ["Enhet:", ""]
+    - ["Ansvarig:", Nina Avdagic Lam]
+    - ["Status:", Öppet]
+    - ["Avslutat:", ""]
+    - ["Kommentar:", ""]
+  anmarkning: "Fälten Avdelning, Enhet, Avslutat och Kommentar är tomma på diariekortet."
+
+- id: u02
+  sida: "1"
+  sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
+  amnen: [handlaggning]
+  text: |-
+    Nr Datum Riktn. Avsändare/Mottagare Beskrivning
+  tabell:
+    - [Nr, Datum, Riktn., Avsändare/Mottagare, Beskrivning]
+    - ["0001", "2026-08-06", IN, Heterodox AB, Upplysning i ärende]
+  lankar: [nv-26-084512-upplysning]

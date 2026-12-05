@@ -1,0 +1,46 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Diariekortets huvud, utskrivet den 5 oktober 2026. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
+  amnen: [handlaggning]
+  text: |-
+    Diariekort 2026-10-05
+    Ärendemening: Upplysning i ärende gällande ansökan om godkännande som producentansvarsorganisation
+  tabell:
+    - [Fält, Uppgift]
+    - [Processtillhörighet, 4.2.04 Hantera externa frågor]
+    - [Ärendenr, NV-26-084512]
+    - ["Registrerat:", "2026-08-07"]
+    - ["Startat:", "2026-08-07"]
+    - ["Sekretess:", Ingen sekretess]
+    - ["Avdelning:", ""]
+    - ["Enhet:", ""]
+    - ["Ansvarig:", Nina Avdagic Lam]
+    - ["Status:", Öppet]
+    - ["Avslutat:", ""]
+    - ["Kommentar:", ""]
+  anmarkning: "Fälten Avdelning, Enhet, Avslutat och Kommentar är tomma på diariekortet."
+
+- id: u02
+  sida: "1"
+  sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
+  amnen: [handlaggning]
+  text: |-
+    Nr Datum Riktn. Avsändare/Mottagare Beskrivning
+  tabell:
+    - [Nr, Datum, Riktn., Avsändare/Mottagare, Beskrivning]
+    - ["0001", "2026-08-06", IN, Heterodox AB, "Upplysning i ärende"]
+    - ["0002", "2026-08-28", IN, Heterodox AB, "Fråga om skrivelse har registrerats"]
+    - ["0003", "2026-08-28", UT, Heterodox AB, "Andra svaret 28 augusti 2026"]
+    - ["0004", "2026-08-28", UT, Heterodox AB, "Första svaret 28 augusti 2026"]
+    - ["0005", "2026-08-28", IN, Heterodox AB, "Fråga 17 augusti 2026 om att flytta handlingar i ärende NV-26-084512 till NV-26-022147 m.m."]
+    - ["0006", "2026-08-28", IN, Heterodox AB, "Fråga 25 augusti 2026"]
+    - ["0007", "2026-08-17", IN, Heterodox AB, "Följdfrågor 17 augusti 2026"]
+    - ["0009", "2026-09-04", IN, Heterodox AB, "Följdfrågor 31 augusti 2026"]
+    - ["0010", "2026-09-04", UT, Heterodox AB, "Statusåterkoppling 4 september 2026"]
+    - ["0011", "2026-09-10", IN, Heterodox AB, "Upplysning gällande ansökan om godkännande som producentansvarsorganisation, Plaståtervinning i Wermland AB"]
+    - ["0012", "2026-09-11", UT, Heterodox, "Svar på frågor från 31 augusti 2026"]
+    - ["0013", "2026-09-18", IN, Heterodox, "Kompletterande frågor 18 september 2026"]
+    - ["0014", "2026-10-05", IN, Heterodox AB, "Begäran om återkoppling"]
+    - ["0015", "2026-10-05", UT, Heterodox AB, "Återkoppling 5 oktober 2026"]
+  anmarkning: "Nummer 0008 finns inte på diariekortet. Enligt registrators besked den 6 oktober 2026 är handlingen makulerad på grund av dubbelregistrering."
+  lankar: [nv-26-084512-upplysning, nv-26-084512-epost-inlamnande, nv-26-084512-epost-inlamnande, nv-26-084512-epost, nv-26-084512-epost, "", nv-26-084512-epost-inlamnande, nv-26-084512-epost, nv-26-084512-epost, nv-26-084512-epost-rattelse, nv-26-084512-epost, nv-26-084512-epost, nv-26-084512-epost, nv-26-084512-epost]
