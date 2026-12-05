@@ -1,0 +1,172 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Bilaga Y till Heterodox AB:s komplettering i mål M 6211-26 den 10 september 2026: rubriken och inledningen."
+  amnen: [publicering, provning-och-tillsyn]
+  text: |-
+    NPA:s villkor enligt fyra källor
+    Bilaga Y till komplettering i mål M 6211-26
+    Denna bilaga ställer NPA:s egna uppgifter om anslutningens villkor bredvid varandra. Uppgifterna är hämtade från fyra håll och redovisas i tidsordning: det NPA uppgav till Naturvårdsverket i ansökan om godkännande 2023, det NPA publicerar på npa.se, det avtalspaket en sökande får för undertecknande, och de besked NPA:s producentservice lämnat på fråga. Samtliga celler återger källan ordagrant. Där en källa inte innehåller någon uppgift i frågan anges —.
+    Den första källan är från juni 2023 och avser inte dagens lydelse. Den är med av två skäl: den visar vad myndigheten har fått veta, och den säger i två avseenden mer än det NPA någonsin har publicerat. De tre följande avser villkoren som de gäller i dag.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Bilaga Y, avsnittet ”Källorna”."
+  amnen: [publicering, provning-och-tillsyn]
+  text: |-
+    Källorna
+  tabell:
+    - ["", "Vad det är", "Bilaga", "Datum"]
+    - ["A. Till myndigheten", "NPA, bilaga 4 till ansökan om godkännande, s. 18–19 av 29", "T", "2023-06-12"]
+    - ["", "Naturvårdsverkets besked om vad som maskats vid utlämnandet", "S", "2026-07-31"]
+    - ["B. Publicerat", "NPA:s avgiftssida på npa.se, arkiverad utskrift", "U", "2023-12-04"]
+    - ["", "NPA:s avgiftssida på npa.se, utskrift", "V", "2026-09-04"]
+    - ["", "Förpackningsavgifter, version 20260608-01, publicerad på npa.se 2026-06-16", "W", "2026-06-16"]
+    - ["C. Avtalspaketet", "Anslutningsavtal med bilaga 1; Allmänna villkor", "O", "2026-09-03"]
+    - ["", "Förpackningsavgifter, version 20251124-01, som den lämnades med avtalet", "P", "2026-09-03"]
+    - ["", "Instruktioner v23 samt Gröna Punkten-instruktionerna", "Q", "2026-09-03"]
+    - ["D. På fråga", "E-postväxling med NPA:s producentservice", "X", "2026-09-02–08"]
+
+- id: u03
+  sida: "2"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [publicering, provning-och-tillsyn]
+  text: |-
+    Handlingarna under A är inte publicerade. De finns hos Naturvårdsverket som en del av NPA:s ansökan om godkännande och lämnades ut till oss efter begäran i ärende NV-26-080836, delvis maskade. Naturvårdsverket har angett vad som maskats: "avtalsvillkor så som avtalstider och uppsägningstider, villkor vid felaktig redovisning av volymer, villkor vid höjning av avgifter och förtid upphörande av avtal", med stöd av 30 kap. 23 § offentlighets- och sekretesslagen (bilaga S).
+    Avtalspaketet är det som presenterades för Heterodox AB i signeringsflödet den 3 september 2026 (bilaga N). E-postväxlingen fördes av bolaget före undertecknande; avtalet är fortfarande inte undertecknat.
+
+- id: u04
+  sida: "2"
+  sammanhang: "Bilaga Y, avsnittet ”1. Årsavgiften”."
+  amnen: [arsavgift, publicering]
+  text: |-
+    1. Årsavgiften
+  tabell:
+    - ["Källa", "Ordalydelse"]
+    - ["A. Till myndigheten (T)", "\"Alla producenter betalar en årsavgift på 2 500 kronor, där också licensavgift för Gröna Punkten inkluderas.\""]
+    - ["B. Publicerat (V)", "\"Alla producenter betalar en årsavgift på 2 500 kronor. Därefter tillkommer förpackningsavgifter baserade på redovisade kilo. Alla priser på denna sida anges exklusive moms.\""]
+    - ["B. Publicerat (W)", "— (den publicerade taxan innehåller ingen uppgift om årsavgift; den upptar kilopriser per materialslag)"]
+    - ["C. Avtalspaketet (P)", "\"Alla producenter betalar en årsavgift på 2 500 kronor.\""]
+    - ["", "Allmänna villkor punkt 17 (O): \"Producenten ska erlägga en årsavgift samt förpackningsavgifter för respektive materialslag liksom andra avgifter. Vid var tid gällande avgifter framgår på NPA:s webbplats, npa.se.\""]
+    - ["D. På fråga (X)", "På frågan om årsavgiften avser kalenderår eller år från anslutningen, och om hela avgiften tas ut vid anslutning under året: \"Årsavgiften gäller för hela 2026 så hela årsavgiften betalas.\""]
+
+- id: u05
+  sida: "2"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [arsavgift, publicering]
+  text: |-
+    Ingen av källorna innehåller någon regel om proportionering för del av kalenderår.
+
+- id: u06
+  sida: "3"
+  sammanhang: "Bilaga Y, avsnittet ”2. Vad årsavgiften innehåller”."
+  amnen: [arsavgift, grona-punkten]
+  text: |-
+    2. Vad årsavgiften innehåller
+  tabell:
+    - ["Källa", "Ordalydelse"]
+    - ["A. Till myndigheten (T)", "\"Alla producenter betalar en årsavgift på 2 500 kronor, där också licensavgift för Gröna Punkten inkluderas.\""]
+    - ["B. Publicerat (U, V, W)", "— (varumärket Gröna Punkten nämns inte på avgiftssidan, vare sig i utskriften 2026-09-04 eller i den arkiverade utskriften 2023-12-04, och inte heller i den publicerade taxan)"]
+    - ["C. Avtalspaketet (P)", "\"Årsavgift inkluderar licensavgift för Gröna punkten.\""]
+    - ["", "Allmänna villkor punkt 8 (O): \"Under förutsättningen att NPA har licensrätt till det registrerade figurvarumärket 'Gröna Punkten' i Sverige, erhåller Producenten genom ingående av Anslutningsavtalet en icke exklusiv licens till att använda varumärket 'Gröna Punkten', enligt Instruktioner. En administrativ avgift tas ut för NPA:s upplåtelse av licensen.\""]
+    - ["", "Instruktioner § 5.2.1 (Q): \"Som ansluten kund till Näringslivets Producentansvar ingår licensavgiften för Gröna Punkten i årsavgiften som du betalar till oss.\""]
+    - ["", "Gröna Punkten-instruktionerna § 3.2 (Q): \"Licensavgiften för användning av Varumärket är 500 (femhundra) kronor per år (exklusive mervärdesskatt).\""]
+    - ["D. På fråga (X)", "\"Det går att ta bort liscensen för Gröna punkten och avigften blir då 2000SEK. Detta betyder dock att ni inte får använda er av Gröna punkten.\""]
+  anmarkning: "”Näringslivets Producentansvar” i det återgivna citatet är Näringslivets Producentansvar i Sverige AB (559420-2391), NPA."
+
+- id: u07
+  sida: "3"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [arsavgift, grona-punkten]
+  text: |-
+    Ingen av handlingarna i avtalspaketet anger att licensen kan väljas bort eller att årsavgiften då sätts ned. Gröna Punkten-instruktionerna § 9.2 anger en uppsägningsrätt för licensen med sex månaders uppsägningstid till kalenderårsskifte, utan att ange någon verkan på årsavgiften.
+
+- id: u08
+  sida: "4"
+  sammanhang: "Bilaga Y, avsnittet ”3. Lägsta förpackningsavgift”."
+  amnen: [minimiavgift, publicering]
+  text: |-
+    3. Lägsta förpackningsavgift
+  tabell:
+    - ["Källa", "Ordalydelse"]
+    - ["A. Till myndigheten (T)", "\"Minst 500 kronor per år debiteras i förpackningsavgift.\""]
+    - ["B. Publicerat (U, 2023-12-04)", "\"Lägsta totalbelopp för en producent är 3 000 kronor per kalenderår. I det ingår årsavgift och förpackningsavgifter.\""]
+    - ["B. Publicerat (V, 2026-09-04)", "— (ingen uppgift om lägsta belopp)"]
+    - ["B. Publicerat (W)", "—"]
+    - ["C. Avtalspaketet (P)", "\"Minst 500 kronor per år debiteras i förpackningsavgift.\""]
+    - ["D. På fråga (X)", "På frågan om samma svar gäller den lägsta förpackningsavgiften om 500 kr: \"Redovisningar som är under 500kr faktureras konsoliderat per år.\""]
+
+- id: u09
+  sida: "4"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [minimiavgift, publicering]
+  text: |-
+    Allmänna villkor punkt 21 (O) lyder: "Förpackningsavgifter som understiger 500 SEK faktureras konsoliderat årsvis." Uppgiften om lägsta belopp fanns på avgiftssidan i den arkiverade utskriften från den 4 december 2023 och finns inte i utskriften från den 4 september 2026.
+
+- id: u10
+  sida: "4"
+  sammanhang: "Bilaga Y, avsnittet ”4. Avtalstid”."
+  amnen: [avtalstid]
+  text: |-
+    4. Avtalstid
+  tabell:
+    - ["Källa", "Ordalydelse"]
+    - ["A. Till myndigheten (T, S)", "Maskad vid utlämnandet. Naturvårdsverket anger avtalstider bland de uppgifter som maskats med stöd av 30 kap. 23 § OSL (bilaga S)"]
+    - ["B. Publicerat (U, V, W)", "— (ingen uppgift om avtalstid)"]
+    - ["C. Avtalspaketet (O, § 5.1)", "\"Anslutningsavtalet gäller från båda parters undertecknande till och med utgången av kalenderåret som infaller kalenderåret efter att Anslutningsavtalet undertecknats av båda parter. Om Anslutningsavtalet inte sägs upp av endera parten sex (6) månader före Anslutningsavtalets upphörande gäller Anslutningsavtalet tills vidare med en ömsesidig uppsägningstid om sex (6) månader.\""]
+    - ["D. På fråga (X)", "På frågan \"Ett avtal som undertecknas nu — till och med vilket datum löper det?\": \"Om ni ansluter er idag så gäller ert avtal tillsvidare eller tills ni säger upp avtalet.\""]
+
+- id: u11
+  sida: "5"
+  sammanhang: "Bilaga Y, avsnittet ”5. Uppsägning och förtida upphörande”."
+  amnen: [avtalstid]
+  text: |-
+    5. Uppsägning och förtida upphörande
+  tabell:
+    - ["Källa", "Ordalydelse"]
+    - ["A. Till myndigheten (T, S)", "Maskad vid utlämnandet. Naturvårdsverket anger uppsägningstider och förtid upphörande av avtal bland de uppgifter som maskats (bilaga S)"]
+    - ["B. Publicerat (U, V, W)", "—"]
+    - ["C. Avtalspaketet (O, § 5.1)", "Se punkt 4: uppsägning sex månader före avtalstidens utgång, därefter tills vidare med sex månaders ömsesidig uppsägningstid."]
+    - ["", "§ 5.3: \"Motsvarande uppsägningstid och uppsägningsförfarande gäller om anslutningens omfattning förändras till att omfatta färre materialslag eller annars ha mindre omfattning än tidigare (partiell uppsägning).\""]
+    - ["", "Allmänna villkor punkt 29: rätt till förtida upphörande med omedelbar verkan vid väsentligt avtalsbrott som inte rättas inom trettio dagar, varvid \"Utebliven betalning eller redovisning ska alltid anses utgöra väsentligt avtalsbrott\"."]
+    - ["", "Allmänna villkor punkt 30: rätt till förtida upphörande med omedelbar verkan vid likvidation, konkurs, ackordsförhandling, rekonstruktion eller betalningsinställelse."]
+    - ["D. På fråga (X)", "\"Det är 6 månaders uppsägningstid om ni har producentansvar. Om ni inte längre har producentansvar kan avtalet sägas upp direkt.\""]
+
+- id: u12
+  sida: "5"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [avtalstid]
+  text: |-
+    Avtalspaketet innehåller ingen bestämmelse om att anslutningen upphör, eller får sägas upp med omedelbar verkan, när producenten upphör att tillhandahålla förpackningar på marknaden.
+
+- id: u13
+  sida: "6"
+  sammanhang: "Bilaga Y, avsnittet ”Sammanställning”."
+  amnen: [arsavgift, minimiavgift, avtalstid, publicering]
+  text: |-
+    Sammanställning
+  tabell:
+    - ["", "A. Till myndigheten, 2023", "B. Publicerat", "C. Avtalspaketet", "D. På fråga"]
+    - ["Årsavgift", "2 500 kr", "2 500 kr", "2 500 kr", "2 500 kr, hela beloppet även vid anslutning under året"]
+    - ["Licensavgift för Gröna Punkten ingår", "ja", "—", "ja, 500 kr, automatiskt vid undertecknande", "kan väljas bort; årsavgiften blir då 2 000 kr"]
+    - ["Lägsta förpackningsavgift", "minst 500 kr per år", "— (3 000 kr som lägsta totalbelopp angavs 2023-12-04)", "minst 500 kr per år", "besvarad med regeln om konsoliderad årsvis fakturering"]
+    - ["Avtalstid", "maskad", "—", "till utgången av kalenderåret efter undertecknandet", "tills vidare"]
+    - ["Uppsägningstid", "maskad", "—", "sex månader före avtalstidens utgång, därefter sex månader", "sex månader; direkt om producentansvaret upphör"]
+
+- id: u14
+  sida: "6"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [arsavgift, minimiavgift, avtalstid, publicering]
+  text: |-
+    Två rader tål att läsas ihop. Uppgiften att licensavgiften för Gröna Punkten ingår i årsavgiften har lämnats till Naturvårdsverket sedan juni 2023 och till den som ansöker om anslutning, men förekommer varken på avgiftssidan vid någon av de två tidpunkter som redovisas här eller i den publicerade taxan. Uppgifterna om avtalstid och uppsägningstid har inte publicerats, och i den handling myndigheten håller är de maskade.
+
+- id: u15
+  sida: "7"
+  sammanhang: "Bilaga Y, avsnittet ”Anmärkningar om underlaget”."
+  amnen: [arsavgift, minimiavgift, avtalstid, publicering]
+  text: |-
+    Anmärkningar om underlaget
+    - Handlingarna under A (bilagorna T och S) är hämtade ur Naturvårdsverkets ärende NV-26-080836 efter begäran om utlämnande. Bilaga T är ett utdrag: hela handlingen omfattar 29 sidor. Uppgifterna avser juni 2023 och är inte en uppgift om dagens lydelse.
+    - Utskriften av avgiftssidan den 4 september 2026 (bilaga V) och den publicerade taxan version 20260608-01 (bilaga W) hämtades från npa.se samma dag. Den arkiverade utskriften (bilaga U) hämtades ur Internet Archive; adressen och tidpunkten framgår av sidfoten.
+    - Avtalspaketet (bilagorna N, O, P, Q) är de handlingar som presenterades i signeringsflödet den 3 september 2026 efter ansökan nr 260903-14457.
+    - E-postväxlingen (bilaga X) omfattar fem meddelanden mellan den 2 och den 8 september 2026. Frågorna ställdes av Heterodox AB som presumtiv producent inför undertecknande; svaren är lämnade av NPA:s producentservice.
+    - Genomgången avser NPA. TMR:s handlingar behandlas i bilaga M.
