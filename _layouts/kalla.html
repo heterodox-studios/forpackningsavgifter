@@ -48,7 +48,7 @@ layout: default
       {%- if u.tabell %}
       <div class="tabell"><table>
         <thead><tr>{% for c in u.tabell[0] %}<th>{{ c | escape }}</th>{% endfor %}{% if u.lankar %}<th class="tillagd">På webbplatsen</th>{% endif %}</tr></thead>
-        <tbody>{% for row in u.tabell offset: 1 %}{% assign ri = forloop.index0 %}<tr>{% for c in row %}<td{% if forloop.index > 1 and c contains "," and c.size < 8 %} class="num"{% endif %}>{{ c | escape }}</td>{% endfor %}{% if u.lankar %}{% assign l = u.lankar[ri] %}<td class="tillagd">{% if l == "ej-begard" %}Inte begärd{% elsif l == "sekretess" %}Sekretess, inte utlämnad{% elsif l and l != "" %}<a href="{{ '/referens/' | append: l | append: '/' | relative_url }}">Visa</a>{% endif %}</td>{% endif %}</tr>{% endfor %}</tbody>
+        <tbody>{% for row in u.tabell offset: 1 %}{% assign ri = forloop.index0 %}<tr>{% for c in row %}<td{% if forloop.index > 1 and c contains "," and c.size < 8 %} class="num"{% endif %}>{{ c | escape }}</td>{% endfor %}{% if u.lankar %}{% assign l = u.lankar[ri] %}<td class="tillagd">{% if l == "ej-begard" %}Inte begärd{% elsif l == "sekretess" %}Sekretess, inte utlämnad{% elsif l contains "begard:" %}{% assign rid = l | remove_first: "begard:" %}{% assign r = site.data.sources | where: "id", rid | first %}<a href="{{ "/referens/" | append: rid | append: "/" | relative_url }}">Begärd {{ r.date | date: "%Y-%m-%d" }}</a>{% elsif l and l != "" %}<a href="{{ '/referens/' | append: l | append: '/' | relative_url }}">Visa</a>{% endif %}</td>{% endif %}</tr>{% endfor %}</tbody>
       </table></div>
       {%- endif %}
     </blockquote>

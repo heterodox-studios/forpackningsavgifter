@@ -270,6 +270,26 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/lankar 'okand' is neither a source nor one of/, out)
   end
 
+  # begard:<id> marks a row asked for and not yet received; <id> is the request.
+  REQUEST = "\n- id: b1\n  title: B\n  publisher: P\n  terms: Fri\n  upphov: egen\n  kind: begäran\n" \
+            "  omfattning: hel\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'b' * 64}\n"
+
+  def test_register_requested_row_passes
+    files = register("[s1, \"begard:b1\"]")
+    files["_data/sources.yml"] += REQUEST
+    ok, out = run_check(files)
+    assert ok, out
+  end
+
+  def test_register_requested_row_must_name_a_request
+    files = register("[\"begard:okand\", \"begard:s1\"]")
+    files["_data/sources.yml"] += REQUEST
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/'begard:okand' names no source/, out)
+    assert_match(/'begard:s1' names a source that is not a begäran/, out)
+  end
+
   # Removing a committed id without retiring it fails; retiring it passes.
   def test_removed_id_must_be_retired
     Dir.mktmpdir do |dir|

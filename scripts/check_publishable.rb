@@ -404,7 +404,17 @@ Dir.glob(File.join(ROOT, "_data", "utdrag", "*.yml")).sort.each do |path|
       lk.each do |l|
         next if l.nil? || l.to_s.empty? || LANK_STATUS.include?(l.to_s) || sources.key?(l.to_s)
 
-        err "#{label}##{id}: lankar '#{l}' is neither a source nor one of #{LANK_STATUS.join(', ')}."
+        # begard:<id> — asked for and not yet received; <id> is the request.
+        if (req = l.to_s[/\Abegard:(.+)\z/, 1])
+          if !sources.key?(req)
+            err "#{label}##{id}: lankar '#{l}' names no source in _data/sources.yml."
+          elsif sources[req]["kind"].to_s != "begäran"
+            err "#{label}##{id}: lankar '#{l}' names a source that is not a begäran."
+          end
+          next
+        end
+
+        err "#{label}##{id}: lankar '#{l}' is neither a source nor one of #{LANK_STATUS.join(', ')}, begard:<source-id>."
       end
     end
     current << "#{sid}##{id}"
