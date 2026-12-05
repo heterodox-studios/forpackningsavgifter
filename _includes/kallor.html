@@ -1,0 +1,6 @@
+{%- comment -%}
+The sources of a timeline entry, one per line. Usage: include kallor.html ids=e.sources
+{%- endcomment -%}
+{%- if include.ids -%}
+<div class="kallor"><span class="muted">{% if include.ids.size == 1 %}Källa{% else %}Källor{% endif %}</span><ul>{% for sid in include.ids %}{% assign k = site.data.sources | where: "id", sid | first %}<li><a href="{{ '/referens/' | append: sid | append: '/' | relative_url }}">{{ k.title | default: sid }}</a></li>{% endfor %}</ul></div>
+{%- endif -%}

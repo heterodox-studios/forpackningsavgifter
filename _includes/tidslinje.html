@@ -21,9 +21,7 @@
   <li data-spar="{{ e.spar | join: ' ' }}">
     <p class="meta"><time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time> · <span class="typ typ-{{ e.typ }}">{{ typ }}</span>{% if e.matter != "—" %}{% assign mslug = e.matter | slugify: 'latin' %} · <a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">{{ e.matter }}</a>{% endif %}</p>
     <p>{{ e.sv }}</p>
-    {%- if e.sources -%}
-    <p class="kallor">{% if e.sources.size == 1 %}Källa{% else %}Källor{% endif %}:{% for sid in e.sources %}{% assign k = site.data.sources | where: "id", sid | first %} <a href="{{ '/referens/' | append: sid | append: '/' | relative_url }}">{{ k.title | default: sid }}</a>{% unless forloop.last %};{% endunless %}{% endfor %}</p>
-    {%- endif %}
+    {% include kallor.html ids=e.sources %}
   </li>
   {%- endif -%}
 {%- endfor %}
