@@ -1,0 +1,18 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Heterodox AB:s begäran till Naturvårdsverkets registrator den 24 november 2026."
+  amnen: [handlaggning, sma-producenter, publicering]
+  text: |-
+    Det här är en begäran om allmän handling. Den gäller de förpackningsmängder för 2025 som producenterna har rapporterat i er e-tjänst för producentansvar för förpackningar.
+    Jag vill analysera hur producenterna fördelar sig efter volym i de olika producentansvarsorganisationerna (PRO:erna).
+    För min analys behöver ingen producent gå att identifiera, så detaljer som namn och organisationsnummer behöver inte vara med. Men varje producents mängder måste gå att föra samman, så att jag kan se vad en och samma producent har rapporterat under året i alla kategorier.
+    Jag ber därför att få ta del av de mängder förpackningar som producenterna har rapporterat till er för kalenderåret 2025 enligt 11 kap. 1 § förordningen (2022:1274) om producentansvar för förpackningar, tillsammans med vilken PRO varje producent har anlitat.
+    Uppgifterna lämnas i den digitala lösning som ni anvisar enligt 5 § NFS 2023:13. Det jag ber om är en sammanställning av uppgifter som redan finns lagrade hos er, i den form som passar er.
+    Sammanställningen behöver uppfylla följande:
+    - Det ska gå att se varje producents mängder för sig, per material, och vilken eller vilka PRO producenten har anlitat.
+    - Producenter som har rapporterat noll ska vara med, och tomma uppgifter ska vara tomma och inte bli noll.
+    - Varje producents mängder ska bara räknas en gång, även om rapporten har ersatts eller kompletterats.
+    En uppgift till som skulle vara till hjälp är hur många producenter som var anmälda för förpackningar under 2025 men inte har lämnat någon rapport, gärna per PRO.
+    Jag vill gärna ha uppgifterna i en fil som är maskinläsbar, till exempel CSV, XML eller JSON. Där det inte är självklart vad kolumnerna betyder skulle en kort förklaring uppskattas.
+    Jag svarar gärna per mejl på frågor, så att sammanställningen både passar min analys och är enkel för er att ta fram. Om uppgifterna till exempel kommer in till er som en fil per PRO kan det vara enklast att dela de filerna.
+    Om ni inte kan lämna ut uppgifterna i den här formen vill jag gärna veta varför, och vad ni kan lämna ut i stället.
