@@ -1,24 +1,274 @@
 - id: u01
   sida: "1"
-  sammanhang: "Under rubriken ”BESLUT”, första och andra stycket."
+  sammanhang: "Beslutets rubrik och rubriken ”BESLUT”."
   amnen: [provning-och-tillsyn]
   text: |-
+    Ansökan om godkännande av en producentansvarsorganisation för förpackningar enligt 5 kap. 20 § förordning (2022:1274) om producentansvar för förpackningar
+    BESLUT
     Naturvårdsverket godkänner Näringslivets Producentansvar i Sverige AB:s (med organisationsnummer 559420-2391) ansökan om godkännande av en producentansvarsorganisation enligt 5 kap. 20 § förordning (2022:1274) om producentansvar för förpackningar.
     Detta godkännande gäller fram till den 23 oktober 2033.
+
+- id: u04
+  sida: "1–2"
+  sammanhang: "Under rubriken ”Villkor”: mottagningsplatser för verksamheters förpackningsavfall."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Villkor
+    Detta beslut om godkännande är förenat med nedan villkor.
+    Mottagningsplatser för utsorterat förpackningsavfall från verksamheter
+    För det fall att Näringslivets Producentansvar i Sverige AB kommer att utses till ansvarig producentansvarsorganisation enligt 7 kap. 5 § i förordningen (2022:1274) om producentansvar för förpackningar och därmed kommer att ordna och driva mottagningsplatser enligt 7 kap. i förordningen, ska Näringslivets Producentansvar i Sverige AB
+    -    senast den 1 januari 2024 ordna och driva minst 21 stycken mottagningsplatser i Sverige, varav det ska finnas minst 1 mottagningsplats i varje län.
+    -    senast den 1 maj 2024 ordna och driva minst 41 stycken mottagningsplatser i Sverige, varav det minst ska finnas 2 stycken mottagningsplatser i varje län, exklusive Gotlands län där det ska finnas minst 1 mottagningsplats.
+    -    senast den 1 september 2024 ordna och driva minst 81 stycken mottagningsplatser i Sverige, varav det minst ska finnas 4 stycken mottagningsplatser i varje län, exklusive Gotlands län där det ska finnas minst en mottagningsplats.
+    -   senast den 1 januari 2025 ordna och driva minst 145 stycken mottagningsplatser i Sverige, varav det minst ska finnas 6 mottagningsplatser i varje län, exklusive Gotlands län där det ska finnas minst 1 mottagningsplats.
+
+- id: u05
+  sida: "2"
+  sammanhang: "Under rubriken ”Ekonomisk säkerhet”."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Ekonomisk säkerhet
+    Beslutet om godkännande är beroende av att Näringslivets Producentansvar i Sverige AB ställer en ekonomisk säkerhet enligt nedan och att Naturvårdsverket godkänner säkerheten.
+    Näringslivets Producentansvar i Sverige AB ska senast den 1 januari 2024 ställa en ekonomisk säkerhet i form av
+    .
+    Näringslivets Producentansvar i Sverige AB ska härefter senast den 30 april 2024 ställa ytterligare en ekonomisk säkerhet i form av
+    .
+    Säkerheten ska godkännas av Naturvårdsverket, ställas till Naturvårdsverket och förvaras av Naturvårdsverket.
+  anmarkning: "Naturvårdsverket har maskat formen för säkerheten i båda styckena. Stycken som består av bara en punkt är spår av maskningen."
+
+- id: u06
+  sida: "2"
+  sammanhang: "Under rubrikerna ”Verkställighetsförordnande” och ”Bakgrund”."
+  amnen: [provning-och-tillsyn, handlaggning]
+  text: |-
+    Verkställighetsförordnande
+    Detta beslut ska gälla omedelbart utan hinder av att det har vunnit laga kraft.
+    Bakgrund
+    Näringslivets Producentansvar i Sverige AB (nedan NPA) har ansökt om att godkännas som producentansvarsorganisation för förpackningar enligt 5 kap. 17-18 §§ i förordningen (2022:1274) om producentansvar för förpackningar (nedan förpackningsförordningen).
+
+- id: u07
+  sida: "2–4"
+  sammanhang: "Under rubriken ”Aktuella bestämmelser”: beslutet återger bestämmelser i förordningen (2022:1274)."
+  amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg]
+  text: |-
+    Aktuella bestämmelser
+    Förordningen (2022:1274) om producentansvar för förpackningar 5 kap. 2 §
+    En producentansvarsorganisation ska ha ett ansvarsområde som omfattar förpackningsavfall av alla material.
+    En producentansvarsorganisation ansvarar för att
+    1. materialåtervinna eller på annat sätt behandla förpackningsavfall från den insamling som sker enligt 6 kap.,
+    2. samla in, behandla och tillgängliggöra information om verksamheters förpackningsavfall enligt 7 kap.,
+    3. finansiera det kommunala insamlingssystemet enligt 9 kap., och 4. rapportera uppgifter enligt 11 kap. till Naturvårdsverket.
+    5 kap. 4 §
+    En producentansvarsorganisation får använda sina intäkter endast för verksamhet som har samband med organisationens skyldigheter enligt denna förordning eller annan författning eller för att göra en utbetalning till de producenter som har anlitat organisationen.
+    5 kap. 5 §
+    En producentansvarsorganisation ska ge producenter oavsett storlek och ursprung möjlighet att uppfylla kravet i 4 kap. 1 § utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde enligt 2 eller 3 §.
+    5 kap. 6 §
+    Vid beräkningen av den ersättning som en producentansvarsorganisation tar ut från en producent (förpackningsavgiften) ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden.
+    5 kap. 7 §
+    När en producentansvarsorganisation ska ta ut förpackningsavgift från en producent och det finns en annan producent för samma förpackning ska producentansvarsorganisationen se till att inte båda producenterna betalar full förpackningsavgift för den förpackningen.
+    Första stycket gäller endast om producenterna har anlitat samma producentansvarsorganisation.
+    5 kap. 8 §
+    En producentansvarsorganisation ska ställa en säkerhet som motsvarar kostnaderna för att under en period av en månad samla in det förpackningsavfall som producentansvarsorganisationen ansvarar för och för att behandla det förpackningsavfall som samlas in under fyra månader.
+    Vid beräkning av säkerhetens storlek ska kostnaderna enligt första stycket kunna minskas med hänsyn till
+    1. förpackningsavfallets positiva värde, och
+    2. om sökanden bedrivit motsvarande verksamhet under lång tid och verksamheten varit finansiellt stabil under denna tid.
+    5 kap. 9 §
+    En säkerhet ska godtas om den visas vara betryggande för sitt ändamål. Säkerheten ska prövas av och ställas till Naturvårdsverket.
+    5 kap. 10 §
+    En producentansvarsorganisation ska
+    1. se till att allt förpackningsavfall som har samlats in separat a) genomgår ett fullständigt behandlingsförfarande enligt 15 kap. 10 § miljöbalken, och b) inte förbränns i strid med 3 kap. 19 § avfallsförordningen (2020:614), 2. effektivt bidra till att nå materialåtervinningsmålen och målen för minskad nedskräpning i 2 kap., och
+    3. verka för att de producenter som anlitar producentansvarsorganisationen ökar andelen återanvändbara förpackningar som släpps ut på marknaden och på annat sätt förebygger förpackningsavfall.
+    5 kap. 12 §
+    En producentansvarsorganisation ska ha rutiner för intern kontroll för att säkerställa
+    1. att den ersättning som tas ut av producenterna uppfyller de krav som anges i 6 § och de föreskrifter som har meddelats med stöd av 30 §,
+    2. kvaliteten på de uppgifter som ska samlas in och rapporteras till Naturvårdsverket enligt 11 kap. 5 och 6 §§, och
+    3. att kraven i Europaparlamentets och rådets förordning (EG) nr 1013/2006 av den 14 juni 2006 om transport av avfall uppfylls.
+    5 kap. 20 §
+    Ett godkännande får endast ges till en producentansvarsorganisation som 1. kan antas uppfylla de tillämpliga kraven i 2-8, 10, 12 och 13-16 §§ och de föreskrifter som Naturvårdsverket har meddelat med stöd av 30 §, och 2. har de ekonomiska, tekniska och organisatoriska förutsättningar som behövs för att genomföra de uppgifter som en producentansvarsorganisation har enligt denna förordning.
+    Ett godkännandes giltighet får göras beroende av att producentansvarsorganisationen ställer den säkerhet som anges i 8 § och att Naturvårdsverket godtar säkerheten.
+    Ett godkännande får förenas med de villkor som behövs och ska begränsas till att avse viss tid, dock längst till tio år.
+    5 kap. 30 §
+    Naturvårdsverket får meddela föreskrifter om att en producentansvarsorganisation, när den bestämmer förpackningsavgiften, ska ta hänsyn till
+    1. förpackningens återanvändbarhet,
+    2. förpackningens materialåtervinningsbarhet,
+    3. förpackningens innehåll av återvunnet material, eller
+    4. omständigheter utöver de som anges i 1-3 och som innebär att en förpacknings miljöpåverkan under dess livscykel beaktas.
+
+- id: u08
+  sida: "4–5"
+  sammanhang: "Under rubriken ”Naturvårdsverkets bedömning”: ansvarsområde och materialåtervinning."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Naturvårdsverkets bedömning
+    Naturvårdsverket har att bedöma om NPA kan godkännas som producentansvarsorganisation för förpackningar. För att medges godkännande behöver en producentansvarsorganisation kunna antas uppfylla de krav som anges 5 kap. 20 § 1 i förpackningsförordningen samt ha de ekonomiska, tekniska och organisatoriska förutsättningar som behövs för att genomföra de uppgifter som en producentansvarsorganisation har enligt 5 kap. 20 § 2 förpackningsförordningen.
+    Kraven i 5 kap. 20 § 1
+    Naturvårdsverket gör först en bedömning av om NPA uppfyller vad som anges i 5 kap. 20 § 1 förpackningsförordningen, det vill säga om NPA kan antas uppfylla de tillämpliga kraven i 2-8, 10 och 12 §§ och de föreskrifter som Naturvårdsverket har meddelat med stöd av 30 §.
+    Ansvarsområde
+    NPA har i sin ansökan intygat att bolaget kommer att ha ett ansvarsområde som omfattar förpackningsavfall av alla material, vilket utgör ett krav enligt 5 kap. 2 § första stycket i förpackningsförordningen.
+    Materialåtervinning eller annan behandling
+    NPA har i sin ansökan beskrivit hur bolaget kan antas uppfylla kravet i 5 kap. 2 § 1 på att materialåtervinna eller på annat sätt behandla förpackningsavfall av papper, plast, metall, färgat glas, ofärgat glas, trä och övrigt förpackningsavfall som kommunerna samlar in enligt 6 kap. förpackningsförordningen. Bolaget har i sin ansökan gett exempel på vilka leverantörer som NPA avser att använda för detta ändamål. NPA har också redogjort för leverantörernas uppskattade kapacitet att ta emot förpackningsavfall.
+    Naturvårdsverket konstaterar att bedömningen av vilken behandling som är lämpligast för förpackningsmaterial av olika slag bland annat påverkas av vilka behandlingsförfaranden som är möjliga vid aktuellt tillfälle, något som bland annat styrs av hur långt teknikutvecklingen har kommit på området.
+    Naturvårdsverket finner att utifrån hur NPA i ansökan har beskrivit de metoder för materialåtervinning och den behandling som planeras för de olika separata förpackningsmaterialslagen så får det antas att NPA i nuläget kommer att kunna leva upp till kraven i 5 kap. 2 § 1.
+
+- id: u09
+  sida: "5–7"
+  sammanhang: "Under rubriken ”Verksamheternas förpackningsavfall”."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Verksamheternas förpackningsavfall
+    När det gäller insamling, behandling och tillgängliggörande av information om verksamheters förpackningsavfall enligt 7 kap. förpackningsförordningen har NPA angett att NPA överlag avser att behandla förpackningsavfall från verksamheter på liknande sätt som det förpackningsavfall som kommunerna samlar in. För det fall att NPA utses till ansvarig producentansvarsorganisation kommer bolaget att skicka ut information till verksamheter som är registrerade i respektive kommun.
+    För det fall NPA utses till ansvarig producentansvarsorganisation har NPA angett att bolaget per 1 januari 2024 kan nyetablera […] stycken mottagningsplatser där verksamheter kan lämna utsorterat förpackningsavfall. Enligt NPA:s bedömning innebär etableringen av de […] stycken mottagningsplatser att ca 80% av Sveriges befolkning (och enligt NPA:s antagande verksamheter) har tillgång till en mottagningsplats inom sex mil fr.o.m. 1 januari 2024. Ytterligare ca […] mottagningsplatser kan etableras i […]. […]
+    […] NPA har också uppgett att bolaget är väl införstådda med de krav som ställs på deras verksamhet och åtar sig att följa dessa i möjligaste mån, det vill säga när det är tekniskt möjligt, miljömässigt motiverat och ekonomiskt rimligt. Om NPA inte utses till ansvarig producentansvarsorganisation har NPA angett att bolaget kommer att hämta den mängd förpackningsavfall som motsvarar deras marknadsandel på mottagningsplatser.
+    Naturvårdsverket konstaterar att per den 1 januari 2024 ska verksamheter kunna överlämna sitt utsorterade förpackningsavfall till en mottagningsplats. Det ska vid detta datum finnas mottagningsplatser i hela landet. Det saknas närmare ledning vad som avses med ”hela landet ” i 7 kap. 2 § första stycket. Det är emellertid tydligt genom bestämmelser i förpackningsförordningen samt i avfallsförordningen (2020:614) (se 3 kap. 4 c 1 §) hur systemet för insamlingen av verksamheters förpackningsavfall är tänkt att fungera per detta datum, d.v.s. att insamlingen av verksamheters förpackningsavfall som huvudregel ska skötas av producentansvarsorganisationerna genom den största producentansvarsorganisationens upprättande av mottagningsplatser för detta ändamål.
+    Naturvårdsverket bedömer, att för att verksamheter i Sverige, oavsett var i landet de finns ska ha möjligheten att lämna ifrån sig förpackningsavfall vid en mottagningsplats i enlighet med regleringen och hur systemet är tänkt att fungera, finns det skäl att i villkor fastställa antalet mottagningsplatser som en ansvarig producentansvarsorganisation behöver ordna vid vissa angivna datum.
+    Per den 1 januari 2024 anser Naturvårdsverket att det, som ett minimikrav, ska finnas minst 1 mottagningsplats i varje län så att det totalt sett finns 21 stycken mottagningsplatser i landet. Efter detta datum bör emellertid en snabb successiv utbyggnad av mottagningsplatser ske enligt följande:
+    Senast den 1 maj 2024 ska det finns minst 2 stycken mottagningsplatser i varje län, exklusive Gotland län där det ska finnas minst 1 mottagningsplats. Totalt sett ska det finnas minst 41 stycken mottagningsplatser i landet vid detta datum.
+    Senast den 1 september 2024 ska det finnas minst 4 stycken mottagningsplatser i varje län, exklusive Gotland län där det ska finnas minst 1 mottagningsplats. Totalt sett ska det finnas minst 81 stycken mottagningsplatser i landet vid detta datum.
+    Senast den 1 januari 2025 ska det finnas minst 145 stycken mottagningsplatser i landet, varav det ska finnas minst 6 mottagningsplatser i varje län, exklusive Gotlands län där det ska finnas minst 1 mottagningsplats.
+    Mottagningsplatserna bör etableras på ett sätt som innebär en geografisk spridning över landet sett till antalet verksamheter som finns i respektive län. Resterande antal mottagningsplatser under år 2025 bör etableras skyndsamt.
+    Naturvårdsverket finner skäl att förtydliga att kraven som finns i förpackningsförordningen på producentansvarsorganisationernas verksamhet i dessa delar utan reservationer ska uppfyllas. Naturvårdsverket bedömer sammantaget, med den redogörelse om mottagningsplatser som Naturvårdsverket har funnit att beslutet ska villkoras med, att NPA får antas kunna uppfylla kraven i 5 kap. 2 § 2 på att samla in, behandla och tillgängliggöra information om verksamheters förpackningsavfall enligt 7 kap. förpackningsförordningen.
+  anmarkning: "Naturvårdsverket har maskat delar av avsnittet; maskerade partier återges som […]. Handlingen har gulmarkeringar i avsnittet om villkoren för mottagningsplatser; de återges inte."
+
+- id: u10
+  sida: "7"
+  sammanhang: "Under rubriken ”Finansiering av det kommunala insamlingssystemet och rapportering av uppgifter till Naturvårdsverket”."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Finansiering av det kommunala insamlingssystemet och rapportering av uppgifter till Naturvårdsverket
+    Det framgår av 9 och 10 kap. i förpackningsförordningen att kommunerna ska få ersättning för sin insamling och att producentansvarsorganisationerna ska finansiera detta. NPA har närmare redogjort för hur bolaget avser att finansiera kommunernas insamling och för vilka rutiner för fakturering av förpackningsavgifter och producentavgifter som de avser att tillämpa för att säkerställa finansieringen av det kommunala insamlingssystemet från den 1 januari 2024.
+    Utifrån de inlämnade uppgifterna finner Naturvårdsverket att NPA kan antas kunna uppfylla kravet i 5 kap. 2 § 3 på att kunna finansiera det kommunala insamlingssystemet enligt 9 kap. förpackningsförordningen.
+    NPA har redogjort för hur NPA avser att rapportera in uppgifter till Naturvårdsverket enligt 11 kap. och vilka system de har till hjälp för en sådan rapportering. NPA får enligt Naturvårdsverkets mening antas kunna uppfylla rapporteringskraven i förpackningsförordningen (5 kap. 2 § 4).
 
 - id: u02
   sida: "7"
   sammanhang: "Under rubriken ”Intäkter och förpackningsavgifter”, hela avsnittet."
   amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg, differentiering]
   text: |-
+    Intäkter och förpackningsavgifter
     NPA har på ett godtagbart sätt redovisat hur intäkter som verksamheten erhåller endast kommer att användas för verksamhet som har samband med organisationens skyldigheter eller utbetalas till anslutna producenter i enlighet med 5 kap. 4 § i förpackningsförordningen.
     NPA har även angett att producenterna kommer att behandlas lika, i enlighet med kraven i 5 kap. 5 § förpackningsförordningen, vilket Naturvårdsverket inte finner skäl att ifrågasätta.
     NPA har uppgett att NPA, i enlighet med 5 kap. 6 § förpackningsförordningen, vid beräkningen av den ersättning som bolaget tar ut från en producent (förpackningsavgiften) kommer att ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden samt beakta Naturvårdsverkets föreskrifter NFS 2022:11 om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet.
     NPA har i ansökan också redogjort för på vilket sätt NPA kommer att se till att inte två producenter som har anlitat producentansvarsorganisationen kommer att betala full förpackningsavgift för samma förpackning. Naturvårdsverket gör utifrån lämnade uppgifter i ansökan sammanfattningsvis bedömningen att NPA får antas kunna uppfylla kraven i 6-7 §§ i förpackningsförordningen.
+
+- id: u11
+  sida: "8–10"
+  sammanhang: "Under rubriken ”Ekonomisk Säkerhet” i bedömningen."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Ekonomisk Säkerhet
+    För att kunna erhålla ett godkännande behöver NPA antas kunna uppfylla kravet på att kunna ställa en ekonomisk säkerhet enligt 8-9 §§. Enligt 8 § ska säkerheten motsvara kostnaderna för att under en period av en månad samla in det förpackningsavfall som producentansvarsorganisationen ansvarar för och för att behandla det förpackningsavfall som samlas in under fyra månader. Vid beräkning av säkerhetens storlek ska kostnaderna enligt ovan dock kunna minskas med hänsyn till förpackningsavfallets positiva värde och om sökande bedrivit motsvarande verksamhet under lång tid och verksamheten varit stabil under denna tid (8§). Ett godkännandes giltighet får enligt 5 kap. 20 § andra stycket göras beroende av att en producentansvarsorganisation ställer den säkerhet som anges i 8 § och att Naturvårdsverket godkänner säkerheten.
+    Säkerheten ska vidare vara betryggande för sitt ändamål (9§), vilket utgör samma krav som för tillståndspliktiga verksamheter enligt miljöbalken (jfr 16 kap. 3 § miljöbalken). För att en säkerhet skall vara betryggande måste den dels uppfylla kriterierna för att kunna betraktas som en säkerhet, dels vara tillräcklig för att säkerställa sitt ändamål (se proposition 2006/05:95 s. 110). Det finns olika former av säkerheter och det behöver göras en individuell prövning av säkerhetens form för att avgöra vilken form som är bäst för en viss verksamhet. I ovan proposition anges att huvudsyftet med säkerheterna är att skydda samhället från risken att behöva svara för kostnader för efterbehandling, varför det bör göras sannolikt att säkerheten kan uppfylla det syftet. Naturvårdsverket konstaterar att i det aktuella fallet så bör utgångspunkten för säkerheten vara de kostnader som skulle uppkomma om en producentansvarsorganisation för förpackningar inte längre kan fullfölja sina åligganden
+    NPA har i sin ansökan uppgivit att bolaget kommer att ställa ekonomisk säkerhet i form av […].
+    Naturvårdsverket bedömer att detta är en godtagbar form av säkerhet i det aktuella fallet. När det gäller säkerhetens storlek och när säkerheten ska ställas har NPA uppgett sammanfattningsvis följande.
+    […]
+    […]
+    NPA har i beräkningarna utgått ifrån att NPA:s marknadsandel för samtliga förpackningsmaterial kommer att vara […] under år 2024. […]
+    NPA har antagit att kostnaderna för att under en månad samla in det förpackningsavfall som har blivit avsatts på marknaden i Sverige, och för att behandla det förpackningsavfall som samlas in i Sverige under fyra månader uppgår till ett sammanlagt belopp om ca […] miljoner kronor för år 2024. […]
+    […]
+    […]
+    Naturvårdsverket konstaterar att det är svårt att bedöma om den ekonomiska säkerhetens storlek är rimlig i det aktuella fallet. […] Det förekommer även en viss osäkerhet kring insamlingskostnader med anledning av att det i dagsläget inte finns faktiska uppgifter om i vilken takt den kommunala insamlingen av förpackningsavfall ska utökas fram till 1 januari 2027. Det är också svårt att på ett tillförlitligt sätt kunna beräkna kostnaderna för insamlingen och behandlingen av förpackningsavfall från verksamheter fr.o.m. år 2024.
+    Naturvårdverket bedömer dock, utifrån den utredning över kostnader som NPA har gett in i ärendet, att storleken […] konor får ses som godtagbar. Tidpunkten för när säkerheten ska ställas bör utgå från när kostnaderna uppkommer. Det framgår av 16 kap. 3 § tredje stycket miljöbalken att en säkerhet kan ställas efter hand. Insamlingen av förpackningsavfall enligt förpackningsförordningen kommer att påbörjas per den 1 januari 2024 och Naturvårdsverket bedömer därmed att NPA bör ställa den första delen av den ekonomiska säkerheten senast vid detta datum. Därefter bör den andra delen kunna ställas […].
+    Naturvårdsverket har enligt 5 kap. 26 § förpackningsförordningen möjlighet att ompröva ett villkor som ett godkännande är förenat med. Detta kan göras antingen på Naturvårdsverkets eget initiativ eller efter att en producentansvarsorganisation har ansökt om det. En omprövning av villkor kan exempelvis bli aktuell i det fall […]. Bestämmelser som reglerar förpackningsinsamlingen i Sverige är nya och systemet kommer i de mest väsentliga delarna att påbörjas per den 1 januari 2024. Vilka kostnader som insamlingen och behandlingen av förpackningsavfall kommer att uppgå till kommer således att bli mer klarlagda över tid. Även av detta skäl bedömer Naturvårdsverket att den ekonomiska säkerheten kan komma att behöva omprövas efter att systemet har varit igång ett tag.
+    Sammanfattningsvis finner Naturvårdsverket att NPA ska ställa en ekonomisk säkerhet till Naturvårdsverket i form av […]. Beslutet ska förenas med ett villkor om detta.
+  anmarkning: "Naturvårdsverket har maskat delar av avsnittet; maskerade partier återges som […]. Rader som består av bara […] är hela stycken som är maskerade. Stavningen ”Naturvårdverket” och ”konor” står så i beslutet."
+
+- id: u12
+  sida: "10"
+  sammanhang: "Under rubriken ”Återanvändning och materialåtervinning”."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Återanvändning och materialåtervinning
+    NPA har redogjort för hur de olika materialslagen av allt separat insamlat förpackningsavfall kommer att genomgå ett fullständigt behandlingsförfarande enligt 15 kap.10 § miljöbalken och inte förbrännas i strid med 3 kap. 19 § avfallsförordningen (6 kap. 10 § 1 a och b).
+    Precis som Naturvårdsverket nämnt tidigare i detta beslut så styrs bedömningen av vilken behandling som är lämpligast bland annat av hur långt teknikutvecklingen har kommit på området. Detta måste således beaktas vid valet av vilket som är den lämpligaste behandlingen enligt avfallshierarkin i 15 kap. 10 § miljöbalken. Bedömningen av om bestämmelsen i miljöbalken har beaktats i tillräcklig utsträckning kan således skilja sig åt från en tid till en annan.
+    Naturvårdsverket finner i nuläget inte skäl att rikta några invändningar mot NPA:s redogörelse för hur bolaget avser att uppfylla 15 kap. 10 § miljöbalken och 3 kap. 19 § avfallsförordningen.
+    En producentansvarsorganisation ska enligt 5 kap. 10 § p.2 effektivt bidra till att nå materialåtervinningsmålen och målen för minskad nedskräpning i 2 kap. samt (p 3) verka för att de producenter som anlitar producentansvarsorganisationen ökar andelen återanvända förpackningar som släpps ut på marknaden och på annat sätt förebygga förpackningsavfall.
+    NPA har redogjort för hur det i bolagets ägardirektiv bland annat framgår att NPA ska bidra till att nå de nationella materialåtervinningsmålen och målen för minskad nedskräpning. […] I ansökan framgår även att NPA avser att bidra till att nå materialåtervinningsmålen genom att bland annat upplysa producenter om att välja materialåtervinningsbara förpackningar.
+    NPA uppger vidare att bolaget effektivt kommer att bidra till att mål för minskad nedskräpning nås genom att bland annat i framtida förpackningsmanualer och designmanualer för återvinningsbara förpackningar lyfta nedskräpningsaspekten och de åtgärder som kan göras i designfasen för att undvika nedskräpning. […]
+    Naturvårdsverket finner sammantaget att NPA genom sina lämnade uppgifter i denna del får antas kunna uppfylla kraven i 10 § i förpackningsförordningen.
+  anmarkning: "Naturvårdsverket har maskat delar av avsnittet; maskerade partier återges som […]."
+
+- id: u13
+  sida: "10–11"
+  sammanhang: "Under rubriken ”Rutiner för intern kontroll”."
+  amnen: [provning-och-tillsyn, differentiering]
+  text: |-
+    Rutiner för intern kontroll
+    NPA har uppgett att NPA kommer att ha rutiner för intern kontroll enligt 5 kap. 12 § i förpackningsförordningen. NPA har närmare beskrivit hur bolaget kommer att säkerställa att den ersättning som tas ut av producenterna uppfyller kraven i 6 § och i Naturvårdsverkets föreskrifter NFS 2022:11 om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet.
+    Den interna kontrollen kommer också säkerställa kvaliteten på de uppgifter som samlas in och rapporteras till Naturvårdsverket enligt 11 kap. 5 och 6 §§. Bland annat kommer NPA:s leverantörer att löpande återkoppla till NPA hur mycket av förpackningsavfallet som har materialåtervunnits, återvunnits genom energiutvinning återvunnits på annat sätt eller bortskaffats. En producentansvarsorganisation ska också ha rutiner för intern kontroll för att säkerställa att kraven i Europaparlamentets och rådets förordning (EG) nr 1012/2006 av den 14 juni 2006 om transport av avfall (avfallstransportförordningen) uppfylls. NPA har i denna del bland annat uppgett att bolaget avser att upphandla all fysisk hantering av förpackningsavfallet och att det redan finns rutiner på plats som säkerställer att NPA kommer att kontrollera att anlitade aktörer har de tillstånd som krävs för att hantera avfall enligt 5 kap. 18 § avfallsförordningen och övriga tillämpliga bestämmelser.
+    Naturvårdsverket finner sammantaget att NPA får antas kunna uppfylla kraven i 5 kap. 12 § i förpackningsförordningen.
+  anmarkning: "Beslutet anger förordningsnumret som 1012/2006. Förordningen om transport av avfall av den 14 juni 2006 har nummer (EG) nr 1013/2006."
 
 - id: u03
   sida: "11"
   sammanhang: "Under rubriken ”Naturvårdsverkets föreskrift NFS 2022:11”."
   amnen: [provning-och-tillsyn, differentiering]
   text: |-
+    Naturvårdsverkets föreskrift NFS 2022:11
     NPA har i sin ansökan angivit att när förpackningsavgifter beräknas kommer hänsyn bland annat att tas till förpackningarnas materialåtervinningsbarhet, minst i enlighet med gällande föreskrifter. NPA får enligt Naturvårdsverkets mening antas kunna uppfylla Naturvårdsverkets föreskrifter NFS 2022:11 om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet.
+
+- id: u14
+  sida: "11"
+  sammanhang: "Under rubriken ”Slutsatser”."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Slutsatser
+    Naturvårdsverket har funnit att NPA får antas kunna uppfylla de krav som anges i bestämmelserna 2-8, 10 och 12 §§ och föreskrifter med stöd av 30 §.
+
+- id: u15
+  sida: "11–12"
+  sammanhang: "Under rubriken ”Ekonomiska, tekniska och organisatoriska förutsättningar”."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Ekonomiska, tekniska och organisatoriska förutsättningar
+    Ett krav för godkännande är också att den sökande har de ekonomiska, tekniska och organisatoriska förutsättningar som behövs för att genomföra de uppgifter som en producentansvarsorganisation har enligt förpackningsförordningen (se 5 kap. 20 § 2).
+    Ekonomiska förutsättningar
+    NPA har i denna del bland annat angett att NPA kommer att erhålla ett […]
+    Till ansökan har NPA lämnat uppgifter om budgeterade intäkter och utgifter för verksamheten för kalenderåret 2024. NPA har en låg riskklass enligt Upplysningscentralens klassificering. Bolaget är registrerat för F-skattsedel och moms hos Skatteverket.
+    Tekniska förutsättningar
+    […]
+    Organisatoriska förutsättningar
+    […]
+    Slutsatser
+    Naturvårdsverket bedömer sammantaget, utifrån de av NPA ingivna handlingarna samt redovisade uppgifterna, att NPA har de ekonomiska, tekniska och organisatoriska förutsättningarna som behövs för att genomföra de uppgifter som en producentansvarsorganisation har enligt förordningen.
+    NPA har därmed uppfyllt de krav som uppställs i 5 kap. 20 § i förpackningsförordningen och kan ges ett godkännande.
+    Naturvårdsverkets beslut om godkännande gäller fram till den 23 oktober 2033.
+  anmarkning: "Naturvårdsverket har maskat delar av avsnittet; maskerade partier återges som […]. Under ”Tekniska förutsättningar” och ”Organisatoriska förutsättningar” är hela texten maskerad."
+
+- id: u16
+  sida: "12–13"
+  sammanhang: "Under rubrikerna ”Verkställighet” och ”Villkor”."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Verkställighet
+    NPA har yrkat att Naturvårdsverket ska förordna om att beslutet om godkännande får verkställas omedelbart enligt 35 § tredje stycket förvaltningslagen (2017:900). Naturvårdsverket finner skäl att bifalla yrkandet.
+    Villkor
+    Beslutet om godkännande kommer att förenas med ett villkor om att NPA ska ställa en angiven ekonomisk säkerhet samt med ett villkor om mottagningsplatser för verksamheters förpackningsavfall (för det fall att NPA kommer att utses till ansvarig producentansvarsorganisation enligt 7 kap. 5 § förpackningsförordningen).
+    Enligt 5 kap. 26 § i förpackningsförordningen får Naturvårdsverket på eget initiativ ompröva ett villkor som ett godkännande är förenat med, om det behövs för att producentansvarsorganisationen ska uppfylla kraven i förordningen.
+    Naturvårdsverket får även ompröva ett villkor om en producentansvarsorganisation har ansökt om det.
+
+- id: u17
+  sida: "13"
+  sammanhang: "Under rubriken ”Upplysning”, och uppgiften om vilka som deltog i beslutet."
+  amnen: [provning-och-tillsyn, handlaggning]
+  text: |-
+    Upplysning
+    Naturvårdsverket är ansvarig tillsynsmyndighet över förpackningsförordningen och kan vidta tillsynsåtgärder i enlighet med 26 kap. miljöbalken för det fall att förordningen inte följs.
+    Naturvårdsverket kan också enligt 5 kap. 27 § förpackningsförordningen återkalla ett beslut om att godkänna en producentansvarsorganisation om organisationen inte uppfyller kraven i förordningen och bristerna är av väsentlig betydelse.
+    Beslutet har fattats av enhetschef Maria Elander efter föredragning av handläggare Nina Avdagic Lam.
+    Vid den slutliga handläggningen har i övrigt deltagit jurist Lisa Grill. Detta beslut har fattats digitalt och saknas därför namnunderskrifter.
+
+- id: u18
+  sida: "13–14"
+  sammanhang: "Hänvisningen till bilagan, och bilagan om hur man överklagar."
+  amnen: [handlaggning]
+  text: |-
+    Upplysning om hur man överklagar, se bilaga
+    BILAGA
+    Var ska beslutet överklagas?
+    Naturvårdsverkets beslut kan överklagas hos mark- och miljödomstolen. Överklagandet ska dock skickas eller lämnas till Naturvårdsverket. Adressen framgår av beslutet. Har överklagandet kommit in i rätt tid överlämnar Naturvårdsverket överklagandet och handlingarna tillmark- och miljödomstolen vid Nacka tingsrätt.
+    När ska beslutet senast överklagas?
+    Överklagandet ska ha kommit in till Naturvårdsverket inom tre veckor från den dag Ni fick del av beslutet.
+    Vad ska överklagandet innehålla?
+    Överklagandet ska vara skriftligt.
+    I skrivelsen ska Ni ange:
+    Ert namn, adress, personnummer/organisationsnummer och telefonnummer, vilket beslut som Ni överklagar till exempel genom att ange beslutsdatum och ärendenummer, hur Ni anser att Naturvårdsverkets beslut ska ändras och varför det ska ändras samt om det finns motparter i ärendet bör Ni ange deras namn, adress och telefonnummer.
