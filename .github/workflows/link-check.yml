@@ -1,0 +1,33 @@
+# Weekly check that the sources the site cites are still reachable, unchanged
+# and archived. Report only: it changes nothing in the repository. A failed run
+# (something Gone, Changed or with its archive missing) is the signal to act;
+# the Markdown report is in the job summary and as an artifact. A Gone source
+# names its fallback: the Wayback capture, our archived copy, or none.
+name: Link check
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # Mondays 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+      - name: Check sources
+        run: ruby scripts/check_links.rb --markdown link-report.md
+      - name: Report
+        if: always()
+        run: cat link-report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: link-report
+          path: link-report.md
