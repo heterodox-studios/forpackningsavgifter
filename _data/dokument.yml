@@ -8,6 +8,90 @@
 # url              public copies only
 # privat           true for the private archive; such an entry has no url
 
+- key: m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf
+  sha256: ad6c68aa8561288dc2c1158bd9c37506937de667644afe094eaa62bed9994045
+  bytes: 339070
+  source_id: m-6211-26-aktbilaga-23
+  redacted: false
+  original_sha256: 0574a058c66a5ef75605baa9eebd2877221f2aa0b490119c5faf46f5f1ba9765
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf
+- key: m-6211-26-avgifternas-effekt-2026-07/m-6211-26-avgifternas-effekt-2026-07.pdf
+  sha256: 6ef8478f3c0a26eabdd2f5a41cb552812443096526ffde2dbb4ec7be083a75b3
+  bytes: 426538
+  source_id: m-6211-26-avgifternas-effekt-2026-07
+  redacted: true
+  original_sha256: 7c1b918ec58bca4c60428aece05dc088f12172e5a9f31597b5617f756dd9b309
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-avgifternas-effekt-2026-07/m-6211-26-avgifternas-effekt-2026-07.pdf
+- key: m-6211-26-bilaga-m/m-6211-26-bilaga-m.pdf
+  sha256: 65736683b2cbdc2150fe971fb22150e25ae3346768af8b5fe225c328304e149d
+  bytes: 698411
+  source_id: m-6211-26-bilaga-m
+  redacted: true
+  original_sha256: 736c8b2d5798620ce3b335f33c5765cbf9bb42edeb7186484905a1e87686e748
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-bilaga-m/m-6211-26-bilaga-m.pdf
+- key: m-6211-26-bilaga-y/m-6211-26-bilaga-y.pdf
+  sha256: 420bbff7c342569e8138c5b5cee0023ea5fcc4aa5f97321e4697bf68a2e241fe
+  bytes: 162237
+  source_id: m-6211-26-bilaga-y
+  redacted: true
+  original_sha256: 5b3e493fc44f6743a5b82831681e11d4e5adeda57ba917d175169f7d27dabe82
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-bilaga-y/m-6211-26-bilaga-y.pdf
+- key: m-6211-26-bilagor-h-l/m-6211-26-bilagor-h-l.pdf
+  sha256: 87aea1020dac2d96e29f1d15c13f7cd5a17eadc212502415dee91b71adaecd01
+  bytes: 105887
+  source_id: m-6211-26-bilagor-h-l
+  redacted: true
+  original_sha256: 568d5d29db31c548853fcc9fa4614d37c842314766793d1510ecfb706e555ec0
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-bilagor-h-l/m-6211-26-bilagor-h-l.pdf
+- key: m-6211-26-dagboksblad-2026-11-18/m-6211-26-dagboksblad-2026-11-18.pdf
+  sha256: 9083c30470b6372cad4c0121fd53c2588c550021f0cee658c4a4f6d65ba35770
+  bytes: 92624
+  source_id: m-6211-26-dagboksblad-2026-11-18
+  redacted: false
+  original_sha256: 3c8685436cb9d9f19176c48d161e0d449cf37aba3ab4443fdb6866d17c35e4b0
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-dagboksblad-2026-11-18/m-6211-26-dagboksblad-2026-11-18.pdf
+- key: m-6211-26-epost-2026-07-21/m-6211-26-epost-2026-07-21.pdf
+  sha256: 54627bda5d00e5e43908cb560783805c21c765828bbd433a026a70936a9a440e
+  bytes: 146223
+  source_id: m-6211-26-epost-2026-07-21
+  redacted: false
+  original_sha256: 96aec1113572086c92f4664dbbcad601e7653fa0aec5c483710cfcaf79206463
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-epost-2026-07-21/m-6211-26-epost-2026-07-21.pdf
+- key: m-6211-26-epost-2026-09-11/m-6211-26-epost-2026-09-11.pdf
+  sha256: d6cce41366d23b971a9be5f0d5e7926b19a0338c3891cf005ab6391632717e62
+  bytes: 104058
+  source_id: m-6211-26-epost-2026-09-11
+  redacted: true
+  original_sha256: 213767ebb8db491a22ab8da993a4afa2a4581efbed19d3b07d77de79cb2c53b7
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-epost-2026-09-11/m-6211-26-epost-2026-09-11.pdf
+- key: m-6211-26-komplettering/m-6211-26-komplettering.pdf
+  sha256: 3b4670b3926d4026988f81a5d29f51523b3def799693682993c2e5ff05450b9b
+  bytes: 240962
+  source_id: m-6211-26-komplettering
+  redacted: true
+  original_sha256: c4f10657815184fd7a4c4931dc15527f5ad693a40d7b655cc65bc4e47b395c44
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-komplettering/m-6211-26-komplettering.pdf
+- key: m-6211-26-overklagande/m-6211-26-overklagande.pdf
+  sha256: e4b9f9ba34bebdd2549345fdcd743576334442d78f5ceb4f15aad852b4b557de
+  bytes: 210386
+  source_id: m-6211-26-overklagande
+  redacted: true
+  original_sha256: 9ede24fe427cac8fd2571ad4c8c812497744dee68262ca42db7dd8ab3a6b10a2
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-overklagande/m-6211-26-overklagande.pdf
+- key: m-6211-26-skrivelse-2026-09-15/m-6211-26-skrivelse-2026-09-15.pdf
+  sha256: 1f3a36622a458c3b74249fbb03853496f70fab26ba6bee9056f58d4edc018bec
+  bytes: 121804
+  source_id: m-6211-26-skrivelse-2026-09-15
+  redacted: true
+  original_sha256: 4d73de06c13aee73cbc0583616772722629b7dafb68fd2c05398e01f7e8019d0
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-skrivelse-2026-09-15/m-6211-26-skrivelse-2026-09-15.pdf
+- key: m-6211-26-status-2026-11-18/m-6211-26-status-2026-11-18.pdf
+  sha256: 25af32fb81009090c114296837331746153cc42752a02e11e72feb4685bc603f
+  bytes: 192763
+  source_id: m-6211-26-status-2026-11-18
+  redacted: true
+  original_sha256: 05717e4d92a77c0e0a8c19ad155e72d350377dc130933097eb48014d74541429
+  url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-status-2026-11-18/m-6211-26-status-2026-11-18.pdf
 - key: m2021-02118-promemoria/m2021-02118-promemoria.pdf
   sha256: ab8ec5a0ec6d8244686e1311e4a1add1ecec1fda46b28184161d6aba8a804e63
   bytes: 1894825
@@ -78,6 +162,13 @@
   redacted: false
   original_sha256: 7bdde8954141e944f5f501e006242f54a7106516ad20a7b9ccf4e353a804d503
   url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-beslut-epost/nv-26-047294-beslut-epost.pdf
+- key: nv-26-047294-diariekort-2026-07-21/nv-26-047294-diariekort-2026-07-21.pdf
+  sha256: c63b84e02701c94e47a313c10fa533db8e994236d99503bdd84ac1a55caa6ca0
+  bytes: 62346
+  source_id: nv-26-047294-diariekort-2026-07-21
+  redacted: false
+  original_sha256: 6fc46cbe9172f29b3cde6b8a05c688dcf0d0ebfb29e25511ffc3b1b98ada9e7f
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-diariekort-2026-07-21/nv-26-047294-diariekort-2026-07-21.pdf
 - key: nv-26-047294-diariekort-2026-10-05/nv-26-047294-diariekort-2026-10-05.pdf
   sha256: 2c083296f5320b1795dcb2d1cf7515f18155911c405b098409760ed33ce6df4a
   bytes: 63623
@@ -92,6 +183,41 @@
   redacted: true
   original_sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
   url: https://filer.forpackningsavgifter.heterodox.se/nv-26-047294-epost-handlaggare/nv-26-047294-epost-handlaggare.pdf
+- key: nv-26-080803-begaran-2026-10-05/nv-26-080803-begaran-2026-10-05.pdf
+  sha256: 803456af90886a971e64f223fe352c590117c9b95af954768ce5873c354801a5
+  bytes: 65235
+  source_id: nv-26-080803-begaran-2026-10-05
+  redacted: true
+  original_sha256: eb6b7f073def1f45f3ecb21bcd0ce0f5646bb54e03f016befebef55cb3a02c4f
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080803-begaran-2026-10-05/nv-26-080803-begaran-2026-10-05.pdf
+- key: nv-26-080803-diariekort-2026-10-05/nv-26-080803-diariekort-2026-10-05.pdf
+  sha256: bc343f613158ee0c773762a817788f8c273c25294ca080e5ed10082cbae08599
+  bytes: 62822
+  source_id: nv-26-080803-diariekort-2026-10-05
+  redacted: false
+  original_sha256: 8f11ef9f1f4176f5d819f5ec32f5f641630f78033d8f62765b228f55d943e57f
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080803-diariekort-2026-10-05/nv-26-080803-diariekort-2026-10-05.pdf
+- key: nv-26-080803-foljebrev/nv-26-080803-foljebrev.pdf
+  sha256: 85d9f9525663b2ccf5573327eda0223ac7f565793d69b6384456d792c7268888
+  bytes: 90147
+  source_id: nv-26-080803-foljebrev
+  redacted: false
+  original_sha256: 2cb6795704fceb78e6ad759a8239168804abe3891f54f644e4af897969b2d114
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080803-foljebrev/nv-26-080803-foljebrev.pdf
+- key: nv-26-080803-kopia/nv-26-080803-kopia.pdf
+  sha256: 3e71ede8a7e24134ec0c321a658612c57fa19b1126b70f5b3c698026628f8e09
+  bytes: 110950
+  source_id: nv-26-080803-kopia
+  redacted: false
+  original_sha256: 22fe780dd559816e2d4e2e154376d24d8c4392f3dccacfaf06e3f4dc49957926
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080803-kopia/nv-26-080803-kopia.pdf
+- key: nv-26-080803-registrator-2026-10/nv-26-080803-registrator-2026-10.pdf
+  sha256: c24ac58755a2c6cd7fdea72625492644be0f1f21282b0e0d42c0d5f5500fe3c8
+  bytes: 145457
+  source_id: nv-26-080803-registrator-2026-10
+  redacted: true
+  original_sha256: 3686168e082e9703d228a9837900e4ae97cd25b4a2c99f6583717c64d0b1b6d2
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080803-registrator-2026-10/nv-26-080803-registrator-2026-10.pdf
 - key: nv-26-113396-begaran/nv-26-113396-begaran.pdf
   sha256: 16a98691ced01cf4386bc20db0d5da874434fce081470f8c2e47a805621a8657
   bytes: 71944
@@ -141,10 +267,100 @@
   redacted: false
   original_sha256: 662b13d6fe62b51f694ba166eb6e807a7ead47f95b9c7dd7e035e2e9e26408a5
   url: https://filer.forpackningsavgifter.heterodox.se/nv-26-113396-svar/nv-26-113396-svar.pdf
+- key: m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf
+  sha256: 0574a058c66a5ef75605baa9eebd2877221f2aa0b490119c5faf46f5f1ba9765
+  bytes: 339398
+  source_id: m-6211-26-aktbilaga-23
+  redacted: false
+  privat: true
+- key: m-6211-26-avgifternas-effekt-2026-07/m-6211-26-avgifternas-effekt-2026-07.pdf
+  sha256: 7c1b918ec58bca4c60428aece05dc088f12172e5a9f31597b5617f756dd9b309
+  bytes: 431087
+  source_id: m-6211-26-avgifternas-effekt-2026-07
+  redacted: false
+  privat: true
+- key: m-6211-26-bilaga-m/m-6211-26-bilaga-m.pdf
+  sha256: 736c8b2d5798620ce3b335f33c5765cbf9bb42edeb7186484905a1e87686e748
+  bytes: 708013
+  source_id: m-6211-26-bilaga-m
+  redacted: false
+  privat: true
+- key: m-6211-26-bilaga-y/m-6211-26-bilaga-y.pdf
+  sha256: 5b3e493fc44f6743a5b82831681e11d4e5adeda57ba917d175169f7d27dabe82
+  bytes: 166507
+  source_id: m-6211-26-bilaga-y
+  redacted: false
+  privat: true
+- key: m-6211-26-bilaga-z/m-6211-26-bilaga-z.pdf
+  sha256: 58fb3611ca82a0955fc2913919c1ec3be080cedf207d76300b31491c21138c27
+  bytes: 271814
+  source_id: m-6211-26-bilaga-z
+  redacted: false
+  privat: true
+- key: m-6211-26-bilagor-h-l/m-6211-26-bilagor-h-l.pdf
+  sha256: 568d5d29db31c548853fcc9fa4614d37c842314766793d1510ecfb706e555ec0
+  bytes: 107175
+  source_id: m-6211-26-bilagor-h-l
+  redacted: false
+  privat: true
+- key: m-6211-26-dagboksblad-2026-11-18/m-6211-26-dagboksblad-2026-11-18.pdf
+  sha256: 3c8685436cb9d9f19176c48d161e0d449cf37aba3ab4443fdb6866d17c35e4b0
+  bytes: 95943
+  source_id: m-6211-26-dagboksblad-2026-11-18
+  redacted: false
+  privat: true
+- key: m-6211-26-epost-2026-07-21/m-6211-26-epost-2026-07-21.pdf
+  sha256: 96aec1113572086c92f4664dbbcad601e7653fa0aec5c483710cfcaf79206463
+  bytes: 148192
+  source_id: m-6211-26-epost-2026-07-21
+  redacted: false
+  privat: true
+- key: m-6211-26-epost-2026-09-11/m-6211-26-epost-2026-09-11.pdf
+  sha256: 213767ebb8db491a22ab8da993a4afa2a4581efbed19d3b07d77de79cb2c53b7
+  bytes: 105373
+  source_id: m-6211-26-epost-2026-09-11
+  redacted: false
+  privat: true
+- key: m-6211-26-komplettering/m-6211-26-komplettering.pdf
+  sha256: c4f10657815184fd7a4c4931dc15527f5ad693a40d7b655cc65bc4e47b395c44
+  bytes: 249411
+  source_id: m-6211-26-komplettering
+  redacted: false
+  privat: true
+- key: m-6211-26-overklagande/m-6211-26-overklagande.pdf
+  sha256: 9ede24fe427cac8fd2571ad4c8c812497744dee68262ca42db7dd8ab3a6b10a2
+  bytes: 217652
+  source_id: m-6211-26-overklagande
+  redacted: false
+  privat: true
+- key: m-6211-26-skrivelse-2026-09-15/m-6211-26-skrivelse-2026-09-15.pdf
+  sha256: 4d73de06c13aee73cbc0583616772722629b7dafb68fd2c05398e01f7e8019d0
+  bytes: 125079
+  source_id: m-6211-26-skrivelse-2026-09-15
+  redacted: false
+  privat: true
+- key: m-6211-26-status-2026-11-18/m-6211-26-status-2026-11-18.pdf
+  sha256: 05717e4d92a77c0e0a8c19ad155e72d350377dc130933097eb48014d74541429
+  bytes: 194958
+  source_id: m-6211-26-status-2026-11-18
+  redacted: false
+  privat: true
 - key: m2021-02118-promemoria/m2021-02118-promemoria.pdf
   sha256: 0d28c45ebe1b13d8e0d2bd24fae993ab117b54618ea496a53e775c71c1d588eb
   bytes: 1621035
   source_id: m2021-02118-promemoria
+  redacted: false
+  privat: true
+- key: npa-allmanna-villkor/npa-allmanna-villkor.pdf
+  sha256: 72d7dbf129118eae0cf73359da1536812a7cca3819a34538d4579744e4243121
+  bytes: 188138
+  source_id: npa-allmanna-villkor
+  redacted: false
+  privat: true
+- key: npa-anslutningsavtal/npa-anslutningsavtal.pdf
+  sha256: 545420dd321135f7b3302d6eea81a28ad1a063465db89e6ca835011467cff831
+  bytes: 256064
+  source_id: npa-anslutningsavtal
   redacted: false
   privat: true
 - key: npa-arsredovisning-2025/npa-arsredovisning-2025.pdf
@@ -159,6 +375,12 @@
   source_id: npa-faq-webbinarium-2024
   redacted: false
   privat: true
+- key: npa-forpackningsavgifter-20251124-01/npa-forpackningsavgifter-20251124-01.pdf
+  sha256: df5417d55935131ddea81826e296d009bdf520206c61b5b4c91f58ce29760c19
+  bytes: 620779
+  source_id: npa-forpackningsavgifter-20251124-01
+  redacted: false
+  privat: true
 - key: npa-forpackningsavgifter-20260608-01/npa-forpackningsavgifter-20260608-01.pdf
   sha256: 948968c9ab6d1629ab24ac7bc69e9612744cb08e76f7f1b237739cdb978f46b3
   bytes: 452382
@@ -169,6 +391,12 @@
   sha256: a710f021ef307afad3c8e96b45bf33911337ca0fad09240f24f008110bb0ae51
   bytes: 3774491
   source_id: npa-instruktioner-3-0
+  redacted: false
+  privat: true
+- key: npa-producentservice-2026-09/npa-producentservice-2026-09.pdf
+  sha256: 725a553738989077df68c8f32269fe0b4bd830488d6fe94b9fee641a3af78e8e
+  bytes: 135067
+  source_id: npa-producentservice-2026-09
   redacted: false
   privat: true
 - key: nv-2026-12-04-begaran-skrivelser/nv-2026-12-04-begaran-skrivelser.pdf
@@ -225,6 +453,12 @@
   source_id: nv-26-047294-beslut-epost
   redacted: false
   privat: true
+- key: nv-26-047294-diariekort-2026-07-21/nv-26-047294-diariekort-2026-07-21.pdf
+  sha256: 6fc46cbe9172f29b3cde6b8a05c688dcf0d0ebfb29e25511ffc3b1b98ada9e7f
+  bytes: 64661
+  source_id: nv-26-047294-diariekort-2026-07-21
+  redacted: false
+  privat: true
 - key: nv-26-047294-diariekort-2026-10-05/nv-26-047294-diariekort-2026-10-05.pdf
   sha256: 1eb38fcc494fd96c347cd5225ce05f55b257d2f27cbf8b697f87a8e504296ad7
   bytes: 60874
@@ -235,6 +469,36 @@
   sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
   bytes: 166854
   source_id: nv-26-047294-epost-handlaggare
+  redacted: false
+  privat: true
+- key: nv-26-080803-begaran-2026-10-05/nv-26-080803-begaran-2026-10-05.pdf
+  sha256: eb6b7f073def1f45f3ecb21bcd0ce0f5646bb54e03f016befebef55cb3a02c4f
+  bytes: 66335
+  source_id: nv-26-080803-begaran-2026-10-05
+  redacted: false
+  privat: true
+- key: nv-26-080803-diariekort-2026-10-05/nv-26-080803-diariekort-2026-10-05.pdf
+  sha256: 8f11ef9f1f4176f5d819f5ec32f5f641630f78033d8f62765b228f55d943e57f
+  bytes: 60259
+  source_id: nv-26-080803-diariekort-2026-10-05
+  redacted: false
+  privat: true
+- key: nv-26-080803-foljebrev/nv-26-080803-foljebrev.pdf
+  sha256: 2cb6795704fceb78e6ad759a8239168804abe3891f54f644e4af897969b2d114
+  bytes: 90902
+  source_id: nv-26-080803-foljebrev
+  redacted: false
+  privat: true
+- key: nv-26-080803-kopia/nv-26-080803-kopia.pdf
+  sha256: 22fe780dd559816e2d4e2e154376d24d8c4392f3dccacfaf06e3f4dc49957926
+  bytes: 112441
+  source_id: nv-26-080803-kopia
+  redacted: false
+  privat: true
+- key: nv-26-080803-registrator-2026-10/nv-26-080803-registrator-2026-10.pdf
+  sha256: 3686168e082e9703d228a9837900e4ae97cd25b4a2c99f6583717c64d0b1b6d2
+  bytes: 147493
+  source_id: nv-26-080803-registrator-2026-10
   redacted: false
   privat: true
 - key: nv-26-113396-begaran/nv-26-113396-begaran.pdf
@@ -283,6 +547,12 @@
   sha256: c009e67c9d5e9f3821a86fe5def40dee57b10b52f9914efb20aa9525f730453a
   bytes: 540478
   source_id: tmr-arsredovisning-2025
+  redacted: false
+  privat: true
+- key: tmr-avtalsmall/tmr-avtalsmall.pdf
+  sha256: c722ca6714a4e932a5475210baff6417935d551af323a2f3265dd1c7dd690d88
+  bytes: 188136
+  source_id: tmr-avtalsmall
   redacted: false
   privat: true
 - key: tmr-prislista-2026-08/tmr-prislista-2026-08.pdf

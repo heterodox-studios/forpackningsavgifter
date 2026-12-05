@@ -1,0 +1,36 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Diariekortets huvud, utskrivet den 5 oktober 2026. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
+  amnen: [handlaggning]
+  text: |-
+    Diariekort 2026-10-05
+    Ärendemening: Överklagande av beslut om avslut av tillsynsärende NV-26-047294
+  tabell:
+    - [Fält, Uppgift]
+    - [Processtillhörighet, 4.3.08 Hantera överklagande eller överprövning av Naturvårdsverkets beslut]
+    - [Ärendenr, NV-26-080803]
+    - ["Registrerat:", "2026-07-20"]
+    - ["Startat:", "2026-07-20"]
+    - ["Sekretess:", Ingen sekretess]
+    - ["Avdelning:", ""]
+    - ["Enhet:", ""]
+    - ["Ansvarig:", Anna Baggström]
+    - ["Status:", Öppet]
+    - ["Avslutat:", ""]
+  anmarkning: "Fälten Avdelning, Enhet och Avslutat är tomma på diariekortet."
+
+- id: u02
+  sida: "1"
+  sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
+  amnen: [handlaggning]
+  text: |-
+    Nr Datum Riktn. Avsändare/Mottagare Beskrivning
+  tabell:
+    - [Nr, Datum, Riktn., Avsändare/Mottagare, Beskrivning]
+    - ["0001", "2026-07-20", IN, Edmund von der Burg, Överklagande]
+    - ["0002", "2026-07-21", UPP, "", Tjänsteanteckning angående överklagande]
+    - ["0003", "2026-07-21", UPP, "", Följebrev]
+    - ["0004", "2026-07-21", UPP, "", Överklagande överlämnat till mark-och miljödomstolen 2026-07-21]
+    - ["0005", "2026-07-21", UPP, "", Sammanställning från domstol]
+    - ["0006", "2026-07-21", UT, edmund@heterodox.se, Kopia på överlämnande av överklagande]
+  lankar: [m-6211-26-overklagande, "", nv-26-080803-foljebrev, "", "", nv-26-080803-kopia]

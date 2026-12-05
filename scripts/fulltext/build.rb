@@ -13,8 +13,14 @@
 #   end: <regex>                  # optional; text stops before this line
 #   wrap: 95                      # optional; see paras.rb
 #   breaks: [phrase, ...]         # optional; split a paragraph before each
+#   drop: [regex, ...]            # optional; running headers/footers to drop
+#   join_lower: true              # optional; see paras.rb
+#   join: [phrase, ...]           # optional; see paras.rb
+# A section may also carry `tabell` (rows, header first), written as given:
+# a layout table that pdftotext cannot keep is typed in by hand and checked
+# by eye, since verify.rb checks only `text`.
 #   sections:
-#     - {p: "0-6", sammanhang: "...", amnen: [..], anmarkning: "..."}
+#     - {p: "0-6", sammanhang: "...", amnen: [..], anmarkning: "...", relaterat: [u01]}
 #     - {text: "literal lines", sida: "2", sammanhang: "...", amnen: [..]}
 #
 # A `p` section takes paragraphs a..b (numbered by paras.rb), one per line,
@@ -37,7 +43,8 @@ ARGV.each do |spec_path|
     path = sp["dir"] ? File.join(sp["dir"], sp["file"]) : sp["file"]
     raw = path.end_with?(".pdf") ? IO.popen(["pdftotext", "-layout", path, "-"], &:read) : File.read(path, encoding: "UTF-8")
     raw = raw.force_encoding("UTF-8")
-    ps = paras(raw, sp["start"] && Regexp.new(sp["start"]), sp["end"] && Regexp.new(sp["end"]), sp["breaks"] || [])
+    ps = paras(raw, sp["start"] && Regexp.new(sp["start"]), sp["end"] && Regexp.new(sp["end"]), sp["breaks"] || [],
+               drop: sp["drop"] || [], join_lower: sp["join_lower"], join: sp["join"] || [])
   end
   out = +""
   used = []
@@ -51,7 +58,7 @@ ARGV.each do |spec_path|
              ps[a..b].join("\n")
            end
     sida = s["sida"] || (s["text"] ? abort("#{sp["source"]}: a text section needs sida") : nil) || begin
-      pa, pb = $pages[a], $pages[b]
+      pa, pb = $pages[a], $pages_end[b]
       pa == pb ? pa.to_s : "#{pa}–#{pb}"
     end
     out << "\n" unless i.zero?
@@ -61,6 +68,11 @@ ARGV.each do |spec_path|
     out << "  amnen: [#{s['amnen'].join(', ')}]\n"
     out << "  text: |-\n#{lit(text)}"
     out << "  anmarkning: #{q(s['anmarkning'])}\n" if s["anmarkning"]
+    out << "  relaterat: [#{Array(s["relaterat"]).join(", ")}]\n" if s["relaterat"]
+    if s["tabell"]
+      out << "  tabell:\n"
+      s["tabell"].each { |row| out << "    - [#{row.map { |c| q(c.to_s) }.join(", ")}]\n" }
+    end
   end
   skipped = (0...ps.size).to_a - used
   warn "#{sp['source']}: paragraphs not used: #{skipped.join(', ')}" unless skipped.empty? || sp["sections"].any? { |s| s["text"] }

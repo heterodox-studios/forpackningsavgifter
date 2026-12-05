@@ -1,0 +1,22 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Meddelande från Mark- och miljödomstolen den 21 juli 2026, aktbilaga 23: parterna, vad målet gäller och att överklagandet har kommit in."
+  amnen: [handlaggning]
+  text: |-
+    Parter: Heterodox AB m.fl. ./. Naturvårdsverket
+    Målet gäller: avslut av tillsynsärende
+    Mark- och miljödomstolen har tagit emot ditt överklagande. Den myndighet som meddelade det beslut som du har överklagat har lämnat över handlingarna i ärendet till domstolen.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Samma meddelande: handläggningstid, kommunikation via e-post och ombud."
+  amnen: [handlaggning]
+  text: |-
+    Handläggningstid
+    Domstolens målsättning är att avgöra M- och P-mål inom sex månader och F-mål inom nio månader från det att målet kommer in till domstolen. Av första bokstaven i målnumret ovan framgår det vilken typ av mål ditt mål är. Handläggningstiden kan vara både kortare och längre beroende på bl.a. målets omfattning och vilka handläggningsåtgärder som krävs.
+    Kommunikation via e-post
+    Om du har skickat in överklagandet via e-post eller angett en e-postadress i överklagandet, kommer domstolen i fortsättningen att kontakta dig via den angivna e-postadressen. Detta gäller även vid expediering av en dom eller ett beslut.
+    Om du inte har angett en e-postadress men önskar att domstolen kontaktar dig via e-post i stället för vanlig post under målets handläggning, kan du meddela domstolen detta genom att skicka ett meddelande till mmd.nacka@dom.se. Ange domstolens målnummer.
+    Ombud
+    Om den som klagar företräds av ombud, som vi har fått kontaktuppgifter till, kommer domstolen under målets handläggning kommunicera med ombudet.
+  anmarkning: "Till meddelandet hör en informationsbilaga från Domstolsverket om förenklad delgivning. Den är ett allmänt informationsblad, inte skrivet i målet, och återges inte."

@@ -22,7 +22,11 @@ ARGV.each do |spec|
   raw = path.end_with?(".pdf") ? IO.popen(["pdftotext", "-layout", path, "-"], &:read) : File.read(path)
   # Page numbers ("2/6", "2(5)") are dropped, as paras.rb drops them, so a sentence
   # that runs over a page break is still found.
-  src = norm.(raw.force_encoding("UTF-8").gsub(/^[\f \t]*\d+(?:\/\d+|\(\d+\))[ \t]*$/, ""))
+  raw = raw.force_encoding("UTF-8").gsub(/^[\f \t]*\d+(?:\/\d+|\(\d+\))[ \t]*$/, "")
+  # The spec's `drop` lines (running headers and footers) are dropped too.
+  drops = (sp["drop"] || []).map { |d| Regexp.new(d) }
+  raw = raw.lines.reject { |l| drops.any? { |d| l.strip =~ d } }.join unless drops.empty?
+  src = norm.(raw)
   (YAML.load_file("_data/utdrag/#{sp['source']}.yml") || []).each do |u|
     u["text"].lines.map(&:strip).reject(&:empty?).each do |l|
       next if src.include?(norm.(l))

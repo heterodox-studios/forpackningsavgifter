@@ -1,0 +1,86 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Dagboksbladets huvud, utskrivet den 18 november 2026. Uppgifterna står i kolumner i handlingen och är här ställda under varandra."
+  amnen: [handlaggning]
+  text: |-
+    NACKA TINGSRÄTT Dagbok Målnummer: M 6211-26
+    Saken
+    avslut av tillsynsärende
+  tabell:
+    - [Fält, Uppgift]
+    - [Utskriftsdatum, "2026-11-18"]
+    - ["Målgrupp:", "832"]
+    - ["Måltyp:", "59"]
+    - ["Organisatorisk enhet:", "Mark- och miljödomstolen avd.4, D04:09, H04:02, B04:08"]
+    - ["Inkommandedatum:", "2026-07-21"]
+    - ["Sambandsmål:", ""]
+    - ["Akten bevaras:", ""]
+  anmarkning: "Under rubriken ”Avgöranden i målet” finns bara kolumnrubrikerna; målet var inte avgjort."
+
+- id: u02
+  sida: "1"
+  sammanhang: "Aktörerna i målet."
+  amnen: [handlaggning]
+  text: |-
+    Aktörer
+  tabell:
+    - [Nr, Aktör, Roll]
+    - ["1", Heterodox AB, Klagande]
+    - ["2", Johan Edmund von der Burg, Klagande]
+    - ["3", "Naturvårdsverket, NV", Motpart]
+
+- id: u03
+  sida: "1–3"
+  sammanhang: "Händelserna i målet. Kolumnen ”Samband” anger (E) på varje rad, som enligt dagboksbladet betyder elektroniskt inkommen handling."
+  amnen: [handlaggning]
+  text: |-
+    Händelser
+    E = Elektroniskt inkommen handling
+  tabell:
+    - [Nr, Datum, Aktbilaga, Händelsetext]
+    - ["1", "2026-07-21", "1", Överklagande från Heterodox AB och Johan Edmund von der Burg]
+    - ["2", "2026-07-21", "2", Överklagande från Heterodox AB och Johan Edmund von der Burg]
+    - ["3", "2026-07-21", "3", Överklagande från Heterodox AB och Johan Edmund von der Burg]
+    - ["4", "2026-07-21", "4", Innehållsförteckning]
+    - ["5", "2026-07-21", "5", "Bilaga - Begäran om dagboksblad, autosvar"]
+    - ["6", "2026-07-21", "6", Bilaga - Beslut om utlämnande av allmän handling missiv]
+    - ["7", "2026-07-21", "7", Bilaga - Beslut om utlämnande av allmän handling]
+    - ["8", "2026-07-21", "8", Bilaga - Avgifternas effekt vid olika volymer]
+    - ["9", "2026-07-21", "9", Bilaga - Registreringsbevis]
+    - ["10", "2026-07-21", "10", Bilaga - Diariekort 2026-07-03]
+    - ["11", "2026-07-21", "11", Bilaga - Aktuella förpackningsavgifter]
+    - ["12", "2026-07-21", "12", Bilaga - Aktuella förpackningsavgifter]
+    - ["13", "2026-07-21", "13", Bilaga - Begäran om tillsyn av producentansvarsorganisationers avgiftsstrukturer enligt SFS 2022:1274]
+    - ["14", "2026-07-21", "14", Bilaga - E-postbegäran]
+    - ["15", "2026-07-21", "15", Bilaga - E-postsvar]
+    - ["16", "2026-07-21", "16", "Bilaga - Pacson, produktsida för wellåda"]
+    - ["17", "2026-07-21", "17", Bilaga - TMR prislista]
+    - ["18", "2026-07-21", "18", Bilaga - Autosvar]
+    - ["19", "2026-07-21", "19", Överklagat beslut från myndigheten]
+    - ["20", "2026-07-21", "20", Dagboksblad]
+    - ["21", "2026-07-21", "21", Överlämnandehandling]
+    - ["22", "2026-07-21", "22", Sammanställning]
+    - ["23", "2026-07-21", "23", "Skrivelse e-postat till Heterodox AB, Johan von der Burg. Information om förenklad delgivning översänt till Heterodox AB, Johan von der Burg."]
+    - ["24", "2026-07-21", "24", "Bilaga H- Naturvårdsverkets vägledning \"Fördjupat stöd till företag med producentansvar\", daterad utskrift (granskad 2025-01-22, utskrift 2026-07-16)"]
+    - ["25", "2026-07-21", "25", "Bilaga L - Naturvårdsverkets sida \"Producentansvarsorganisationer för förpackningar\", daterad utskrift (granskad 2025-11-25, utskrift 2026-07-19)"]
+    - ["26", "2026-07-21", "26", E-postmissiv]
+    - ["27", "2026-09-10", "27", Missiv till komplettering från Heterodox AB och Johan von der Burg]
+    - ["28", "2026-09-10", "28", Komplettering från Heterodox AB och Johan von der Burg]
+    - ["29", "2026-09-10", "29", "Bilaga M till ab. 28 (Avgifternas effekt vid olika volymer, rättad lydelse. Ersätter bilaga C"]
+    - ["30", "2026-09-10", "30", "Bilaga N till ab. 28 (NPA, utskrift av signeringssidan hos Scrive 2026-09-07)"]
+    - ["31", "2026-09-10", "31", "Bilaga O1 till ab. 28 (NPA, anslutningsavtal med bilaga 1 samt allmänna villkor)"]
+    - ["32", "2026-09-10", "32", "Bilaga O2 till ab. 28 (NPA, allmänna villkor)"]
+    - ["33", "2026-09-10", "33", "Bilaga P till ab. 28 (NPA, Förpackningsavgifter version 20251124-01)"]
+    - ["34", "2026-09-10", "34", "Bilaga Q till ab. 28 (NPA, Instruktioner version 23 med Gröna Punkten-instruktioner)"]
+    - ["35", "2026-09-10", "35", "Bilaga R1 till ab. 28 (TMResponsibility AB, avtalsmall)"]
+    - ["36", "2026-09-10", "36", "Bilaga R2 till ab. 28 (TMResponsibility AB, bilaga 2, prislista fr.o.m. 2027-01-01)"]
+    - ["37", "2026-09-10", "37", "Bilaga S till ab. 28 (Naturvårdsverket, e-postväxling i ärende NV-26-080836 (2026-07-22–31)"]
+    - ["38", "2026-09-10", "38", "Bilaga T till ab. 28 (NPA, bilaga 4 till ansökan om godkännande, ingiven till Naturvårdsverket 2023-06-12 (maskad av Naturvårdsverket) – utdrag, s. 18-19 av 29)"]
+    - ["39", "2026-09-10", "39", "Bilaga U till ab. 28 (NPA, avgiftssidan npa.se, arkiverad utskrift 2023-12-04)"]
+    - ["40", "2026-09-10", "40", "Bilaga V till ab. 28 (NPA, avgiftssidan npa.se, utskrift 2026-09-04)"]
+    - ["41", "2026-09-10", "41", "Bilaga W till ab. 28 (NPA, Förpackningsavgifter version 20260608-01, publicerad taxa)"]
+    - ["42", "2026-09-10", "42", "Bilaga X till ab. 28 (NPA, e-postväxling med producentservice 2026-09-02–08)"]
+    - ["43", "2026-09-10", "43", "Bilaga Y till ab. 28 (NPA:s villkor enligt fyra källor – sammanställning)"]
+    - ["44", "2026-09-15", "44", Kompletterande yttrande från Johan Edmund von der Burg]
+    - ["45", "2026-09-15", "45", Bilaga Z till ab. 44 (E-post med PacsOn)]
+  lankar: [m-6211-26-overklagande, m-6211-26-overklagande, m-6211-26-overklagande, "", "", nv-26-078676-foljebrev, nv-26-078676-beslut, m-6211-26-avgifternas-effekt-2026-07, "", "", "", "", nv-26-047294-begaran, "", "", "", "", "", nv-26-047294-beslut, nv-26-047294-diariekort-2026-07-21, nv-26-080803-foljebrev, "", m-6211-26-aktbilaga-23, "", "", m-6211-26-bilagor-h-l, "", m-6211-26-komplettering, m-6211-26-bilaga-m, "", npa-anslutningsavtal, npa-allmanna-villkor, npa-forpackningsavgifter-20251124-01, "", tmr-avtalsmall, "", nv-26-080836-epost, nv-02916-23-bilaga-4, "", "", npa-forpackningsavgifter-20260608-01, npa-producentservice-2026-09, m-6211-26-bilaga-y, m-6211-26-skrivelse-2026-09-15, m-6211-26-bilaga-z]
