@@ -1417,7 +1417,7 @@ it can be had.
 - **Date** 2026-05-21
 - **SHA-256** `4267f22e0b4c9dd7c5f5afc6356062dae6bea03a57cb874e16b2dae0d7911f3f`
 - **Terms** © NPA. Kopia från Bolagsverket. Citeras och arkiveras, sprids inte vidare.
-- **Status** not published, on request: Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 559420-2391, och Heterodox AB lämnar ut sin kopia på begäran. Kontrollsumman ovan visar om en kopia är densamma.
+- **Status** not published here: Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 559420-2391. Kontrollsumman ovan visar om en kopia är densamma.
 
 ## Årsredovisning för räkenskapsåret 2025 (TMResponsibility AB, 556685-2439)
 
@@ -1426,5 +1426,5 @@ it can be had.
 - **Date** 2026-04-23
 - **SHA-256** `c009e67c9d5e9f3821a86fe5def40dee57b10b52f9914efb20aa9525f730453a`
 - **Terms** © TMR. Kopia från Bolagsverket. Citeras och arkiveras, sprids inte vidare.
-- **Status** not published, on request: Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 556685-2439, och Heterodox AB lämnar ut sin kopia på begäran. Kontrollsumman ovan visar om en kopia är densamma.
+- **Status** not published here: Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 556685-2439. Kontrollsumman ovan visar om en kopia är densamma.
 

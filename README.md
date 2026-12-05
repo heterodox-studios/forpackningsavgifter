@@ -4,7 +4,7 @@ Source for a neutral, Swedish-language reference site on the fees producers pay 
 
 ## The rule
 
-Anything already sent to an authority is publishable; anything not yet sent is not. A document is publishable when it is a public source, was sent to or received from an authority or court in a numbered matter, or was filed as a bilaga to such a submission. A third kind, `on_request: true`, covers a document that is neither online nor filed by us, such as a company's annual report ordered from Bolagsverket: it carries `date`, `sha256` and `tillganglighet`, a Swedish note shown on its page saying that the copy is not published and where else it can be had. It never has a url. A public source needs a Wayback capture or, where none can be made, a copy in a document store; the source page offers every privately archived copy on request. `scripts/check_publishable.rb` runs in the pre-commit hook and in CI and refuses the mechanical failures; `CLAUDE.md` holds the rest.
+Anything already sent to an authority is publishable; anything not yet sent is not. A document is publishable when it is a public source, was sent to or received from an authority or court in a numbered matter, or was filed as a bilaga to such a submission. A third kind, `on_request: true`, covers a document that is neither online nor filed by us, such as a company's annual report ordered from Bolagsverket: it carries `date`, `sha256` and `tillganglighet`, a Swedish note shown on its page saying that the copy is not published and where it can be had. It never has a url. A public source needs a Wayback capture or, where none can be made, a copy in a document store; the source page shows the checksum of every privately archived copy and says where the document can be had, but the archive does not hand out copies. `scripts/check_publishable.rb` runs in the pre-commit hook and in CI and refuses the mechanical failures; `CLAUDE.md` holds the rest.
 
 ## Dates
 
@@ -46,7 +46,7 @@ The check refuses a public copy of a company-authored source, and a url on a pri
 
 ### Checking links
 
-`ruby scripts/check_links.rb` fetches every source with a `url` and reports each as Gone (404/410, or redirected to an unrelated page), Changed (SHA-256 differs; a warning only for HTML pages), Archive missing (the Wayback capture does not load), Could not check (server error, timeout, or the site refuses automated requests; each retried once) or OK. A Gone source also names its fallback: the Wayback capture, our archived copy (from `_data/dokument.yml`, on request), or none. `--markdown FILE` also writes a report; `--only ID,ID` narrows it. It is a maintenance tool, not part of the check or the build, and exits 1 when anything is Gone, Changed or missing its archive.
+`ruby scripts/check_links.rb` fetches every source with a `url` and reports each as Gone (404/410, or redirected to an unrelated page), Changed (SHA-256 differs; a warning only for HTML pages), Archive missing (the Wayback capture does not load), Could not check (server error, timeout, or the site refuses automated requests; each retried once) or OK. A Gone source also names its fallback: the Wayback capture, our archived copy (from `_data/dokument.yml`), or none. `--markdown FILE` also writes a report; `--only ID,ID` narrows it. It is a maintenance tool, not part of the check or the build, and exits 1 when anything is Gone, Changed or missing its archive.
 
 ### Tariff files
 

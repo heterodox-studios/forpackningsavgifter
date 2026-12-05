@@ -87,7 +87,7 @@ class CheckLinksTest < Minitest::Test
       out, status = Open3.capture2e("ruby", SCRIPT, "--sources", f, "--dokument", d, "--timeout", "1")
       assert_equal 1, status.exitstatus
       assert_match(/^Gone\s+withwayback .*fallback: Wayback capture/, out)
-      assert_match(/^Gone\s+withcopy .*fallback: archived copy, on request/, out)
+      assert_match(/^Gone\s+withcopy .*fallback: our archived copy/, out)
       assert_match(/^Gone\s+nofallback .*no fallback/, out)
     end
   end

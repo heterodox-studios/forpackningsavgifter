@@ -2443,7 +2443,7 @@
   public: false
   filed: false
   on_request: true
-  tillganglighet: "Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 559420-2391, och Heterodox AB lämnar ut sin kopia på begäran. Kontrollsumman ovan visar om en kopia är densamma."
+  tillganglighet: "Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 559420-2391. Kontrollsumman ovan visar om en kopia är densamma."
 
 - id: tmr-arsredovisning-2025
   title: "Årsredovisning för räkenskapsåret 2025 (TMResponsibility AB, 556685-2439)"
@@ -2457,4 +2457,4 @@
   public: false
   filed: false
   on_request: true
-  tillganglighet: "Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 556685-2439, och Heterodox AB lämnar ut sin kopia på begäran. Kontrollsumman ovan visar om en kopia är densamma."
+  tillganglighet: "Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 556685-2439. Kontrollsumman ovan visar om en kopia är densamma."

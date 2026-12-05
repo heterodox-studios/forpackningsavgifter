@@ -39,7 +39,7 @@ list.each do |s|
   status = []
   status << "public" if s["public"]
   status << "filed in #{s['matter']}" if s["filed"]
-  status << "not published, on request: #{s['tillganglighet']}" if s["on_request"]
+  status << "not published here: #{s['tillganglighet']}" if s["on_request"]
   out << "- **Status** #{status.join(' · ')}\n\n"
 end
 

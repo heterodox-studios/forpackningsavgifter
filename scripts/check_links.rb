@@ -23,7 +23,7 @@
 #   OK
 #
 # A Gone source also says what a reader can fall back on: the Wayback
-# capture, our archived copy (from _data/dokument.yml, available on request),
+# capture, our archived copy (from _data/dokument.yml; its checksum is on the source page),
 # or nothing.
 #
 # This is a maintenance tool, not part of the publishability check or the
@@ -106,7 +106,7 @@ COPIED = (File.exist?(opts[:dokument]) ? (YAML.safe_load_file(opts[:dokument], p
 
 def fallback(s)
   return "fallback: Wayback capture" unless s["wayback"].to_s.empty?
-  return "fallback: archived copy, on request" if COPIED.include?(s["id"].to_s)
+  return "fallback: our archived copy" if COPIED.include?(s["id"].to_s)
 
   "no fallback"
 end

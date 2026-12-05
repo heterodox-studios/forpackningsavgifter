@@ -21,7 +21,7 @@ layout: default
       <dt>Ladda ned</dt><dd><a href="{{ site.store_url | append: d.key }}">{{ d.key | split: "/" | last }}</a>{% if d.redacted %} (personuppgifter maskerade){% endif %}</dd>
     {%- endfor -%}
     {%- for d in kopior -%}
-      {%- if d.privat -%}<dt>Original</dt><dd>Arkiverat hos Heterodox AB{% if publika_kopior.size == 0 %} och lämnas ut på begäran{% endif %}. sha256 <code>{{ d.sha256 }}</code></dd>{%- endif -%}
+      {%- if d.privat -%}<dt>Original</dt><dd>Arkiverat hos Heterodox AB. sha256 <code>{{ d.sha256 }}</code></dd>{%- endif -%}
     {%- endfor -%}
     <dt>Återges</dt><dd>{% if page.utdrag.size == 0 %}inga avsnitt ur handlingen återges här{% elsif k.omfattning == "hel" %}i sin helhet{% else %}i urval{% endif %}</dd>
     {%- if k.sha256 %}<dt>SHA-256</dt><dd><code class="hash">{{ k.sha256 }}</code></dd>{% endif %}
