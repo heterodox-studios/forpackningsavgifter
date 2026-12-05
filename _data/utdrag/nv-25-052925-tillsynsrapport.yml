@@ -1,14 +1,16 @@
 - id: u01
   sida: "1"
-  sammanhang: "Rapporten, under rubriken om tillsynsbesökets syfte."
+  sammanhang: "Rapportens inledning: vem besöket gällde och vad som granskades."
   amnen: [provning-och-tillsyn, likabehandling]
   text: |-
+    Naturvårdsverket har genomfört ett tillsynsbesök hos TMResponsibility Nordic AB (TMR), 559351-2436. Syftet med besöket var att granska om verksamheten följer miljöbalkens regler om egenkontroll samt utvalda bestämmelser i förordning (2022:1274) om producentansvar för förpackningar.
     Följande delar i förordningen om producentansvar för förpackningar har granskats:
     - rutiner för internkontroll,
     - likabehandling av producenter,
     - beräkning av förpackningsavgifter,
     - behandling av förpackningsavfall,
     - information som producentansvarsorganisationer ska göra tillgänglig.
+  anmarkning: "Rapporten anger TMResponsibility Nordic AB (559351-2436). Den är adresserad till TMResponsibility AB, som är den godkända producentansvarsorganisationen (556685-2439)."
 
 - id: u02
   sida: "1–2"
@@ -17,3 +19,13 @@
   text: |-
     1. Det saknades tillgänglig information på TMR:s webbplats gällande hur den ersättning som tas ut från en producent ska beräknas, angett i kronor per såld förpackning som ingår i ett retursystem och per kilogram för övriga förpackningar.
     Enligt 5 kap. 11 § punkt 3 i förordning (2022:1274) om producentansvar för förpackningar ska producentansvarsorganisationen göra ovanstående information tillgänglig. I dagsläget finns denna information tillgänglig för befintliga kunder, som kan ta del av bedömningsgrunderna när de loggar in på TMR:s kundsida. Naturvårdsverket anser att information om vad som ingår i respektive förpackningskategori ska offentliggöras för att skapa transparens på marknaden.
+
+- id: u03
+  sida: "4–5"
+  sammanhang: "Bilaga 1, ”Kontrollerade punkter”: de bestämmelser om avgifterna som granskades."
+  amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg]
+  text: |-
+    5 kap 5 § En producentansvarsorganisation ska ge producenter oavsett storlek och ursprung möjlighet att uppfylla kravet i 4 kap. 1 § utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde enligt 2 eller 3 §.
+    5 kap. 6 § Vid beräkningen av den ersättning som en producentansvarsorganisation tar ut från en producent (förpackningsavgiften) ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden.
+    5 kap. 7 § När en producentansvarsorganisation ska ta ut förpackningsavgift från en producent och det finns en annan producent för samma förpackning ska producentansvarsorganisationen se till att inte båda producenterna betalar full förpackningsavgift för den förpackningen.
+    Första stycket gäller endast om producenterna har anlitat samma producentansvarsorganisation.
