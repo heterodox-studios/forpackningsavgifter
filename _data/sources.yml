@@ -2067,7 +2067,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
-  omfattning: urval
+  omfattning: hel
   date: 2022-03-25
   sha256: "eb45c7e1eb6ff695147638aaa09b51f2905275f31462445a4a3502d8fbe9bce2"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."
@@ -2081,7 +2081,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
-  omfattning: urval
+  omfattning: hel
   date: 2022-03-24
   sha256: "8db3d2137b91a91c00e71cabe9a12ed5f0477ce6e9b77a0150aa4d0b363c925a"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."
@@ -2109,7 +2109,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
-  omfattning: urval
+  omfattning: hel
   date: 2022-06-13
   sha256: "10437363eb06db308d4bad14a8af5582729f054456347db1fb0d7ef5d14e5aed"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."
@@ -2123,7 +2123,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
-  omfattning: urval
+  omfattning: hel
   date: 2022-06-09
   sha256: "cf0635a534ab122f101be25a8484088dc706a8a49b2c785b1ea40a7155e7233f"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."

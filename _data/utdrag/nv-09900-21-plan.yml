@@ -1,0 +1,47 @@
+- id: u01
+  sida: "6–7"
+  sammanhang: "Naturvårdsverkets plan den 9 juni 2022, avsnitt 2.1 ”Producenter och producentansvarsorganisationer ansvar”, som sammanfattar förslagen i promemorian om förpackningsinsamlingen. Två stycken ur avsnittet."
+  amnen: [provning-och-tillsyn, publicering, statliga-avgifter]
+  text: |-
+    Producentansvarsorganisationer ansöker enligt förslaget om godkännande från Naturvårdsverket som prövar ansökan. Naturvårdsverket ska även besluta om producentansvarsorganisationernas marknadsandel i de fall det finns fler än en producentansvarsorganisation. När en producentansvarsorganisation är godkänd ställs bland annat krav på att offentliggöra uppgifter om bland annat vilka producenter som har anlitat organisationen, hur avgifterna beräknas och hur organisationen når upp till materialåtervinningsmål.
+    Enligt förslagen ska producentansvarsorganisationerna ersätta kommunerna för deras kostnader kopplat till ansvaret för insamlings- och informationsansvar genom att en producentavgift införs. Naturvårdsverkets kostnader som uppstår till följd av förslagen ska även de finansieras av producentansvarsorganisationerna genom en årsavgift.
+  relaterat: [u05]
+
+- id: u02
+  sida: "11"
+  sammanhang: "Samma plan, avsnitt 3.1.2 ”Referensgrupper”: stycket om referensgruppen för differentierad förpackningsavgift."
+  amnen: [differentiering]
+  text: |-
+    DIFFERENTIERAD FÖRPACKNINGSAVGIFT
+    Naturvårdsverket har under våren arbetat med en referensgrupp i arbetet med att ta fram föreskrifter för differentierad förpackningsavgift. Arbetet med referensgruppen var väldigt givande för de förslag som arbetades fram. Ibland fördes frågor eller diskussion i en mindre grupp och i vissa fall i en större grupp. Naturvårdsverket avser att fortsätta med det arbetssättet för att bemöta de önskemål som finns bland aktörerna.
+  relaterat: [u05]
+
+- id: u03
+  sida: "15–16"
+  sammanhang: "Samma plan, avsnitt 3.3 ”Tillsyn”: stycket om producenternas anmälan och rapportering."
+  amnen: [sma-producenter, provning-och-tillsyn]
+  text: |-
+    Redan idag sker tillsyn över att producenter tar sitt ansvar. Exempelvis anmäler sig och varje år rapporterar producenter uppgifter till Naturvårdsverket. Detta eftersom dessa krav redan gäller i dagsläget. Det som förändras i och med förslagen är att små producenter inte behöver rapportera uppgifter till Naturvårdsverket men de ska fortsatt vara anmäla sig till Naturvårdsverkets register. Naturvårdsverket har ingen bedömning på om detta kommer innebära mer eller mindre tillsyn. Det blir en något mindre mängd inrapporterade uppgifter att hantera men å andra sidan bör tillsynen kontrollera så att det verkligen är små producenter och att dessa inte sätter mer förpackningar på marknaden och därmed bör rapportera.
+
+- id: u04
+  sida: "16"
+  sammanhang: "Samma plan, avsnitt 3.4 ”Godkännandeprövning”: vad deltagarna i aktörsdialogen tog upp om kraven på producentansvarsorganisationerna."
+  amnen: [provning-och-tillsyn, avgiftssattning]
+  text: |-
+    I aktörsdialogen inom uppdraget tog deltagarna upp att kraven på producentansvarsorganisationerna behöver förtydligas. Till exempel vad som ska skickas in i ansökan. Aktörerna önskade även förtydliganden om vad som avses med att samla in från verksamheter, vilka krav som ställs gällande ekonomisk säkerhet samt vem som ska betala förpackningsavgiften i de fall det finns flera producenter per förpackning.
+
+- id: u05
+  sida: "17"
+  sammanhang: "Samma plan, avsnitt 3.5 ”Föreskrifter”: det första stycket."
+  amnen: [differentiering]
+  text: |-
+    Naturvårdsverket har tagit fram förslag på föreskrift om differentierade förpackningsavgifter för producenter av förpackningar som nyligen gått ut på remiss. Föreskrifterna föreslås träda i kraft 1 januari 2023 samt börja gälla 1 juli 2023 för förpackningar.
+  anmarkning: "Efter ”remiss” står en fotnotssiffra, 13, som inte är återgiven."
+  relaterat: [u02]
+
+- id: u06
+  sida: "18–19"
+  sammanhang: "Samma plan, avsnitt 3.7 ”IT-system”: det första stycket."
+  amnen: [statliga-avgifter]
+  text: |-
+    Naturvårdsverket har i många år haft ett IT-system för anmälan och rapportering för producentansvaren för elektronik respektive batterier och i det är nu även förpackningar inkluderat. År 2020 var det första året som producenter av förpackningar skulle anmäla sig till Naturvårdsverkets register och 2022 skedde den första rapporteringen, som gällde verksamhetsåret 2021. År 2021 var också första året som producenter betalade tillsynsavgifter till Naturvårdsverket.
