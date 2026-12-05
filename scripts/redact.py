@@ -32,6 +32,10 @@ Besides the listed strings, every page is masked for:
 Redaction removes the text under the box (PyMuPDF apply_redactions), not just
 covers it. Our boxes are magenta (#C2185B) and labelled "maskerat" where the
 box is big enough, so they cannot be mistaken for an authority's own masking. Links to masked addresses and the document metadata are removed.
+The copy is byte-identical from run to run: masks are drawn in sorted order,
+and the trailer /ID, which PyMuPDF would otherwise make afresh each save, is
+derived from the copy's own content (never taken from the original). So
+rerunning a spec leaves every published checksum unchanged.
 The copy is then re-read: if any masked string or pattern is still in its
 text, the file is deleted and the script fails. A sidecar .meta.yml records
 the source, whether anything was masked, and the original's checksum, which
@@ -95,6 +99,20 @@ EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 # would otherwise read as a phone number.
 PHONE = re.compile(r"(?:\+46[ \t]?\(0\)[ \t]?|\b0)\d{1,3}[ \t-]\d{2,3}[ \t-]?\d{2}[ \t-]?\d{2}\b")
 PERSONNUMMER = re.compile(r"\b(?:19|20)?\d{6}[-+ ]?\d{4}\b")
+
+
+def stable_bytes(doc):
+    """Serialise doc so that the same input always gives the same bytes.
+
+    PyMuPDF writes a fresh, time-based trailer /ID on every save. Saving with
+    no_new_id would instead keep the original's /ID, tying the copy to the
+    original file. So drop the /ID, serialise once to get an MD5 of the
+    content, and write that as the /ID."""
+    opts = dict(garbage=4, deflate=True, clean=True, no_new_id=True)
+    doc.xref_set_key(-1, "ID", "null")
+    digest = hashlib.md5(doc.tobytes(**opts)).hexdigest().upper()
+    doc.xref_set_key(-1, "ID", f"[<{digest}><{digest}>]")
+    return doc.tobytes(**opts)
 
 
 def sha256(path):
@@ -192,7 +210,7 @@ def redact(entry):
     for page in doc:
         text = page.get_text()
         targets = page_targets(text, plain)
-        for t in set(targets):
+        for t in sorted(set(targets)):  # sorted: set order varies per run
             for rect in page.search_for(t):
                 page.add_redact_annot(rect, fill=FILL, **label_for(rect))
         for lines, label in blocks:
@@ -211,7 +229,8 @@ def redact(entry):
         targets_all += targets
     doc.set_metadata({})
     doc.del_xml_metadata()
-    doc.save(pub, garbage=4, deflate=True, clean=True)
+    with open(pub, "wb") as f:
+        f.write(stable_bytes(doc))
     doc.close()
 
     # Re-read the copy and refuse it if anything survived.
