@@ -246,6 +246,18 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/'s1' has omfattning '', not hel or urval/, out)
   end
 
+  # An undated document says so in words, in place of a date.
+  def test_datering_without_date_passes
+    ok, out = run_check("_data/sources.yml" => SOURCE + "  datering: Odaterad (2019)\n")
+    assert ok, out
+  end
+
+  def test_datering_with_date_fails
+    ok, out = run_check("_data/sources.yml" => SOURCE + "  datering: Odaterad (2019)\n  date: 2019-05-01\n")
+    refute ok
+    assert_match(/'s1' has both date and datering/, out)
+  end
+
   # A register extract may link each table row to a source, or give a status.
   def register(lankar)
     ex = "- id: u01\n  sida: \"1\"\n  sammanhang: S.\n  amnen: [avgift]\n  text: |-\n    Register.\n" \

@@ -31,6 +31,7 @@ list.each do |s|
   out << "- **id** `#{s['id']}`\n"
   out << "- **Publisher** #{s['publisher']}\n"
   out << "- **Date** #{s['date']}\n" if s["date"]
+  out << "- **Date** #{s['datering']}\n" if s["datering"] && !s["date"]
   out << "- **URL** <#{s['url']}>\n" if s["url"]
   out << "- **Retrieved** #{s['retrieved']}\n" if s["retrieved"]
   out << "- **SHA-256** `#{s['sha256']}`\n" if s["sha256"]
