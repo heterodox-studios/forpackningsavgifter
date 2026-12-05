@@ -1,0 +1,6 @@
+{%- comment -%}
+A SHA-256 checksum, shortened the way GitHub shortens commit ids: the first
+seven characters, which expand to the full value without JavaScript, plus a
+copy button when the clipboard is available. Usage: include hash.html h=...
+{%- endcomment -%}
+<details class="hash"><summary><code title="{{ include.h }}">{{ include.h | slice: 0, 7 }}</code></summary><code class="hash-hel">{{ include.h }}</code></details> <button type="button" class="kopiera-hash" data-hash="{{ include.h }}" hidden>Kopiera</button>

@@ -21,10 +21,10 @@ layout: default
       <dt>Ladda ned</dt><dd><a href="{{ site.store_url | append: d.key }}">{{ d.key | split: "/" | last }}</a>{% if d.redacted %} (<a href="{{ "/om/" | relative_url }}#urval">personuppgifter maskerade</a>){% endif %}</dd>
     {%- endfor -%}
     {%- for d in kopior -%}
-      {%- if d.privat -%}<dt>Original</dt><dd><a href="{{ "/om/" | relative_url }}#urval">Arkiverat hos Heterodox AB</a>. sha256 <code>{{ d.sha256 }}</code></dd>{%- endif -%}
+      {%- if d.privat -%}<dt>Original</dt><dd><a href="{{ "/om/" | relative_url }}#urval">Arkiverat hos Heterodox AB</a>.{% if d.sha256 != k.sha256 %} SHA-256 {% include hash.html h=d.sha256 %}{% endif %}</dd>{%- endif -%}
     {%- endfor -%}
     <dt>Återges</dt><dd>{% if page.utdrag.size == 0 %}inga avsnitt ur handlingen återges här{% elsif k.omfattning == "hel" %}i sin helhet{% else %}i urval{% endif %} · <a href="{{ "/om/" | relative_url }}#urval">så väljs det</a></dd>
-    {%- if k.sha256 %}<dt>SHA-256</dt><dd><code class="hash">{{ k.sha256 }}</code></dd>{% endif %}
+    {%- if k.sha256 %}<dt>SHA-256</dt><dd>{% include hash.html h=k.sha256 %}</dd>{% endif %}
     <dt>Villkor</dt><dd>{{ k.terms }}</dd>
   </dl>
   {%- if k.on_request %}

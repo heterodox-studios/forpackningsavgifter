@@ -15,3 +15,20 @@
     });
   });
 })();
+
+// Copy buttons for checksums. Without JavaScript the short checksum expands
+// to the full value, so the button is only an addition.
+(function () {
+  "use strict";
+  if (!navigator.clipboard) return;
+  document.querySelectorAll("button.kopiera-hash").forEach(function (b) {
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      navigator.clipboard.writeText(b.getAttribute("data-hash")).then(function () {
+        var old = b.textContent;
+        b.textContent = "Kopierad";
+        setTimeout(function () { b.textContent = old; }, 2000);
+      });
+    });
+  });
+})();
