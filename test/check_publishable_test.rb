@@ -183,24 +183,51 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/on request but has a url/, out)
   end
 
-# A public source without a Wayback capture is allowed when a copy is held
-# in a document store: that copy is the fallback, available on request.
-PUBLIC = "- id: p1\n  title: T\n  publisher: P\n  terms: Fri\n  upphov: foretag\n" \
-         "  public: true\n  url: https://example.invalid/a.pdf\n  retrieved: 2026-12-04\n  sha256: #{'c' * 64}\n"
-COPY = "- key: p1/a.pdf\n  sha256: #{'c' * 64}\n  bytes: 1\n  source_id: p1\n  redacted: false\n  privat: true\n"
+  # A public source without a Wayback capture is allowed when a copy is held
+  # in a document store: that copy is the fallback, available on request.
+  PUBLIC = "- id: p1\n  title: T\n  publisher: P\n  terms: Fri\n  upphov: foretag\n" \
+           "  public: true\n  url: https://example.invalid/a.pdf\n  retrieved: 2026-12-04\n  sha256: #{'c' * 64}\n"
+  COPY = "- key: p1/a.pdf\n  sha256: #{'c' * 64}\n  bytes: 1\n  source_id: p1\n  redacted: false\n  privat: true\n"
 
-def test_public_source_without_capture_or_copy_fails
-  ok, out = run_check("_data/sources.yml" => PUBLIC)
-  refute ok
-  assert_match(/public but has neither a wayback capture nor an archived copy/, out)
-end
+  def test_public_source_without_capture_or_copy_fails
+    ok, out = run_check("_data/sources.yml" => PUBLIC)
+    refute ok
+    assert_match(/public but has neither a wayback capture nor an archived copy/, out)
+  end
 
-def test_public_source_without_capture_but_with_copy_passes
-  ok, out = run_check("_data/sources.yml" => PUBLIC, "_data/dokument.yml" => COPY)
-  assert ok, out
-end
+  def test_public_source_without_capture_but_with_copy_passes
+    ok, out = run_check("_data/sources.yml" => PUBLIC, "_data/dokument.yml" => COPY)
+    assert ok, out
+  end
 
-# Removing a committed id without retiring it fails; retiring it passes.
+  # An e-mail thread is shown in date order: the first date in each extract's
+  # sammanhang must not go backwards. An undated extract ("Samma e-post")
+  # takes the date before it. Other kinds of source are not checked.
+  def thread(kind, *dates)
+    src = SOURCE.sub("  upphov: myndighet\n", "  upphov: myndighet\n  kind: #{kind}\n")
+    ex = dates.each_with_index.map do |d, i|
+      "- id: u0#{i + 1}\n  sida: \"1\"\n  sammanhang: \"#{d}\"\n  amnen: [avgift]\n  text: |-\n    Citat.\n"
+    end.join
+    reference(ex).merge("_data/sources.yml" => src)
+  end
+
+  def test_thread_out_of_date_order_fails
+    ok, out = run_check(thread("e-post", "Svar den 7 september 2026.", "Fråga den 28 augusti 2026."))
+    refute ok
+    assert_match(/s1\.yml#u02 is dated 2026-08-28, before 2026-09-07 above it/, out)
+  end
+
+  def test_thread_in_date_order_with_undated_extract_passes
+    ok, out = run_check(thread("e-post", "Fråga den 28 augusti 2026.", "Samma e-post.", "Svar den 7 september 2026."))
+    assert ok, out
+  end
+
+  def test_other_kinds_are_not_ordered
+    ok, out = run_check(thread("beslut", "Beslut den 7 september 2026.", "Hänvisar till den 28 augusti 2026."))
+    assert ok, out
+  end
+
+  # Removing a committed id without retiring it fails; retiring it passes.
   def test_removed_id_must_be_retired
     Dir.mktmpdir do |dir|
       write = lambda do |files|

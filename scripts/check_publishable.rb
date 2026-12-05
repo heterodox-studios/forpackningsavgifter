@@ -347,6 +347,7 @@ end
 # Its id is its permanent address (/referens/<source>/#<id>): once committed,
 # an id either stays or is listed in _data/utdrag-retired.yml, and a retired
 # id is never used again.
+MANADER = %w[januari februari mars april maj juni juli augusti september oktober november december].freeze
 amnen_ids = (data_file("amnen.yml") || []).map { |a| a["id"] }
 retired   = data_file("utdrag-retired.yml") || []
 current   = []
@@ -375,13 +376,27 @@ Dir.glob(File.join(ROOT, "_data", "utdrag", "*.yml")).sort.each do |path|
       err "#{label}##{id}: relaterat '#{r}' is not an extract in this file." unless ids.include?(r.to_s)
     end
     quoted = [u["text"].to_s, u["tabell"].to_s].join("\n")
-if MISSPELLINGS.any? { |bad| quoted.include?(bad) } && u["anmarkning"].to_s.strip.empty?
-  err "#{label}##{id}: the quoted text misspells an organisation's name. Keep it verbatim and add an anmarkning giving the registered name."
-end
-if u["tabell"] && !(u["tabell"].is_a?(Array) && u["tabell"].all? { |row| row.is_a?(Array) })
+    if MISSPELLINGS.any? { |bad| quoted.include?(bad) } && u["anmarkning"].to_s.strip.empty?
+      err "#{label}##{id}: the quoted text misspells an organisation's name. Keep it verbatim and add an anmarkning giving the registered name."
+    end
+    if u["tabell"] && !(u["tabell"].is_a?(Array) && u["tabell"].all? { |row| row.is_a?(Array) })
       err "#{label}##{id}: tabell must be a list of rows."
     end
     current << "#{sid}##{id}"
+  end
+  # An e-mail thread reads in date order. The first date in each extract's
+  # sammanhang is its date; an undated one ("Samma e-post") takes the date
+  # before it. The order in the file is the order on the page; ids stay put.
+  if sources.dig(sid, "kind").to_s.match?(/e-post/i)
+    last = nil
+    list.each do |u|
+      m = u["sammanhang"].to_s.match(/(\d{1,2}) (#{MANADER.join('|')}) (\d{4})/)
+      next unless m
+
+      d = format("%s-%02d-%02d", m[3], MANADER.index(m[2]) + 1, m[1].to_i)
+      err "#{label}##{u['id']} is dated #{d}, before #{last} above it. Order the thread's extracts by date in the file." if last && d < last
+      last = d
+    end
   end
   ids.tally.each { |id, n| err "#{label}: id '#{id}' is used #{n} times." if n > 1 }
 end

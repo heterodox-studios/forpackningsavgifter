@@ -75,24 +75,24 @@ class CheckLinksTest < Minitest::Test
     assert_match(/## Warnings/, md)
   end
 
-# A gone source says which fallback it has: Wayback, our archived copy, or none.
-def test_gone_source_names_its_fallback
-  bare = ->(id) { "- id: #{id}\n  url: #{@base}/gone\n" }
-  yaml = entry("withwayback", "/gone") + bare.("withcopy") + bare.("nofallback")
-  Dir.mktmpdir do |dir|
-    f = File.join(dir, "sources.yml")
-    d = File.join(dir, "dokument.yml")
-    File.write(f, yaml)
-    File.write(d, "- key: withcopy/a.pdf\n  source_id: withcopy\n  privat: true\n")
-    out, status = Open3.capture2e("ruby", SCRIPT, "--sources", f, "--dokument", d, "--timeout", "1")
-    assert_equal 1, status.exitstatus
-    assert_match(/^Gone\s+withwayback .*fallback: Wayback capture/, out)
-    assert_match(/^Gone\s+withcopy .*fallback: archived copy, on request/, out)
-    assert_match(/^Gone\s+nofallback .*no fallback/, out)
+  # A gone source says which fallback it has: Wayback, our archived copy, or none.
+  def test_gone_source_names_its_fallback
+    bare = ->(id) { "- id: #{id}\n  url: #{@base}/gone\n" }
+    yaml = entry("withwayback", "/gone") + bare.("withcopy") + bare.("nofallback")
+    Dir.mktmpdir do |dir|
+      f = File.join(dir, "sources.yml")
+      d = File.join(dir, "dokument.yml")
+      File.write(f, yaml)
+      File.write(d, "- key: withcopy/a.pdf\n  source_id: withcopy\n  privat: true\n")
+      out, status = Open3.capture2e("ruby", SCRIPT, "--sources", f, "--dokument", d, "--timeout", "1")
+      assert_equal 1, status.exitstatus
+      assert_match(/^Gone\s+withwayback .*fallback: Wayback capture/, out)
+      assert_match(/^Gone\s+withcopy .*fallback: archived copy, on request/, out)
+      assert_match(/^Gone\s+nofallback .*no fallback/, out)
+    end
   end
-end
 
-def test_all_well_exits_zero
+  def test_all_well_exits_zero
     code, out, = run_links(entry("ok", "/ok.pdf"))
     assert_equal 0, code, out
   end
