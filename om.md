@@ -25,7 +25,7 @@ Offentliga källor, och handlingar som har skickats till eller kommit från en m
 
 ### I sin helhet eller i urval
 
-Handlingar som har skrivits i ett ärende återges i sin helhet: e-post, begäranden, svar, beslut, inlagor och diariekort. Hälsningsfraser, underskrifter och kontaktuppgifter utelämnas. Handlingar som har skrivits för andra ändamål, som författningar, promemorior, rapporter, prislistor, avtal och ansökningar, återges bara i de avsnitt som rör avgifterna. Varje källsida anger vilket som gäller.
+Handlingar som har skrivits i ett ärende återges i sin helhet: e-post, begäranden, svar, beslut, inlagor och diariekort. Hälsningsfraser, underskrifter och kontaktuppgifter utelämnas. Handlingar som har skrivits för andra ändamål, som författningar, promemorior, rapporter, prislistor, avtal och ansökningar, återges bara i de avsnitt som rör avgifterna eller små producenter. Varje källsida anger vilket som gäller.
 
 ### Vad som går att ladda ned
 
