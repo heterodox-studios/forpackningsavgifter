@@ -92,7 +92,7 @@ class CheckPublishableTest < Minitest::Test
 
   # ---------------------------------------------------------------- extracts
 
-  SOURCE = "- id: s1\n  title: T\n  publisher: P\n  terms: Fri\n  upphov: myndighet\n" \
+  SOURCE = "- id: s1\n  title: T\n  publisher: P\n  terms: Fri\n  upphov: myndighet\n  omfattning: urval\n" \
            "  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'a' * 64}\n"
   AMNEN = "- id: avgift\n  namn: Avgift\n"
 
@@ -163,7 +163,7 @@ class CheckPublishableTest < Minitest::Test
 
   # A document neither online nor filed, held privately and available on
   # request: it must say so, carry a checksum and a date.
-  ON_REQUEST = "- id: r1\n  title: T\n  publisher: Bolagsverket\n  terms: Fri\n  upphov: foretag\n" \
+  ON_REQUEST = "- id: r1\n  title: T\n  publisher: Bolagsverket\n  terms: Fri\n  upphov: foretag\n  omfattning: urval\n" \
                "  on_request: true\n  date: 2026-05-22\n  sha256: #{'b' * 64}\n"
 
   def test_on_request_source_with_note_passes
@@ -185,7 +185,7 @@ class CheckPublishableTest < Minitest::Test
 
   # A public source without a Wayback capture is allowed when a copy is held
   # in a document store: that copy is the fallback, available on request.
-  PUBLIC = "- id: p1\n  title: T\n  publisher: P\n  terms: Fri\n  upphov: foretag\n" \
+  PUBLIC = "- id: p1\n  title: T\n  publisher: P\n  terms: Fri\n  upphov: foretag\n  omfattning: urval\n" \
            "  public: true\n  url: https://example.invalid/a.pdf\n  retrieved: 2026-12-04\n  sha256: #{'c' * 64}\n"
   COPY = "- key: p1/a.pdf\n  sha256: #{'c' * 64}\n  bytes: 1\n  source_id: p1\n  redacted: false\n  privat: true\n"
 
@@ -225,6 +225,37 @@ class CheckPublishableTest < Minitest::Test
   def test_other_kinds_are_not_ordered
     ok, out = run_check(thread("beslut", "Beslut den 7 september 2026.", "Hänvisar till den 28 augusti 2026."))
     assert ok, out
+  end
+
+  # Every source says whether it is reproduced in full or in part.
+  def test_source_without_omfattning_fails
+    ok, out = run_check("_data/sources.yml" => SOURCE.sub("  omfattning: urval\n", ""))
+    refute ok
+    assert_match(/'s1' has omfattning '', not hel or urval/, out)
+  end
+
+  # A register extract may link each table row to a source, or give a status.
+  def register(lankar)
+    ex = "- id: u01\n  sida: \"1\"\n  sammanhang: S.\n  amnen: [avgift]\n  text: |-\n    Register.\n" \
+         "  tabell:\n    - [Nr, Handling]\n    - [\"1\", A]\n    - [\"2\", B]\n  lankar: #{lankar}\n"
+    reference(ex)
+  end
+
+  def test_register_links_pass
+    ok, out = run_check(register("[s1, ej-begard]"))
+    assert ok, out
+  end
+
+  def test_register_links_wrong_length_fail
+    ok, out = run_check(register("[s1]"))
+    refute ok
+    assert_match(/lankar has 1 entries for 2 rows/, out)
+  end
+
+  def test_register_link_to_unknown_source_fails
+    ok, out = run_check(register("[s1, okand]"))
+    refute ok
+    assert_match(/lankar 'okand' is neither a source nor one of/, out)
   end
 
   # Removing a committed id without retiring it fails; retiring it passes.

@@ -11,6 +11,9 @@
 #   upphov     who wrote it: lagstiftare, myndighet, domstol, foretag, eu, egen.
 #              Decides hosting: company-authored documents are never hosted.
 #   kind       what it is: förordning, taxa, webbsida, avtal, e-post, beslut ...
+#   omfattning hel: written in the matter and reproduced in full (e-mails,
+#              requests, answers, decisions, filings, registers); urval:
+#              written elsewhere, only the passages on fees are extracted
 #   date       the document's own date, where it has one
 #   url        where the original can be read, when it is public
 #   retrieved  the date the copy behind the extracts was taken
@@ -35,6 +38,7 @@
   publisher: "Klimat- och näringslivsdepartementet"
   upphov: lagstiftare
   kind: förordning
+  omfattning: urval
   date: 2022-06-30
   url: "https://rkrattsbaser.gov.se/sfst?bet=2022%3A1274"
   retrieved: 2026-12-04
@@ -48,6 +52,7 @@
   publisher: "Europeiska unionen"
   upphov: eu
   kind: direktiv
+  omfattning: urval
   date: 2008-11-19
   url: "https://eur-lex.europa.eu/eli/dir/2008/98/oj"
   retrieved: 2026-12-04
@@ -61,6 +66,7 @@
   publisher: "Europeiska unionen"
   upphov: eu
   kind: förordning
+  omfattning: urval
   date: 2024-12-19
   url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj"
   retrieved: 2026-12-04
@@ -74,6 +80,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: webbsida
+  omfattning: urval
   url: "https://npa.se/producentansvaret/forpackningsavgifter"
   retrieved: 2026-12-04
   wayback: "https://web.archive.org/web/20261204131408/https://npa.se/producentansvaret/forpackningsavgifter"
@@ -86,6 +93,7 @@
   publisher: "TMR"
   upphov: foretag
   kind: prislista
+  omfattning: urval
   url: "https://tmr.se/wp-content/uploads/2026/08/TMR_PRISLISTA_SE.pdf"
   retrieved: 2026-12-04
   sha256: "42d51f9a6b4e4b300ab54e7c862219ea6279f6a4a64fc2bdbb469c9d709ddd93"
@@ -99,6 +107,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: webbsida
+  omfattning: urval
   url: "https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/producentansvarsorganisationer-for-forpackningar/"
   retrieved: 2026-12-04
   wayback: "https://web.archive.org/web/20260510090447/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/producentansvarsorganisationer-for-forpackningar/"
@@ -111,6 +120,7 @@
   publisher: "Klimat- och näringslivsdepartementet"
   upphov: lagstiftare
   kind: förordning
+  omfattning: urval
   date: 1998-06-25
   url: "https://rkrattsbaser.gov.se/sfst?bet=1998:940"
   retrieved: 2026-12-04
@@ -124,6 +134,7 @@
   publisher: "Klimat- och näringslivsdepartementet"
   upphov: lagstiftare
   kind: förordning
+  omfattning: urval
   date: 2012-05-10
   url: "https://rkrattsbaser.gov.se/sfst?bet=2012:259"
   retrieved: 2026-12-04
@@ -137,6 +148,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: prislista
+  omfattning: urval
   date: 2026-06-08
   url: "https://admin.npa.se/wp-content/uploads/2026/06/Forpackningsavgifter-2026-och-2027-version-20260608-01-SWE.pdf"
   retrieved: 2026-12-04
@@ -154,6 +166,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: prislista
+  omfattning: urval
   date: 2025-11-24
   sha256: "df5417d55935131ddea81826e296d009bdf520206c61b5b4c91f58ce29760c19"
   terms: "© NPA. Citeras, sprids inte vidare."
@@ -168,6 +181,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: instruktioner
+  omfattning: urval
   date: 2026-08-12
   url: "https://admin.npa.se/wp-content/uploads/2026/08/Instruktioner_NPA-ver-3.0.pdf"
   retrieved: 2026-12-04
@@ -182,6 +196,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: avtal
+  omfattning: urval
   sha256: "545420dd321135f7b3302d6eea81a28ad1a063465db89e6ca835011467cff831"
   terms: "© NPA. Citeras, sprids inte vidare."
   public: false
@@ -195,6 +210,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: avtal
+  omfattning: urval
   sha256: "72d7dbf129118eae0cf73359da1536812a7cca3819a34538d4579744e4243121"
   terms: "© NPA. Citeras, sprids inte vidare."
   public: false
@@ -208,6 +224,7 @@
   publisher: "TMR"
   upphov: foretag
   kind: avtal
+  omfattning: urval
   sha256: "c722ca6714a4e932a5475210baff6417935d551af323a2f3265dd1c7dd690d88"
   terms: "© TMR. Citeras, sprids inte vidare."
   public: false
@@ -221,6 +238,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: e-post
+  omfattning: hel
   date: 2026-09-08
   sha256: "725a553738989077df68c8f32269fe0b4bd830488d6fe94b9fee641a3af78e8e"
   terms: "Svar från NPA:s producentservice. Citeras, sprids inte vidare."
@@ -235,6 +253,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: frågor och svar
+  omfattning: urval
   date: 2024-05-07
   url: "https://admin.npa.se/wp-content/uploads/2024/05/FAQ-webbinarium-om-avgifter-18-april-2024.pdf"
   retrieved: 2026-12-04
@@ -249,6 +268,7 @@
   publisher: "PRO Europe"
   upphov: foretag
   kind: webbsida
+  omfattning: urval
   url: "https://www.pro-e.org/the-green-dot-trademark"
   retrieved: 2026-12-04
   wayback: "https://web.archive.org/web/20261127035330/https://www.pro-e.org/the-green-dot-trademark"
@@ -261,6 +281,7 @@
   publisher: "PRO Europe"
   upphov: foretag
   kind: webbsida
+  omfattning: urval
   url: "https://www.pro-e.org/frequently_asked_questions.html"
   retrieved: 2026-12-04
   wayback: "https://web.archive.org/web/20261204131610/https://www.pro-e.org/frequently_asked_questions.html"
@@ -273,6 +294,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: skrivelse
+  omfattning: hel
   date: 2026-11-24
   sha256: "b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd"
   terms: "Skrivelse till Regeringskansliet, allmän handling."
@@ -288,6 +310,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-05-08
@@ -303,6 +326,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare, och Heterodox AB"
   till: "Heterodox AB och Naturvårdsverket"
   date: 2026-06-08
@@ -318,6 +342,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
   date: 2026-07-03
@@ -333,6 +358,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  omfattning: hel
   fran: "Naturvårdsverket, t.f. enhetschef vid enheten för producentansvarstillsyn och marknadskontroll"
   till: "Heterodox AB"
   date: 2026-07-03
@@ -348,6 +374,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-10-05
@@ -363,6 +390,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket, registrator"
   till: "Heterodox AB"
   date: 2026-10-05
@@ -380,6 +408,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-07-20
@@ -395,6 +424,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: ansökan
+  omfattning: urval
   fran: "NPA, sökande i ärende NV-02916-23"
   till: "Naturvårdsverket"
   sha256: "0c224816000ee3b0521a8b36b10256aa6540b83c88893711f329cf0e8d51cbcf"
@@ -409,6 +439,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: komplettering
+  omfattning: urval
   fran: "NPA"
   till: "Naturvårdsverket"
   date: 2023-06-12
@@ -424,6 +455,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: komplettering
+  omfattning: urval
   fran: "NPA"
   till: "Naturvårdsverket"
   date: 2023-10-09
@@ -439,6 +471,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "NPA"
   date: 2023-10-24
@@ -454,6 +487,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-07-21
@@ -469,6 +503,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare, och Heterodox AB"
   till: "Heterodox AB och Naturvårdsverket"
   date: 2026-07-31
@@ -484,6 +519,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: avtal
+  omfattning: urval
   fran: "NPA"
   till: "Naturvårdsverket"
   date: 2023-06-12
@@ -501,6 +537,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-07-20
@@ -516,6 +553,7 @@
   publisher: "TMR"
   upphov: foretag
   kind: ansökan
+  omfattning: urval
   fran: "TMR, sökande i ärende NV-02952-23"
   till: "Naturvårdsverket"
   sha256: "e639d22a6bdbcff767d5a3b97357d49cad3393b5b5144fc49a5bb5293821121d"
@@ -530,6 +568,7 @@
   publisher: "TMR"
   upphov: foretag
   kind: komplettering
+  omfattning: urval
   fran: "TMR"
   till: "Naturvårdsverket"
   date: 2023-06-12
@@ -545,6 +584,7 @@
   publisher: "TMR"
   upphov: foretag
   kind: förteckning
+  omfattning: urval
   fran: "TMR"
   till: "Naturvårdsverket"
   sha256: "17d0c0dc56fc6c926a2205e93f557be4b0bf849e5a6a608e7e9151133c8f131d"
@@ -559,6 +599,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "TMR"
   sha256: "efda5a920e7385bb73a2021196d3a5c4d3fba1f3f8c29390cae2058bbbd69d86"
@@ -574,6 +615,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   sha256: "3c181415c473f1914b8ad6580cf828e0d1a45b91f666bd561a8dfb65968d2521"
@@ -588,6 +630,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare, och Heterodox AB"
   till: "Heterodox AB och Naturvårdsverket"
   date: 2026-07-27
@@ -606,6 +649,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-07-03
@@ -621,6 +665,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, registrator"
   till: "Heterodox AB"
   date: 2026-07-03
@@ -636,6 +681,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-07-07
@@ -651,6 +697,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket och Heterodox AB"
   till: "Heterodox AB och Naturvårdsverket"
   date: 2026-07-08
@@ -666,6 +713,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-07-08
@@ -681,6 +729,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-07-09
@@ -696,6 +745,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-07-09
@@ -713,6 +763,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-07-20
@@ -728,6 +779,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-07-22
@@ -745,6 +797,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-11-19
@@ -760,6 +813,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-11-23
@@ -775,6 +829,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-12-02
@@ -790,6 +845,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "En producent, Naturvårdsverket och Regeringskansliet"
   till: "Naturvårdsverket"
   date: 2026-09-07
@@ -805,6 +861,7 @@
   publisher: "Naturvårdsverket och Näringslivets Producentansvar i Sverige AB"
   upphov: foretag
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare, och NPA"
   till: "NPA och Naturvårdsverket"
   date: 2026-08-29
@@ -820,6 +877,7 @@
   publisher: "Naturvårdsverket och TMResponsibility AB"
   upphov: foretag
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare, och TMR"
   till: "TMR och Naturvårdsverket"
   date: 2026-08-31
@@ -835,6 +893,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: rapport
+  omfattning: urval
   fran: "Naturvårdsverket"
   till: "NPA"
   date: 2026-01-26
@@ -850,6 +909,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: rapport
+  omfattning: urval
   fran: "Naturvårdsverket"
   till: "TMR"
   date: 2026-01-23
@@ -865,6 +925,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: plan
+  omfattning: urval
   date: 2026-01-15
   sha256: "518159f8810526efa2d105899254fcded1932008afaa5faa83b6142ecb855155"
   terms: "Allmän handling, bilaga till svaret den 2 december 2026."
@@ -878,6 +939,7 @@
   publisher: "Regeringskansliet, Miljödepartementet"
   upphov: lagstiftare
   kind: promemoria
+  omfattning: urval
   sha256: "0d28c45ebe1b13d8e0d2bd24fae993ab117b54618ea496a53e775c71c1d588eb"
   terms: "Departementspromemoria, 2021. Naturvårdsverkets exemplar, bilaga till svaret den 2 december 2026."
   public: false
@@ -890,6 +952,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
   date: 2026-12-04
@@ -907,6 +970,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: skrivelse
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-08-06
@@ -922,6 +986,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: skrivelse
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-08-06
@@ -937,6 +1002,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB och Naturvårdsverket"
   till: "Naturvårdsverket och Heterodox AB"
   date: 2026-08-28
@@ -952,6 +1018,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-08-17
@@ -967,6 +1034,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB och Naturvårdsverket"
   till: "Naturvårdsverket och Heterodox AB"
   date: 2026-09-11
@@ -982,6 +1050,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB och Naturvårdsverket"
   till: "Naturvårdsverket och Heterodox AB"
   date: 2026-11-09
@@ -997,6 +1066,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-10-05
@@ -1012,6 +1082,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-10-05
@@ -1027,6 +1098,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, registrator"
   till: "Heterodox AB"
   date: 2026-10-06
@@ -1042,6 +1114,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
   date: 2026-11-17
@@ -1057,6 +1130,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-11-17
@@ -1074,6 +1148,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
   date: 2026-07-23
@@ -1089,6 +1164,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare, och Heterodox AB"
   till: "Heterodox AB och Naturvårdsverket"
   date: 2026-07-28
@@ -1104,6 +1180,7 @@
   publisher: "Plaståtervinning i Wermland AB"
   upphov: foretag
   kind: ansökan
+  omfattning: urval
   fran: "Plaståtervinning i Wermland AB"
   till: "Naturvårdsverket"
   date: 2026-03-24
@@ -1119,6 +1196,7 @@
   publisher: "Plaståtervinning i Wermland AB"
   upphov: foretag
   kind: e-post
+  omfattning: urval
   fran: "Plaståtervinning i Wermland AB"
   till: "Naturvårdsverket"
   date: 2026-03-24
@@ -1134,6 +1212,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: skrivelse
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Plaståtervinning i Wermland AB"
   date: 2026-05-21
@@ -1149,6 +1228,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-07-27
@@ -1164,6 +1244,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
   date: 2026-07-29
@@ -1179,6 +1260,7 @@
   publisher: "Plaståtervinning i Wermland AB"
   upphov: foretag
   kind: komplettering
+  omfattning: urval
   fran: "Plaståtervinning i Wermland AB"
   till: "Naturvårdsverket"
   sha256: "648b42a656b9646656c60751ff2f44ba4451dd5b9c98e5b8479214adfdeedf48"
@@ -1193,6 +1275,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-10-05
@@ -1208,6 +1291,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-10-05
@@ -1223,6 +1307,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-10-05
@@ -1238,6 +1323,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-10-07
@@ -1253,6 +1339,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
   date: 2026-10-15
@@ -1268,6 +1355,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-10-14
@@ -1283,6 +1371,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: skrivelse
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Plaståtervinning i Wermland AB"
   date: 2026-08-28
@@ -1298,6 +1387,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-10-16
@@ -1313,6 +1403,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-10-20
@@ -1328,6 +1419,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
   date: 2026-10-21
@@ -1343,6 +1435,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-10-21
@@ -1358,6 +1451,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-11-02
@@ -1373,6 +1467,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
   date: 2026-11-02
@@ -1388,6 +1483,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-11-02
@@ -1403,6 +1499,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Plaståtervinning i Wermland AB"
   date: 2026-10-26
@@ -1420,6 +1517,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: överklagande
+  omfattning: hel
   fran: "Heterodox AB och Edmund von der Burg"
   till: "Mark- och miljödomstolen, genom Naturvårdsverket"
   date: 2026-07-20
@@ -1435,6 +1533,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: skrivelse
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Mark- och miljödomstolen, genom Naturvårdsverket"
   date: 2026-07-20
@@ -1450,6 +1549,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-07-21
@@ -1465,6 +1565,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: skrivelse
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Mark- och miljödomstolen vid Nacka tingsrätt"
   date: 2026-07-21
@@ -1480,6 +1581,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-07-21
@@ -1495,6 +1597,7 @@
   publisher: "Nacka tingsrätt, mark- och miljödomstolen"
   upphov: domstol
   kind: e-post
+  omfattning: hel
   fran: "Nacka tingsrätt"
   till: "Heterodox AB"
   date: 2026-07-21
@@ -1510,6 +1613,7 @@
   publisher: "Nacka tingsrätt, mark- och miljödomstolen"
   upphov: domstol
   kind: meddelande
+  omfattning: hel
   fran: "Mark- och miljödomstolen"
   till: "Heterodox AB"
   date: 2026-07-21
@@ -1525,6 +1629,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Mark- och miljödomstolen"
   date: 2026-07-21
@@ -1540,6 +1645,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: komplettering
+  omfattning: hel
   fran: "Heterodox AB och Edmund von der Burg"
   till: "Mark- och miljödomstolen"
   date: 2026-09-10
@@ -1555,6 +1661,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: skrivelse
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Mark- och miljödomstolen"
   date: 2026-09-10
@@ -1570,6 +1677,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: skrivelse
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Mark- och miljödomstolen"
   date: 2026-09-10
@@ -1585,6 +1693,7 @@
   publisher: "Nacka tingsrätt, mark- och miljödomstolen"
   upphov: domstol
   kind: e-post
+  omfattning: hel
   fran: "Mark- och miljödomstolen, föredragande jurist, och Heterodox AB"
   till: "Heterodox AB och mark- och miljödomstolen"
   date: 2026-09-11
@@ -1600,6 +1709,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: skrivelse
+  omfattning: hel
   fran: "Heterodox AB och Edmund von der Burg"
   till: "Mark- och miljödomstolen"
   date: 2026-09-15
@@ -1615,6 +1725,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB och PacsOn Öst AB"
   till: "Mark- och miljödomstolen"
   date: 2026-09-14
@@ -1630,6 +1741,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-10-05
@@ -1645,6 +1757,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-10-05
@@ -1660,6 +1773,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket, registrator, och Heterodox AB"
   till: "Heterodox AB och Naturvårdsverket"
   date: 2026-10-06
@@ -1675,6 +1789,7 @@
   publisher: "Nacka tingsrätt, mark- och miljödomstolen"
   upphov: domstol
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB och mark- och miljödomstolen"
   till: "Mark- och miljödomstolen och Heterodox AB"
   date: 2026-11-18
@@ -1690,6 +1805,7 @@
   publisher: "Nacka tingsrätt, mark- och miljödomstolen"
   upphov: domstol
   kind: dagboksblad
+  omfattning: hel
   fran: "Mark- och miljödomstolen"
   till: "Heterodox AB"
   date: 2026-11-18
@@ -1707,6 +1823,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-11-24
@@ -1722,6 +1839,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-11-27
@@ -1737,6 +1855,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-12-01
@@ -1752,6 +1871,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
   date: 2026-12-02
@@ -1767,6 +1887,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
   date: 2026-12-04
@@ -1784,6 +1905,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Regeringskansliet, Klimat- och näringslivsdepartementets registratur"
   date: 2026-11-26
@@ -1799,6 +1921,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Regeringskansliet"
   till: "Heterodox AB"
   date: 2026-11-26
@@ -1814,6 +1937,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
+  omfattning: urval
   date: 2026-11-26
   sha256: "fb30b817d140bc84b5a46e903600bc8a7c46ea16805d69a6f5d4f4cbf5ef1822"
   terms: "Allmän handling."
@@ -1827,6 +1951,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
+  omfattning: urval
   date: 2026-11-26
   sha256: "91685f5d0834d7bf874d44b94415a351514244e94fccb3e6ef1e5ad99e2fef1c"
   terms: "Allmän handling, 38 sidor."
@@ -1840,6 +1965,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
+  omfattning: urval
   date: 2026-11-26
   sha256: "6560ed584c7253604edc9e2b7cc8702f92d4363fe7691f1c658eb3238f59ad5a"
   terms: "Allmän handling."
@@ -1853,6 +1979,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
+  omfattning: urval
   date: 2026-11-26
   sha256: "0e2dd0ee71a90c58ae681c4a7ad4bc7693356c52eeb44816e8f62092a3a9b958"
   terms: "Allmän handling."
@@ -1866,6 +1993,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
+  omfattning: urval
   date: 2026-11-26
   sha256: "1db0f752b667805908fe2741d861524592b35970a64a5bbe85fc90b77cb3477a"
   terms: "Allmän handling."
@@ -1879,6 +2007,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
+  omfattning: urval
   date: 2026-11-26
   sha256: "c34acf5c930ef73969fd05f201047661cebe8228cd95884ec7b60e43baa9fd24"
   terms: "Allmän handling."
@@ -1892,6 +2021,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Regeringskansliet, Klimat- och näringslivsdepartementets registratur"
   date: 2026-11-26
@@ -1907,6 +2037,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Regeringskansliet, arkivet"
   till: "Heterodox AB"
   date: 2026-11-26
@@ -1922,6 +2053,7 @@
   publisher: "Regeringen"
   upphov: lagstiftare
   kind: beslut
+  omfattning: urval
   date: 2021-07-22
   sha256: "8f2872f10b95c0f9c0a8fe3dc4468bcecb9f874d6ebdb25490553f6f887b70d8"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."
@@ -1935,6 +2067,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: urval
   date: 2022-03-25
   sha256: "eb45c7e1eb6ff695147638aaa09b51f2905275f31462445a4a3502d8fbe9bce2"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."
@@ -1948,6 +2081,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  omfattning: urval
   date: 2022-03-24
   sha256: "8db3d2137b91a91c00e71cabe9a12ed5f0477ce6e9b77a0150aa4d0b363c925a"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."
@@ -1961,6 +2095,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: skrivelse
+  omfattning: urval
   date: 2022-03-24
   sha256: "6ba093cc4d42207d4ae94dcc46e9e18c992ba5da9b24bf0471d83c38fdaab160"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026. Regeringskansliet lämnade den 27 november ut ytterligare tre exemplar med samma text."
@@ -1974,6 +2109,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  omfattning: urval
   date: 2022-06-13
   sha256: "10437363eb06db308d4bad14a8af5582729f054456347db1fb0d7ef5d14e5aed"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."
@@ -1987,6 +2123,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  omfattning: urval
   date: 2022-06-09
   sha256: "cf0635a534ab122f101be25a8484088dc706a8a49b2c785b1ea40a7155e7233f"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."
@@ -2000,6 +2137,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: skrivelse
+  omfattning: urval
   date: 2022-06-09
   sha256: "2cbeff53ef1fe0c7e443cb9a79601df4451616e6e1b908eea30a8684618484e8"
   terms: "Allmän handling, utlämnad av Regeringskansliet den 26 november 2026."
@@ -2013,6 +2151,7 @@
   publisher: "Regeringen"
   upphov: lagstiftare
   kind: beslut
+  omfattning: urval
   date: 2022-06-30
   sha256: "fb351a43909258d576db5eb241aff55a6971bab8a1598add21ca58e9f54adfd5"
   terms: "Allmän handling, inskannad, utlämnad av Regeringskansliet den 26 november 2026."
@@ -2026,6 +2165,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Klimat- och näringslivsdepartementet"
   till: "Heterodox AB"
   date: 2026-11-27
@@ -2041,6 +2181,7 @@
   publisher: "Regeringen"
   upphov: lagstiftare
   kind: protokoll
+  omfattning: urval
   date: 2022-06-30
   sha256: "f5b25ecf07780873402d9df24c14698ca200bc9ac00ccb89c1b010237110c084"
   terms: "Allmän handling, M2021/02118-237. Regeringskansliet lämnade ut fler exemplar ur andra ärenden."
@@ -2054,6 +2195,7 @@
   publisher: "Svenskt Producentansvar"
   upphov: foretag
   kind: e-post
+  omfattning: urval
   date: 2022-03-25
   sha256: "9f4af821e8b268d9043d12b598ed46980a76eb8c23e57fb1c081e116be46e9b6"
   terms: "Allmän handling, M2021/02118-233."
@@ -2067,6 +2209,7 @@
   publisher: "Svenskt Producentansvar"
   upphov: foretag
   kind: presentation
+  omfattning: urval
   date: 2022-03-25
   sha256: "eb8ce1100731e3fc38ce59773a57c6e8e8737fb96f19dbd31652b1ca66fa32bb"
   terms: "Allmän handling, bilaga till M2021/02118-233."
@@ -2080,6 +2223,7 @@
   publisher: "Svenskt Producentansvar"
   upphov: foretag
   kind: skrivelse
+  omfattning: urval
   date: 2022-03-25
   sha256: "c359a6d360c228937b0cb72429059859d45105eb83708fb48afb4267ddcd72ad"
   terms: "Allmän handling, bilaga till M2021/02118-233."
@@ -2093,6 +2237,7 @@
   publisher: "Svenskt Producentansvar"
   upphov: foretag
   kind: e-post
+  omfattning: urval
   date: 2022-03-10
   sha256: "5045cbd6b33702932b26a97128cbe10a08fd3c4667647a6ecf1c3dece67ea438"
   terms: "Allmän handling, M2021/02118-234."
@@ -2106,6 +2251,7 @@
   publisher: "Svenskt Producentansvar"
   upphov: foretag
   kind: skrivelse
+  omfattning: urval
   date: 2022-03-10
   sha256: "a1a62d1d0d5bc4e19f2547359a2c2ee01b6d9236ead92a814a6034bdabad16c4"
   terms: "Allmän handling, bilaga till M2021/02118-234."
@@ -2119,6 +2265,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Klimat- och näringslivsdepartementet"
   date: 2026-11-27
@@ -2134,6 +2281,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Klimat- och näringslivsdepartementet, rättssekretariatet"
   till: "Heterodox AB"
   date: 2026-11-27
@@ -2149,6 +2297,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Regeringskansliet, arkivet"
   till: "Heterodox AB"
   date: 2026-11-27
@@ -2164,6 +2313,7 @@
   publisher: "Regeringen"
   upphov: lagstiftare
   kind: protokoll
+  omfattning: urval
   date: 2022-06-30
   sha256: "d499c802a3b528d3d0ec649533762efcf44cd5c56a4ad45b6b59c984dc6ed645"
   terms: "Allmän handling, M2022/00664-2."
@@ -2177,6 +2327,7 @@
   publisher: "Regeringen"
   upphov: lagstiftare
   kind: författning
+  omfattning: urval
   date: 2022-06-30
   sha256: "6ba2f316379bcdd6399dd74b62a8335b17b013a23b0db9db3ce2e606c955d898"
   terms: "Allmän handling, M2022/01447-1."
@@ -2190,6 +2341,7 @@
   publisher: "Regeringen"
   upphov: lagstiftare
   kind: författning
+  omfattning: urval
   date: 2022-06-30
   sha256: "73ba955f36c532ca638236e12bd72f367a8dd87496cf009086c4a445b7688827"
   terms: "Allmän handling, M2022/01447-1."
@@ -2203,6 +2355,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Klimat- och näringslivsdepartementet"
   date: 2026-11-27
@@ -2218,6 +2371,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  omfattning: hel
   fran: "Klimat- och näringslivsdepartementet, rättssekretariatet"
   till: "Heterodox AB"
   date: 2026-11-27
@@ -2233,6 +2387,7 @@
   publisher: "Roland Berger"
   upphov: foretag
   kind: rapport
+  omfattning: urval
   sha256: "1cab7c020ecc9d6df698a17702421880fa02b8cac83bc57f65ef090e20e935c6"
   terms: "Allmän handling hos Regeringskansliet, KN2026/01881-1. Rapporten är beställd av Förpacknings- och Tidningsinsamlingen AB."
   public: false
@@ -2247,6 +2402,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-12-04
@@ -2262,6 +2418,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: begäran
+  omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
   date: 2026-12-04
@@ -2279,6 +2436,7 @@
   publisher: "NPA"
   upphov: foretag
   kind: årsredovisning
+  omfattning: urval
   date: 2026-05-21
   sha256: "4267f22e0b4c9dd7c5f5afc6356062dae6bea03a57cb874e16b2dae0d7911f3f"
   terms: "© NPA. Kopia från Bolagsverket. Citeras och arkiveras, sprids inte vidare."
@@ -2292,6 +2450,7 @@
   publisher: "TMR"
   upphov: foretag
   kind: årsredovisning
+  omfattning: urval
   date: 2026-04-23
   sha256: "c009e67c9d5e9f3821a86fe5def40dee57b10b52f9914efb20aa9525f730453a"
   terms: "© TMR. Kopia från Bolagsverket. Citeras och arkiveras, sprids inte vidare."

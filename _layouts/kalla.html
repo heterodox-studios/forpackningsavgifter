@@ -20,6 +20,7 @@ layout: default
       {%- if d.privat -%}<dt>Kopia</dt><dd>Arkiverad hos Heterodox AB och lämnas ut på begäran. sha256 <code>{{ d.sha256 }}</code></dd>
       {%- else -%}<dt>Kopia</dt><dd><a href="{{ d.url }}">{{ d.key | split: "/" | last }}</a>{% if d.redacted %} (maskerad){% endif %}</dd>{%- endif -%}
     {%- endfor -%}
+    <dt>Återges</dt><dd>{% if k.omfattning == "hel" %}i sin helhet{% else %}i urval{% endif %}{% if page.utdrag.size == 0 %} · inga avsnitt ur handlingen återges här{% endif %}</dd>
     {%- if k.sha256 %}<dt>SHA-256</dt><dd><code class="hash">{{ k.sha256 }}</code></dd>{% endif %}
     <dt>Villkor</dt><dd>{{ k.terms }}</dd>
   </dl>
@@ -27,8 +28,13 @@ layout: default
   <p class="anmarkning"><span class="etikett">Tillgänglighet:</span> {{ k.tillganglighet | escape }}</p>
   {%- endif %}
   {%- if page.utdrag.size > 0 %}
+  {%- if k.omfattning == "hel" %}
+  <h2>Handlingen</h2>
+  <p class="muted">Handlingen återges i sin helhet, ordagrant och i avsnitt. Hälsningsfraser, underskrifter, kontaktuppgifter och personuppgifter om enskilda är utelämnade. Raden under varje rubrik säger var i handlingen avsnittet står.</p>
+  {%- else %}
   <h2>Utdrag</h2>
-  <p class="muted">Utdragen är ordagranna. Raden under varje rubrik säger var i källan stycket står.</p>
+  <p class="muted">Utdrag ur handlingen, valda för att de rör avgifterna. Utdragen är ordagranna. Raden under varje rubrik säger var i källan stycket står.</p>
+  {%- endif %}
   {%- for u in page.utdrag %}
   <section class="utdrag" id="{{ u.id }}">
     <h3><a class="ankare" href="#{{ u.id }}">{{ u.id }}</a> · {% include sida.html sida=u.sida %} <button type="button" class="kopiera" data-id="{{ u.id }}" hidden>Kopiera länk</button></h3>
@@ -38,11 +44,14 @@ layout: default
       {%- for r in rader %}{% assign t = r | strip %}{% if t != "" %}<p>{{ t | escape }}</p>{% endif %}{% endfor -%}
       {%- if u.tabell %}
       <div class="tabell"><table>
-        <thead><tr>{% for c in u.tabell[0] %}<th>{{ c | escape }}</th>{% endfor %}</tr></thead>
-        <tbody>{% for row in u.tabell offset: 1 %}<tr>{% for c in row %}<td{% if forloop.index > 1 and c contains "," and c.size < 8 %} class="num"{% endif %}>{{ c | escape }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+        <thead><tr>{% for c in u.tabell[0] %}<th>{{ c | escape }}</th>{% endfor %}{% if u.lankar %}<th class="tillagd">På webbplatsen</th>{% endif %}</tr></thead>
+        <tbody>{% for row in u.tabell offset: 1 %}{% assign ri = forloop.index0 %}<tr>{% for c in row %}<td{% if forloop.index > 1 and c contains "," and c.size < 8 %} class="num"{% endif %}>{{ c | escape }}</td>{% endfor %}{% if u.lankar %}{% assign l = u.lankar[ri] %}<td class="tillagd">{% if l == "ej-begard" %}Inte begärd{% elsif l == "sekretess" %}Sekretess, inte utlämnad{% elsif l and l != "" %}<a href="{{ '/referens/' | append: l | append: '/' | relative_url }}">Visa</a>{% endif %}</td>{% endif %}</tr>{% endfor %}</tbody>
       </table></div>
       {%- endif %}
     </blockquote>
+    {%- if u.lankar %}
+    <p class="muted">Kolumnen ”På webbplatsen” är tillagd här och ingår inte i handlingen.</p>
+    {%- endif %}
     {%- if u.anmarkning %}
     <p class="anmarkning"><span class="etikett">Anmärkning:</span> {{ u.anmarkning | escape }}</p>
     {%- endif %}

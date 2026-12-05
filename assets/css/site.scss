@@ -144,6 +144,7 @@ code.hash { font-size: 0.8rem; }
 .sammanhang { color: var(--muted); font-size: 0.95rem; margin: 0.2rem 0; }
 .anmarkning { font-size: 0.95rem; border-left: 3px solid var(--muted); padding-left: 0.6rem; margin: 0.4rem 0; }
 .anmarkning .etikett { font-weight: 600; }
+.tabell .tillagd { font-style: italic; border-left: 2px solid var(--muted); }
 .citat { margin: 0.5rem 0; padding: 0.5rem 1rem; border-left: 4px solid var(--raspberry); background: var(--pink-bg); }
 .citat p { margin: 0.4rem 0; }
 .tabell { overflow-x: auto; }

@@ -203,6 +203,11 @@ if (list = data_file("sources.yml"))
     unless s["upphov"].to_s.empty? || UPPHOV.include?(s["upphov"])
       err "_data/sources.yml: '#{id}' has upphov '#{s['upphov']}', not one of #{UPPHOV.join(', ')}."
     end
+    # Whether the source is reproduced in full (written in the matter) or in
+    # part (written elsewhere; only the passages on fees).
+    unless %w[hel urval].include?(s["omfattning"].to_s)
+      err "_data/sources.yml: '#{id}' has omfattning '#{s['omfattning']}', not hel or urval."
+    end
     unless s["public"] || s["filed"] || s["on_request"]
       err "_data/sources.yml: '#{id}' is neither public, filed nor on request. The sent-is-publishable rule forbids it."
     end
@@ -347,6 +352,7 @@ end
 # Its id is its permanent address (/referens/<source>/#<id>): once committed,
 # an id either stays or is listed in _data/utdrag-retired.yml, and a retired
 # id is never used again.
+LANK_STATUS = %w[ej-begard sekretess].freeze
 MANADER = %w[januari februari mars april maj juni juli augusti september oktober november december].freeze
 amnen_ids = (data_file("amnen.yml") || []).map { |a| a["id"] }
 retired   = data_file("utdrag-retired.yml") || []
@@ -381,6 +387,17 @@ Dir.glob(File.join(ROOT, "_data", "utdrag", "*.yml")).sort.each do |path|
     end
     if u["tabell"] && !(u["tabell"].is_a?(Array) && u["tabell"].all? { |row| row.is_a?(Array) })
       err "#{label}##{id}: tabell must be a list of rows."
+    end
+    # A register's rows may each link to a source on the site, or say why not.
+    if u["lankar"]
+      rows = u["tabell"].is_a?(Array) ? u["tabell"].size - 1 : 0
+      lk = Array(u["lankar"])
+      err "#{label}##{id}: lankar has #{lk.size} entries for #{rows} rows." unless lk.size == rows
+      lk.each do |l|
+        next if l.nil? || l.to_s.empty? || LANK_STATUS.include?(l.to_s) || sources.key?(l.to_s)
+
+        err "#{label}##{id}: lankar '#{l}' is neither a source nor one of #{LANK_STATUS.join(', ')}."
+      end
     end
     current << "#{sid}##{id}"
   end
