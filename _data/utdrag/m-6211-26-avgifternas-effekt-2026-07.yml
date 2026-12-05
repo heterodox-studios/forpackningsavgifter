@@ -1,0 +1,171 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Bilaga C till Heterodox AB:s överklagande den 20 juli 2026: rubriken och inledningen före avsnitt 1. Bilagan ersattes den 10 september 2026 av bilaga M, som rättar NPA:s lägsta årliga kostnad från 2 500 till 3 000 kr."
+  amnen: [arsavgift, minimiavgift, sma-producenter]
+  text: |-
+    Avgifternas effekt vid olika volymer
+    Bilagans syfte. Anmälan gjorde gällande att en avgiftsstrukturs förenlighet med 5 kap. 5 och 6 §§ förordningen (2022:1274) ska bedömas efter dess faktiska effekt vid olika volymer, och inte efter dess form. Bilagan visar vilken effekt det är fråga om. Den anförs inte för att domstolen själv ska pröva avgifternas laglighet — det yrkar vi inte — utan för att visa att frågan krävde utredning enligt 23 § förvaltningslagen. Den utredningen gjordes inte, och effekten berörs inte i det överklagade beslutets skäl.
+    Materialet redovisas i avsnitt 2, kartongen i avsnitt 3, avgiftsstrukturerna i avsnitt 4 och underlaget i avsnitt 5.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Bilaga C, avsnittet ”1. Effekten vid verkliga utleveransvolymer”."
+  amnen: [arsavgift, minimiavgift, sma-producenter, avgift-per-kg]
+  text: |-
+    1. Effekten vid verkliga utleveransvolymer
+    Nedan visas vad de två producentansvarsorganisationernas avgifter innebär för en e-handlare som skickar gods i kartonger till privata kunder. Räkneexemplet utgår från en wellpappkartong som väger 0,1575 kg och kostar 6,99 kr att köpa.
+    Fyra utleveranstakter, räknat på 52 veckor respektive 260 vardagar per år:
+  tabell:
+    - ["Utleveranser", "Kartonger per år", "Mängd per år", "NPA, kr/kg", "NPA, kr/kartong", "TMR, kr/kg", "TMR, kr/kartong"]
+    - ["En kartong i veckan", "52", "8,2 kg", "311,92", "49,13", "488,40", "76,92"]
+    - ["En kartong per vardag", "260", "41,0 kg", "67,72", "10,67", "97,68", "15,38"]
+    - ["Fem kartonger per vardag", "1 300", "204,8 kg", "18,88", "2,97", "19,54", "3,08"]
+    - ["Tio kartonger per vardag", "2 600", "409,5 kg", "12,78", "2,01", "9,77", "1,54"]
+
+- id: u03
+  sida: "1"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [arsavgift, minimiavgift, sma-producenter, avgift-per-kg]
+  text: |-
+    Kolumnerna "kr/kartong" visar hur stor del av producentens sammanlagda årliga betalning till organisationen som belastar varje enskild försändelse.
+
+- id: u04
+  sida: "2–3"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [arsavgift, minimiavgift, sma-producenter, avgift-per-kg]
+  text: |-
+    Figur 1. Total kostnad per kartong (kr). Grupperat stapeldiagram för de fyra utleveranstakterna; NPA i ljus stapel, TMR i mörk. Den vågräta referenslinjen vid 6,99 kr markerar vad kartongen själv kostar att köpa.
+    Kartongens inköpspris anförs inte som ett mått på vad avgiften borde vara — avgiften avser insamling och behandling, inte inköpet — utan som en fast referenspunkt som läsaren själv kan värdera.
+    Redovisningen avser producentens totala kostnad för att vara ansluten, oavsett hur de enskilda posterna betecknas. För NPA ingår därför både årsavgiften om 2 500 kr och den mängdbaserade förpackningsavgiften.
+    Häri ligger inget ställningstagande till om årsavgiften rättsligt utgör en sådan ersättning som avses i 5 kap. 6 § förordningen (2022:1274) — det är en av de frågor anmälan ställde och som beslutet inte prövade. Vad producenten faktiskt måste betala för att fullgöra sin anslutningsskyldighet är däremot detsamma oavsett hur den frågan besvaras.
+    Med denna kartong nås TMR:s brytpunkt om cirka 627 kg först vid omkring 3 980 kartonger per år — ungefär femton försändelser varje vardag. Samtliga fyra takter ovan ligger därmed inom det band där avgiften är oberoende av mängd.
+    Hur många kartonger producenten än skickar kan avgiften per kartong aldrig understiga 1,05 kr (NPA) respektive 1,00 kr (TMR) — vad kilopriset i sig motsvarar för en kartong om 0,1575 kg.
+    Producentansvaret omfattar även verksamheter med mycket små årsmängder — t.ex. en tillverkare vars enda förpackning är etiketter på de egna produkterna (4 § förpackningsförordningen) — där den fasta delen får ännu större genomslag.
+  anmarkning: "Figuren i handlingen återges inte här. Värdena den bygger på står i tabellen i avsnitt 1."
+
+- id: u05
+  sida: "3"
+  sammanhang: "Bilaga C, avsnittet ”2. Materialet”."
+  amnen: [avgift-per-kg]
+  text: |-
+    2. Materialet
+    Redovisningen avser pappersförpackningar för privat bruk som är förenliga med materialåtervinning:
+  tabell:
+    - ["Organisation", "Beteckning i prislistan", "Avgift fr.o.m. 2026-01-01"]
+    - ["NPA", "Art. 3110 Pappersförpackningar, förenlig med materialåtervinning", "6,67 kr/kg"]
+    - ["TMR", "Papper A (privat bruk)", "6,38 kr/kg"]
+
+- id: u06
+  sida: "3"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [avgift-per-kg]
+  text: |-
+    Det är det material vi avser att sätta på marknaden. Kategorierna är direkt jämförbara, och kilopriserna ligger nära varandra: 6,67 mot 6,38 kr/kg.
+    Kategorin avser pappers- och kartongförpackningar av en enda fibersort, utan skikt eller tillsatser som stör materialåtervinningen — bland annat wellpappkartonger av det slag som används i räkneexemplet, men även t.ex. papperspåsar utan plastfoder och formpressade fiberförpackningar (t.ex. äggkartonger).
+    Mönstret i avsnitt 1 är materialoberoende, eftersom varken NPA:s fasta årsavgift eller TMR:s minimidebitering varierar med materialslag. Hur stort genomslaget blir beror däremot på hur många kilo producenten redovisar, och den mängden följer av vilken förpackning verksamheten kräver — ett kilo papper motsvarar inte ett kilo plast i användning. En producent som förpackar i lättare material redovisar färre kilo för samma antal försändelser och träffas därför hårdare av den fasta delen, inte lindrigare. Materialslaget är valt därför att det är vad vi avser att sätta på marknaden.
+    I figurerna och i texten benämns detta materialslag kort pappersförpackningar. Därmed avses genomgående kategorin i tabellen ovan, inte pappersförpackningar i allmänhet; papper som är svårare att återvinna hör till en dyrare kategori och omfattas inte av beräkningarna.
+
+- id: u07
+  sida: "3–4"
+  sammanhang: "Bilaga C, avsnittet ”3. Kartongen i räkneexemplet”."
+  amnen: [sma-producenter]
+  text: |-
+    3. Kartongen i räkneexemplet
+    Räkneexemplet i avsnitt 1 utgår från en wellpappkartong 320 × 225 × 60 mm, enkelwell, med nettovikt 0,1575 kg och listpris 6,99 kr per styck exkl. moms (bilaga J). Kartongen säljs i förpackning om 25 stycken eller pall om 900; angivet pris avser en kartong. Eventuella avtals- eller mängdrabatter är inte beaktade.
+    Kartongens mått ligger inom det format PostNord anger för tjänsten Home Small, som är bolagets minsta paketklass för leverans till mottagare: högst 34 × 24 × 7 cm innan tillägg för skrymmande försändelse utgår. Kartongen är alltså vald efter en storleksklass som en utomstående aktör har definierat, inte efter vad som passar redovisningen. Någon uppgift om vilken kartongstorlek som faktiskt är vanligast publiceras inte.
+    Räkneexemplet förutsätter också att transportkartongen är den enda förpackning producenten tillhandahåller. Båda förenklingarna påverkar var på kurvorna en viss utleveranstakt hamnar — en tyngre kartong eller ytterligare förpackningar ger fler kilo, och därmed också om takten ligger över eller under TMR:s brytpunkt — men inte mönstret som sådant, eftersom den fasta avgiften och minimidebiteringen är oberoende av vikt.
+
+- id: u08
+  sida: "4"
+  sammanhang: "Bilaga C, avsnittet ”4. Avgiftsstrukturerna i sin helhet”."
+  amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
+  text: |-
+    4. Avgiftsstrukturerna i sin helhet
+
+- id: u09
+  sida: "4"
+  sammanhang: "Bilaga C, avsnittet ”4.1 Beräkningsformler”."
+  amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
+  text: |-
+    4.1 Beräkningsformler
+    Med m som redovisad mängd i kilo per år:
+  tabell:
+    - ["", "Årskostnad", "Effektiv kostnad per kilo"]
+    - ["NPA", "2 500 + 6,67 × m", "6,67 + 2 500 ⁄ m"]
+    - ["TMR", "max(4 000; 6,38 × m)", "max(6,38; 4 000 ⁄ m)"]
+
+- id: u10
+  sida: "4"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
+  text: |-
+    Obs: TMR:s minimidebitering gäller per kvartal (1 000 kr), inte per år. Formlerna ovan förutsätter att volymen är jämnt fördelad över året och underskattar därför effekten för varje producent som redovisar ojämnt — ett kvartal med låg försäljning kostar ändå 1 000 kr. Samtliga belopp i bilagan är i den meningen försiktigt räknade.
+    Inom TMR:s minimiband saknar mängden betydelse för avgiften. En producent som fördubblar mängden förpackningsmaterial per försändelse — genom en tyngre kartong, ytterligare innerförpackning eller mer fyllnadsmaterial — betalar samma 4 000 kr per år så länge den sammanlagda mängden håller sig under brytpunkten. Detsamma gäller den som halverar mängden.
+
+- id: u11
+  sida: "5"
+  sammanhang: "Bilaga C, avsnittet ”4.2 Kurvor”."
+  amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
+  text: |-
+    4.2 Kurvor
+    Figur 2. Total kostnad per år (kr) mot redovisad mängd (kg/år), 0–1 000 kg.
+  anmarkning: "Figuren i handlingen återges inte här. Kurvorna följer formlerna i avsnitt 4.1; räkneexempel står i tabellen i avsnitt 4.3."
+
+- id: u12
+  sida: "5–6"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
+  text: |-
+    Figur 3. Total kostnad per kilo (kr) mot redovisad mängd (kg/år), 0–1 000 kg.
+    Figurerna visar samma två avgiftsstrukturer över samma mängdintervall och med identisk x-skala, så att en given mängd ligger på samma ställe i båda.
+    I figur 2 börjar NPA-kurvan vid 2 500 kr redan vid noll kilo. TMR-kurvan är vågrät vid 4 000 kr fram till brytpunkten vid cirka 627 kg per år och stiger därefter med kilopriset. Kurvorna korsar varandra vid cirka 225 kg: därunder är TMR dyrare, däröver NPA.
+    I figur 3 närmar sig NPA:s kurva kilopriset 6,67 kr/kg men når det aldrig, eftersom årsavgiften alltid tillkommer; TMR:s kurva sammanfaller med 6,38 kr/kg från brytpunkten och uppåt. Det rödmarkerade fältet längst till vänster visar det intervall där kurvorna lämnar diagrammets skala; värdena där framgår av tabellen i avsnitt 4.3.
+  anmarkning: "Figuren i handlingen återges inte här. Kurvorna följer formlerna i avsnitt 4.1; räkneexempel står i tabellen i avsnitt 4.3."
+
+- id: u13
+  sida: "6"
+  sammanhang: "Bilaga C, avsnittet ”4.3 Räkneexempel över hela volymspannet”."
+  amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
+  text: |-
+    4.3 Räkneexempel över hela volymspannet
+    Papper förenligt med materialåtervinning, privat bruk, belopp exkl. moms. Kolumnerna "kr/år" avser vad producenten sammanlagt betalar till organisationen under ett år — för NPA årsavgiften plus den mängdbaserade förpackningsavgiften, för TMR summan av de fyra kvartalsdebiteringarna. Kolumnerna "kr/kg" är samma belopp delat med redovisad mängd.
+  tabell:
+    - ["Mängd per år", "NPA, totalt kr/år", "NPA, kr/kg", "TMR, totalt kr/år", "TMR, kr/kg"]
+    - ["0 kg", "2 500", "∞", "4 000", "∞"]
+    - ["1 kg", "2 507", "2 506,67", "4 000", "4 000,00"]
+    - ["10 kg", "2 567", "256,67", "4 000", "400,00"]
+    - ["50 kg", "2 834", "56,67", "4 000", "80,00"]
+    - ["100 kg", "3 167", "31,67", "4 000", "40,00"]
+    - ["500 kg", "5 835", "11,67", "4 000", "8,00"]
+    - ["1 000 kg", "9 170", "9,17", "6 380", "6,38"]
+    - ["5 000 kg", "35 850", "7,17", "31 900", "6,38"]
+    - ["10 000 kg", "69 200", "6,92", "63 800", "6,38"]
+
+- id: u14
+  sida: "6–7"
+  sammanhang: "Samma avsnitt, fortsättning."
+  amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
+  text: |-
+    Raderna om 0 och 1 kg är medtagna för att visa vad strukturen innebär för de producenter som omfattas av anslutningsskyldigheten men har mycket små eller inga volymer under ett enskilt år: t.ex. bolag som endast undantagsvis skickar förpackningar, verksamheter som tillfälligt ligger nere, och bolag som anslutit sig i väntan på att försäljningen ska komma igång.
+    Avgiften utgår ändå — 2 500 kr hos NPA och, enligt prislistans ordalydelse om minsta debitering per kvartal, 4 000 kr hos TMR — och strukturen sätter därmed ingen nedre gräns för vad en producent kan komma att betala per kilo.
+    Vid noll kilo växer kostnaden per kilo utan gräns och kan inte anges som ett tal.
+    Bilagan avser strukturernas form, inte nivån på avgifterna, och innebär inte något påstående om att den ena organisationen genomgående är dyrare än den andra. Vilken av dem som är billigast skiftar med volymen; gemensamt för båda är att priset per kilo stiger ju mindre producenten är.
+
+- id: u15
+  sida: "7"
+  sammanhang: "Bilaga C, avsnittet ”5. Underlag och avgränsningar”."
+  amnen: [avgift-per-kg]
+  text: |-
+    5. Underlag och avgränsningar
+    Samtliga avgiftsbelopp är hämtade ur NPA:s och TMR:s egna prislistor, gällande fr.o.m. den 1 januari 2026, och räknas här om till kostnad vid olika volymer. Utöver dessa används en enda extern uppgift: vikten och listpriset för den wellpappkartong som tjänar som räkneexempel (avsnitt 3), hämtade den 19 juli 2026. Beräkningarna är utförda av oss.
+    Kartongen och dess pris är med för att exemplet ska gå att känna igen från en verklig verksamhet. Iakttagelsen hänger inte på dem, utan på kurvornas form och på hur stor skillnaden i kostnad per kilo är mellan volymerna. Ett annat val av kartong flyttar punkterna längs kurvorna utan att ändra dem, och senare avgiftsjusteringar ändrar inte att kurvorna har denna form.
+
+- id: u16
+  sida: "7"
+  sammanhang: "Bilaga C, avsnittet ”Källor”."
+  amnen: [arsavgift, minimiavgift, sma-producenter]
+  text: |-
+    Källor
+    - Bilaga F — TMResponsibility AB, Prislista, förpackningsavgifter gällande fr.o.m. 2026-01-01 (svensk version), inklusive villkoret om minsta debitering per kvartal.
+    - Bilaga G — NPA, Förpackningsavgifter gällande fr.o.m. 2026-01-01, samt NPA:s sida "Aktuella förpackningsavgifter" (årsavgift 2 500 kr exkl. moms).
+    - Bilaga J — Pacson, produktsida för Wellåda slits 320 × 225 × 60 mm, brun/brun, artikelnummer 790043 (nettovikt 0,1575 kg, 6,99 kr/st exkl. moms), utskrift av webbsidan den 19 juli 2026.
