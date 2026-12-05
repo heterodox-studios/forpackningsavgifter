@@ -1388,6 +1388,7 @@ it can be had.
 
 - **id** `roland-berger-2019`
 - **Publisher** Roland Berger
+- **Date** April 2019
 - **SHA-256** `1cab7c020ecc9d6df698a17702421880fa02b8cac83bc57f65ef090e20e935c6`
 - **Terms** Allmän handling hos Regeringskansliet, KN2026/01881-1. Rapporten är beställd av Förpacknings- och Tidningsinsamlingen AB.
 - **Status** filed in Förarbeten till 2022:1274
