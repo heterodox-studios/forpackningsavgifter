@@ -84,6 +84,18 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/no spar/, out)
   end
 
+  def test_timeline_out_of_date_order_fails
+    two = timeline("handlingar").sub("2026-01-01", "2026-02-01") + timeline("handlingar")
+    ok, out = run_check("_data/spar.yml" => TIMELINE_HEAD, "_data/tidslinje.yml" => two)
+    refute ok
+    assert_match(/keep the file in date order/, out)
+  end
+
+  def test_timeline_same_date_passes
+    ok, out = run_check("_data/spar.yml" => TIMELINE_HEAD, "_data/tidslinje.yml" => timeline("handlingar") * 2)
+    assert ok, out
+  end
+
   def test_unknown_type_fails
     ok, out = run_check("_data/spar.yml" => TIMELINE_HEAD, "_data/tidslinje.yml" => timeline("handlingar", "brev"))
     refute ok

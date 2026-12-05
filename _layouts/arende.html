@@ -19,7 +19,7 @@ layout: default
   {%- else %}
   <p class="muted">Inga handlingar är förtecknade i det här ärendet.</p>
   {%- endif %}
-  {%- assign entries = site.data.tidslinje | where: "matter", m | sort: "date" -%}
+  {%- assign entries = site.data.tidslinje | where: "matter", m -%}
   {%- if entries.size > 0 %}
   <h2 id="tidslinje">Tidslinje</h2>
   <p class="muted">Äldst först.</p>

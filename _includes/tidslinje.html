@@ -11,9 +11,10 @@
   <a href="{{ '/tidslinje/' | append: t.id | append: '/' | relative_url }}" data-spar="{{ t.id }}"{% if include.spar == t.id %} aria-current="page"{% endif %}>{{ t.namn }}</a>
   {%- endfor %}
 </nav>
-{%- assign entries = site.data.tidslinje | sort: "date" | reverse -%}
-<ol class="tidslinje" reversed>
-{%- for e in entries -%}
+{%- comment -%} File order is date order, earliest first; the check enforces it. {%- endcomment -%}
+<p class="muted">Äldst först. <a href="#senaste">Till senaste händelsen</a></p>
+<ol class="tidslinje">
+{%- for e in site.data.tidslinje -%}
   {%- if include.spar == nil or e.spar contains include.spar -%}
   {%- assign typ = e.typ -%}
   {%- for pair in typnamn -%}{%- assign kv = pair | split: ":" -%}{%- if kv[0] == e.typ -%}{%- assign typ = kv[1] -%}{%- endif -%}{%- endfor %}
@@ -27,4 +28,5 @@
   {%- endif -%}
 {%- endfor %}
 </ol>
+<p id="senaste" class="muted">Slut på tidslinjen. Den senaste händelsen står närmast ovanför.</p>
 <script src="{{ '/assets/js/tidslinje.js' | relative_url }}" defer></script>

@@ -255,6 +255,12 @@ end
 TYPER = %w[begaran handling beslut lagstiftning].freeze
 spar_ids = (data_file("spar.yml") || []).map { |t| t["id"] }
 if (timeline = data_file("tidslinje.yml"))
+  # Protects: the reading order. Timelines render in file order, earliest
+  # first, so entries on the same date appear in the order they are written.
+  timeline.each_cons(2).with_index do |(a, b), i|
+    next unless a["date"].is_a?(Date) && b["date"].is_a?(Date) && b["date"] < a["date"]
+    err "_data/tidslinje.yml: entry #{i + 2} (#{b['date']}) follows a later date (#{a['date']}); keep the file in date order."
+  end
   timeline.each_with_index do |e, i|
     label = "_data/tidslinje.yml: entry #{i + 1}"
     err "#{label} has no valid date." unless e["date"].is_a?(Date)
