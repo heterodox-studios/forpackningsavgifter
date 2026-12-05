@@ -1,8 +1,24 @@
 - id: u01
   sida: "1"
-  sammanhang: "TMR:s svar den 31 augusti 2026 på samma fråga som ställdes till NPA, hela svaret utom hälsning och underskrift."
+  sammanhang: "Naturvårdsverkets handläggare till TMR den 29 augusti 2026 kl. 11.17, samma fråga som till NPA, hela frågan utom hälsning och underskrift."
+  amnen: [minimiavgift, sma-producenter, provning-och-tillsyn]
+  text: |-
+    Vi får frågor från andra länder om vad det kostar att vara producent i SE. Jag ser ju er prislista med avgifter per kilogram men visst finns det en fast avgift också? Per producent. Är den differentierad beroende på företagets storlek?
+  relaterat: [u02]
+
+- id: u02
+  sida: "1"
+  sammanhang: "TMR:s svar den 31 augusti 2026 kl. 07.54, hela svaret utom hälsning och underskrift."
   amnen: [minimiavgift, sma-producenter]
   text: |-
     Det stämmer att det finns en fast kostnad per producent, och den är volymberoende.
     Vi har en minimidebitering, per kvartal, på 1000 kr. Vilket i princip finns för att täcka våra administrativa kostnader för de kunder som rapporterar väldigt små volymer.
     Så, om man rapporterar för mer än 1000 kr under ett kvartal så blir det ingen extra fast kostnad men om man däremot rapporterar för mindre än 1000 kr per kvartal så räknas summan upp till 1000 kr.
+  relaterat: [u01]
+
+- id: u03
+  sida: "1"
+  sammanhang: "Naturvårdsverkets handläggare till TMR den 31 augusti 2026 kl. 08.59, hela meddelandet."
+  amnen: [handlaggning]
+  text: |-
+    Stort tack för snabb återkoppling

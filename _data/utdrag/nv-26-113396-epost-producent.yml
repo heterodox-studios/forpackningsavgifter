@@ -1,17 +1,20 @@
 - id: u01
   sida: "3"
-  sammanhang: "Producentens e-post den 28 augusti 2026 till Klimat- och näringslivsdepartementet och Naturvårdsverket, femte stycket. Producenten är en enskild person och namnges inte; namn, e-postadress och beskrivningen av verksamheten är utelämnade."
+  sammanhang: "Producentens e-post den 28 augusti 2026 kl. 11.27 till Klimat- och näringslivsdepartementet och Naturvårdsverket: inledningen. Producenten är en enskild person och namnges inte."
   amnen: [arsavgift, sma-producenter]
   text: |-
+    Jag vänder mig till Naturvårdsverket (som tillsyns- och tillämpningsmyndighet) samt Klimat- och näringslivsdepartementet (som ansvarigt departement för lagstiftning och näringslivsvillkor).
+    Frågan rör tillämpningen av reglerna om producentansvar för förpackningar samt de ekonomiska konsekvenser systemet får för mycket små och nystartade företag.
     För att uppfylla kraven har jag anslutit mig till Näringslivets Producentansvar (NPA). NPA tar ut en fast årsavgift om 2 500 kr exkl. moms (3 125 kr inkl. moms) från samtliga producenter, utöver de mängdbaserade avgifterna. För ett nystartat företag utan intäkter utgör denna fasta avgift en stor del av det initiala startkapitalet.
+    Jag önskar ett klargörande av hur denna avgiftsmodell förhåller sig till förordning (2022:1274) om producentansvar för förpackningar:
+  anmarkning: "Producentens namn och e-postadress och stycket som beskriver producentens verksamhet är utelämnade, eftersom producenten är en enskild person. Det utelämnade stycket står mellan andra och tredje stycket här."
   relaterat: [u02, u03]
 
 - id: u02
-  sida: "4"
+  sida: "3–4"
   sammanhang: "Samma e-post: producentens frågor till Naturvårdsverket och till departementet."
   amnen: [arsavgift, avgift-per-kg, likabehandling, sma-producenter, provning-och-tillsyn]
   text: |-
-    Jag önskar ett klargörande av hur denna avgiftsmodell förhåller sig till förordning (2022:1274) om producentansvar för förpackningar:
     Till Naturvårdsverket (Fråga 1–5):
     1. Är NPA:s fasta årsavgift om 2 500 kr en del av den ”ersättning” som avses i 5 kap. 6 §? Om ja, på vilket sätt anses mängden förpackningar ha beaktats i den fasta delen när samma belopp tas ut oavsett om man tillhandahåller 2 kg eller 20 ton förpackningar?
     2. Om den fasta avgiften inte omfattas av 5 kap. 6 §, vilka regler styr då en sådan obligatorisk fast avgift, och finns det krav på hur kostnaden får fördelas mellan olika stora producenter?
@@ -21,7 +24,7 @@
     Till Klimat- och näringslivsdepartementet (Fråga 6–7):
     6. Har regeringen eller Naturvårdsverket övervägt särskilda förenklingar för mikroproducenter (exempelvis mängdtrösklar, trappstegsmodeller eller reducerade avgifter under uppstartsskedet)?
     7. Har regeringen uppmärksammat de kumulativa administrativa och ekonomiska hinder som uppstår för mikroföretag när liknande fasta avgifter krävs i flera EU-länder vid gränsöverskridande handel? Finns det pågående initiativ på nationell eller EU-nivå för att öka proportionaliteten?
-  relaterat: [u01, u03, u04]
+  relaterat: [u01, u03, u07, u08]
 
 - id: u03
   sida: "4"
@@ -32,27 +35,57 @@
   relaterat: [u01, u02]
 
 - id: u04
-  sida: "2"
-  sammanhang: "Naturvårdsverkets handläggare till Regeringskansliet den 6 september 2026, om frågorna från producenten, hela meddelandet utom hälsning och underskrift."
-  amnen: [provning-och-tillsyn]
+  sida: "3"
+  sammanhang: "Regeringskansliet vidarebefordrar producentens e-post till Naturvårdsverkets handläggare den 4 september 2026 kl. 16.17, hela meddelandet utom hälsning."
+  amnen: [handlaggning]
   text: |-
-    Jag kommer behöva ta dessa frågor till jurister och diskutera internt innan vi svarar. Hur avser ni svara på de sistnämnda?
-  relaterat: [u05, u06]
+    Denna fråga kom ju även till oss. Vad har ni/ kommer ni svara?
 
 - id: u05
-  sida: "2"
-  sammanhang: "Regeringskansliet till Naturvårdsverkets handläggare den 7 september 2026. Svaret gäller producentens fråga 7, som citeras först i meddelandet."
-  amnen: [sma-producenter]
+  sida: "3"
+  sammanhang: "Naturvårdsverkets handläggare till Regeringskansliet den 4 september 2026 kl. 17.07, hela meddelandet."
+  amnen: [handlaggning]
   text: |-
-    Jag tänker på omnibusen och CEA – det är ju möjligheter på EU-nivå.
-    På nationell nivå vet jag inte – det beror på vad ni ser för möjligheter eller skulle det behövas ett regeringsuppdrag?
-  relaterat: [u04, u06]
+    Kan vi ta det på måndag?
 
 - id: u06
+  sida: "2"
+  sammanhang: "Regeringskansliet till Naturvårdsverkets handläggare den 4 september 2026 kl. 17.08, hela meddelandet utom hälsning och underskrift."
+  amnen: [handlaggning]
+  text: |-
+    Jag absolut, jag har försökt stänga ner datorn senaste 2 timmarna men inte lyckats: ) så jag tar gärna helg!
+
+- id: u07
+  sida: "2"
+  sammanhang: "Naturvårdsverkets handläggare till Regeringskansliet den 6 september 2026 kl. 15.05, om frågorna från producenten, hela meddelandet utom hälsning och underskrift."
+  amnen: [handlaggning, provning-och-tillsyn]
+  text: |-
+    Jag kommer behöva ta dessa frågor till jurister och diskutera internt innan vi svarar. Hur avser ni svara på de sistnämnda?
+  relaterat: [u02, u08]
+
+- id: u08
+  sida: "2"
+  sammanhang: "Regeringskansliet till Naturvårdsverkets handläggare den 7 september 2026 kl. 09.16. Meddelandet citerar först producentens fråga 7 och svarar sedan, hela meddelandet utom hälsning och underskrift."
+  amnen: [sma-producenter]
+  text: |-
+    7. Har regeringen uppmärksammat de kumulativa administrativa och ekonomiska hinder som uppstår för mikroföretag när liknande fasta avgifter krävs i flera EU-länder vid gränsöverskridande handel? Finns det pågående initiativ på nationell eller EU-nivå för att öka proportionaliteten?
+    Jag tänker på omnibusen och CEA – det är ju möjligheter på EU-nivå.
+    På nationell nivå vet jag inte – det beror på vad ni ser för möjligheter eller skulle det behövas ett regeringsuppdrag?
+  relaterat: [u02, u09]
+
+- id: u09
   sida: "1"
-  sammanhang: "Naturvårdsverkets handläggare till Regeringskansliet den 7 september 2026, svar på meddelandet i u05, första och andra stycket."
+  sammanhang: "Naturvårdsverkets handläggare till Regeringskansliet den 7 september 2026 kl. 09.24, svar på meddelandet i u08, hela meddelandet utom underskrift. Citatet ur kommissionens utkast är på engelska i originalet."
   amnen: [arsavgift, ovriga-avgifter, sma-producenter, likabehandling]
   text: |-
     Instämmer.
     Nationella - vi håller på och tittar på det. Tror det är svårt att reglera de admin avgifterna PRO tar… Det finns ju visst arbete som PRO behöver göra lika för alla producenter, oavsett hur mycket de tillhandahåller och därför är det skäligt att denna kostnad är samma för alla producenter oavsett volymerna producenten tillhandahåller. (arbete såsom rapportera till NV kvartalsvis, lägga upp producenter i systemen mm).
-  relaterat: [u04, u05]
+    Anna Maria noterade också att det står en del skrivet om artikel 8a.1 d i WFD i KOM:s utkast till vägledning till minimikraven. Angående ”Fee requirements” står det så här på s. 7 f.:
+    3.2. Fee requirements
+    Where producers exercise EPR obligations collectively, fees charged by PROs should be based on the polluter pays principle for both end-of-life costs, i.e. operational costs of a PRO, and the costs of administration of a PRO (see section on costs below). By their nature, administration fees are small compared to the operational costs of waste management. In accordance with this principle, the fees covering a PRO’s operational costs should therefore be distributed among producers according to the quantity of products they place on the market. Introduction of a de minimis threshold that reduces or even eliminates fee obligations would contradict the polluter pays principle. Therefore, fees covering PRO operational costs should be proportional to the quantity of products placed on the market, and applied to all producers subject to the EPR obligation.
+    As mentioned above, the minimum reporting requirements should provide sufficient information to enable variable fees to be charged.
+    Modulation of fees related to the operational or administrative costs of a PRO is likely to introduce an unnecessary level of complexity and administrative burden for the PRO and the producers and therefore should not be advisable.
+    With regard to fees paid to PROs, any de minimis threshold should be set based on the specific circumstances of the Member State, in particular, the size of its market, whilst ensuring that only a very small proportion of products placed on the market falls under the threshold, minimizing the negative impact on data on the products placed on the market and the possibility for free riding. In addition, the transitions from below to above any de-minimis threshold should minimise the scope for confusion and conflict in order to reduce the so-called “threshold effect”. Final remarks:
+    - Single point of compliance: as there is a variation between EPR schemes with regards the element(s) of a supply chain at which compliance is required, using a single point of compliance for each waste-stream in a Member State introduces much greater simplicity into the system. It is known exactly when products and packaging need to be accounted for and therefore it is much easier to see which organisations need to be registered with a PRO. Consideration of where online sales sits in terms of producer and/or distributor status is important (see also section 6).
+    - In the case of competitive scheme, any threshold should be set centrally and PROs should not be allowed to compete on the basis of volume produced or on the level of the de minimis threshold for reporting.
+  relaterat: [u07, u08]

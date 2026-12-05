@@ -29,3 +29,5 @@
   namn: "Avgifter till staten"
 - id: avtalstid
   namn: "Avtalstid och uppsägning"
+- id: handlaggning
+  namn: "Handläggning och utlämnande"
