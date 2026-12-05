@@ -1,0 +1,47 @@
+- id: u01
+  sida: "4"
+  sammanhang: "Ansökningsformuläret, svaret under 1.4 ”Finansiering av det kommunala insamlingssystemet”."
+  amnen: [avgiftssattning, statliga-avgifter]
+  text: |-
+    1.4 Finansiering
+    Näringslivets Producentansvar kommer betala sin andel av kostnaderna för det kommunala insamlingssystemet genom att till Kammarkollegiet erlägga de producentavgifter och årsavgifter som beslutas av Naturvårdsverket. Förpackningsavgiften som ska finansiera denna del kommer tas ut baserat på den mängd förpackningar som anslutna producenter tillhandahåller på den svenska marknaden och som är avsedda för privat bruk. Vidare kommer det erhållna förpackningsavfallets eventuella positiva värde bidra till att finansiera det kommunala insamlingssystemet.
+  anmarkning: "Ansökan är inskannad, och avsnitten är avskrivna efter sidbilden eftersom pdf-filens textlager har läsfel. Sökanden kallar sig ”Näringslivets Producentansvar” i ansökan; det registrerade namnet är Näringslivets Producentansvar i Sverige AB (559420-2391)."
+
+- id: u02
+  sida: "5"
+  sammanhang: "Svaret under 2.1 ”Användning av intäkter (4 §)”."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    2.1 Användning av intäkter
+    Näringslivets Producentansvars uppgift är att erbjuda producenter en effektiv och hållbar tjänst för administration av förpackningsavgifter, materialåtervinning och rapportering till Naturvårdsverket, i enlighet med gällande förordning. De intäkter som verksamheten erhåller kommer endast användas för verksamhet som har samband med organisationens skyldigheter eller utbetalas till anslutna producenter. Detta kommer säkerställas genom interna styrdokument och löpande följas upp av ekonomifunktionen samt kontrolleras av revisor.
+
+- id: u03
+  sida: "5"
+  sammanhang: "Svaret under 2.2 ”Likabehandling av producenter (5 §)”, hela svaret."
+  amnen: [likabehandling, avgift-per-kg]
+  text: |-
+    2.2 Likabehandling av producenter
+    På samma sätt som FTI och SGÅ idag erbjuder producentansvarstjänster till marknadens alla aktörer kommer även Näringslivets Producentansvar erbjuda alla producenter att ansluta sig. Priserna och villkoren kommer vara transparanta och icke-diskriminerande (pris tas ut baserat på SEK/kg).
+  relaterat: [u04]
+
+- id: u04
+  sida: "6"
+  sammanhang: "Svaret under 2.3 ”Förpackningsavgifter (6-7 §§)”, hela svaret."
+  amnen: [avgiftssattning, differentiering, ovriga-avgifter]
+  text: |-
+    2.3 Förpackningsavgifter
+    Förpackningsavgifterna kommer att beräknas dels utifrån de kostnader som förpackningens insamlingslösning genererar, dels kostnaden för hantering av förpackningen. Hänsyn kommer tas till om förpackningen är avsedd för privat bruk/ej privat bruk samt förpackningens materialåtervinningsbarhet, minst i enlighet med de gällande föreskrifter. För att detta ska fungera förutsätts att Naturvårdsverket tydligt definierar vad som ska betraktas som privat respektive ej privat bruk.
+    Förpackningsavgifter kommer endast tas ut för förpackningar som anslutna producenter tillhandahåller på den svenska marknaden.
+    Återanvändbara förpackningar och förpackningar för verksamheter som hanteras av marknadsdrivna system, kommer belastas med den kostnad som uppstår, främst administrativa.
+  relaterat: [u03]
+
+- id: u05
+  sida: "9"
+  sammanhang: "Svaret under 2.6 ”Rutiner för intern kontroll (12 §)”, hela svaret."
+  amnen: [provning-och-tillsyn, avgiftssattning]
+  text: |-
+    2.6 Rutiner för intern kontroll
+    Näringslivets Producentansvar bygger vidare på den erfarenhet, struktur och organisation som FTI och MB byggt upp under många år. I detta ingår intern kontroll av avgiftsstrukturen, producenternas rapporterade volymer, erhållna förpackningsavgifter, och i övrigt de kvalitativa uppgifter som ska rapporteras till Naturvårdsverket samt transportkrav i enlighet med 5 kap. 12 §.
+
+    Näringslivets Producentansvar kommer se till att processer för intern kontroll, i enlighet med ovan, igår i den årliga förvaltningsrevisionen som genomförs av externa revisorer.
+  anmarkning: "”igår” står så i handlingen."

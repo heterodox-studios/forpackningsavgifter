@@ -1,0 +1,74 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Kompletteringens inledning."
+  amnen: [handlaggning]
+  text: |-
+    Näringslivets Producentansvar i Sverige AB (fortsättningsvis ”NPA”) har den 2023-03-30 ansökt om att bli en godkänd producentansvarsorganisation.
+    Naturvårdsverket har den 2023-05-22 begärt att NPA inkommer med komplettering till sin ansökan om PRO.
+    Inledningsvis önskar NPA förtydliga att NPA kommer att överta den verksamhet som har bedrivits inom FTI och materialbolagen sedan 90-talet. Detta inkluderar övertagande av såväl IT-system som del av personalen. Vidare kommer kapital att föras över till NPA från materialbolagen. NPA önskar även tillägga att Svensk Handel nu trätt in som aktieägare i NPA.
+    Rubricering nedan följer Naturvårdsverkets skrivelse och frågeställningarna i denna visas i fet stil.
+    NPA yrkar sekretess för kompletteringen med bilagor. NPA hemställer att nämnda handlingar inte lämnas ut innan NPA har beretts möjlighet att lämna synpunkter på sekretessbedömningen.
+
+- id: u02
+  sida: "5–6"
+  sammanhang: "Under rubriken ”5 kap. 2 § punkt 3”: Naturvårdsverkets frågor om finansieringen av den kommunala insamlingen, som NPA återger i kompletteringen."
+  amnen: [avgiftssattning]
+  text: |-
+    5 kap. 2 § punkt 3
+    Ni har angett hur ni avser att finansiera kommunernas insamling. Komplettera er ansökan med uppgifter om:
+    − Vilka system och rutiner för fakturering av förpackningsavgifter och producentavgifter som ni avser att tillämpa för att säkerställa finansieringen av det kommunala insamlingssystemet från den 1 januari 2024.
+    − Hur ni avser att arbeta för att löpande se över förpackningsavgifterna allteftersom kommuner bygger ut den fastighetsnära insamlingen.
+  anmarkning: "NPA:s svar under frågorna, punkterna 1.33–1.40, är maskade av Naturvårdsverket i sin helhet."
+
+- id: u03
+  sida: "8–9"
+  sammanhang: "Under rubrikerna ”5 kap. 4 §” och ”5 kap. 7 §”: Naturvårdsverkets frågor om användningen av intäkterna och om att två producenter inte ska betala full förpackningsavgift för samma förpackning, och den del av NPA:s svar som inte är maskad."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    5 kap. 4 §
+    Ni har angett att intäkter som verksamheten erhåller endast kommer att användas för verksamhet som har samband med organisationens skyldigheter eller utbetalas till anslutna producenter, samt att detta kommer att säkerställas genom interna styrdokument och löpande följas upp av ekonomifunktion samt kontrolleras av revisor.
+    − Komplettera er ansökan med uppgifter om vad det rör sig om för interna styrdokument och hur kraven i förordningen i denna del kommer att upprätthållas genom dessa och hur det kommer att följas upp. Ge konkreta exempel.
+    5 kap. 7 §
+    Ni har inte angett uppgifter om hur ni avser att uppfylla 5 kap. 7 § i förpackningsförordningen. − Komplettera er ansökan med uppgifter om hur ni kommer att se till att inte två producenter som har anlitat samma producentansvarsorganisation kommer att betala full förpackningsavgift för samma förpackning.
+    Här är det av största vikt att alla godkända PRO:er använder samma definition så att dubbelbetalning eller utebliven betalning undviks.
+  anmarkning: "NPA:s svar under 5 kap. 4 §, punkterna 1.47–1.50, är maskade i sin helhet. Svaret under 5 kap. 7 §, punkterna 1.51–1.53, är maskat utom den sista meningen, som står i punkt 1.53; texten efter den är också maskad. Punktnumren står i marginalen och följer inte med i texten."
+
+- id: u04
+  sida: "12"
+  sammanhang: "Under rubriken ”5 kap. 12 § punkt 1”: Naturvårdsverkets fråga om den interna kontrollen av avgiftsstrukturen."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    5 kap. 12 § punkt 1
+    Ni har uppgett att ni avser att ha en intern kontroll av avgiftsstrukturen som bygger på den erfarenhet, struktur och organisation som FTI och MB byggt upp under många år.
+    − Komplettera er ansökan med en övergripande redogörelse för hur en sådan intern kontroll av avgiftsstrukturen är tänkt att se ut.
+  anmarkning: "NPA:s svar, punkterna 1.73–1.75, är maskat i sin helhet."
+
+- id: u05
+  sida: "17"
+  sammanhang: "Under rubriken om ekonomiska förutsättningar: Naturvårdsverkets frågor, med NPA:s svar."
+  amnen: [avgiftssattning]
+  text: |-
+    Ekonomiska förutsättningar som behövs för att genomföra de uppgifter som en producentansvarsorganisation har enligt förpackningsförordningen
+    I er ansökan anger ni att ni kommer att, såsom FTI och MB gör idag, hantera finansieringen av verksamheten via förpackningsavgifter och att därutöver kommer medel som upparbetats inom MB att användas som startkapital. Komplettera er ansökan med följande:
+    − En kalkyl över organisationens prognostiserade intäkter och utgifter för kalenderåret 2024. Uppdelningen av intäkts- och kostnadsposter bör specificeras så att det tydligt framgår att ni har de ekonomiska förutsättningar för att genomföra de uppgifter som en producentansvarsorganisation har enligt denna förordning.
+    Se Bilaga 6.
+    − En redogörelse för vad som avses med “startkapital” inkl. startkapitalets finansiella värde, vilka typer av kostnader startkapitalet kommer att täcka samt på vilket sätt och när startkapitalet kommer att tillföras Näringslivets Producentansvar i Sverige AB.
+    Se Bilaga 6.
+
+- id: u06
+  sida: "18"
+  sammanhang: "Bilageförteckningen sist i kompletteringen."
+  amnen: [handlaggning]
+  text: |-
+    Bilageförteckning
+    2.       Uppdaterad Beräkning av säkerhet (SEKRETESS)
+    3.       Underlag från upphandling av mottagningsplatser (SEKRETESS)
+    4.       NPA:s mall för anslutningsavtal med          allmänna   villkor,   Instruktioner, Förpackningsavgifter och Uppförandekod
+    5.       Intäktsprocess
+    6.       NPA har de ekonomiska förutsättningar som behövs för att genomföra de upp-gifter som en producentansvarsorganisation har enligt förpackningsförordningen
+    (SEKRETESS)
+    7.       NPA:s Ägardirektiv (SEKRETESS)
+    8.       FTI:s Manualer för återvinning
+    9.       Transportentreprenörer (SEKRETESS)
+    10.      Utkast till pantsättningsavtal (SEKRETESS)
+  anmarkning: "Förteckningen börjar med bilaga 2. ”(SEKRETESS)” står i rött i handlingen."
