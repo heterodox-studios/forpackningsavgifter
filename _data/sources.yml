@@ -1937,7 +1937,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
-  omfattning: urval
+  omfattning: hel
   date: 2026-11-26
   sha256: "fb30b817d140bc84b5a46e903600bc8a7c46ea16805d69a6f5d4f4cbf5ef1822"
   terms: "Allmän handling."
@@ -1951,7 +1951,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
-  omfattning: urval
+  omfattning: hel
   date: 2026-11-26
   sha256: "91685f5d0834d7bf874d44b94415a351514244e94fccb3e6ef1e5ad99e2fef1c"
   terms: "Allmän handling, 38 sidor."
@@ -1965,7 +1965,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
-  omfattning: urval
+  omfattning: hel
   date: 2026-11-26
   sha256: "6560ed584c7253604edc9e2b7cc8702f92d4363fe7691f1c658eb3238f59ad5a"
   terms: "Allmän handling."
@@ -1979,7 +1979,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
-  omfattning: urval
+  omfattning: hel
   date: 2026-11-26
   sha256: "0e2dd0ee71a90c58ae681c4a7ad4bc7693356c52eeb44816e8f62092a3a9b958"
   terms: "Allmän handling."
@@ -1993,7 +1993,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
-  omfattning: urval
+  omfattning: hel
   date: 2026-11-26
   sha256: "1db0f752b667805908fe2741d861524592b35970a64a5bbe85fc90b77cb3477a"
   terms: "Allmän handling."
@@ -2007,7 +2007,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: dagboksblad
-  omfattning: urval
+  omfattning: hel
   date: 2026-11-26
   sha256: "c34acf5c930ef73969fd05f201047661cebe8228cd95884ec7b60e43baa9fd24"
   terms: "Allmän handling."

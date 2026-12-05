@@ -1,0 +1,28 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Dagboksbladets huvud, utskrivet ur Regeringskansliets diarium den 26 november 2026. Uppgifterna står i kolumner i handlingen och är här ställda under varandra."
+  amnen: [handlaggning]
+  text: |-
+    Dagboksblad
+    M2021/01423 - Uppdrag om genomförande av avfallsdirektivets minimikrav om differentierad ersättning från producenterna till producentansvarsorganisationerna för förpackningar och elektriska och elektroniska produkter
+  tabell:
+    - [Fält, Uppgift]
+    - ["Registreringsdatum", "2021-07-22"]
+    - ["Status", "Avslutat"]
+    - ["Ansvarig", "Rättssekretariatet - M R /"]
+    - ["Diariekod", "Myndighetsstyrning"]
+    - ["Sekretess", "Sekretess"]
+    - ["Arkivreferens", "RK Delarkiv"]
+    - ["Avslutatdatum", "2021-07-22"]
+
+- id: u02
+  sida: "1"
+  sammanhang: "Handlingarna i ärendet, i den ordning de står på utskriften."
+  amnen: [handlaggning]
+  text: |-
+    Dokument
+  tabell:
+    - [Nr, "I/U/X", Handling, Dok.datum, Dok.typ, Avsändare eller mottagare]
+    - ["1", "X", "Uppdrag om genomförande av avfallsdirektivets minimikrav om differentierad ersättning från producenterna till producentansvarsorganisationerna för förpackningar och elektriska och elektroniska produkter", "2021-07-22", "Regeringsbeslut", ""]
+  anmarkning: "Varje rad har också ett dokumentnummer, som är ärendenumret följt av radens nummer, och ett ankomst- eller expedieringsdatum, som är detsamma som dokumentdatumet om inget annat sägs här. På alla rader står ”Skyddskod: Sekretess” och ”Paragraf: Retroaktiv skyddskod”. Bokstäverna I, U och X före numret förklaras inte på utskriften. På alla rader står ”Sparat på papper: Ja”."
+  lankar: [m2021-01423-regeringsbeslut]

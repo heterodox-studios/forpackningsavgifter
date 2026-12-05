@@ -1,0 +1,28 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Dagboksbladets huvud, utskrivet ur Regeringskansliets diarium den 26 november 2026. Uppgifterna står i kolumner i handlingen och är här ställda under varandra."
+  amnen: [handlaggning]
+  text: |-
+    Dagboksblad
+    M2022/01451 - Uppdrag till Naturvårdsverket om producentansvaret för förpackningar
+  tabell:
+    - [Fält, Uppgift]
+    - ["Registreringsdatum", "2022-06-30"]
+    - ["Status", "Avslutat"]
+    - ["Ansvarig", "Kemikalieenheten - M Ke / Charlotta Broman"]
+    - ["Diariekod", "Myndighetsstyrning"]
+    - ["Sekretess", "Sekretess"]
+    - ["Arkivreferens", "RK Delarkiv"]
+    - ["Avslutatdatum", "2022-06-30"]
+
+- id: u02
+  sida: "1"
+  sammanhang: "Handlingarna i ärendet, i den ordning de står på utskriften."
+  amnen: [handlaggning]
+  text: |-
+    Dokument
+  tabell:
+    - [Nr, "I/U/X", Handling, Dok.datum, Dok.typ, Avsändare eller mottagare]
+    - ["1", "X", "Uppdrag till Naturvårdsverket om producentansvaret för förpackningar", "2022-06-30", "Regeringsbeslut", ""]
+  anmarkning: "Varje rad har också ett dokumentnummer, som är ärendenumret följt av radens nummer, och ett ankomst- eller expedieringsdatum, som är detsamma som dokumentdatumet om inget annat sägs här. På alla rader står ”Skyddskod: Sekretess” och ”Paragraf: Retroaktiv skyddskod”. Bokstäverna I, U och X före numret förklaras inte på utskriften. På alla rader står ”Sparat på papper: Ja”."
+  lankar: [m2022-01451-regeringsbeslut]

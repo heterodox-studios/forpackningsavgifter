@@ -170,10 +170,10 @@
   original_sha256: 8f2872f10b95c0f9c0a8fe3dc4468bcecb9f874d6ebdb25490553f6f887b70d8
   url: https://filer.forpackningsavgifter.heterodox.se/m2021-01423-regeringsbeslut/m2021-01423-regeringsbeslut.pdf
 - key: m2021-02118-dagboksblad/m2021-02118-dagboksblad.pdf
-  sha256: 7a4c4caa2d84de98d5e413d99c37f4949bbd3d727771869975b9d9561a54d01a
-  bytes: 214166
+  sha256: bbf94b2f048ffdc7cf3feab83033cec470b0767c27dd640bb86401542891c226
+  bytes: 214376
   source_id: m2021-02118-dagboksblad
-  redacted: false
+  redacted: true
   original_sha256: 91685f5d0834d7bf874d44b94415a351514244e94fccb3e6ef1e5ad99e2fef1c
   url: https://filer.forpackningsavgifter.heterodox.se/m2021-02118-dagboksblad/m2021-02118-dagboksblad.pdf
 - key: m2021-02118-promemoria/m2021-02118-promemoria.pdf
