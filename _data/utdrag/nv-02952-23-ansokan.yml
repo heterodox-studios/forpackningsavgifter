@@ -1,0 +1,58 @@
+- id: u01
+  sida: "4"
+  sammanhang: "Ansökningsformuläret, svaret i rutan under 1.4 ”Finansiering av det kommunala insamlingssystemet”."
+  amnen: [avgiftssattning]
+  text: |-
+    Finansiering av det kommunala insamlingssystemet sker genom uttag av förpackningsavgifter enligt bilaga 10A.
+
+    Likviditetsmässigt kommer den innestående, upparbetade, likviditet TMR har tillgänglig att löpande finansiera de utgifter som belastar TMR, enligt bilaga 8.
+  anmarkning: "Ansökan är inskannad. Avsnitten är avskrivna efter sidbilden, eftersom pdf-filens textlager är ofullständigt. Sidnumren är pdf-filens; formulärets egen numrering ligger en sida efter."
+
+- id: u02
+  sida: "5"
+  sammanhang: "Svaret i rutan under 2.1 ”Användning av intäkter (4 §)”."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    Vid godkännande som producentansvarsorganisation kommer TMR:s bolagsordning förändras så att det av bolagsordningen framgår att:
+
+    "Intäkterna får endast användas för verksamhet som har samband med skyldigheter enligt förpackningsförordningen eller annan författning eller för att göra en utbetalning till de producenter som har anlitat organisationen."
+
+    TMR utför endast verksamhet enligt förpackningsförordningen eller annan författning. Annan verksamhet har flyttats till koncernbolag för att säkerställa att TMR:s intäkter, som utgörs av förpackningsavgifter, endast används till verksamhet som har samband med organisationens skyldigheter enligt förpackningsförordningen, enligt bilaga 9.1.
+
+    TMR kommer kvartalsvis att stämma av intäkter och utgifter för insamling och behandling per materialslag. Eventuellt överskott kommer att reserveras för återbetalning till producenter.
+
+- id: u03
+  sida: "6"
+  sammanhang: "Svaret i rutan under 2.2 ”Likabehandling av producenter (5 §)”."
+  amnen: [likabehandling]
+  text: |-
+    TMR tillämpar enhetliga villkor för samtliga anslutna producenter. Den producent som avser att i egenskap av producent tillhandahålla en förpackning på den svenska marknaden får ansluta sig till TMR om producentens förpackningar omfattas av TMR:s ansvarsområde enligt 5 kap. 2 §.
+  relaterat: [u04]
+
+- id: u04
+  sida: "6"
+  sammanhang: "Svaret i rutan under 2.3 ”Förpackningsavgifter (6-7 §§)”, hela rutan."
+  amnen: [avgift-per-kg, avgiftssattning, differentiering, avgiftsandringar]
+  text: |-
+    TMR beräknar förpackningsavgifter baserat på de kostnader TMR har för respektive materialslag, se bilaga 10A. Förpackningsavgift erläggs per kilo material som producenten satt på marknaden. Förpackningsavgifterna differentieras med hänsyn till materialåtervinningsbarhet i enlighet med NFS 2022:11. Se vidare bilaga 10B gällande klassificering av förpackningsmaterial.
+
+    Förpackningsavgifterna revideras löpande för att säkerställa kostnadstäckning och återbetalning sker till producenter för det fall för höga förpackningsavgifter tagit ut.
+
+    Förpackningsavgift tas bara ut av en producent
+    TMR har lång erfarenhet av uttag av förpackningsavgifter och kommunicerande av de regler TMR tillämpar för uttaget. Av TMR:s avgiftsstruktur följer att betalning för samma förpackning av flera producenter ej ska kunna förekomma.
+
+    TMR debiterar förpackningsavgifter baserat på vad TMR:s kunder rapporterar in i Tellus, se bilaga 9.3. I Tellus kan producenten finna lättillgänglig uppdaterad information om de regler för rapportering och debitering som TMR tillämpar, se bilaga 10B.
+
+    Vid ändringar i myndigheters föreskrifter som föranleder ändringar av uttag av förpackningsavgifter har TMR väl utarbetade rutiner för hur detta kommuniceras och implementeras.
+
+    För att motverka misstag med dubbeldebitering av förpackningsavgifter har TMR en process för nya kunder där TMR och producenten gemensamt går igenom redovisningsmetod och ansvar avseende vilka förpackningar producenten ska erlägga avgift för respektive om annan producent i kedjan kan ha det ansvaret. Vid längre leveranskedjor följer TMR upp ansvar genom kontroll av företag och registerkontroller. Denna process tillämpas oavsett i vilket land producenten har sin hemvist. Uppföljning av ansvar hos producent sker därefter löpande.
+  anmarkning: "Avskriven efter sidbilden; pdf-filens textlager är ofullständigt i rutan. Bilagorna 10B och 9.3, som rutan hänvisar till, har Naturvårdsverket inte lämnat ut med hänvisning till sekretess (Naturvårdsverkets svar den 22 juli 2026 i NV-26-080838)."
+  relaterat: [u03]
+
+- id: u05
+  sida: "9"
+  sammanhang: "Svaret i rutan under 2.6 ”Rutiner för intern kontroll (12 §)”, hela rutan."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Se bilaga 9.4.
+  anmarkning: "Bilaga 9.4 har Naturvårdsverket inte lämnat ut."

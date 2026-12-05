@@ -1,0 +1,14 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Bilageförteckningen till TMR:s ansökan, de rader som gäller avgifterna, intäkterna, rapporteringen och den interna kontrollen."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    Bilageförteckning
+  tabell:
+    - [Namn på bilaga, Bilagan avser, Ange vilka bestämmelser som avses, ""]
+    - ["9.1", Organisation, 5 kap. 18 §, KONFIDENTIELLT]
+    - ["9.3", Rapportering, "5 kap. 2 § 2 st. p. 4, 6 kap. 14 §, 11 kap 1-5 §§, 7 §, 10 §", KONFIDENTIELLT]
+    - ["9.4", Rutiner för intern kontroll, 5 kap. 12 §, KONFIDENTIELLT]
+    - [10A, Beräkning förpackningsavgifter, "5 kap. 6-7 §§, NFS 2022:11", KONFIDENTIELLT]
+    - [10B, Prisguide, "5 kap. 6-7 §§, NFS 2022:11", KONFIDENTIELLT]
+  anmarkning: "Utdrag ur en tabell med 25 rader utöver rubrikraden. Fyra rader är markerade ”Nej”: missivet, årsredovisningen 2021, bolagsordningen och registreringsbeviset. Alla övriga är markerade ”KONFIDENTIELLT”. Den fjärde kolumnen saknar rubrik. I rad 13.1 har Naturvårdsverket maskat det bilagan avser."
