@@ -18,7 +18,7 @@ layout: default
     {%- assign kopior = site.data.dokument | where: "source_id", k.id -%}
     {%- assign publika_kopior = kopior | where_exp: "d", "d.privat != true" -%}
     {%- for d in publika_kopior -%}
-      <dt>Ladda ned</dt><dd><a href="{{ site.store_url | append: d.key }}">{{ d.key | split: "/" | last }}</a>{% if d.redacted %} (<a href="{{ "/om/" | relative_url }}#urval">personuppgifter maskerade</a>){% endif %}</dd>
+      <dt>Ladda ned</dt><dd><a href="{{ site.store_url | append: d.key }}">{{ d.key | split: "/" | last }}</a>{% if d.redacted %} (<a href="{{ "/om/" | relative_url }}#urval">personuppgifter maskerade i magenta</a>){% endif %}</dd>
     {%- endfor -%}
     {%- for d in kopior -%}
       {%- if d.privat -%}<dt>Original</dt><dd><a href="{{ "/om/" | relative_url }}#urval">Arkiverat hos Heterodox AB</a>.{% if d.sha256 != k.sha256 %} SHA-256 {% include hash.html h=d.sha256 %}{% endif %}</dd>{%- endif -%}

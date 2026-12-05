@@ -25,7 +25,8 @@ Besides the listed strings, every page is masked for:
   - anything shaped like a personnummer.
 
 Redaction removes the text under the box (PyMuPDF apply_redactions), not just
-covers it. Links to masked addresses and the document metadata are removed.
+covers it. Our boxes are magenta (#C2185B) and labelled "maskerat" where the
+box is big enough, so they cannot be mistaken for an authority's own masking. Links to masked addresses and the document metadata are removed.
 The copy is then re-read: if any masked string or pattern is still in its
 text, the file is deleted and the script fails. A sidecar .meta.yml records
 the source, whether anything was masked, and the original's checksum, which
@@ -71,6 +72,13 @@ KEEP_DOMAINS = {
 # Phone numbers are masked for everyone except switchboards.
 KEEP_PHONES = {"010-698 10 00"}
 
+# Our boxes are magenta and labelled, so that a reader can tell them from the
+# black boxes an authority put in before releasing a document. The label is
+# left out where the box is too small for it; the colour still marks it.
+FILL = (0xC2 / 255, 0x18 / 255, 0x5B / 255)  # #C2185B
+LABEL = "maskerat"
+LABEL_COLOR = (1, 1, 1)
+
 
 def kept(email):
     e = email.lower()
@@ -104,6 +112,15 @@ def personnummer_hits(text):
         if int(digits[2:4]) <= 12:
             hits.append(m.group())
     return hits
+
+
+def label_for(rect):
+    """The label's arguments for a box, or none if it does not fit."""
+    size = min(8.0, rect.height * 0.7)
+    if size < 4 or pymupdf.get_text_length(LABEL, "helv", size) > rect.width - 2:
+        return {}
+    return {"text": LABEL, "fontname": "helv", "fontsize": size,
+            "align": pymupdf.TEXT_ALIGN_CENTER, "text_color": LABEL_COLOR}
 
 
 def page_targets(text, masks):
@@ -149,7 +166,7 @@ def redact(entry):
         targets = page_targets(page.get_text(), masks)
         for t in set(targets):
             for rect in page.search_for(t):
-                page.add_redact_annot(rect, fill=(0, 0, 0))
+                page.add_redact_annot(rect, fill=FILL, **label_for(rect))
         for link in page.get_links():
             uri = link.get("uri", "") or ""
             if uri.startswith("mailto:") and not kept(uri[7:].split("?")[0]):
