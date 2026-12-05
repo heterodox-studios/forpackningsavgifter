@@ -1,0 +1,33 @@
+# encoding: utf-8
+# Checks that every line of a full-text extract file occurs in the document it
+# was taken from.
+#
+#   ruby scripts/fulltext/verify.rb SPEC.yml [...]
+#
+# Run from the repository root. For each spec (see build.rb) the source
+# document is converted with `pdftotext -layout` (or read, for a .txt print),
+# and every non-blank line of every extract in _data/utdrag/<source>.yml is
+# looked for in it. Both sides are whitespace-normalised, and a hyphen left at
+# a line break is rejoined, so wrapping in the PDF does not matter; the words
+# and their order do. Exits 1 if any line is missing.
+#
+# A reader holding the original can re-run this against our extracts: a spec
+# needs only `source` and `file`.
+require "yaml"
+norm = ->(s) { s.gsub(/[ \t\r\n\f]+/, " ").gsub(/- (?=\S)/) { "-" } }
+bad = 0
+ARGV.each do |spec|
+  sp = YAML.load_file(spec)
+  path = sp["dir"] ? File.join(sp["dir"], sp["file"]) : sp["file"]
+  raw = path.end_with?(".pdf") ? IO.popen(["pdftotext", "-layout", path, "-"], &:read) : File.read(path)
+  src = norm.(raw.force_encoding("UTF-8"))
+  (YAML.load_file("_data/utdrag/#{sp['source']}.yml") || []).each do |u|
+    u["text"].lines.map(&:strip).reject(&:empty?).each do |l|
+      next if src.include?(norm.(l))
+      bad += 1
+      puts "MISS #{sp['source']}##{u['id']}: #{l[0, 100]}"
+    end
+  end
+end
+puts bad.zero? ? "all lines found" : "#{bad} line(s) not found"
+exit(bad.zero? ? 0 : 1)
