@@ -13,7 +13,7 @@ Webbplatsen är inte en myndighet och ger inte juridisk rådgivning. Den företr
 
 ## Vem som står bakom
 
-Skriven av Edmund von der Burg för Heterodox AB, som är part i ärendet. Heterodox AB har egna ärenden hos Naturvårdsverket och ett mål vid Mark- och miljödomstolen som rör avgifterna. Handlingarna i de ärendena finns i referensdelen på samma villkor som alla andra handlingar.
+Webbplatsen görs av Edmund von der Burg för Heterodox AB, ett litet företag som omfattas av producentansvaret för förpackningar. Heterodox AB anser att förpackningsavgiften ska beräknas enbart efter den mängd förpackningar en producent tillhandahåller, utan fasta avgifter eller lägsta avgifter, och att dagens avgifter inte följer förordningen (2022:1274). Argumenten finns i [skrivelsen till Regeringskansliet](/referens/kn-skrivelse-2026-11-24/). Heterodox AB har egna ärenden hos Naturvårdsverket och ett mål vid Mark- och miljödomstolen som rör avgifterna. Handlingarna i de ärendena finns i referensdelen på samma villkor som alla andra handlingar.
 
 ## Hur webbplatsen görs
 
