@@ -8,6 +8,62 @@
 # url              public copies only
 # privat           true for the private archive; such an entry has no url
 
+- key: kn-forarbeten-begaran-diarieforteckningar/kn-forarbeten-begaran-diarieforteckningar.pdf
+  sha256: ba4b7ccbab86b9364c73aaa34e6ffc40c11773fa5ad181eb596f5b1a651dfcc4
+  bytes: 67319
+  source_id: kn-forarbeten-begaran-diarieforteckningar
+  redacted: false
+  original_sha256: a1e2ad722275d380876ddd38ef24c67b2b03a3843e560bbb5eca2234ca6178c1
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-begaran-diarieforteckningar/kn-forarbeten-begaran-diarieforteckningar.pdf
+- key: kn-forarbeten-begaran-handlingar/kn-forarbeten-begaran-handlingar.pdf
+  sha256: 1ec6b4087b6e04fd57161cb331e09aa1b1ec226787420a5bb00f0a5fad215b62
+  bytes: 79095
+  source_id: kn-forarbeten-begaran-handlingar
+  redacted: false
+  original_sha256: 8385a91cec6998d7f52fbfc6b64ecf291f389fb25b4f2429ca950cd95a988896
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-begaran-handlingar/kn-forarbeten-begaran-handlingar.pdf
+- key: kn-forarbeten-foljdfraga/kn-forarbeten-foljdfraga.pdf
+  sha256: bb7bf54de8763d01876cab804a94187fe01a58d11fc65e8064963487943706f5
+  bytes: 80705
+  source_id: kn-forarbeten-foljdfraga
+  redacted: false
+  original_sha256: 7781dde0915a6d7af8a4be6f30e406687278bf3f2b2c273115dec695e02a7a5e
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-foljdfraga/kn-forarbeten-foljdfraga.pdf
+- key: kn-forarbeten-kn-2026-11-27/kn-forarbeten-kn-2026-11-27.pdf
+  sha256: 3ea8c02c2813c89cb150b044731aa1007ffff7ec2fe858e346059844e80a993c
+  bytes: 151084
+  source_id: kn-forarbeten-kn-2026-11-27
+  redacted: true
+  original_sha256: c760f8de67f60f2ede9912b3148a3805056054eba354a59b4cd10ce963a973f1
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-kn-2026-11-27/kn-forarbeten-kn-2026-11-27.pdf
+- key: kn-forarbeten-rk-arkiv-2026-11-26/kn-forarbeten-rk-arkiv-2026-11-26.pdf
+  sha256: 6a6f77808f5dcb4679372e99e5aa3640678b14579f833f43c065d6a779569ad3
+  bytes: 214867
+  source_id: kn-forarbeten-rk-arkiv-2026-11-26
+  redacted: true
+  original_sha256: 5445e0c56afebc7631843aa210b51e700d2e8f4c6055e80fea651205a1c17b7d
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-rk-arkiv-2026-11-26/kn-forarbeten-rk-arkiv-2026-11-26.pdf
+- key: kn-forarbeten-svar-diarieforteckningar/kn-forarbeten-svar-diarieforteckningar.pdf
+  sha256: 2515d50cf61e4459ced5d18ae3c8fddd006633a55a6e7677aadd62eb5a471274
+  bytes: 132091
+  source_id: kn-forarbeten-svar-diarieforteckningar
+  redacted: true
+  original_sha256: 4a0e1912271827ee50f9959ad5310098ac6e56d13cb80c05f7381e33936e3868
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-svar-diarieforteckningar/kn-forarbeten-svar-diarieforteckningar.pdf
+- key: kn-forarbeten-svar-foljdfraga/kn-forarbeten-svar-foljdfraga.pdf
+  sha256: ed3f403cdb55b317b1ea0f570fdb1346c1a239b7ba4331d1e1af077480ac55eb
+  bytes: 133398
+  source_id: kn-forarbeten-svar-foljdfraga
+  redacted: true
+  original_sha256: ee134751df4516af10c14bceded648530221d221514b94f361604b9991a4b197
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-svar-foljdfraga/kn-forarbeten-svar-foljdfraga.pdf
+- key: kn-forarbeten-svar-rapport/kn-forarbeten-svar-rapport.pdf
+  sha256: 5641fb776ba1336e845055a83a30d40170dd887e38defb47cd69080d38f764f4
+  bytes: 103682
+  source_id: kn-forarbeten-svar-rapport
+  redacted: false
+  original_sha256: 3795deb841f791ff37b082785c2f72417ec5e7002e05efb895e26eff055d218c
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-svar-rapport/kn-forarbeten-svar-rapport.pdf
 - key: kn-skrivelse-2026-11-24/kn-skrivelse-2026-11-24.pdf
   sha256: 1cc4c0567a2d5315ddd1a356eb2a672481ffe69f0ec56f77a833093094c28c54
   bytes: 239994
@@ -99,6 +155,27 @@
   redacted: true
   original_sha256: 05717e4d92a77c0e0a8c19ad155e72d350377dc130933097eb48014d74541429
   url: https://filer.forpackningsavgifter.heterodox.se/m-6211-26-status-2026-11-18/m-6211-26-status-2026-11-18.pdf
+- key: m2021-01423-dagboksblad/m2021-01423-dagboksblad.pdf
+  sha256: '01791b64c58a53edef8a0cf23618decfdedbbbacd22b99711afedf34b7e1fa94'
+  bytes: 116563
+  source_id: m2021-01423-dagboksblad
+  redacted: false
+  original_sha256: fb30b817d140bc84b5a46e903600bc8a7c46ea16805d69a6f5d4f4cbf5ef1822
+  url: https://filer.forpackningsavgifter.heterodox.se/m2021-01423-dagboksblad/m2021-01423-dagboksblad.pdf
+- key: m2021-01423-regeringsbeslut/m2021-01423-regeringsbeslut.pdf
+  sha256: 51e937d5bd3d2a967d80bfd446cf24896bb9dbbaf6aefb3d2e9eb0e9d9b2a3cf
+  bytes: 3172397
+  source_id: m2021-01423-regeringsbeslut
+  redacted: true
+  original_sha256: 8f2872f10b95c0f9c0a8fe3dc4468bcecb9f874d6ebdb25490553f6f887b70d8
+  url: https://filer.forpackningsavgifter.heterodox.se/m2021-01423-regeringsbeslut/m2021-01423-regeringsbeslut.pdf
+- key: m2021-02118-dagboksblad/m2021-02118-dagboksblad.pdf
+  sha256: b9b3b63a25625d1ff4a4f9c1a6cbb139c899b3164b89e82f8a58fcc5720ba38f
+  bytes: 214166
+  source_id: m2021-02118-dagboksblad
+  redacted: false
+  original_sha256: 91685f5d0834d7bf874d44b94415a351514244e94fccb3e6ef1e5ad99e2fef1c
+  url: https://filer.forpackningsavgifter.heterodox.se/m2021-02118-dagboksblad/m2021-02118-dagboksblad.pdf
 - key: m2021-02118-promemoria/m2021-02118-promemoria.pdf
   sha256: ab8ec5a0ec6d8244686e1311e4a1add1ecec1fda46b28184161d6aba8a804e63
   bytes: 1894825
@@ -106,6 +183,55 @@
   redacted: false
   original_sha256: 0d28c45ebe1b13d8e0d2bd24fae993ab117b54618ea496a53e775c71c1d588eb
   url: https://filer.forpackningsavgifter.heterodox.se/m2021-02118-promemoria/m2021-02118-promemoria.pdf
+- key: m2022-00664-dagboksblad/m2022-00664-dagboksblad.pdf
+  sha256: 5b3c0007c885d81400606fe694ca5215d1c9715df8db2fdf41a97cbaea149d2f
+  bytes: 119900
+  source_id: m2022-00664-dagboksblad
+  redacted: false
+  original_sha256: 6560ed584c7253604edc9e2b7cc8702f92d4363fe7691f1c658eb3238f59ad5a
+  url: https://filer.forpackningsavgifter.heterodox.se/m2022-00664-dagboksblad/m2022-00664-dagboksblad.pdf
+- key: m2022-00664-protokollsutdrag-elutrustning/m2022-00664-protokollsutdrag-elutrustning.pdf
+  sha256: b066a590ff9e02f7ba1d97940479844b4c93a386dd72fc1601aa14ac16c4ef17
+  bytes: 129095
+  source_id: m2022-00664-protokollsutdrag-elutrustning
+  redacted: true
+  original_sha256: d499c802a3b528d3d0ec649533762efcf44cd5c56a4ad45b6b59c984dc6ed645
+  url: https://filer.forpackningsavgifter.heterodox.se/m2022-00664-protokollsutdrag-elutrustning/m2022-00664-protokollsutdrag-elutrustning.pdf
+- key: m2022-01296-dagboksblad/m2022-01296-dagboksblad.pdf
+  sha256: 6adddce1a1f5ca14c9035eb196bedb0f58e5e4b9500517ca1c26b05b88416b46
+  bytes: 119134
+  source_id: m2022-01296-dagboksblad
+  redacted: false
+  original_sha256: 0e2dd0ee71a90c58ae681c4a7ad4bc7693356c52eeb44816e8f62092a3a9b958
+  url: https://filer.forpackningsavgifter.heterodox.se/m2022-01296-dagboksblad/m2022-01296-dagboksblad.pdf
+- key: m2022-01447-dagboksblad/m2022-01447-dagboksblad.pdf
+  sha256: 489696e08a99220bec991ffab0b6ea716652abb298e02b4318bb6a6ae1692170
+  bytes: 116602
+  source_id: m2022-01447-dagboksblad
+  redacted: false
+  original_sha256: 1db0f752b667805908fe2741d861524592b35970a64a5bbe85fc90b77cb3477a
+  url: https://filer.forpackningsavgifter.heterodox.se/m2022-01447-dagboksblad/m2022-01447-dagboksblad.pdf
+- key: m2022-01447-protokollsutdrag/m2022-01447-protokollsutdrag.pdf
+  sha256: dddf76ecc550f0bbbaa66eda84238abd5cff14d398fc4f4f88de010768c0ed85
+  bytes: 127442
+  source_id: m2022-01447-protokollsutdrag
+  redacted: true
+  original_sha256: f5b25ecf07780873402d9df24c14698ca200bc9ac00ccb89c1b010237110c084
+  url: https://filer.forpackningsavgifter.heterodox.se/m2022-01447-protokollsutdrag/m2022-01447-protokollsutdrag.pdf
+- key: m2022-01451-dagboksblad/m2022-01451-dagboksblad.pdf
+  sha256: 0765a8bb081acbdeab552986eb6d3aff766394ebf2cfdb11e20faf57454c34e2
+  bytes: 117006
+  source_id: m2022-01451-dagboksblad
+  redacted: false
+  original_sha256: c34acf5c930ef73969fd05f201047661cebe8228cd95884ec7b60e43baa9fd24
+  url: https://filer.forpackningsavgifter.heterodox.se/m2022-01451-dagboksblad/m2022-01451-dagboksblad.pdf
+- key: m2022-01451-regeringsbeslut/m2022-01451-regeringsbeslut.pdf
+  sha256: fd7d7a82fad0ebd25212dd816800486339e4f75c69c1411d2e32bbaa406a5231
+  bytes: 4457433
+  source_id: m2022-01451-regeringsbeslut
+  redacted: false
+  original_sha256: fb351a43909258d576db5eb241aff55a6971bab8a1598add21ca58e9f54adfd5
+  url: https://filer.forpackningsavgifter.heterodox.se/m2022-01451-regeringsbeslut/m2022-01451-regeringsbeslut.pdf
 - key: nv-02916-23-beslut/nv-02916-23-beslut.pdf
   sha256: 4095fe279aaaf8335a23c54e8158c56b5333da435dc778fc143d4342c1506ead
   bytes: 1854845
@@ -134,6 +260,48 @@
   redacted: false
   original_sha256: 3c181415c473f1914b8ad6580cf828e0d1a45b91f666bd561a8dfb65968d2521
   url: https://filer.forpackningsavgifter.heterodox.se/nv-02952-23-diariekort/nv-02952-23-diariekort.pdf
+- key: nv-06086-21-beslut/nv-06086-21-beslut.pdf
+  sha256: 31fb513917803e496270e30cdf81f35f5a871bc8e03766bc20590cb221b742fe
+  bytes: 83074
+  source_id: nv-06086-21-beslut
+  redacted: false
+  original_sha256: 8db3d2137b91a91c00e71cabe9a12ed5f0477ce6e9b77a0150aa4d0b363c925a
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-06086-21-beslut/nv-06086-21-beslut.pdf
+- key: nv-06086-21-epost/nv-06086-21-epost.pdf
+  sha256: ab44ae2aeba0694dceb941ee6b9193dd7bb0ebee9f92e84125e2520fabffdc9d
+  bytes: 68350
+  source_id: nv-06086-21-epost
+  redacted: true
+  original_sha256: eb45c7e1eb6ff695147638aaa09b51f2905275f31462445a4a3502d8fbe9bce2
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-06086-21-epost/nv-06086-21-epost.pdf
+- key: nv-06086-21-skrivelse/nv-06086-21-skrivelse.pdf
+  sha256: 6d792bd1db13d36639d64b46899ac292f7bcc308c6a85f4b6f56ee84c55f892a
+  bytes: 272512
+  source_id: nv-06086-21-skrivelse
+  redacted: false
+  original_sha256: 6ba093cc4d42207d4ae94dcc46e9e18c992ba5da9b24bf0471d83c38fdaab160
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-06086-21-skrivelse/nv-06086-21-skrivelse.pdf
+- key: nv-09900-21-beslut/nv-09900-21-beslut.pdf
+  sha256: 50467cfb00547bb277f1f1f3eef1068a0df38cae78a4e85c7397668a02b04043
+  bytes: 149973
+  source_id: nv-09900-21-beslut
+  redacted: true
+  original_sha256: cf0635a534ab122f101be25a8484088dc706a8a49b2c785b1ea40a7155e7233f
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-09900-21-beslut/nv-09900-21-beslut.pdf
+- key: nv-09900-21-epost/nv-09900-21-epost.pdf
+  sha256: e893bf4149ecfac2c3be8ae46ca759e63c1fb3fffdd74ab63a3045f0354d643b
+  bytes: 75042
+  source_id: nv-09900-21-epost
+  redacted: false
+  original_sha256: 10437363eb06db308d4bad14a8af5582729f054456347db1fb0d7ef5d14e5aed
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-09900-21-epost/nv-09900-21-epost.pdf
+- key: nv-09900-21-plan/nv-09900-21-plan.pdf
+  sha256: 3430aa8c9cac03c4ec685315ae70115e7333b5afc57602f13e1d2af43b897e93
+  bytes: 536111
+  source_id: nv-09900-21-plan
+  redacted: false
+  original_sha256: 2cbeff53ef1fe0c7e443cb9a79601df4451616e6e1b908eea30a8684618484e8
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-09900-21-plan/nv-09900-21-plan.pdf
 - key: nv-2026-12-04-begaran-skrivelser/nv-2026-12-04-begaran-skrivelser.pdf
   sha256: 9a058c72f5443a3d7ffa909cd4e60bbefa4b06f39b4bb09cf31f0b8625613443
   bytes: 66672
@@ -631,6 +799,68 @@
   redacted: false
   original_sha256: 59156b94a5a7d4e8fa05bc824e06135a87919e96375fb30b81f2c01a7070d664
   url: https://filer.forpackningsavgifter.heterodox.se/nv-26-116359-bekraftelse/nv-26-116359-bekraftelse.pdf
+- key: sfs-2022-1274-utfardad/sfs-2022-1274-utfardad.pdf
+  sha256: d7e360de26845ee353f01943778f5c000542b9422c0c2bcd4fff239054fe8443
+  bytes: 1849131
+  source_id: sfs-2022-1274-utfardad
+  redacted: false
+  original_sha256: 6ba2f316379bcdd6399dd74b62a8335b17b013a23b0db9db3ce2e606c955d898
+  url: https://filer.forpackningsavgifter.heterodox.se/sfs-2022-1274-utfardad/sfs-2022-1274-utfardad.pdf
+- key: sfs-2022-1275-utfardad/sfs-2022-1275-utfardad.pdf
+  sha256: 3e5be49a7d6db75406d643c7d39c84823b9441a26dc06bb279953e36db14f0a5
+  bytes: 321395
+  source_id: sfs-2022-1275-utfardad
+  redacted: false
+  original_sha256: 73ba955f36c532ca638236e12bd72f367a8dd87496cf009086c4a445b7688827
+  url: https://filer.forpackningsavgifter.heterodox.se/sfs-2022-1275-utfardad/sfs-2022-1275-utfardad.pdf
+- key: kn-forarbeten-begaran-diarieforteckningar/kn-forarbeten-begaran-diarieforteckningar.pdf
+  sha256: a1e2ad722275d380876ddd38ef24c67b2b03a3843e560bbb5eca2234ca6178c1
+  bytes: 68487
+  source_id: kn-forarbeten-begaran-diarieforteckningar
+  redacted: false
+  privat: true
+- key: kn-forarbeten-begaran-handlingar/kn-forarbeten-begaran-handlingar.pdf
+  sha256: 8385a91cec6998d7f52fbfc6b64ecf291f389fb25b4f2429ca950cd95a988896
+  bytes: 80319
+  source_id: kn-forarbeten-begaran-handlingar
+  redacted: false
+  privat: true
+- key: kn-forarbeten-foljdfraga/kn-forarbeten-foljdfraga.pdf
+  sha256: 7781dde0915a6d7af8a4be6f30e406687278bf3f2b2c273115dec695e02a7a5e
+  bytes: 81976
+  source_id: kn-forarbeten-foljdfraga
+  redacted: false
+  privat: true
+- key: kn-forarbeten-kn-2026-11-27/kn-forarbeten-kn-2026-11-27.pdf
+  sha256: c760f8de67f60f2ede9912b3148a3805056054eba354a59b4cd10ce963a973f1
+  bytes: 153276
+  source_id: kn-forarbeten-kn-2026-11-27
+  redacted: false
+  privat: true
+- key: kn-forarbeten-rk-arkiv-2026-11-26/kn-forarbeten-rk-arkiv-2026-11-26.pdf
+  sha256: 5445e0c56afebc7631843aa210b51e700d2e8f4c6055e80fea651205a1c17b7d
+  bytes: 218131
+  source_id: kn-forarbeten-rk-arkiv-2026-11-26
+  redacted: false
+  privat: true
+- key: kn-forarbeten-svar-diarieforteckningar/kn-forarbeten-svar-diarieforteckningar.pdf
+  sha256: 4a0e1912271827ee50f9959ad5310098ac6e56d13cb80c05f7381e33936e3868
+  bytes: 134413
+  source_id: kn-forarbeten-svar-diarieforteckningar
+  redacted: false
+  privat: true
+- key: kn-forarbeten-svar-foljdfraga/kn-forarbeten-svar-foljdfraga.pdf
+  sha256: ee134751df4516af10c14bceded648530221d221514b94f361604b9991a4b197
+  bytes: 134934
+  source_id: kn-forarbeten-svar-foljdfraga
+  redacted: false
+  privat: true
+- key: kn-forarbeten-svar-rapport/kn-forarbeten-svar-rapport.pdf
+  sha256: 3795deb841f791ff37b082785c2f72417ec5e7002e05efb895e26eff055d218c
+  bytes: 105145
+  source_id: kn-forarbeten-svar-rapport
+  redacted: false
+  privat: true
 - key: kn-skrivelse-2026-11-24/kn-skrivelse-2026-11-24.pdf
   sha256: b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd
   bytes: 246268
@@ -715,10 +945,100 @@
   source_id: m-6211-26-status-2026-11-18
   redacted: false
   privat: true
+- key: m2021-01423-dagboksblad/m2021-01423-dagboksblad.pdf
+  sha256: fb30b817d140bc84b5a46e903600bc8a7c46ea16805d69a6f5d4f4cbf5ef1822
+  bytes: 118145
+  source_id: m2021-01423-dagboksblad
+  redacted: false
+  privat: true
+- key: m2021-01423-regeringsbeslut/m2021-01423-regeringsbeslut.pdf
+  sha256: 8f2872f10b95c0f9c0a8fe3dc4468bcecb9f874d6ebdb25490553f6f887b70d8
+  bytes: 1983548
+  source_id: m2021-01423-regeringsbeslut
+  redacted: false
+  privat: true
+- key: m2021-02118-233-epost/m2021-02118-233-epost.pdf
+  sha256: 9f4af821e8b268d9043d12b598ed46980a76eb8c23e57fb1c081e116be46e9b6
+  bytes: 454532
+  source_id: m2021-02118-233-epost
+  redacted: false
+  privat: true
+- key: m2021-02118-233-presentation/m2021-02118-233-presentation.pdf
+  sha256: eb8ce1100731e3fc38ce59773a57c6e8e8737fb96f19dbd31652b1ca66fa32bb
+  bytes: 4544475
+  source_id: m2021-02118-233-presentation
+  redacted: false
+  privat: true
+- key: m2021-02118-233-underlag/m2021-02118-233-underlag.pdf
+  sha256: c359a6d360c228937b0cb72429059859d45105eb83708fb48afb4267ddcd72ad
+  bytes: 3722550
+  source_id: m2021-02118-233-underlag
+  redacted: false
+  privat: true
+- key: m2021-02118-234-epost/m2021-02118-234-epost.pdf
+  sha256: 5045cbd6b33702932b26a97128cbe10a08fd3c4667647a6ecf1c3dece67ea438
+  bytes: 1069154
+  source_id: m2021-02118-234-epost
+  redacted: false
+  privat: true
+- key: m2021-02118-234-remissammanstallning/m2021-02118-234-remissammanstallning.pdf
+  sha256: a1a62d1d0d5bc4e19f2547359a2c2ee01b6d9236ead92a814a6034bdabad16c4
+  bytes: 440987
+  source_id: m2021-02118-234-remissammanstallning
+  redacted: false
+  privat: true
+- key: m2021-02118-dagboksblad/m2021-02118-dagboksblad.pdf
+  sha256: 91685f5d0834d7bf874d44b94415a351514244e94fccb3e6ef1e5ad99e2fef1c
+  bytes: 218039
+  source_id: m2021-02118-dagboksblad
+  redacted: false
+  privat: true
 - key: m2021-02118-promemoria/m2021-02118-promemoria.pdf
   sha256: 0d28c45ebe1b13d8e0d2bd24fae993ab117b54618ea496a53e775c71c1d588eb
   bytes: 1621035
   source_id: m2021-02118-promemoria
+  redacted: false
+  privat: true
+- key: m2022-00664-dagboksblad/m2022-00664-dagboksblad.pdf
+  sha256: 6560ed584c7253604edc9e2b7cc8702f92d4363fe7691f1c658eb3238f59ad5a
+  bytes: 121469
+  source_id: m2022-00664-dagboksblad
+  redacted: false
+  privat: true
+- key: m2022-00664-protokollsutdrag-elutrustning/m2022-00664-protokollsutdrag-elutrustning.pdf
+  sha256: d499c802a3b528d3d0ec649533762efcf44cd5c56a4ad45b6b59c984dc6ed645
+  bytes: 135802
+  source_id: m2022-00664-protokollsutdrag-elutrustning
+  redacted: false
+  privat: true
+- key: m2022-01296-dagboksblad/m2022-01296-dagboksblad.pdf
+  sha256: 0e2dd0ee71a90c58ae681c4a7ad4bc7693356c52eeb44816e8f62092a3a9b958
+  bytes: 120725
+  source_id: m2022-01296-dagboksblad
+  redacted: false
+  privat: true
+- key: m2022-01447-dagboksblad/m2022-01447-dagboksblad.pdf
+  sha256: 1db0f752b667805908fe2741d861524592b35970a64a5bbe85fc90b77cb3477a
+  bytes: 118189
+  source_id: m2022-01447-dagboksblad
+  redacted: false
+  privat: true
+- key: m2022-01447-protokollsutdrag/m2022-01447-protokollsutdrag.pdf
+  sha256: f5b25ecf07780873402d9df24c14698ca200bc9ac00ccb89c1b010237110c084
+  bytes: 136421
+  source_id: m2022-01447-protokollsutdrag
+  redacted: false
+  privat: true
+- key: m2022-01451-dagboksblad/m2022-01451-dagboksblad.pdf
+  sha256: c34acf5c930ef73969fd05f201047661cebe8228cd95884ec7b60e43baa9fd24
+  bytes: 118587
+  source_id: m2022-01451-dagboksblad
+  redacted: false
+  privat: true
+- key: m2022-01451-regeringsbeslut/m2022-01451-regeringsbeslut.pdf
+  sha256: fb351a43909258d576db5eb241aff55a6971bab8a1598add21ca58e9f54adfd5
+  bytes: 4461660
+  source_id: m2022-01451-regeringsbeslut
   redacted: false
   privat: true
 - key: npa-allmanna-villkor/npa-allmanna-villkor.pdf
@@ -833,6 +1153,42 @@
   sha256: f550833658309a6f17ceddd38c673e0221740cf369cefda8519278ccbe8b53c5
   bytes: 284442
   source_id: nv-02952-23-komplettering-2023-06-12
+  redacted: false
+  privat: true
+- key: nv-06086-21-beslut/nv-06086-21-beslut.pdf
+  sha256: 8db3d2137b91a91c00e71cabe9a12ed5f0477ce6e9b77a0150aa4d0b363c925a
+  bytes: 79064
+  source_id: nv-06086-21-beslut
+  redacted: false
+  privat: true
+- key: nv-06086-21-epost/nv-06086-21-epost.pdf
+  sha256: eb45c7e1eb6ff695147638aaa09b51f2905275f31462445a4a3502d8fbe9bce2
+  bytes: 72695
+  source_id: nv-06086-21-epost
+  redacted: false
+  privat: true
+- key: nv-06086-21-skrivelse/nv-06086-21-skrivelse.pdf
+  sha256: 6ba093cc4d42207d4ae94dcc46e9e18c992ba5da9b24bf0471d83c38fdaab160
+  bytes: 238410
+  source_id: nv-06086-21-skrivelse
+  redacted: false
+  privat: true
+- key: nv-09900-21-beslut/nv-09900-21-beslut.pdf
+  sha256: cf0635a534ab122f101be25a8484088dc706a8a49b2c785b1ea40a7155e7233f
+  bytes: 157420
+  source_id: nv-09900-21-beslut
+  redacted: false
+  privat: true
+- key: nv-09900-21-epost/nv-09900-21-epost.pdf
+  sha256: 10437363eb06db308d4bad14a8af5582729f054456347db1fb0d7ef5d14e5aed
+  bytes: 79506
+  source_id: nv-09900-21-epost
+  redacted: false
+  privat: true
+- key: nv-09900-21-plan/nv-09900-21-plan.pdf
+  sha256: 2cbeff53ef1fe0c7e443cb9a79601df4451616e6e1b908eea30a8684618484e8
+  bytes: 530895
+  source_id: nv-09900-21-plan
   redacted: false
   privat: true
 - key: nv-2026-12-04-begaran-skrivelser/nv-2026-12-04-begaran-skrivelser.pdf
@@ -1277,6 +1633,24 @@
   sha256: 648b42a656b9646656c60751ff2f44ba4451dd5b9c98e5b8479214adfdeedf48
   bytes: 3398059
   source_id: piw-kompletteringssvar
+  redacted: false
+  privat: true
+- key: roland-berger-2019/roland-berger-2019.pdf
+  sha256: 1cab7c020ecc9d6df698a17702421880fa02b8cac83bc57f65ef090e20e935c6
+  bytes: 1117456
+  source_id: roland-berger-2019
+  redacted: false
+  privat: true
+- key: sfs-2022-1274-utfardad/sfs-2022-1274-utfardad.pdf
+  sha256: 6ba2f316379bcdd6399dd74b62a8335b17b013a23b0db9db3ce2e606c955d898
+  bytes: 1903246
+  source_id: sfs-2022-1274-utfardad
+  redacted: false
+  privat: true
+- key: sfs-2022-1275-utfardad/sfs-2022-1275-utfardad.pdf
+  sha256: 73ba955f36c532ca638236e12bd72f367a8dd87496cf009086c4a445b7688827
+  bytes: 358064
+  source_id: sfs-2022-1275-utfardad
   redacted: false
   privat: true
 - key: tmr-arsredovisning-2025/tmr-arsredovisning-2025.pdf
