@@ -288,6 +288,20 @@
   redacted: true
   original_sha256: 3686168e082e9703d228a9837900e4ae97cd25b4a2c99f6583717c64d0b1b6d2
   url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080803-registrator-2026-10/nv-26-080803-registrator-2026-10.pdf
+- key: nv-26-080840-begaran/nv-26-080840-begaran.pdf
+  sha256: 11938957b0ad598961da39757e67e607a32b09c2bc1af84787c5c2a8a1f2cb72
+  bytes: 85215
+  source_id: nv-26-080840-begaran
+  redacted: false
+  original_sha256: 33447a0d5eece5c359a4a1291fbfaf0f4deacc36b42553d9f7bfc75c1c771545
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080840-begaran/nv-26-080840-begaran.pdf
+- key: nv-26-080840-svar/nv-26-080840-svar.pdf
+  sha256: 98df12668ef191625c7d161e23b6347311a70244cc6046af22b661e41ebb1dae
+  bytes: 100383
+  source_id: nv-26-080840-svar
+  redacted: false
+  original_sha256: 60d68cfb9f8570c4deeb8bbe18f1cb350650b2871de1f6d8d8066c1cc5f681ed
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080840-svar/nv-26-080840-svar.pdf
 - key: nv-26-084512-begaran-diariekort/nv-26-084512-begaran-diariekort.pdf
   sha256: 1a902191d4ffa6d28e65a8563471783b0464e39474937e9caab6e89712535726
   bytes: 63813
@@ -762,6 +776,18 @@
   sha256: 3686168e082e9703d228a9837900e4ae97cd25b4a2c99f6583717c64d0b1b6d2
   bytes: 147493
   source_id: nv-26-080803-registrator-2026-10
+  redacted: false
+  privat: true
+- key: nv-26-080840-begaran/nv-26-080840-begaran.pdf
+  sha256: 33447a0d5eece5c359a4a1291fbfaf0f4deacc36b42553d9f7bfc75c1c771545
+  bytes: 86561
+  source_id: nv-26-080840-begaran
+  redacted: false
+  privat: true
+- key: nv-26-080840-svar/nv-26-080840-svar.pdf
+  sha256: 60d68cfb9f8570c4deeb8bbe18f1cb350650b2871de1f6d8d8066c1cc5f681ed
+  bytes: 101965
+  source_id: nv-26-080840-svar
   redacted: false
   privat: true
 - key: nv-26-084512-begaran-diariekort/nv-26-084512-begaran-diariekort.pdf
