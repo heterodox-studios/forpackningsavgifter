@@ -25,7 +25,7 @@
     - ["PUL-KOMMENTAR", ""]
     - ["ÖVRIGT SKYDD", "0 - Inget skydd"]
     - ["VERKSAMHETSOMRÅDE", "4 Genomföra miljöpolitiken i samverkan"]
-    - ["PROCESSGRUPP", "4.3 Regeltillampning"]
+    - ["PROCESSGRUPP", "4.3 Regeltillämpning"]
     - ["PROCESS", "4.3.02 Hantera ansökan om tillstånd"]
     - ["SAKOMRÅDE", ""]
     - ["DOSSIER", ""]
@@ -34,22 +34,22 @@
     - ["EXTERN BETECKNING", ""]
     - ["ÄLDRE INTERN BETECKNING", ""]
     - ["KORSREFERENS", "NV-03606-23 Sekretssförbindelse"]
-    - ["AVDELNING", "Ss"]
+    - ["AVDELNING", "S"]
     - ["ENHET", "Sp"]
     - ["SEKTION", ""]
-    - ["ANSVARIG HANDLAGGARE", "Avdagic Lam, Nina"]
-    - ["HANDLAGGARE (ANVANDARNAMN)", "niv"]
+    - ["ANSVARIG HANDLÄGGARE", "Avdagic Lam, Nina"]
+    - ["HANDLÄGGARE (ANVÄNDARNAMN)", "niv"]
     - ["INTERN SAKKUNNIG", ""]
     - ["EXTERN SAKKUNNIG", ""]
     - ["ARKIVERINGSDATUM", "2024-09-29 19:52"]
-    - ["FORBEARBETAD", ""]
+    - ["FÖRBEARBETAD", ""]
     - ["ARKIVERAD AV", "iipaxAdm (iipaxAdm)"]
     - ["ARKIV ID", "ef8ca9ce-4806-4121-99e5-b48b98eb8e67"]
     - ["SYSTEM", "Modena (icke-validerad)"]
     - ["PRODUCENT", "Naturvårdsverket"]
     - ["ÄNDRAD AV", ""]
     - ["ÄNDRAD DATUM", ""]
-  anmarkning: "Fält utan värde är tomma på utskriften. Stavningen är utskriftens, också där å, ä och ö saknas."
+  anmarkning: "Fält utan värde är tomma på utskriften. Återgivet efter sidbilden: pdf-filens textlager är maskinläst och tappar på flera ställen å, ä och ö."
 
 - id: u02
   sida: "3–4"
@@ -87,6 +87,6 @@
     - ["Begäran om komplettering"]
     - ["Företagsupplysning"]
     - ["Pantsättningsbrev"]
-    - ["Arende.xml"]
+    - ["Ärende.xml"]
   anmarkning: "Raderna återges som på utskriften, som kortar av en del beskrivningar mitt i ett ord. Näringslivets Producentansvar i Sverige AB (559420-2391) kallas på några rader ”Näringslivets Producentansvar” eller ”Näringslivets Producentansvar (NPA)”. Avsändaren ”FTI” på andra rader förklaras inte på utskriften. Vilka rader som motsvarar ansökan och de två kompletteringar som lämnats ut framgår inte säkert; bara beslutet är länkat."
   lankar: ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", nv-02916-23-beslut, "", "", "", "", "", ""]
