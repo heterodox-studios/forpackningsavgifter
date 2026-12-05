@@ -16,7 +16,8 @@ source_path: _data/sources.yml
 {%- assign filed = site.data.sources | where: "filed", true -%}
 {%- assign arenden = filed | map: "matter" | uniq | sort -%}
 {%- for m in arenden %}
-<h3>{{ m }}</h3>
+{%- assign mslug = m | slugify: 'latin' %}
+<h3><a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">{{ m }}</a></h3>
 <ul class="lista-kallor">
   {%- assign i_arendet = filed | where: "matter", m | sort: "filed_on" -%}
   {%- for s in i_arendet %}

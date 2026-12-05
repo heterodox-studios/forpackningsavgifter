@@ -12,7 +12,7 @@ layout: default
     {%- if k.fran %}<dt>Från</dt><dd>{{ k.fran }}</dd>{% endif %}
     {%- if k.till %}<dt>Till</dt><dd>{{ k.till }}</dd>{% endif %}
     {%- if k.date %}<dt>Datum</dt><dd>{{ k.date | date: "%Y-%m-%d" }}</dd>{% endif %}
-    {%- if k.filed %}<dt>Ingiven i</dt><dd>{{ k.matter }}{% if k.bilaga %}, bilaga {{ k.bilaga }}{% endif %}, {{ k.filed_on | date: "%Y-%m-%d" }}</dd>{% endif %}
+    {%- if k.filed %}{% assign mslug = k.matter | slugify: 'latin' %}<dt>Ingiven i</dt><dd><a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">{{ k.matter }}</a>{% if k.bilaga %}, bilaga {{ k.bilaga }}{% endif %}, {{ k.filed_on | date: "%Y-%m-%d" }}</dd>{% endif %}
     {%- if k.url %}<dt>Original</dt><dd><a href="{{ k.url }}">{{ k.url | split: "/" | slice: 2 | first }}</a>{% if k.retrieved %} <span class="muted">(hämtad {{ k.retrieved | date: "%Y-%m-%d" }})</span>{% endif %}</dd>{% endif %}
     {%- if k.wayback %}<dt>Arkiverad</dt><dd><a href="{{ k.wayback }}">Internet Archive</a></dd>{% endif %}
     {%- assign kopior = site.data.dokument | where: "source_id", k.id -%}

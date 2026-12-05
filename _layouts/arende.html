@@ -1,0 +1,40 @@
+---
+layout: default
+---
+{%- assign m = page.arende -%}
+{%- assign typnamn = "begaran:Begäran,handling:Handling,beslut:Beslut,lagstiftning:Lagstiftning" | split: "," -%}
+<article class="page arende">
+  <p class="meta"><a href="{{ '/referens/' | relative_url }}#arenden">Referens · efter ärende</a></p>
+  <h1>{{ m }}</h1>
+  {%- assign handlingar = site.data.sources | where: "filed", true | where: "matter", m | sort: "filed_on" -%}
+  <h2 id="handlingar">Handlingar</h2>
+  {%- if handlingar.size > 0 %}
+  <p class="muted">I den ordning de skickades, kom in eller gavs in i ärendet.</p>
+  <ul class="lista-kallor">
+    {%- for s in handlingar %}
+    {%- assign n = site.data.utdrag[s.id] | size %}
+    <li><span class="muted">{{ s.filed_on | date: "%Y-%m-%d" }}</span> <a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }}{% if s.bilaga %} · bilaga {{ s.bilaga }}{% endif %} · {% if n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
+    {%- endfor %}
+  </ul>
+  {%- else %}
+  <p class="muted">Inga handlingar är förtecknade i det här ärendet.</p>
+  {%- endif %}
+  {%- assign entries = site.data.tidslinje | where: "matter", m | sort: "date" -%}
+  {%- if entries.size > 0 %}
+  <h2 id="tidslinje">Tidslinje</h2>
+  <p class="muted">Äldst först.</p>
+  <ol class="tidslinje">
+  {%- for e in entries -%}
+    {%- assign typ = e.typ -%}
+    {%- for pair in typnamn -%}{%- assign kv = pair | split: ":" -%}{%- if kv[0] == e.typ -%}{%- assign typ = kv[1] -%}{%- endif -%}{%- endfor %}
+    <li>
+      <p class="meta"><time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time> · <span class="typ typ-{{ e.typ }}">{{ typ }}</span></p>
+      <p>{{ e.sv }}</p>
+      {%- if e.sources -%}
+      <p class="kallor">{% if e.sources.size == 1 %}Källa{% else %}Källor{% endif %}:{% for sid in e.sources %}{% assign k = site.data.sources | where: "id", sid | first %} <a href="{{ '/referens/' | append: sid | append: '/' | relative_url }}">{{ k.title | default: sid }}</a>{% unless forloop.last %};{% endunless %}{% endfor %}</p>
+      {%- endif %}
+    </li>
+  {%- endfor %}
+  </ol>
+  {%- endif %}
+</article>
