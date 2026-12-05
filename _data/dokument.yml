@@ -113,6 +113,20 @@
   redacted: false
   original_sha256: 80ada6c6ec351a510b8542fcae7147249acc662691e66943c79e975e42c3bc0b
   url: https://filer.forpackningsavgifter.heterodox.se/nv-02916-23-diariekort/nv-02916-23-diariekort.pdf
+- key: nv-02952-23-beslut/nv-02952-23-beslut.pdf
+  sha256: b3fb0114d6752ea891bf679ed5d44d26299af36359d638b48ba0c6b6c51329ef
+  bytes: 276765
+  source_id: nv-02952-23-beslut
+  redacted: true
+  original_sha256: efda5a920e7385bb73a2021196d3a5c4d3fba1f3f8c29390cae2058bbbd69d86
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-02952-23-beslut/nv-02952-23-beslut.pdf
+- key: nv-02952-23-diariekort/nv-02952-23-diariekort.pdf
+  sha256: 6276461b1d1fda8754e985f634e839df00e0588c6985876edbd2124b85affa99
+  bytes: 534699
+  source_id: nv-02952-23-diariekort
+  redacted: false
+  original_sha256: 3c181415c473f1914b8ad6580cf828e0d1a45b91f666bd561a8dfb65968d2521
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-02952-23-diariekort/nv-02952-23-diariekort.pdf
 - key: nv-2026-12-04-begaran-skrivelser/nv-2026-12-04-begaran-skrivelser.pdf
   sha256: 9a058c72f5443a3d7ffa909cd4e60bbefa4b06f39b4bb09cf31f0b8625613443
   bytes: 66672
@@ -365,6 +379,20 @@
   redacted: false
   original_sha256: 04bc8c757c3ff3a4cd041dbf357a9625ef5f958d62fd656841d1092f334219d0
   url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080836-epost/nv-26-080836-epost.pdf
+- key: nv-26-080838-begaran/nv-26-080838-begaran.pdf
+  sha256: 2aecb6bfef4332139c1e21546ca9bcff4eb246929efc510e138c8f755a301570
+  bytes: 90012
+  source_id: nv-26-080838-begaran
+  redacted: false
+  original_sha256: 5ab319f49038630d96596a7868dcef08f7fc1efb9a5b94bc5d1aa2eff83b7663
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080838-begaran/nv-26-080838-begaran.pdf
+- key: nv-26-080838-epost/nv-26-080838-epost.pdf
+  sha256: cbe3e046ec458543090bb53ab60da2eefc67115fc31dd564ad92487f5841629d
+  bytes: 212041
+  source_id: nv-26-080838-epost
+  redacted: false
+  original_sha256: 690ab45f40456372b967dc1e31b72a2618d1f694e17300a41211e2c27fc04395
+  url: https://filer.forpackningsavgifter.heterodox.se/nv-26-080838-epost/nv-26-080838-epost.pdf
 - key: nv-26-080840-begaran/nv-26-080840-begaran.pdf
   sha256: 11938957b0ad598961da39757e67e607a32b09c2bc1af84787c5c2a8a1f2cb72
   bytes: 85215
@@ -764,6 +792,36 @@
   source_id: nv-02916-23-komplettering-2023-10-09
   redacted: false
   privat: true
+- key: nv-02952-23-ansokan/nv-02952-23-ansokan.pdf
+  sha256: e639d22a6bdbcff767d5a3b97357d49cad3393b5b5144fc49a5bb5293821121d
+  bytes: 1434769
+  source_id: nv-02952-23-ansokan
+  redacted: false
+  privat: true
+- key: nv-02952-23-beslut/nv-02952-23-beslut.pdf
+  sha256: efda5a920e7385bb73a2021196d3a5c4d3fba1f3f8c29390cae2058bbbd69d86
+  bytes: 251422
+  source_id: nv-02952-23-beslut
+  redacted: false
+  privat: true
+- key: nv-02952-23-bilageforteckning/nv-02952-23-bilageforteckning.pdf
+  sha256: 17d0c0dc56fc6c926a2205e93f557be4b0bf849e5a6a608e7e9151133c8f131d
+  bytes: 245205
+  source_id: nv-02952-23-bilageforteckning
+  redacted: false
+  privat: true
+- key: nv-02952-23-diariekort/nv-02952-23-diariekort.pdf
+  sha256: 3c181415c473f1914b8ad6580cf828e0d1a45b91f666bd561a8dfb65968d2521
+  bytes: 541568
+  source_id: nv-02952-23-diariekort
+  redacted: false
+  privat: true
+- key: nv-02952-23-komplettering-2023-06-12/nv-02952-23-komplettering-2023-06-12.pdf
+  sha256: f550833658309a6f17ceddd38c673e0221740cf369cefda8519278ccbe8b53c5
+  bytes: 284442
+  source_id: nv-02952-23-komplettering-2023-06-12
+  redacted: false
+  privat: true
 - key: nv-2026-12-04-begaran-skrivelser/nv-2026-12-04-begaran-skrivelser.pdf
   sha256: a2ba477fc04fed3113252e8c8f612e560033f3bf12aaf4848d83b619108c3dca
   bytes: 67856
@@ -978,6 +1036,18 @@
   sha256: 04bc8c757c3ff3a4cd041dbf357a9625ef5f958d62fd656841d1092f334219d0
   bytes: 277683
   source_id: nv-26-080836-epost
+  redacted: false
+  privat: true
+- key: nv-26-080838-begaran/nv-26-080838-begaran.pdf
+  sha256: 5ab319f49038630d96596a7868dcef08f7fc1efb9a5b94bc5d1aa2eff83b7663
+  bytes: 91400
+  source_id: nv-26-080838-begaran
+  redacted: false
+  privat: true
+- key: nv-26-080838-epost/nv-26-080838-epost.pdf
+  sha256: 690ab45f40456372b967dc1e31b72a2618d1f694e17300a41211e2c27fc04395
+  bytes: 214900
+  source_id: nv-26-080838-epost
   redacted: false
   privat: true
 - key: nv-26-080840-begaran/nv-26-080840-begaran.pdf
