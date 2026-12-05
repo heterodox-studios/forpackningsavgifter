@@ -1,0 +1,163 @@
+- id: u01
+  sida: "2"
+  sammanhang: "Anslutningsavtalet, avsnitt 5 ”Avtalstid”."
+  amnen: [avtalstid]
+  text: |-
+    5 AVTALSTID
+    5.1 Anslutningsavtalet gäller från båda parters undertecknande till och med
+    5.2 Uppsägning ska ske skriftligen. Uppsägning kan göras via e-post och gäller då från dagen för e-postens avsändande. Sådan uppsägning ska dock bekräftas skriftligen för att vara gällande.
+    5.3 Motsvarande uppsägningstid och uppsägningsförfarande gäller om anslutningens omfattning förändras till att omfatta färre materialslag eller annars ha mindre omfattning än tidigare (partiell uppsägning).
+    5.4 Om rätt till förtida upphörande i vissa fall se Allmänna Villkor.
+  anmarkning: "Bilaga 4 till NPA:s komplettering den 12 juni 2023. Sidorna är till stor del bilder, och avsnitten är avskrivna efter sidbilden. Resten av punkt 5.1 är maskad av Naturvårdsverket."
+
+- id: u02
+  sida: "3"
+  sammanhang: "Anslutningsavtalets bilaga 1 ”Avtalets omfattning”, punkt 1.2."
+  amnen: [avgiftssattning, publicering]
+  text: |-
+    1.2 Producenten ska till NPA betala de avgifter som NPA debiterar och som framgår av NPAs webbplats, npa.se.
+
+- id: u03
+  sida: "4"
+  sammanhang: "Allmänna villkor till anslutningsavtalet, punkterna 8 och 10."
+  amnen: [grona-punkten, ovriga-avgifter]
+  text: |-
+    8. Under förutsättning att NPA har licensrätt till det registrerade figurvarumärket ”Gröna Punkten” i Sverige, erhåller Producenten genom ingående av Anslutningsavtalet en icke exklusiv licens till att använda varumärket ”Gröna Punkten”, enligt Instruktioner. En administrativ avgift tas ut för NPA:s upplåtelse av licensen.
+
+    Utebliven eller försenad redovisning
+    10. Om Producenten inte redovisar sina förpackningsvolymer i tid, har NPA rätt till en förseningsavgift. Förseningsavgiften motsvarar den ränta som skulle gälla vid försenad betalning enligt gällande räntelag, baserat på avgiften för den försenade rapporterad volym, dock alltid minst det belopp i SEK som anges i Instruktioner.
+
+- id: u04
+  sida: "5"
+  sammanhang: "Allmänna villkor, punkterna 16–25 under rubrikerna ”Avgifter” och ”Fakturering och betalning”."
+  amnen: [arsavgift, ovriga-avgifter, avgiftsandringar, avgiftssattning]
+  text: |-
+    16. Om översynen enligt ovan skulle visa att Producenten erlagt för lite i förpackningsavgift ska NPA äga rätt att omgående fakturera den avgift som rätteligen skulle erlagts men aldrig blivit erlagd under perioden med betalningsvillkor enligt punkt 22 nedan.
+
+    Avgifter
+    Allmänt
+    17. Producenten ska erlägga en årsavgift samt förpackningsavgifter för respektive materialslag liksom andra avgifter. Vid var tid gällande avgifter framgår på NPA:s webbplats, npa.se.
+    18. I det fall att Naturvårdsverket eller annan offentlig myndighet justerar grunden för beräkningen av den ersättning som producentansvarsorganisationerna ska erlägga för den kommunala insamlingen kommer
+    19. Höjning av avgifter på annan grund än det som redogörs för i punkt 18 ska aviseras
+
+    Fakturering och betalning
+    20. Fakturering ska ske i enlighet med Instruktioner, dock inte oftare än månadsvis.
+    21. Förpackningsavgifter som understiger 500 SEK faktureras konsoliderat årsvis.
+    22. Betalning ska vara NPA tillhanda trettio (30) dagar från fakturadatum.
+    23. Moms tillkommer på samtliga avgifter enligt gällande svensk lagstiftning.
+    24. För avgifter som inte erlagts i rätt tid har NPA rätt att debitera dröjsmålsränta enligt gällande räntelag.
+    25. För påminnelser pga. utebliven, felaktig eller ofullständig redovisning eller betalning har NPA rätt att debitera en påminnelseavgift samt erhålla ersättning för NPA:s verifierade faktiska kostnader i anledning därav.
+  anmarkning: "Resten av punkterna 18 och 19 är maskad av Naturvårdsverket."
+
+- id: u05
+  sida: "5–6"
+  sammanhang: "Allmänna villkor, punkterna 29–31 under rubriken ”Förtida upphörande” och början av sidan 3(3)."
+  amnen: [avtalstid, avgiftsandringar]
+  text: |-
+    Förtida upphörande
+    29. Om part på ett för motparten väsentligt sätt bryter mot sina förpliktelser i Anslutningsavtalet eller agerar uppenbart illojalt mot den andre parten äger den andre parten rätt att säga upp Anslutningsavtalet till förtida upphörande
+    30. Part äger rätt att med omedelbar verkan säga upp Anslutningsavtalet om
+    31. Vid avgiftshöjningar enligt punkt 19 ska
+  anmarkning: "Resten av punkterna 29, 30 och 31 är maskad av Naturvårdsverket."
+
+- id: u06
+  sida: "15"
+  sammanhang: "NPA:s Instruktioner, avsnitt 2.5 ”När ska det redovisas?” och avsnitt 3 ”Fakturering”."
+  amnen: [arsavgift, grona-punkten, ovriga-avgifter, avgift-per-kg]
+  text: |-
+    2.5. När ska det redovisas?
+    Kvartalsvis redovisning
+    Företag vars förpackningsavgifter understiger 120 000 kr/kalenderår redovisar kvartalsvis, månaden efter avslutat kvartal (dvs april, juli, oktober och januari), om inte annat avtalats.
+    Månadsvis redovisning
+    Företag vars förpackningsavgifter överstiger 120 000 kr/kalenderår redovisar månadsvis, efter månadsskiftet.
+    Näringslivets Producentansvar aviserar via e-post i god tid innan det är dags att redovisa.
+    Förpackningarna ska redovisas till Näringslivets Producentansvar senast den 25:e i månaden efter avslutad redovisningsperiod. Vid försenad redovisning tillämpas förseningsavgift enligt Allmänna villkor. Se även 3.1.1.
+
+    3. FAKTURERING
+    Alla företag betalar en årsavgift inklusive Gröna Punkten-avgift. Därtill kommer förpackningsavgifter baserade på redovisade kilo (kg). All fakturering sker i SEK. Lagstadgad mervärdesskatt tillkommer.
+    3.1. Fakturerings- och betalningsdatum
+    Fakturering sker kvartals- eller månadsvis, beroende på redovisningsperiod, efter att förpackningsmängderna har redovisats. Fakturering sker främst som PDF via e-post men kan även, efter särskild överenskommelse, skickas med post. Betalningen ska vara Näringslivets Producentansvar tillhanda senast 30 dagar efter fakturadatum.
+    Förpackningsavgifter som understiger 500 SEK faktureras konsoliderat årsvis.
+    3.1.1. Förseningsavgift vid sen redovisning
+    Förpackningarna ska redovisas till Näringslivets Producentansvar senast den 25:e, månaden efter avslutad redovisningsperiod. Om förpackningsvolymerna inte redovisas i tid, har Näringslivets Producentansvar rätt till en avgift för försenad redovisning. Lägsta belopp att betala vid sen redovisning är 60 kr/faktureringstillfälle. Se vidare i Allmänna villkor.
+    3.1.2. Förseningsavgift vid sen betalning
+    För avgifter som inte erlagts i rätt tid har Näringslivets Producentansvar rätt att debitera dröjsmålsränta enligt gällande räntelag. Se vidare i allmänna villkor.
+
+- id: u07
+  sida: "18"
+  sammanhang: "Sidan ”Förpackningsavgifter”, texten före tabellerna."
+  amnen: [avgiftssattning, likabehandling, sma-producenter, differentiering]
+  text: |-
+    Förpackningsavgifter
+    Vår ambition är att varje förpackning ska bära sin egen kostnad. Prissättningen ska vara transparent och rättvis. Kostnaden för att samla in och behandla en förpackning från en liten producent är samma som för en stor producent, därför betalar alla producenter som är anslutna till oss samma förpackningsavgift enligt listan nedan. Insamling av förpackningar från hushåll kommer från och med 1 januari 2024 utföras av kommunerna och insamlingskostnaden kommer debiteras Näringslivets producentansvar. Insamlingen och återvinningen av förpackningar finansieras av förpackningsavgifter. Näringslivets Producentansvar delar inte ut någon vinst till sina ägare – det du betalar används för att öka återvinningen i Sverige.
+
+    Då varje förpackning ska bära sin egen kostnad, skiljer sig avgifterna åt mellan olika materialslag baserat på den insamling, sortering och återvinning som sker för respektive material.
+
+    Differentierade avgifter innebär en lägre avgift för en förpackning som är designad för att kunna materialåtervinnas, än för en förpackning som är svår att materialåtervinna. En förpackning som är designad för att bli ny råvara ska ta del av den intäkt som den genererar efter sortering och återvinning. Tanken med differentierade förpackningsavgifter är också att skapa ett medel för att styra utvecklingen mot ökad materialåtervinningsbarhet. Du kan ta hjälp av oss för att designa mer hållbara förpackningar som är lättare att materialåtervinna.
+
+    Förpackningsavgifter, giltiga från och med 1 januari 2024*;
+  anmarkning: "Handlingen skriver ”Näringslivets Producentansvar” och på ett ställe ”Näringslivets producentansvar”; det registrerade namnet är Näringslivets Producentansvar i Sverige AB (559420-2391)."
+  relaterat: [u08, u09, u10]
+
+- id: u08
+  sida: "18"
+  sammanhang: "Samma sida, tabellen ”Förpackningsavgifter - Privat bruk”."
+  amnen: [avgift-per-kg, differentiering]
+  text: |-
+    Förpackningsavgifter - Privat bruk
+  tabell:
+    - [Art.nr, Artikel, "Avgift 2024 SEK/kg", Materialåtervinning]
+    - ["3110", Pappersförpackningar förenlig med materialåtervinning, "3,90", grön bock]
+    - ["3150", Pappersförpackningar begränsat alt. ej förenlig med materialåtervinning, "5,40", "gul bock, rött kryss"]
+    - ["4110", Plastförpackningar förenlig med materialåtervinning, "7,60", grön bock]
+    - ["4130", Plastförpackningar begränsat förenlig med materialåtervinning, "9,70", gul bock]
+    - ["4150", Plastförpackningar ej förenlig med materialåtervinning, "11,00", rött kryss]
+    - ["5110", Stålförpackningar förenlig med materialåtervinning, "11,40", grön bock]
+    - ["5120", Aluminiumförpackningar förenlig med materialåtervinning, "6,00", grön bock]
+    - ["6110", Glasförpackningar förenlig med materialåtervinning, "2,00", grön bock]
+    - ["7110", Träförpackningar – engångs, "10,00", ""]
+    - ["7115", Träförpackningar - i system för återanvändning, "0,05", ""]
+    - ["8110", Textilförpackningar, "10,00", ""]
+    - ["8120", Keramikförpackningar, "10,00", ""]
+    - ["8130", Förpackningar av övriga material, "10,00", ""]
+  anmarkning: "Kolumnen Materialåtervinning visar symboler i handlingen; de återges här med ord."
+
+- id: u09
+  sida: "18–19"
+  sammanhang: "Tabellen ”Förpackningsavgifter – Annat än för privat bruk”, som fortsätter på nästa sida, och förklaringen under den."
+  amnen: [avgift-per-kg, differentiering]
+  text: |-
+    Förpackningsavgifter – Annat än för privat bruk
+
+    Grön symbol innebär att förpackningen är tillverkad av ett material som kan materialåtervinnas, förutsatt att designriktlinjer följs. Röd symbol innebär att materialet går till energiutvinning genom förbränning. Observera att både marknaden och teknologin är dynamiska där vi följer utvecklingen och uppdaterar våra förpackningsmanualer årligen.
+  tabell:
+    - [Art.nr, Artikel, "Avgift 2024 SEK/kg", Materialåtervinning]
+    - ["3210", Pappersförpackningar förenlig med materialåtervinning, "0,05", grön bock]
+    - ["3250", Pappersförpackningar begränsat alt. ej förenlig med materialåtervinning, "1,50", "gul bock, rött kryss"]
+    - ["4210", Plastförpackningar förenlig med materialåtervinning, "0,05", grön bock]
+    - ["4250", Plastförpackningar ej förenlig med materialåtervinning, "5,00", rött kryss]
+    - ["5210", Stålförpackningar förenlig med materialåtervinning, "0,50", grön bock]
+    - ["5220", Aluminiumförpackningar förenlig med materialåtervinning, "0,50", grön bock]
+    - ["6210", Glasförpackningar förenlig med materialåtervinning, "2,00", grön bock]
+    - ["7210", Träförpackningar – engångs, "0,15", ""]
+    - ["7215", Träförpackningar - i system för återanvändning, "0,05", ""]
+    - ["8210", Textilförpackningar, "0,05", ""]
+    - ["8220", Keramikförpackningar, "0,05", ""]
+    - ["8230", Förpackningar av övriga material, "0,05", ""]
+  anmarkning: "I handlingen står förklaringen under tabellen. Symbolerna återges med ord."
+
+- id: u10
+  sida: "19"
+  sammanhang: "Texten efter tabellerna, med fotnoten till rubriken på sidan 18."
+  amnen: [arsavgift, minimiavgift, grona-punkten, avgiftsandringar]
+  text: |-
+    Alla producenter betalar en årsavgift på 2 500 kronor, där också licensavgift för Gröna Punkten inkluderas. Därefter tillkommer förpackningsavgifter baserade på redovisade kilogram. Alla priser anges exklusive moms.
+
+    Minst 500 kronor per år debiteras i förpackningsavgift.
+
+    Du finner mer om hur och vilka förpackningar som ska redovisas i våra Instruktioner.
+
+    *Förpackningsavgifterna för 2024 är bland annat baserade på nu kända vägledningar från Naturvårdsverket som anger hur mycket den kommunala insamlingen kommer kosta samt förordningens nya reglering kring hur PRO ska ta emot förpackningsavfall från verksamheter. Naturvårdsverket kommer kvartalsvis meddela nya förutsättningar kopplat till bl a utbygganden av den kommunal insamling och de så kallade marknadsandelarna. Även nivån på ersättning till respektive kommun för deras insamlingssystem (återvinningsstationer, fastighetsnärainsamling o.d.) uppdateras.
+
+    Kostnaderna kan komma att ändras kvartalsvis och avgifterna kommer i så fall behöva anpassas.
+  relaterat: [u07]
