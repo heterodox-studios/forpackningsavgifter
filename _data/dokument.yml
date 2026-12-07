@@ -1130,6 +1130,12 @@
   source_id: npa-forpackningsavgifter-20260608-01
   redacted: false
   privat: true
+- key: npa-instruktioner-2-3/npa-instruktioner-2-3.pdf
+  sha256: 17057757c7087e5eab5744e5becf0526637ceea612c1314a01415b715f88afdd
+  bytes: 2827894
+  source_id: npa-instruktioner-2-3
+  redacted: false
+  privat: true
 - key: npa-instruktioner-3-0/npa-instruktioner-3-0.pdf
   sha256: a710f021ef307afad3c8e96b45bf33911337ca0fad09240f24f008110bb0ae51
   bytes: 3774491

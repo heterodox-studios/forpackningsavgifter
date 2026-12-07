@@ -414,6 +414,24 @@
   filed_on: 2026-09-10
   bilaga: P
 
+- id: npa-instruktioner-2-3
+  title: "Instruktioner, version 2.3, uppdaterad 2025-05-12"
+  publisher: "NPA"
+  upphov: foretag
+  kind: instruktioner
+  omfattning: urval
+  date: 2025-05-12
+  url: "https://admin.npa.se/wp-content/uploads/2025/05/Instruktioner_NPA-ver2.3.pdf"
+  retrieved: 2026-12-07
+  sha256: "17057757c7087e5eab5744e5becf0526637ceea612c1314a01415b715f88afdd"
+  wayback: "https://web.archive.org/web/20250621131212/https://admin.npa.se/wp-content/uploads/2025/05/Instruktioner_NPA-ver2.3.pdf"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare. Gröna Punkten-instruktionerna ingår som s. 13–18. Ingiven som bilaga Q i mål M 6211-26, i det exemplar som följde med anslutningsavtalet via Scrive: samma text, annan kontrollsumma (7f56b88d69660402d84464216e237589ef2313b1cba219871080f3b0453344f2)."
+  public: true
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: Q
+
 - id: npa-instruktioner-3-0
   title: "Instruktioner, version 3.0, uppdaterad 2026-08-12"
   publisher: "NPA"

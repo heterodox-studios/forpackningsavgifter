@@ -1,0 +1,54 @@
+# Extracts from NPA, Instruktioner till dig som kund till Näringslivets Producentansvar, version 2.3, uppdaterad 2025-05-12 (18 s., med Gröna Punkten-instruktionerna som s. 13–18). Ingiven som bilaga Q i mål M 6211-26.
+# Sidorna 1–12 är bilder utan textlager; u01–u05 är maskinlästa och korrekturlästa mot sidbilden.
+
+- id: u01
+  sida: "10"
+  sammanhang: "Avsnitt 3, Fakturering, första stycket."
+  amnen: [arsavgift, avgift-per-kg]
+  text: |-
+    Alla företag betalar en årsavgift. Därtill kommer förpackningsavgifter baserade på redovisade kilo (kg). All fakturering sker i SEK. Lagstadgad mervärdesskatt tillkommer.
+  anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
+
+- id: u02
+  sida: "10"
+  sammanhang: "Sista stycket i avsnitt 3.1, Fakturerings- och betalningsdatum."
+  amnen: [minimiavgift, sma-producenter]
+  text: |-
+    Avgifter som understiger 500 SEK faktureras konsoliderat årsvis.
+  anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
+
+- id: u03
+  sida: "10"
+  sammanhang: "Avsnitt 3.1.1 och 3.1.2."
+  amnen: [ovriga-avgifter]
+  text: |-
+    3.1.1. Förseningsavgift vid sen redovisning
+    Förpackningarna ska redovisas till Näringslivets Producentansvar senast den 25:e, månaden efter avslutad redovisningsperiod. Om förpackningsvolymerna inte redovisas i tid, har Näringslivets Producentansvar rätt till en avgift för försenad redovisning. Lägsta belopp att betala vid sen redovisning är 60 kr/redovisningsperiod. Se vidare i Allmänna villkor.
+    3.1.2. Förseningsavgift vid sen betalning
+    För avgifter som inte erlagts i rätt tid har Näringslivets Producentansvar rätt att debitera dröjsmålsränta enligt gällande räntelag. Se vidare i allmänna villkor.
+  anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
+
+- id: u04
+  sida: "12"
+  sammanhang: "Inledningen till avsnitt 5.2, Gröna Punkten."
+  amnen: [grona-punkten]
+  text: |-
+    5.2. Gröna Punkten - symbolen för betald förpackningsavgift
+    Gröna Punkten är en internationell symbol som visar att förpackningsavgiften är betald i det land där förpackningen eller den förpackade varan säljs. I Sverige är det vi på Näringslivets Producentansvar som är licensgivare.
+  anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
+
+- id: u05
+  sida: "12"
+  sammanhang: "Avsnitt 5.2.1, Regler för användning av Gröna Punkten, stycket om licensavgiften."
+  amnen: [grona-punkten, arsavgift]
+  text: |-
+    För att få använda Gröna Punkten på dina förpackningar krävs att du som producent lyder under förpackningsförordningen, att du är ansluten till en godkänd producentansvarsorganisation samt betalar licensavgift för Gröna Punkten. Som ansluten kund till Näringslivets Producentansvar ingår licensavgiften för Gröna Punkten i årsavgiften som du betalar till oss. Du kan därmed använda symbolen utan ytterligare åtgärd.
+  anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
+
+- id: u06
+  sida: "15"
+  sammanhang: "Bilaga 5.2, Gröna Punkten-instruktionerna, § 3 Royalty. Den svenska kolumnen."
+  amnen: [grona-punkten]
+  text: |-
+    3.1 Licensen upplåts mot betalning.
+    3.2 Licensavgiften för användning av Varumärket är 500 (femhundra) kronor per år (exklusive mervärdesskatt).
