@@ -59,7 +59,7 @@ layout: default
   {%- for u in page.utdrag %}
   <section class="utdrag" id="{{ u.id }}">
     <h3><a class="ankare" href="#{{ u.id }}">{{ u.id }}</a> · {% include sida.html sida=u.sida %} <button type="button" class="kopiera" data-id="{{ u.id }}" hidden>Kopiera länk</button></h3>
-    <p class="sammanhang">{{ u.sammanhang }}</p>
+    <p class="sammanhang">{% include ai.html %}{{ u.sammanhang }}</p>
     <blockquote class="citat" lang="{% if k.id contains 'pro-europe' %}en{% else %}sv{% endif %}">
       {%- assign rader = u.text | newline_to_br | split: "<br />" -%}
       {%- for r in rader %}{% assign t = r | strip %}{% if t != "" %}<p>{{ t | escape | replace: "[maskerat]", '<span class="nv-mask"><span class="sr">[</span>maskerat<span class="sr">]</span></span>' }}</p>{% endif %}{% endfor -%}
@@ -83,7 +83,7 @@ layout: default
     <p class="muted">{% if u.tabell[0][0] == "Nr" and u.tabell[0][2] == "Riktn." %}Registrets kolumner är här samlade i två, med oförändrad text. {% endif %}Kolumnen ”På denna webbplats” är tillagd här och ingår inte i handlingen.</p>
     {%- endif %}
     {%- if u.anmarkning %}
-    <p class="anmarkning"><span class="etikett">Anmärkning:</span> {{ u.anmarkning | escape | replace: "[maskerat]", '<span class="nv-mask"><span class="sr">[</span>maskerat<span class="sr">]</span></span>' }}</p>
+    <p class="anmarkning">{% include ai.html %}<span class="etikett">Anmärkning:</span> {{ u.anmarkning | escape | replace: "[maskerat]", '<span class="nv-mask"><span class="sr">[</span>maskerat<span class="sr">]</span></span>' }}</p>
     {%- endif %}
     <p class="amnen">Ämnen:{% for a in u.amnen %}{% assign am = site.data.amnen | where: "id", a | first %} <a href="{{ '/referens/' | relative_url }}#amne-{{ a }}">{{ am.namn }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}{% if u.relaterat %} · Hör ihop med{% for r in u.relaterat %} <a href="#{{ r }}">{{ r }}</a>{% endfor %}{% endif %}</p>
   </section>

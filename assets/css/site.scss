@@ -215,3 +215,12 @@ details.grupp { border-top: 1px solid var(--rule); padding: 0.4rem 0; }
 details.grupp summary { cursor: pointer; padding: 0.2rem 0; }
 details.grupp summary .grupp-namn { font-weight: 700; }
 details.grupp[open] summary { margin-bottom: 0.3rem; }
+
+// AI label: the EU's basic "AI" icon at the start of text written by Claude.
+// Muted colour at the icon's own 50% opacity, so it reads
+// as a quiet marker in light and dark mode.
+.ai-merke { display: inline-block; width: 1.05em; height: 1.05em; margin-right: 0.3em; vertical-align: -0.15em; color: var(--muted); text-decoration: none; }
+.ai-merke svg { width: 100%; height: 100%; display: block; }
+.ai-merke-ring { fill: currentColor; opacity: 0.5; }
+.ai-merke-text { fill: var(--paper); }
+.ai-merke:hover .ai-merke-ring, .ai-merke:focus-visible .ai-merke-ring { opacity: 0.8; }

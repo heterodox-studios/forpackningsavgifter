@@ -7,7 +7,7 @@ layout: default
   <p class="meta"><a href="{{ '/referens/' | relative_url }}#arenden">Referens · efter ärende</a></p>
   <h1>{{ m }}</h1>
   {%- assign ab = site.data.arenden | where: "namn", m | first %}
-  {%- if ab %}<p class="ingress">{{ ab.beskrivning }}</p>{% endif %}
+  {%- if ab %}<p class="ingress">{% include ai.html %}{{ ab.beskrivning }}</p>{% endif %}
   {%- assign entries = site.data.tidslinje | where: "matter", m -%}
   {%- if entries.size > 0 %}
   <h2 id="tidslinje">Tidslinje</h2>
@@ -18,7 +18,7 @@ layout: default
     {%- for pair in typnamn -%}{%- assign kv = pair | split: ":" -%}{%- if kv[0] == e.typ -%}{%- assign typ = kv[1] -%}{%- endif -%}{%- endfor %}
     <li>
       <p class="meta"><time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time> · <span class="typ typ-{{ e.typ }}">{{ typ }}</span></p>
-      <p>{{ e.sv }}</p>
+      <p>{% include ai.html %}{{ e.sv }}</p>
       {% include kallor.html ids=e.sources %}
     </li>
   {%- endfor %}
