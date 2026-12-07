@@ -17,7 +17,8 @@ module Forpackningsavgifter
       read_yaml(File.join(site.source, "_layouts"), "arende.html")
       data["title"] = name
       data["arende"] = name
-      data["description"] = "Handlingar och händelser i ärendet #{name}."
+      summary = (site.data["arenden"] || []).find { |a| a["namn"].to_s == name }
+      data["description"] = summary ? summary["beskrivning"] : "Handlingar och händelser i ärendet #{name}."
       data["source_path"] = "_data/sources.yml"
     end
   end

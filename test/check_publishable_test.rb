@@ -460,4 +460,23 @@ class CheckPublishableTest < Minitest::Test
     refute ok
     assert_match(/not released but has extracts/, out)
   end
+  # ------------------------------------------------------- ärende summaries
+
+  def test_matter_with_summary_passes
+    ok, out = run_check("_data/sources.yml" => SOURCE, "_data/arenden.yml" => "- namn: M 1-26\n  beskrivning: B.\n")
+    assert ok, out
+  end
+
+  def test_matter_without_summary_fails
+    ok, out = run_check("_data/sources.yml" => SOURCE, "_data/arenden.yml" => "[]\n")
+    refute ok
+    assert_match(/ärende 'M 1-26' has no summary/, out)
+  end
+
+  def test_summary_of_unknown_matter_fails
+    ok, out = run_check("_data/sources.yml" => SOURCE,
+                        "_data/arenden.yml" => "- namn: M 1-26\n  beskrivning: B.\n- namn: M 2-26\n  beskrivning: B.\n")
+    refute ok
+    assert_match(/'M 2-26' is not an ärende/, out)
+  end
 end

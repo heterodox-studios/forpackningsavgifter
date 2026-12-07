@@ -19,7 +19,7 @@
   {%- assign typ = e.typ -%}
   {%- for pair in typnamn -%}{%- assign kv = pair | split: ":" -%}{%- if kv[0] == e.typ -%}{%- assign typ = kv[1] -%}{%- endif -%}{%- endfor %}
   <li data-spar="{{ e.spar | join: ' ' }}">
-    <p class="meta"><time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time> · <span class="typ typ-{{ e.typ }}">{{ typ }}</span>{% if e.matter != "—" %}{% assign mslug = e.matter | slugify: 'latin' %} · <a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">{{ e.matter }}</a>{% endif %}</p>
+    <p class="meta"><time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time> · <span class="typ typ-{{ e.typ }}">{{ typ }}</span>{% if e.matter != "—" %}{% assign mslug = e.matter | slugify: 'latin' %}{% assign ab = site.data.arenden | where: "namn", e.matter | first %} · <a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}"{% if ab %} title="{{ ab.beskrivning | escape }}"{% endif %}>{{ e.matter }}</a>{% endif %}</p>
     <p>{{ e.sv }}</p>
     {% include kallor.html ids=e.sources %}
   </li>

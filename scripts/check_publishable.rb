@@ -552,6 +552,25 @@ if (rattelser = data_file("rattelser.yml"))
   end
 end
 
+# ---------------------------------------------------------- ärende summaries
+#
+# Protects: the summary under each ärende heading. Every ärende that has a page
+# has one, and every summary belongs to an ärende that has a page, so a renamed
+# ärende cannot keep a stale summary or lose its own.
+summaries = data_file("arenden.yml")
+if summaries
+  matters = sources.values.select { |s| s["filed"] || s["utlamnande"] == "inte-utlamnad" }.map { |s| s["matter"].to_s } +
+            (data_file("tidslinje.yml") || []).map { |e| e["matter"].to_s }
+  matters = matters.reject { |m| m.strip.empty? || m == "—" }.uniq
+  named = summaries.map { |a| a["namn"].to_s }
+  summaries.each do |a|
+    err "_data/arenden.yml: '#{a['namn']}' has no beskrivning." if a["beskrivning"].to_s.strip.empty?
+    err "_data/arenden.yml: '#{a['namn']}' is not an ärende on the site." unless matters.include?(a["namn"].to_s)
+  end
+  (matters - named).each { |m| err "_data/arenden.yml: ärende '#{m}' has no summary." }
+  named.tally.each { |n, c| err "_data/arenden.yml: '#{n}' is listed #{c} times." if c > 1 }
+end
+
 # -------------------------------------------------------------------- report
 
 $warnings.each { |w| puts "warning: #{w}" }

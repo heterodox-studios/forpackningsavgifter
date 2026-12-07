@@ -6,6 +6,8 @@ layout: default
 <article class="page arende">
   <p class="meta"><a href="{{ '/referens/' | relative_url }}#arenden">Referens · efter ärende</a></p>
   <h1>{{ m }}</h1>
+  {%- assign ab = site.data.arenden | where: "namn", m | first %}
+  {%- if ab %}<p class="ingress">{{ ab.beskrivning }}</p>{% endif %}
   {%- assign entries = site.data.tidslinje | where: "matter", m -%}
   {%- if entries.size > 0 %}
   <h2 id="tidslinje">Tidslinje</h2>
