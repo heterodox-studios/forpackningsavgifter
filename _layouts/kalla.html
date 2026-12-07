@@ -64,12 +64,25 @@ layout: default
       {%- assign rader = u.text | newline_to_br | split: "<br />" -%}
       {%- for r in rader %}{% assign t = r | strip %}{% if t != "" %}<p>{{ t | escape | replace: "[maskerat]", '<span class="nv-mask"><span class="sr">[</span>maskerat<span class="sr">]</span></span>' }}</p>{% endif %}{% endfor -%}
       {%- if u.tabell %}
-      {%- assign h = u.tabell[0] -%}
-      {%- if u.lankar and h[0] == "Nr" and h[2] == "Riktn." %}
-      {%- comment -%} An NV diariekort: the register's columns are stacked into two, text unchanged; the third column is ours. {%- endcomment %}
+      {%- comment -%}
+      A register with our added column is stacked: the register's columns are grouped by role into two, text unchanged, and the third column is ours.
+      Roles are found by the register's own column names: number, date and direction (or aktbilaga) in the first; sender or recipient, description and any further marking (an unnamed column, Dok.typ) in the second.
+      {%- endcomment -%}
+      {%- assign h = u.tabell[0] -%}{%- assign cn = -1 -%}{%- assign cd = -1 -%}{%- assign cr = -1 -%}{%- assign cv = -1 -%}{%- assign cb = -1 -%}{%- assign cx = -1 -%}
+      {%- for c in h -%}{%- assign i = forloop.index0 -%}
+        {%- case c -%}
+        {%- when "Nr" -%}{%- assign cn = i -%}
+        {%- when "Datum", "Dok.datum" -%}{%- assign cd = i -%}
+        {%- when "Riktn.", "I/U/X", "Aktbilaga" -%}{%- assign cr = i -%}
+        {%- when "Avsändare/Mottagare", "Avsändare eller mottagare" -%}{%- assign cv = i -%}
+        {%- when "Beskrivning", "Handling", "Händelsetext" -%}{%- assign cb = i -%}
+        {%- when "", "Dok.typ" -%}{%- assign cx = i -%}
+        {%- endcase -%}
+      {%- endfor -%}
+      {%- if u.lankar and cn >= 0 and cd >= 0 and cb >= 0 %}
       <div class="tabell"><table class="register">
-        <thead><tr><th>{{ h[0] | escape }}<br>{{ h[1] | escape }}<br>{{ h[2] | escape }}</th><th>{{ h[3] | escape }}<br>{{ h[4] | escape }}</th><th class="tillagd">På denna webbplats</th></tr></thead>
-        <tbody>{% for row in u.tabell offset: 1 %}{% assign ri = forloop.index0 %}<tr><td class="reg-nr">{{ row[0] | escape }}<br>{{ row[1] | escape }}<br>{{ row[2] | escape }}</td><td>{% if row[3] != "" %}<span class="reg-vem">{{ row[3] | escape }}</span><br>{% endif %}{{ row[4] | escape }}{% if row[5] and row[5] != "" %}<br><span class="reg-extra">{{ row[5] | escape }}</span>{% endif %}</td><td class="tillagd">{% assign l = u.lankar[ri] %}{% include lank.html l=l %}</td></tr>{% endfor %}</tbody>
+        <thead><tr><th>{{ h[cn] | escape }}<br>{{ h[cd] | escape }}{% if cr >= 0 %}<br>{{ h[cr] | escape }}{% endif %}</th><th>{% if cv >= 0 %}{{ h[cv] | escape }}<br>{% endif %}{{ h[cb] | escape }}{% if cx >= 0 and h[cx] != "" %}<br>{{ h[cx] | escape }}{% endif %}</th><th class="tillagd">På denna webbplats</th></tr></thead>
+        <tbody>{% for row in u.tabell offset: 1 %}{% assign ri = forloop.index0 %}<tr><td class="reg-nr">{{ row[cn] | escape }}<br>{{ row[cd] | escape }}{% if cr >= 0 and row[cr] != "" %}<br>{{ row[cr] | escape }}{% endif %}</td><td>{% if cv >= 0 and row[cv] != "" %}<span class="reg-vem">{{ row[cv] | escape }}</span><br>{% endif %}{{ row[cb] | escape }}{% if cx >= 0 and row[cx] != "" %}<br><span class="reg-extra">{{ row[cx] | escape }}</span>{% endif %}</td><td class="tillagd">{% assign l = u.lankar[ri] %}{% include lank.html l=l %}</td></tr>{% endfor %}</tbody>
       </table></div>
       {%- else %}
       <div class="tabell"><table>
@@ -80,7 +93,7 @@ layout: default
       {%- endif %}
     </blockquote>
     {%- if u.lankar %}
-    <p class="muted">{% if u.tabell[0][0] == "Nr" and u.tabell[0][2] == "Riktn." %}Registrets kolumner är här samlade i två, med oförändrad text. {% endif %}Kolumnen ”På denna webbplats” är tillagd här och ingår inte i handlingen.</p>
+    <p class="muted">{% if cn >= 0 and cd >= 0 and cb >= 0 %}Registrets kolumner är här samlade i två, med oförändrad text. {% endif %}Kolumnen ”På denna webbplats” är tillagd här och ingår inte i handlingen.</p>
     {%- endif %}
     {%- if u.anmarkning %}
     <p class="anmarkning">{% include ai.html %}<span class="etikett">Anmärkning:</span> {{ u.anmarkning | escape | replace: "[maskerat]", '<span class="nv-mask"><span class="sr">[</span>maskerat<span class="sr">]</span></span>' }}</p>
