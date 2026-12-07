@@ -330,6 +330,13 @@
   redacted: false
   original_sha256: fb036bcbb978f314955089671f607bd18bca20848fae189f86a4de58cac783e2
   url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-2026-12-04-begaran-tillsyn/nv-2026-12-04-begaran-tillsyn.pdf
+- key: nv-25-004563-delredovisning-2/nv-25-004563-delredovisning-2.pdf
+  sha256: 9c114b8c8b28a97bcb908e1f98c0befd29efe70a0364de505ae4ac52193f13c9
+  bytes: 2992799
+  source_id: nv-25-004563-delredovisning-2
+  redacted: false
+  original_sha256: 7931b835f20151d34f059de4741cb32c859338747d8ffbe789ab20a1f681ef33
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-25-004563-delredovisning-2/nv-25-004563-delredovisning-2.pdf
 - key: nv-25-052925-tillsynsrapport/nv-25-052925-tillsynsrapport.pdf
   sha256: afad7d138af0c26b3ebf38675661ea491547968c0016cdea252d85e9dd8ddbf1
   bytes: 239238
@@ -1260,6 +1267,12 @@
   sha256: fb036bcbb978f314955089671f607bd18bca20848fae189f86a4de58cac783e2
   bytes: 76465
   source_id: nv-2026-12-04-begaran-tillsyn
+  redacted: false
+  privat: true
+- key: nv-25-004563-delredovisning-2/nv-25-004563-delredovisning-2.pdf
+  sha256: 7931b835f20151d34f059de4741cb32c859338747d8ffbe789ab20a1f681ef33
+  bytes: 2427351
+  source_id: nv-25-004563-delredovisning-2
   redacted: false
   privat: true
 - key: nv-25-052925-tillsynsrapport/nv-25-052925-tillsynsrapport.pdf

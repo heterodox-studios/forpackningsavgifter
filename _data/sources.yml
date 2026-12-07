@@ -667,6 +667,22 @@
   matter: "KN2025/02333"
   filed_on: 2026-11-24
 
+- id: nv-25-004563-delredovisning-2
+  title: "Förslag till komplettering av EU-förordningen om förpackningar i svensk rätt (delredovisning av ett regeringsuppdrag)"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: rapport
+  omfattning: urval
+  date: 2025-11-20
+  url: "https://www.naturvardsverket.se/4acf6f/globalassets/om-oss/pagaende-regeringsuppdrag/delredovisning-2-ru-eus-forpackningsforordning-i-svensk-ratt.pdf"
+  retrieved: 2026-12-07
+  sha256: "7931b835f20151d34f059de4741cb32c859338747d8ffbe789ab20a1f681ef33"
+  wayback: "https://web.archive.org/web/20261207210716/https://www.naturvardsverket.se/4acf6f/globalassets/om-oss/pagaende-regeringsuppdrag/delredovisning-2-ru-eus-forpackningsforordning-i-svensk-ratt.pdf"
+  terms: "© Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets ärende NV-25-004563. Remitterad av Klimat- och näringslivsdepartementet den 15 december 2025 i ärende KN2025/02333; filen är den som remissidan på regeringen.se länkar till. I utdragen är avstavningar vid radbrytning borttagna."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
 # --- NV-26-047294: begäran om tillsyn av avgiftsstrukturerna
 
 - id: nv-26-047294-begaran
