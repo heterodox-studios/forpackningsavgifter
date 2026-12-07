@@ -394,7 +394,7 @@
   sources: [nv-26-084512-epost-03]
 
 - date: 2026-09-03
-  matter: "Joining a PRO"
+  matter: "Anslutning till NPA och TMR"
   spar: [npa]
   typ: begaran
   sv: >-
@@ -410,7 +410,7 @@
   sources: [nv-26-084512-epost-04]
 
 - date: 2026-09-07
-  matter: "Joining a PRO"
+  matter: "Anslutning till NPA och TMR"
   spar: [npa, grona-punkten]
   typ: begaran
   sv: >-
