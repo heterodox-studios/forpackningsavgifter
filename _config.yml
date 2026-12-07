@@ -44,6 +44,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - scripts/
+  - index/
   - test/
   - vendor/
   - node_modules/

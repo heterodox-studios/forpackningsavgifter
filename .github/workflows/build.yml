@@ -39,6 +39,9 @@ jobs:
       - name: Publishability check
         run: ruby scripts/check_publishable.rb
 
+      - name: Search index is up to date
+        run: ruby scripts/gen_index.rb --check
+
       - name: Tests for the publishability check
         run: ruby test/check_publishable_test.rb
 

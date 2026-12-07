@@ -67,6 +67,17 @@ The calculator reads `_data/tariffer/<org>-<period>.yml`, one file per organisat
 
 `_data/statliga_avgifter.yml` holds the statutory fee paid to Naturvårdsverket, shown as its own line. The engine is `assets/js/kalkylator.js`; its tests run with `node --test test/` against invented schedules in `test/fixtures/`.
 
+## Search index
+
+`index/` is a flat, greppable copy of `_data/`: one JSON object per line for each
+source, extract and timeline entry, each with enough context (title, date, ärende,
+page address) that one matching line says what it is. It is meant for searching the
+material, by a person or an AI, without opening the YAML files one by one.
+
+It is derived and never edited by hand. The pre-commit hook regenerates and stages it
+whenever `_data/` changes, and CI fails if it is stale. `scripts/gen_index.rb` lists
+the files and some useful searches.
+
 ## Setup
 
 ```sh
