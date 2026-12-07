@@ -27,6 +27,8 @@ Offentliga källor, och handlingar som har skickats till eller kommit från en m
 
 Handlingar som har skrivits i ett ärende återges i sin helhet: e-post, begäranden, svar, beslut, inlagor och diariekort. Hälsningsfraser, underskrifter och kontaktuppgifter utelämnas. Handlingar som har skrivits för andra ändamål, som författningar, promemorior, rapporter, prislistor, avtal och ansökningar, återges bara i de avsnitt som rör avgifterna eller små producenter. Varje källsida anger vilket som gäller.
 
+Webbplatsen handlar om de avgifter som producenter betalar till producentansvarsorganisationerna. Systemet som helhet är betydligt mer omfattande, och flera handlingar tar också upp frågor som inte rör avgifterna. När sådana delar saknar betydelse för avgifterna och kan vara känsliga för någon part utelämnas de här, och handlingen läggs inte ut som fil. Källsidan anger då att handlingen återges i urval. Den som vill se hela handlingen kan kontakta oss, eller begära ut den från myndigheten.
+
 ### Vad som går att ladda ned
 
 Handlingar från myndigheter och domstolar, och Heterodox AB:s egna handlingar, kan laddas ned. Där det behövs är personuppgifter maskerade. Handlingar som ett företag har skrivit läggs inte ut som filer. De citeras, och källsidan anger var de finns. Heterodox AB arkiverar ett oförändrat original av varje handling. Källsidan visar originalets kontrollsumma (SHA-256), så att den som har en egen kopia kan se om den är densamma.

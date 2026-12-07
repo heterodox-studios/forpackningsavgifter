@@ -4,6 +4,7 @@
   amnen: [avgiftssattning, provning-och-tillsyn]
   text: |-
     Komplettera er ansökan med en redogörelse för den metod eller det beräkningssätt som PiW avser att tillämpa för att fastställa förpackningsavgifterna per materialslag, det vill säga hur avgifterna konkret ska beräknas. Redogörelsen ska avse förpackningar avsedda för privat bruk.
+  anmarkning: "Handlingen gäller PiW:s ansökan i stort; här återges bara de avsnitt som rör avgifterna."
 
 - id: u02
   sida: "4"
