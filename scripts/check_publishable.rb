@@ -210,6 +210,11 @@ if (list = data_file("sources.yml"))
     unless %w[hel urval].include?(s["omfattning"].to_s)
       err "_data/sources.yml: '#{id}' has omfattning '#{s['omfattning']}', not hel or urval."
     end
+    # A source reproduced in full must actually be reproduced: the page would
+    # otherwise say "i sin helhet" over an empty Handlingen section.
+    if s["omfattning"] == "hel" && (data_file(File.join("utdrag", "#{id}.yml")) || []).empty?
+      err "_data/sources.yml: '#{id}' is omfattning hel but has no extracts in _data/utdrag/#{id}.yml."
+    end
     # An undated document carries a datering in words ("Odaterad (2019)")
     # instead of a date, never both: two datings would disagree sooner or later.
     if s.key?("datering")

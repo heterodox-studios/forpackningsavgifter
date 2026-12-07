@@ -167,6 +167,19 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/is not the organisation's name/, out)
   end
 
+  def test_full_text_source_without_extracts_fails
+    ok, out = run_check("_data/sources.yml" => SOURCE.sub("omfattning: urval", "omfattning: hel"), "_data/amnen.yml" => AMNEN)
+    refute ok
+    assert_match(/omfattning hel but has no extracts/, out)
+  end
+
+  def test_full_text_source_with_extracts_passes
+    files = reference(extract("u01"))
+    files["_data/sources.yml"] = SOURCE.sub("omfattning: urval", "omfattning: hel")
+    ok, out = run_check(files)
+    assert ok, out
+  end
+
   def test_reusing_a_retired_id_fails
     ok, out = run_check(reference(extract("u01"), "- s1#u01\n"))
     refute ok
@@ -289,6 +302,7 @@ class CheckPublishableTest < Minitest::Test
   def test_register_requested_row_passes
     files = register("[s1, \"begard:b1\"]")
     files["_data/sources.yml"] += REQUEST
+    files["_data/utdrag/b1.yml"] = extract("u01")
     ok, out = run_check(files)
     assert ok, out
   end
