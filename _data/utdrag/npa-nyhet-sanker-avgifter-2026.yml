@@ -1,0 +1,33 @@
+# Extracts from NPA's news item of 12 December 2025,
+# npa.se/om-oss/nyheter/aktuellt/npa-sanker-forpackningsavgifterna-for-2026,
+# checked against the page as crawled on 2026-12-07.
+
+- id: u01
+  sida: "Första stycket"
+  sammanhang: "Nyhetens första stycke, ett citat från NPA:s dåvarande vd."
+  amnen: [avgiftsandringar, avgiftssattning]
+  text: |-
+    – Vi vill vara transparenta med kostnaderna för insamling och återvinning och när vi nu ser att kostnaderna blir lägre än beräknat, är det självklart att vi justerar avgifterna därefter. Vi är en icke vinstutdelande organisation och våra kunder ska känna sig trygga i att våra avgifter speglar kostnaderna för systemet, säger Helena Nylén, vd för Näringslivets Producentansvar.
+
+- id: u02
+  sida: "Andra och tredje stycket"
+  sammanhang: "Sänkningens storlek och skäl."
+  amnen: [avgiftsandringar]
+  text: |-
+    Förpackningsavgifterna sänks, jämfört med tidigare kommunicerade avgifter för 2026, med totalt 270 MSEK, fördelat på berörda materialslag.
+
+    Orsakerna till den lägre prognosticerade kostnadsutvecklingen är bland annat en långsammare utbyggnadstakt av den fastighetsnära insamlingen i kommunerna samt lägre kostnadsökningar för transporter än beräknat.
+
+- id: u03
+  sida: "Avsnittet 1 april 2026 höjs avgifterna för vissa artikelnummer för Privat bruk"
+  sammanhang: "Avsnittets enda stycke."
+  amnen: [avgiftsandringar, avgift-per-kg]
+  text: |-
+    Från och med den 1 april 2026 kommer förpackningsavgiften för trä-, keramik- och textilförpackningar samt för artikelnummer 8130 ”Förpackningar av övriga material” för Privat bruk att höjas. Anledningen till justeringen är lägre volymer satt på marken för dessa materialslag än vad tidigare prognoser visat. Detta innebär att en mindre mängd förpackningar behöver bära samma totala hanteringskostnad, vilket påverkar avgiftsnivån.
+
+- id: u04
+  sida: "Avsnittet Återföring av förpackningsavgifter för 2025"
+  sammanhang: "Avsnittets enda stycke."
+  amnen: [avgiftsandringar]
+  text: |-
+    Återstående återföring av förpackningsavgifter för 2025 sker i maj 2026, när årsvolymerna för 2025 är slutrapporterade av producenterna. Då återförs ytterligare 500 MSEK, utöver de 350 MSEK som återfördes i oktober 2025.

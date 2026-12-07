@@ -1,0 +1,24 @@
+# Extracts from NPA's page on labelling, npa.se/vart-erbjudande/mark-dina-forpackningar,
+# checked against the page as crawled on 2026-12-07.
+
+- id: u01
+  sida: "Avsnittet Gröna punkten – symbol för betald förpackningsavgift"
+  sammanhang: "Avsnittets fyra första stycken."
+  amnen: [grona-punkten]
+  text: |-
+    Informationen om Gröna Punkten gäller till och med 12 februari 2027.
+
+    Gröna Punkten är en internationell symbol som visar att förpackningsavgiften är betald i det land där förpackningen eller den förpackade varan säljs.
+
+    I Sverige är NPA licensgivare. Gröna Punkten är en av världens mest kända symboler och används för närvarande av 24 länder inom Europa.
+
+    För att få använda Gröna Punkten på dina förpackningar krävs bland annat att du är ansluten till ett insamlingssystem.
+
+- id: u02
+  sida: "Avsnittet Pågående regelutveckling inom EU"
+  sammanhang: "Avsnittets två första stycken."
+  amnen: [grona-punkten]
+  text: |-
+    Från 12 februari 2027 får Gröna Punkten-symbolen endast användas i en QR-kod eller motsvarande digital lösning som tydligt förklarar producentansvaret.
+
+    Gröna Punkten-märket är en finansieringssymbol som administreras av PRO Europe och visar att företaget har uppfyllt sitt lagstadgade producentansvar för förpackningar. Märket är ett så kallat gemensamt varumärke och är frivilligt att använda. Det har tidigare rekommenderats för att visa att företaget tar ekonomiskt ansvar för återvinning. men är alltså inte ett krav.

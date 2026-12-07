@@ -1,0 +1,31 @@
+# Extracts from NPA's news item of 16 June 2026,
+# npa.se/om-oss/nyheter/aktuellt/hojda-forpackningsavgifter-fran-1-januari-2027,
+# checked against the page as crawled on 2026-12-07.
+
+- id: u01
+  sida: "Första stycket"
+  sammanhang: "Nyhetens första stycke, ett citat från NPA:s dåvarande vd."
+  amnen: [avgiftsandringar, avgiftssattning]
+  text: |-
+    – I takt med att systemet fortsätter att byggas ut och omfatta fler hushåll ökar också insamlingsvolymerna – vilket leder till högre kostnader för både logistik och återvinning. Sammantaget medför detta höjda förpackningsavgifter från och med den 1 januari 2027, säger Helena Nylén, vd för återvinningsaktören Näringslivets Producentansvar.
+
+- id: u02
+  sida: "Andra stycket"
+  sammanhang: "Hur stora höjningarna är. Stycket saknar avslutande punkt på sidan."
+  amnen: [avgiftsandringar, avgift-per-kg]
+  text: |-
+    Det rör sig om en ökning på mellan 2 och 30 procent avgiftsökning för papper, plast, glas och metall för privat bruk. För förpackningar för ej privat bruk ligger ökningarna på mellan 3 öre och 1 krona per kilo för papper, plast och metall
+
+- id: u03
+  sida: "Femte stycket"
+  sammanhang: "Om antagandet bakom avgiftsnivån."
+  amnen: [avgiftssattning]
+  text: |-
+    Näringslivets Producentansvar bedömer att en realistisk utbyggnad för FNI snarare landar på omkring 85 procent under 2027, vilket gör att avgiftsökningen trots allt blir något lägre än om utbyggnaden skulle varit helt klar.
+
+- id: u04
+  sida: "Sjätte stycket"
+  sammanhang: "Nyhetens sista stycke, ett citat om hur kostnaderna fördelas."
+  amnen: [avgiftssattning, likabehandling]
+  text: |-
+    – Som producent ansluten till NPA ska du kunna känna dig trygg i att vi aldrig tar ut högre avgifter än vad som är absolut nödvändigt. Näringslivets Producentansvar tillämpar en självkostnadsmodell, där varje förpackning så långt som möjligt ska bära sina egna kostnader. Dessa kostnader fördelas på de volymer som sätts på marknaden av producenterna, säger Helena Nylén.

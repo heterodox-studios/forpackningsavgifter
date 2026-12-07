@@ -1,0 +1,19 @@
+# Extracts from NPA's article "Varför blir det dyrare?" of 4 July 2024,
+# npa.se/om-oss/nyheter/aktuellt/varfor-blir-det-dyrare, checked against the
+# page as crawled on 2026-12-07.
+
+- id: u01
+  sida: "Tredje och fjärde stycket"
+  sammanhang: "Efter en uppräkning av vilka kostnader avgifterna täcker."
+  amnen: [avgiftssattning, likabehandling]
+  text: |-
+    Förpackningsavgifterna speglar därför den faktiska kostnaden på cirka två miljarder kronor för att samla in och återvinna alla förpackningar i Sverige. Det är därför avgifterna nu har ökat kraftigt.
+
+    Principen är att varje materialslag ska bära sina egna kostnader. Det ska inte förekomma korssubventionering mellan materialslag. Alla materialslag hanteras konkurrensneutralt och avgifterna är lika för alla.
+
+- id: u02
+  sida: "Femte stycket"
+  sammanhang: "Om differentieringen efter återvinningsbarhet."
+  amnen: [differentiering]
+  text: |-
+    Nytt är att avgifterna differentieras ännu mer i olika nivåer efter hur stor andel av materialet som kan återvinnas. En förpackning anses materialåtervunnen om det är möjligt att utnyttja en viss viktprocent av förpackningsmaterialet för framställning av säljbara produkter. Ju högre återvinningsbarhet – desto lägre avgift. Avgifterna blir därmed ett styrmedel för ökad återvinning och högre kvalitet.

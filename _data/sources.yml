@@ -3953,3 +3953,111 @@
   filed: true
   matter: "M 6211-26"
   filed_on: 2026-12-07
+
+- id: npa-nyhet-avgifter-2027-oforandrade
+  title: "Förpackningsavgifterna för 2027 ligger tills vidare kvar på 2026 års nivå (nyhet på npa.se)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: nyhet
+  omfattning: urval
+  date: 2026-12-04
+  url: "https://npa.se/om-oss/nyheter/aktuellt/forpackningsavgifterna-for-2027-ligger-tills-vidare-kvar-pa-2026-ars-niva"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207193807/https://npa.se/om-oss/nyheter/aktuellt/forpackningsavgifterna-for-2027-ligger-tills-vidare-kvar-pa-2026-ars-niva"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: npa-nyhet-hojda-avgifter-2027
+  title: "Höjda förpackningsavgifter från 1 januari 2027 (nyhet på npa.se)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: nyhet
+  omfattning: urval
+  date: 2026-06-16
+  url: "https://npa.se/om-oss/nyheter/aktuellt/hojda-forpackningsavgifter-fran-1-januari-2027"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207193834/https://npa.se/om-oss/nyheter/aktuellt/hojda-forpackningsavgifter-fran-1-januari-2027"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare. Enligt sidans metadata ändrades nyheten senast den 26 augusti 2026; utdragen återger den lydelse som låg ute den 7 december 2026."
+  public: true
+  filed: false
+
+- id: npa-nyhet-sanker-avgifter-2026
+  title: "NPA sänker förpackningsavgifterna för 2026 (nyhet på npa.se)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: nyhet
+  omfattning: urval
+  date: 2025-12-12
+  url: "https://npa.se/om-oss/nyheter/aktuellt/npa-sanker-forpackningsavgifterna-for-2026"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207193900/https://npa.se/om-oss/nyheter/aktuellt/npa-sanker-forpackningsavgifterna-for-2026"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare. Enligt sidans metadata ändrades nyheten senast den 20 april 2026; utdragen återger den lydelse som låg ute den 7 december 2026."
+  public: true
+  filed: false
+
+- id: npa-nyhet-varfor-dyrare
+  title: "Varför blir det dyrare? (artikel på npa.se, ur NPA Magasin)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: nyhet
+  omfattning: urval
+  date: 2024-07-04
+  url: "https://npa.se/om-oss/nyheter/aktuellt/varfor-blir-det-dyrare"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207193927/https://npa.se/om-oss/nyheter/aktuellt/varfor-blir-det-dyrare"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: npa-anslutna-producenter
+  title: "Producenter anslutna till Näringslivets Producentansvar (sida på npa.se)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: webbsida
+  omfattning: urval
+  url: "https://npa.se/producentansvaret/anslutna-producenter"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207194027/https://npa.se/producentansvaret/anslutna-producenter"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: npa-mark-dina-forpackningar
+  title: "Märk dina förpackningar (sida på npa.se)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: webbsida
+  omfattning: urval
+  url: "https://npa.se/vart-erbjudande/mark-dina-forpackningar"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207194056/https://npa.se/vart-erbjudande/mark-dina-forpackningar"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+
+- id: tmr-producentansvar
+  title: "Producentansvar för förpackningar (sida på tmr.se)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: webbsida
+  omfattning: urval
+  url: "https://tmr.se/producentansvar/"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207194126/https://tmr.se/producentansvar/"
+  terms: "© TMR. Citeras och arkiveras, sprids inte vidare. Den engelska sidan, tmr.se/en/producer-responsibility/, säger detsamma: ”the minimum charge is 1000 SEK per quarter”."
+  public: true
+  filed: false
+
+- id: nv-ppwr-mikroforetag
+  title: "Mikroföretag – det här gäller för dig"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: webbsida
+  omfattning: urval
+  url: "https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/eu-forordningen-om-forpackningar-ppwr/mikroforetag"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207194158/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/eu-forordningen-om-forpackningar-ppwr/mikroforetag"
+  terms: "© Naturvårdsverket. Citeras och arkiveras. Sidan angav att den var granskad den 7 december 2026."
+  public: true
+  filed: false

@@ -1,0 +1,20 @@
+# Extracts from TMR's page on producer responsibility, tmr.se/producentansvar/,
+# checked against the page as crawled on 2026-12-07.
+
+- id: u01
+  sida: "Avsnittet Förpackningsavgifter"
+  sammanhang: "Avsnittets två första stycken."
+  amnen: [avgiftssattning]
+  text: |-
+    Förpackningsavgiften är baserad på olika saker.
+
+    Bland annat ska förpackningsavgiften finansiera den kommunala insamlingen av förpackningsavfall men den ska även täcka kostnaderna för logistik- och behandlingsprocesser. Det inkluderar insamling av material från kommunernas samlingsplatser, transport till sorteringsanläggningar, materialpressning och slutligen återvinning av materialet.
+
+- id: u02
+  sida: "Avsnittet Förpackningsavgifter"
+  sammanhang: "Avsnittets tredje och fjärde stycke, följda av länkar till prislistan på svenska och engelska."
+  amnen: [likabehandling, minimiavgift]
+  text: |-
+    Förpackningsavgifterna är samma för alla producentkunder och minimidebitering är 1000kr per kvartal.
+
+    Förpackningsförordningen förbjuder godkända producentansvarsorganisationer att dela ut vinst. Då TMR är en godkänd producentansvarsorganisation drivs verksamheten utan vinstintresse.

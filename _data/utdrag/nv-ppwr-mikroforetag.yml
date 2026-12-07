@@ -1,0 +1,20 @@
+# Extracts from Naturvårdsverket's page "Mikroföretag – det här gäller för dig",
+# naturvardsverket.se/vagledning-och-stod/producentansvar/eu-forordningen-om-forpackningar-ppwr/mikroforetag,
+# checked against the page as crawled on 2026-12-07.
+
+- id: u01
+  sida: "Avsnittet Producentansvar"
+  sammanhang: "Avsnittets första stycke och början av det andra, med punktlistan över vad en producent ska göra. Punkterna återges här som egna stycken."
+  amnen: [sma-producenter, statliga-avgifter]
+  text: |-
+    EU-förordningen om förpackningar innehåller inte något generellt undantag från skyldigheter att ta producentansvar för mikroföretag. Företag som omfattas av producentdefinitionen har samma skyldigheter oavsett deras storlek eller omsättning. Den nya definitionen av producent finns i artikel 3.1.15 i EU-förordningen om förpackningar.
+
+    Huvudregeln är att den ekonomiska aktör som är etablerad i ett EU-land och som tillhandahåller förpackningar för första gången (till en annan ekonomisk aktör eller till slutkonsument) i samma land är producent. Företag med producentansvar ska bland annat
+
+    anlita en godkänd producentansvarsorganisation
+
+    registrera sig hos Naturvårdsverket
+
+    rapportera uppgifter till Naturvårdsverket (via producentansvarsorganisationen)
+
+    betala avgifter till både producentansvarsorganisationen och Naturvårdsverket.

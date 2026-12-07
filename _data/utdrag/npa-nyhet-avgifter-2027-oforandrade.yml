@@ -1,0 +1,32 @@
+# Extracts from NPA's news item of 4 December 2026,
+# npa.se/om-oss/nyheter/aktuellt/forpackningsavgifterna-for-2027-ligger-tills-vidare-kvar-pa-2026-ars-niva,
+# checked against the page as crawled on 2026-12-07. A web page has no page
+# numbers; `sida` names the paragraph.
+
+- id: u01
+  sida: "Första stycket"
+  sammanhang: "Nyhetens första stycke, efter rubriken."
+  amnen: [avgiftsandringar, avgiftssattning]
+  text: |-
+    Utbyggnaden av den fastighetsnära insamlingen går långsammare än kommunernas prognoser, vilket innebär att kostnaderna för systemet blir lägre och i stället förskjuts på framtiden. Samtidigt har volymerna för förpackningar som satts på marknaden ökat med 3 procent under 2026, något som inneburit högre intäkter än beräknat.
+
+- id: u02
+  sida: "Andra stycket"
+  sammanhang: "Citat från NPA:s vd."
+  amnen: [avgiftsandringar, avgiftssattning]
+  text: |-
+    – Näringslivets Producentansvar är ett icke-vinstutdelande bolag som ägs av producenterna. Genom att hålla tillbaka avgiftshöjningar bidrar vi inte till onödiga kostnader. Avgiften ska motsvara kostnaden för att driva systemet. Därför kommer förpackningsavgifterna tills vidare att ligga kvar på 2026 års nivå, i stället för att höjas i januari 2027 som vi tidigare aviserat. Samtidigt vill jag vara tydlig med att avgifterna behöver höjas framöver när återstående utbyggnad av fastighetsnära insamling är genomförd, säger Karolina Hagberg Chinell, vd på Näringslivets Producentansvar.
+
+- id: u03
+  sida: "Tredje stycket"
+  sammanhang: "Stycket efter citatet."
+  amnen: [avgiftsandringar, avgiftssattning]
+  text: |-
+    Näringslivets Producentansvar bedömer att 2026 års avgiftsnivå tills vidare täcker systemkostnaderna, eftersom utbyggnaden av den fastighetsnära insamlingen går långsammare än väntat och större volymer förpackningar sätts på marknaden än vad som antogs när de tidigare aviserade avgifterna för 2027 beslutades.
+
+- id: u04
+  sida: "Fjärde stycket"
+  sammanhang: "Nyhetens sista stycke, ett andra citat från vd."
+  amnen: [avgiftsandringar, publicering]
+  text: |-
+    – Vår ambition är att kommunicera förändringar i förpackningsavgifterna ett halvår i förväg. Givet att det finns utmaningar i utbyggnaden av den fastighetsnära insamlingen och att vi ser en ökning av mängden förpackningar som sätts på marknaden behöver vi avvika från den ambitionen. Vi ska inte ta ut avgifter som inte behövs för att täcka kostnader vi inte har, säger Karolina Hagberg Chinell.
