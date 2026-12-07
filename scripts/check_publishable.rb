@@ -464,7 +464,7 @@ end
 # Its id is its permanent address (/referens/<source>/#<id>): once committed,
 # an id either stays or is listed in _data/utdrag-retired.yml, and a retired
 # id is never used again.
-LANK_STATUS = %w[ej-begard sekretess].freeze
+LANK_STATUS = %w[ej-begard sekretess utelamnad].freeze
 MANADER = %w[januari februari mars april maj juni juli augusti september oktober november december].freeze
 amnen_ids = (data_file("amnen.yml") || []).map { |a| a["id"] }
 retired   = data_file("utdrag-retired.yml") || []
