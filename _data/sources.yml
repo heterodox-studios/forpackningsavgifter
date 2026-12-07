@@ -3792,3 +3792,31 @@
   filed: false
   on_request: true
   tillganglighet: "Årsredovisningen publiceras inte på den här webbplatsen. Den kan beställas från Bolagsverket med organisationsnumret 556685-2439. Kontrollsumman ovan visar om en kopia är densamma."
+
+- id: packuk-base-fees-2025
+  title: "Extended Producer Responsibility for packaging: 2025 base fees"
+  publisher: "PackUK (Scheme Administrator), Storbritannien"
+  upphov: myndighet
+  kind: webbsida
+  omfattning: urval
+  date: 2025-06-30
+  url: "https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-2025-base-fees/extended-producer-responsibility-for-packaging-2025-base-fees"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207135649/https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-2025-base-fees/extended-producer-responsibility-for-packaging-2025-base-fees"
+  terms: "© Crown copyright. Open Government Licence v3.0."
+  public: true
+  filed: false
+
+- id: packuk-modulation-statement
+  title: "PackUK Extended Producer Responsibility (EPR) for packaging: producer disposal fees modulation statement"
+  publisher: "PackUK (Scheme Administrator), Storbritannien"
+  upphov: myndighet
+  kind: webbsida
+  omfattning: urval
+  date: 2026-02-17
+  url: "https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-modulated-disposal-fees/packuk-extended-producer-responsibility-epr-for-packaging-producer-disposal-fees-modulation-statement"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207135712/https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-modulated-disposal-fees/packuk-extended-producer-responsibility-epr-for-packaging-producer-disposal-fees-modulation-statement"
+  terms: "© Crown copyright. Open Government Licence v3.0."
+  public: true
+  filed: false
