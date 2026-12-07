@@ -1,0 +1,78 @@
+# Extracts from TMR, PRISLISTA (2 s.), gällande 2026-01-01, the version whose PDF was created 20 August 2025 (Wayback 2025-12-16). Replaced by the version filed as aktbilaga 17.
+
+- id: u01
+  sida: "1"
+  sammanhang: "Inledningen under rubriken ”FÖRPACKNINGSAVGIFTER”."
+  amnen: [avgift-per-kg, differentiering, avgiftssattning]
+  text: |-
+    Förpackningsavgift är den kostnad som producent betalar TMResponsibility AB (”TMR”) för insamling, sortering och behandling av uttjänta förpackningar. Förpackningsavgift beräknas per materialslag och tas ut som en kostnad per kilo förpackningsmaterial.
+    Förpackningsavgifter för papper och plast är indelade efter hur återvinningsbar förpackningsmaterialet är. Ju lättare det är att återvinna förpackningsmaterialet desto lägre förpackningsavgift. Plast har tre kategorier och papper två kategorier.
+    TMResponsibility AB är en godkänd producentansvarsorganisation och får inte dela ut vinst.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Avsnittet REDOVISNING/FAKTURERING."
+  amnen: [minimiavgift, sma-producenter]
+  text: |-
+    Senast den 25:e i kalendermånaden efter utgången av respektive kvartal/månad ska Kunden till TMR rapportera den faktiska volymen förpackningar i kilo enligt nedan angivna kategorier som företaget tillfört den svenska marknaden under det gångna kvartalet/månaden. Redovisningen ska rapporteras i TMR:s portal, https://portal.tmr.se/
+    TMR ska fakturera kunden förpackningsavgifter kvartalsvis/månatligt i efterskott baserat på erhållen redovisning. Minsta debitering per kvartal är 1000 kr.
+
+- id: u03
+  sida: "1"
+  sammanhang: "Avsnittet BETALNINGSVILLKOR."
+  amnen: [ovriga-avgifter]
+  text: |-
+    Betalning ska ske inom 30 dagar från fakturadatum (förfallodag). Vid sen eller utebliven betalning förbehåller TMR sig rätten att debitera dröjsmålsränta och förseningsavgift enligt tillämplig lag.
+
+- id: u04
+  sida: "1"
+  sammanhang: "Tabellen för privat bruk under rubriken ”PRISLISTA FRÅN 1 JANUARI 2026”."
+  amnen: [avgift-per-kg, differentiering]
+  text: |-
+    Privat bruk (hushållsförpackningar)
+  tabell:
+    - ["", "kr/kg 2025", "kr/kg 2026-01-01"]
+    - ["Aluminium", "10,50", "13,31"]
+    - ["Glas", "2,05", "3,06"]
+    - ["Keramik", "14,50", "14,50"]
+    - ["Papper A", "6,70", "6,70"]
+    - ["Papper B", "9,75", "9,85"]
+    - ["Plast A", "11,50", "13,63"]
+    - ["Plast B", "14,55", "17,91"]
+    - ["Plast C", "16,55", "20,28"]
+    - ["Stålplåt", "19,90", "24,80"]
+    - ["Textil", "14,50", "14,50"]
+    - ["Trä (inkl.kork) för engångsbruk", "14,50", "14,50"]
+    - ["Övrigt", "14,50", "14,50"]
+
+- id: u05
+  sida: "2"
+  sammanhang: "Tabellen för ej privat bruk på s. 2."
+  amnen: [avgift-per-kg, differentiering]
+  text: |-
+    Ej privat bruk (verksamhetsföpackningar)
+  tabell:
+    - ["", "kr/kg 2025", "kr/kg 2026-01-01"]
+    - ["Aluminium", "0,80", "0,06"]
+    - ["Glas", "2,08", "7"]
+    - ["Keramik", "0,05", "0,23"]
+    - ["Papper A", "0,10", "0,01"]
+    - ["Papper B", "2,80", "0,05"]
+    - ["Plast A", "0,20", "0,20"]
+    - ["Plast B", "12,90", "11,30"]
+    - ["Plåtfat", "0,80", "0,23"]
+    - ["Stålband/tråd", "0,80", "0,23"]
+    - ["Stålplåt", "0,80", "0,23"]
+    - ["Textil", "0,05", "0,23"]
+    - ["Trä (inkl. kork) för engångsbruk", "2,50", "2,75"]
+    - ["Trä (inkl. kork) i retur/återanvändningssystem", "0,05", "0,05"]
+    - ["Plast i återanvändningssystem", "-", "0,05"]
+    - ["Övrigt", "0,05", "0,23"]
+
+- id: u06
+  sida: "2"
+  sammanhang: "Stycket eller styckena under tabellen på s. 2."
+  amnen: [avgiftssattning, avgiftsandringar]
+  text: |-
+    För tillkommande förpackningstyper debiterar TMR från tid till annan gällande prislista.
+    Förpackningsavgifterna baseras i stor utsträckning på de kommunala insamlingskostnaderna. Dessa fastställs kvartalsvis av Naturvårdsverket.

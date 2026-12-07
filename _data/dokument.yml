@@ -1880,6 +1880,12 @@
   source_id: tmr-prislista-2026-01
   redacted: false
   privat: true
+- key: tmr-prislista-2026-01-aug2025/tmr-prislista-2026-01-aug2025.pdf
+  sha256: b44290e624e805a0f6590f570b1de4873ac8225abff647c9265424acf4a0d463
+  bytes: 180690
+  source_id: tmr-prislista-2026-01-aug2025
+  redacted: false
+  privat: true
 - key: tmr-prislista-2026-08/tmr-prislista-2026-08.pdf
   sha256: 42d51f9a6b4e4b300ab54e7c862219ea6279f6a4a64fc2bdbb469c9d709ddd93
   bytes: 169374
