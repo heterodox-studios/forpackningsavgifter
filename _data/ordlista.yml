@@ -58,3 +58,8 @@
   full: Naturvårdsverkets författningssamling
   forklaring: "Samlingen där Naturvårdsverkets föreskrifter kungörs. Numret, till exempel NFS 2022:11, anger år och löpnummer."
   kalla: nfs-2022-11
+
+- term: FTI
+  full: Förpacknings- och Tidningsinsamlingen AB
+  forklaring: "Drev insamlingssystem för förpackningar enligt de förordningar som gällde före förordningen (2022:1274)."
+  kalla: m2021-02118-promemoria-publicerad
