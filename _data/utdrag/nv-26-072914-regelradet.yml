@@ -1,0 +1,41 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Regelrådets ställningstagande och motivering, i början av yttrandet."
+  amnen: [avgiftssattning]
+  text: |-
+    Regelrådets ställningstagande
+    Regelrådet bedömer att konsekvensutredningen inte uppfyller kraven i förordningen (2024:183) om konsekvensutredningar.
+    Motivering till Regelrådets ställningstagande
+    Regelrådet saknar tillräcklig beskrivning av fem delaspekter i konsekvensutredningen som därmed anses bristfälliga. Det handlar om beskrivning av berörda företag, intäkts- och kostnadspåverkan, konkurrenspåverkan samt särskilda hänsyn till små och medelstora företag. Beskrivningen av storleken på det berörda företagen och påverkan på företagens kostnader ger en sammantagen bild men det är för otydligt beskrivet hur kostnadsförändringarna i praktiken kan förväntas påverka de skilda berörda företagen. Som helhet anses konsekvensutredningen inte uppfylla kraven.
+
+- id: u02
+  sida: "6"
+  sammanhang: "Bedömningen av delaspekten Påverkan på företagens kostnader och intäkter."
+  amnen: [avgiftssattning, avgiftsandringar]
+  text: |-
+    Det uppges att Naturvårdsverkets förslag innebär att producenter av pappers-, plast-, metall-och glasförpackningar kommer att belastas med ökade kostnader om cirka 7,1 miljoner kronor per år, se Tabell 9 sida 47 i konsekvensutredningen. Eftersom producentansvarsorganisationerna ska behandla samtliga anslutna producenter likvärdigt och fastställa förpackningsavgiften utifrån den mängd förpackningar som sätts på marknaden, kommer kostnadsökningen för den enskilda producenten att bero på dess respektive marknadsvolym. Sammantaget bedöms kostnadsökningen som begränsad (ökning med 0,25 procent), särskilt med beaktande av att producentkollektivet under 2025 har ersatt kommunerna med 2,8 miljarder kronor för insamling av förpackningsavfall samt för informationsinsatser riktade till hushåll och verksamheter som omfattas av kommunal insamling.
+    Det uppges att för producenter av övrigt förpackningsavfall och träförpackningar innebär Naturvårdsverkets förslag en tydlig sänkning av kostnaderna för insamling och hantering av dessa material. Myndigheten bedömer att detta i sin tur kommer att leda till att producentansvarsorganisationerna sänker förpackningsavgifter för producenter av träförpackningar och förpackningar av övrigt material. Kostnaderna för övrigt förpackningsmaterial beräknas minska med cirka 6,3 miljoner kronor per år, vilket motsvarar en minskad kostnad på omkring 95 procent. För producenter av träförpackningar uppskattas kostnadssänkningen till cirka 19,6 miljoner kronor per år, motsvarande ungefär 96 procents kostnadsminskning.
+    Det beskrivs att en revidering av ersättningen medför även en administrativ belastning för producentansvarsorganisationerna, som behöver avsätta resurser för att uppdatera förpackningsavgifterna samt för att informera sina anslutna producenter om förändringen.
+    Regelrådet gör följande bedömning. Förslaget anges medföra en sammantaget ökad kostnad om cirka 7 miljoner kronor per år, eller 0,25 % kostnadsökning. Det framgår att spridningen är stor mellan rejält sänkta (40,6 miljoner kronor för ny ersättning för insamling av förpackningsavfall från gemensamma behållare från hushåll i en- och tvåbostadshus) och höjda kostnader (45,7 miljoner kronor för omlastning och överlämning) mellan de olika förslagen. Konsekvensutredningen innehåller en tydligare redovisning av kostnaderna som ligger till grund för ersättningarna jämfört med den föregående regleringen.2 Det hade dock varit behövligt med tydligare beskrivning av hur kostnadsförändringarna kan förväntas i praktiken fördelas mellan berörda företag. Regelrådet saknar relativisering av hur förslaget påverkar stora, mellanstora, respektive små företag och om påverkan kan bli proportionerligt större för vissa av dessa, vilket begränsar möjligheten att bedöma regleringens faktiska påverkan för företag av olika storlek. Vidare saknas beskrivning av förslagets eventuella effekter på företagens intäkter, vilket efterfrågas i förordningen (2024:183) om konsekvensutredningar.
+    Regelrådet finner beskrivningen av påverkan på företagens kostnader och intäkter bristfällig.
+
+- id: u03
+  sida: "7"
+  sammanhang: "Bedömningen av delaspekten Påverkan på konkurrens."
+  amnen: [likabehandling, avgift-per-kg]
+  text: |-
+    Det saknas specifik redovisning av konkurrenspåverkan
+    Det anges ovan att eftersom producentansvarsorganisationerna ska behandla samtliga anslutna producenter likvärdigt och fastställa förpackningsavgiften utifrån den mängd förpackningar som sätts på marknaden, kommer kostnadsökningen för den enskilda producenten att bero på dess respektive marknadsvolym.
+    Regelrådet gör följande bedömning. Det hade varit behövligt med ett resonemang kring hur företagen kan påverkas olika.
+    Regelrådet finner beskrivningen av konkurrenspåverkan bristfällig.
+
+- id: u04
+  sida: "7"
+  sammanhang: "Bedömningen av delaspekten Särskilda hänsyn till små och medelstora företag."
+  amnen: [sma-producenter]
+  text: |-
+    Särskilda hänsyn till små och medelstora företag
+    Det saknas specifik redovisning av särskilda hänsyn till små och medelstora företag
+    Det nämns ovan att Naturvårdsverkets analys som framgår av figur 2 tyder på att cirka 26 procent av producenter av förpackningar har under 2025 släppt mellan 1–999 kilogram förpackningar på den svenska marknaden. Dessa producenter kan betraktas som mindre företagare. Det nämns vidare att utöver de anmälda producenterna finns ett antal producenter som inte är anmälda till Naturvårdsverket, så kallade friåkare. Det finns inga exakta uppgifter om antal friåkande producenter.
+    Regelrådet bedömer att små företag påverkas av förslaget och det hade varit behövligt med ett resonemang kring om särskilda hänsyn kan tas. Eller varför särskilda hänsyn inte kan tas till små företag.
+    Regelrådet finner beskrivningen av särskilda hänsyn till små och medelstora företag bristfällig.

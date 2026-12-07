@@ -779,6 +779,72 @@
   filed: false
   matter: "KN2025/02333"
 
+# --- NV-26-072914: Naturvårdsverkets remiss om ersättning till kommuner
+
+- id: nv-26-072914-missiv
+  title: "Naturvårdsverkets förslag till reviderade föreskrifter om ersättning till kommuner för insamling av förpackningsavfall som omfattas av producentansvar (remiss)"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: remiss
+  omfattning: urval
+  date: 2026-06-19
+  url: "https://admin.npa.se/wp-content/uploads/2026/10/Missiv.pdf"
+  retrieved: 2026-12-07
+  sha256: "135a91203150458ccaa2acc67b4b645e626b1f753d4aa0deda37b5ecc6fc35ba"
+  wayback: "https://web.archive.org/web/20261207201109/https://admin.npa.se/wp-content/uploads/2026/10/Missiv.pdf"
+  terms: "© Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets remissida och handlingar är borttagna från verkets webbplats; filen är den kopia som NPA har publicerat på npa.se."
+  public: true
+  filed: false
+  matter: "NV-26-072914"
+
+- id: nv-26-072914-konsekvensutredning
+  title: "Konsekvensutredning gällande Naturvårdsverkets förslag till reviderade föreskrifter om ersättning till kommuner för insamling av förpackningsavfall som omfattas av producentansvar (bilaga 3 till remissen)"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: konsekvensutredning
+  omfattning: urval
+  date: 2026-06-19
+  url: "https://admin.npa.se/wp-content/uploads/2026/10/Bilaga-3-Konsekvensutredning.pdf"
+  retrieved: 2026-12-07
+  sha256: "cbd064ea1fa18ad2b404e5f33226b61b25bd4fc98218472369a8aa22c5e51c24"
+  wayback: "https://web.archive.org/web/20261207201344/https://admin.npa.se/wp-content/uploads/2026/10/Bilaga-3-Konsekvensutredning.pdf"
+  terms: "© Naturvårdsverket. Citeras och arkiveras. Konsekvensutredningen är odaterad; datumet är remissens. Naturvårdsverkets remissida och handlingar är borttagna från verkets webbplats; filen är den kopia som NPA har publicerat på npa.se."
+  public: true
+  filed: false
+  matter: "NV-26-072914"
+
+- id: nv-26-072914-regelradet
+  title: "Yttrande över förslag till reviderad föreskrift om ersättning till kommuner för insamling av förpackningsavfall som omfattas av producentansvar (Regelrådet)"
+  publisher: "Regelrådet"
+  upphov: myndighet
+  kind: remissvar
+  omfattning: urval
+  date: 2026-09-22
+  url: "https://www.regelradet.se/download/18.5eda85e1a0addaa0a928832/1790684593084/RR%202026-167.pdf"
+  retrieved: 2026-12-07
+  sha256: "7db8b21be6915a923045c4e933b2376ed36e01979e8e4077db4351f84cc23ece"
+  wayback: "https://web.archive.org/web/20261207201220/https://www.regelradet.se/download/18.5eda85e1a0addaa0a928832/1790684593084/RR%202026-167.pdf"
+  terms: "Regelrådets yttrande i Naturvårdsverkets ärende NV-26-072914, publicerat på regelradet.se. Regelrådet granskar kvaliteten på konsekvensutredningen, inte förslaget i sak. Citeras och arkiveras."
+  public: true
+  filed: false
+  matter: "NV-26-072914"
+
+- id: nv-26-072914-remissvar-npa
+  title: "Remissvar från Näringslivets Producentansvar om ersättning till kommuner för insamling av förpackningsavfall som omfattas av producentansvar"
+  publisher: "NPA"
+  upphov: foretag
+  kind: remissvar
+  omfattning: urval
+  date: 2026-09-28
+  url: "https://admin.npa.se/wp-content/uploads/2026/10/NPA-remissvar-ersattning-till-kommuner-for-insamling-NV-26-072914.pdf"
+  retrieved: 2026-12-07
+  sha256: "8db69d137036e0474281248a54ab9af494db2ff734ce053479f78b7673ba8246"
+  wayback: "https://web.archive.org/web/20261207201202/https://admin.npa.se/wp-content/uploads/2026/10/NPA-remissvar-ersattning-till-kommuner-for-insamling-NV-26-072914.pdf"
+  terms: "© NPA. Remissvar i Naturvårdsverkets ärende NV-26-072914, publicerat på npa.se. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+  matter: "NV-26-072914"
+
 # --- NV-26-047294: begäran om tillsyn av avgiftsstrukturerna
 
 - id: nv-26-047294-begaran

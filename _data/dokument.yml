@@ -491,6 +491,27 @@
   redacted: true
   original_sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
   url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-047294-epost-handlaggare/nv-26-047294-epost-handlaggare.pdf
+- key: nv-26-072914-konsekvensutredning/nv-26-072914-konsekvensutredning.pdf
+  sha256: af83c0220137f7a25186c13b7f3d4d13c37e42ea8927fd21ec0ebcb21622a78e
+  bytes: 1452632
+  source_id: nv-26-072914-konsekvensutredning
+  redacted: false
+  original_sha256: cbd064ea1fa18ad2b404e5f33226b61b25bd4fc98218472369a8aa22c5e51c24
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-072914-konsekvensutredning/nv-26-072914-konsekvensutredning.pdf
+- key: nv-26-072914-missiv/nv-26-072914-missiv.pdf
+  sha256: 64cf54dcbdd02c8e8ba7f9732c998999c24d3dec134a4e8717fed2d95c3a2a62
+  bytes: 370230
+  source_id: nv-26-072914-missiv
+  redacted: true
+  original_sha256: 135a91203150458ccaa2acc67b4b645e626b1f753d4aa0deda37b5ecc6fc35ba
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-072914-missiv/nv-26-072914-missiv.pdf
+- key: nv-26-072914-regelradet/nv-26-072914-regelradet.pdf
+  sha256: abc93fe07a7eac1c6bd85cae952c2207f0ebdced23d3d8e54856d4c7a58944e5
+  bytes: 250020
+  source_id: nv-26-072914-regelradet
+  redacted: true
+  original_sha256: 7db8b21be6915a923045c4e933b2376ed36e01979e8e4077db4351f84cc23ece
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-072914-regelradet/nv-26-072914-regelradet.pdf
 - key: nv-26-078676-autosvar/nv-26-078676-autosvar.pdf
   sha256: e9f3447c45eefbe8c48139f4b75d826b3e0d799b4377423a46893428ac74f056
   bytes: 142884
@@ -1455,6 +1476,30 @@
   sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
   bytes: 166854
   source_id: nv-26-047294-epost-handlaggare
+  redacted: false
+  privat: true
+- key: nv-26-072914-konsekvensutredning/nv-26-072914-konsekvensutredning.pdf
+  sha256: cbd064ea1fa18ad2b404e5f33226b61b25bd4fc98218472369a8aa22c5e51c24
+  bytes: 1453204
+  source_id: nv-26-072914-konsekvensutredning
+  redacted: false
+  privat: true
+- key: nv-26-072914-missiv/nv-26-072914-missiv.pdf
+  sha256: 135a91203150458ccaa2acc67b4b645e626b1f753d4aa0deda37b5ecc6fc35ba
+  bytes: 372572
+  source_id: nv-26-072914-missiv
+  redacted: false
+  privat: true
+- key: nv-26-072914-regelradet/nv-26-072914-regelradet.pdf
+  sha256: 7db8b21be6915a923045c4e933b2376ed36e01979e8e4077db4351f84cc23ece
+  bytes: 232427
+  source_id: nv-26-072914-regelradet
+  redacted: false
+  privat: true
+- key: nv-26-072914-remissvar-npa/nv-26-072914-remissvar-npa.pdf
+  sha256: 8db69d137036e0474281248a54ab9af494db2ff734ce053479f78b7673ba8246
+  bytes: 1645203
+  source_id: nv-26-072914-remissvar-npa
   redacted: false
   privat: true
 - key: nv-26-078676-autosvar/nv-26-078676-autosvar.pdf
