@@ -640,3 +640,11 @@
   sv: >-
     Två nya begäranden till Naturvårdsverket: handlingarna från tillsynen av NPA och TMR 2025 och de handlingar som nämns i svaret i NV-26-113396, och diariekort eller diarieutdrag för skrivelser, analyser och vägledningar om organisationernas avgifter från 2023 och framåt.
   sources: [nv-2026-12-04-begaran-tillsyn, nv-2026-12-04-begaran-skrivelser]
+
+- date: 2026-12-07
+  matter: "M 6211-26"
+  spar: [utlamnande]
+  typ: begaran
+  sv: >-
+    Heterodox AB begär tjänsteanteckningarna om överklagandet i NV-26-080803 och NV-26-047294, handlingen om överlämnandet till domstolen och diariekorten för de två ärendena.
+  sources: [nv-26-080803-begaran-2026-12-07]

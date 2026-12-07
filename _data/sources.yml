@@ -3820,3 +3820,20 @@
   terms: "© Crown copyright. Open Government Licence v3.0."
   public: true
   filed: false
+
+- id: nv-26-080803-begaran-2026-12-07
+  title: "Begäran om tjänsteanteckningarna, handling 0004 i NV-26-080803 och två diariekort"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: begäran
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-12-07
+  tid: "10.43"
+  sha256: "ed9016bca7bc8adbf1bede661d10f1edd090560e3c87235b02f857540c9efb11"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-12-07
