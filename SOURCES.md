@@ -942,6 +942,18 @@ it can be had.
 - **Terms** Allmän handling, bilaga till svaret den 2 december 2026.
 - **Status** filed in NV-26-113396
 
+## En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (M2021/02118), publicerad på regeringen.se
+
+- **id** `m2021-02118-promemoria-publicerad`
+- **Publisher** Regeringskansliet, Miljödepartementet
+- **Date** November 2021
+- **URL** <https://www.regeringen.se/contentassets/eb744946438f450dabfc46875e0920d6/promemoria-en-forbattrad-forpackningsinsamling--nya-roller-for-kommuner-och-producenter.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `0fe53189f3ea7e9911711ee90716bb0c39cd2bfc1befd59630489aa53a1f4275`
+- **Archived** <https://web.archive.org/web/20261207134003/https://www.regeringen.se/contentassets/eb744946438f450dabfc46875e0920d6/promemoria-en-forbattrad-forpackningsinsamling--nya-roller-for-kommuner-och-producenter.pdf>
+- **Terms** Departementspromemoria, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
 ## En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (M2021/02118)
 
 - **id** `m2021-02118-promemoria`
