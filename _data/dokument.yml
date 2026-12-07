@@ -1748,9 +1748,27 @@
   source_id: tmr-avtalsmall
   redacted: false
   privat: true
+- key: tmr-avtalsmall-bilaga-2/tmr-avtalsmall-bilaga-2.pdf
+  sha256: 150c22f9dedddc79b2169e08e14b2838cd77254c094426445eefae164d1870b5
+  bytes: 318685
+  source_id: tmr-avtalsmall-bilaga-2
+  redacted: false
+  privat: true
+- key: tmr-prislista-2026-01/tmr-prislista-2026-01.pdf
+  sha256: 0f274bf5929b7a3ce4a49a70e785768f35e3baf55366c58cbf0cf2e01f1a3d24
+  bytes: 180735
+  source_id: tmr-prislista-2026-01
+  redacted: false
+  privat: true
 - key: tmr-prislista-2026-08/tmr-prislista-2026-08.pdf
   sha256: 42d51f9a6b4e4b300ab54e7c862219ea6279f6a4a64fc2bdbb469c9d709ddd93
   bytes: 169374
   source_id: tmr-prislista-2026-08
+  redacted: false
+  privat: true
+- key: tmr-prislista-2026-12/tmr-prislista-2026-12.pdf
+  sha256: dafbbfd1f53f162ad4bfb092ca152e8daa275c5bf1610ad5be0a11a5424898fc
+  bytes: 180071
+  source_id: tmr-prislista-2026-12
   redacted: false
   privat: true

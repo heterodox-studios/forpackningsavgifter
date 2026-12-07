@@ -101,7 +101,7 @@
   retrieved: 2026-12-04
   sha256: "42d51f9a6b4e4b300ab54e7c862219ea6279f6a4a64fc2bdbb469c9d709ddd93"
   wayback: "https://web.archive.org/web/20261204131350/https://tmr.se/wp-content/uploads/2026/08/TMR_PRISLISTA_SE.pdf"
-  terms: "© TMR. Citeras och arkiveras, sprids inte vidare."
+  terms: "© TMR. Citeras och arkiveras, sprids inte vidare. Den 7 december 2026 visade adressen en senare version, som återges separat."
   public: true
   filed: false
 
@@ -122,6 +122,36 @@
   matter: "M 6211-26"
   filed_on: 2026-07-21
   bilaga: H
+
+- id: tmr-prislista-2026-01
+  title: "PRISLISTA – avgifter fr.o.m. 2026-01-01"
+  publisher: "TMR"
+  upphov: foretag
+  kind: prislista
+  omfattning: urval
+  url: "https://tmr.se/wp-content/uploads/2025/12/PRISLISTA_20260101_SE.pdf"
+  retrieved: 2026-07-16
+  sha256: "0f274bf5929b7a3ce4a49a70e785768f35e3baf55366c58cbf0cf2e01f1a3d24"
+  wayback: "https://web.archive.org/web/20260209055231/https://tmr.se/wp-content/uploads/2025/12/PRISLISTA_20260101_SE.pdf"
+  terms: "© TMR. Citeras och arkiveras, sprids inte vidare. Ingiven som bilaga i mål M 6211-26 (aktbilaga 17). Den arkiverade versionen från februari 2026 är identisk med den ingivna. Den 7 december 2026 visade adressen en senare prislista."
+  public: true
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-21
+
+- id: tmr-prislista-2026-12
+  title: "PRISLISTA – avgifter fr.o.m. 2026-01-01 och 2027-01-01 (version skapad 5 december 2026)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: prislista
+  omfattning: urval
+  url: "https://tmr.se/wp-content/uploads/2026/08/TMR_PRISLISTA_SE.pdf"
+  retrieved: 2026-12-07
+  sha256: "dafbbfd1f53f162ad4bfb092ca152e8daa275c5bf1610ad5be0a11a5424898fc"
+  wayback: "https://web.archive.org/web/20261207182139/https://tmr.se/wp-content/uploads/2026/08/TMR_PRISLISTA_SE.pdf"
+  terms: "© TMR. Citeras och arkiveras, sprids inte vidare. Samma fil låg den 7 december 2026 också på adressen till prislistan gällande 2026-01-01. Filen anger att den skapades den 5 december 2026; när den publicerades framgår inte."
+  public: true
+  filed: false
 
 - id: nv-producentansvarsorganisationer
   title: "Producentansvarsorganisationer för förpackningar"
@@ -380,6 +410,21 @@
   terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
   public: true
   filed: false
+
+- id: tmr-avtalsmall-bilaga-2
+  hela_handlingen: "Ingiven som bilaga R2 i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
+  title: "Bilaga 2 till avtalsmallen: PRISLISTA – avgifter fr.o.m. 2027-01-01"
+  publisher: "TMR"
+  upphov: foretag
+  kind: prislista
+  omfattning: urval
+  sha256: "150c22f9dedddc79b2169e08e14b2838cd77254c094426445eefae164d1870b5"
+  terms: "© TMR. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: R2
 
 - id: npa-anslutningsavtal
   hela_handlingen: "Ingiven som bilaga O i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
