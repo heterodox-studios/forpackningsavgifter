@@ -11,7 +11,7 @@ layout: default
   {%- assign entries = site.data.tidslinje | where: "matter", m -%}
   {%- if entries.size > 0 %}
   <h2 id="tidslinje">Tidslinje</h2>
-  <p class="muted">Äldst först.</p>
+  <p class="muted">Äldst först. Tidslinjen bygger på de handlingar som finns här. Det som inte framgår av dem finns inte med.</p>
   <ol class="tidslinje">
   {%- for e in entries -%}
     {%- assign typ = e.typ -%}
