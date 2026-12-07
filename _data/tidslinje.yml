@@ -641,6 +641,14 @@
     Två nya begäranden till Naturvårdsverket: handlingarna från tillsynen av NPA och TMR 2025 och de handlingar som nämns i svaret i NV-26-113396, och diariekort eller diarieutdrag för skrivelser, analyser och vägledningar om organisationernas avgifter från 2023 och framåt.
   sources: [nv-2026-12-04-begaran-tillsyn, nv-2026-12-04-begaran-skrivelser]
 
+- date: 2026-12-04
+  matter: "NV-26-113396"
+  spar: [bedomning, npa, tmr, arsavgift, grona-punkten, lagsta]
+  typ: handling
+  sv: >-
+    Heterodox AB skriver till de två handläggarna, vid Naturvårdsverket och Regeringskansliet, vars e-postväxling om avgiftsmodeller för mikroföretag lämnades ut i ärendet. Brevet redovisar Heterodox AB:s syn på fasta avgifter och minsta debiteringar och kompletterar NPA:s och TMR:s svar den 29 augusti med uppgifter om årsavgift, Gröna Punkten-licens och lägsta avgift.
+  sources: [nv-26-113396-brev-avgiftsmodeller]
+
 - date: 2026-12-07
   matter: "M 6211-26"
   spar: [utlamnande]

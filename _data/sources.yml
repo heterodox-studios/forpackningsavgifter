@@ -1674,6 +1674,23 @@
   matter: "NV-26-113396"
   filed_on: 2026-12-04
 
+- id: nv-26-113396-brev-avgiftsmodeller
+  title: "Avgiftsmodeller för små producenter – synpunkter och några uppgifter"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket och Regeringskansliet, Klimat- och näringslivsdepartementet"
+  date: 2026-12-04
+  tid: "11.47"
+  sha256: "f768de479232157ad0c4fc214b3ed0c682c98aac5cc5ebb409cf62a0460b2adf"
+  terms: "E-post till två handläggare, en vid Naturvårdsverket och en vid Regeringskansliet, vars e-postväxling lämnades ut i NV-26-113396."
+  public: false
+  filed: true
+  matter: "NV-26-113396"
+  filed_on: 2026-12-04
+
 # --- NV-26-084512: upplysning i ärendet om PiW:s ansökan
 
 - id: nv-26-084512-upplysning

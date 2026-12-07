@@ -743,6 +743,13 @@
   redacted: false
   original_sha256: f5558a9ceff40d42e6f85ef625d7a2dd9043982d07c094eb178324c421623dd1
   url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-113396-begaran/nv-26-113396-begaran.pdf
+- key: nv-26-113396-brev-avgiftsmodeller/nv-26-113396-brev-avgiftsmodeller.pdf
+  sha256: 4e34a804c6869a4fc7941f81d2357368a05a9f2879b95b77c66a32e4ca741061
+  bytes: 70624
+  source_id: nv-26-113396-brev-avgiftsmodeller
+  redacted: false
+  original_sha256: f768de479232157ad0c4fc214b3ed0c682c98aac5cc5ebb409cf62a0460b2adf
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-113396-brev-avgiftsmodeller/nv-26-113396-brev-avgiftsmodeller.pdf
 - key: nv-26-113396-epost-npa/nv-26-113396-epost-npa.pdf
   sha256: bbbc0efa547858a8ba3aee95b7222f0f41369bf1948a9cc57d0ef8f93620c24a
   bytes: 117691
@@ -1606,6 +1613,12 @@
   sha256: f5558a9ceff40d42e6f85ef625d7a2dd9043982d07c094eb178324c421623dd1
   bytes: 73105
   source_id: nv-26-113396-begaran
+  redacted: false
+  privat: true
+- key: nv-26-113396-brev-avgiftsmodeller/nv-26-113396-brev-avgiftsmodeller.pdf
+  sha256: f768de479232157ad0c4fc214b3ed0c682c98aac5cc5ebb409cf62a0460b2adf
+  bytes: 71652
+  source_id: nv-26-113396-brev-avgiftsmodeller
   redacted: false
   privat: true
 - key: nv-26-113396-epost-npa/nv-26-113396-epost-npa.pdf
