@@ -105,6 +105,24 @@
   public: true
   filed: false
 
+- id: nv-fordjupat-stod
+  title: "Fördjupat stöd till företag med producentansvar"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: webbsida
+  omfattning: urval
+  lydelse: "granskad 22 januari 2025"
+  url: "https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/stod-till-foretag-med-producentansvar/fordjupat-stod-till-forpackningsproducenter/"
+  retrieved: 2026-07-16
+  sha256: "503b4ed000db10fefe0b242db46b5c0757fe42acfa4e7187ef4692bf4b21e775"
+  wayback: "https://web.archive.org/web/20250910081309/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/stod-till-foretag-med-producentansvar/fordjupat-stod-till-forpackningsproducenter/"
+  terms: "© Naturvårdsverket. Citeras och arkiveras. Utskrift den 16 juli 2026, ingiven som bilaga H i mål M 6211-26. Sidan svarar inte längre på sin adress (december 2026); den arkiverade versionen från september 2025 har samma granskningsdatum."
+  public: true
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-21
+  bilaga: H
+
 - id: nv-producentansvarsorganisationer
   title: "Producentansvarsorganisationer för förpackningar"
   publisher: "Naturvårdsverket"
