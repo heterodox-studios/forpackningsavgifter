@@ -291,6 +291,17 @@ class CheckPublishableTest < Minitest::Test
     assert ok, out
   end
 
+  # A statute with extracts says which wording they quote.
+  def test_statute_extracts_need_lydelse
+    src = "- id: f1\n  title: F\n  publisher: P\n  terms: Fri\n  upphov: lagstiftare\n  kind: förordning\n  omfattning: urval\n  public: false\n"
+    ex = "- id: u01\n  sida: \"1 §\"\n  sammanhang: \"S.\"\n  amnen: [avgiftssattning]\n  text: |-\n    Text.\n"
+    files = { "_data/sources.yml" => src, "_data/amnen.yml" => "- id: avgiftssattning\n  namn: A\n", "_data/utdrag/f1.yml" => ex }
+    _, out = run_check(files)
+    assert_match(/no `lydelse`/, out)
+    _, out = run_check(files.merge("_data/sources.yml" => src + "  lydelse: \"t.o.m. SFS 2026:1\"\n"))
+    refute_match(/no `lydelse`/, out)
+  end
+
   # Every filed source has a stored copy, public or private.
   def test_filed_source_without_copy_fails
     filed = PUBLIC + "  filed: true\n  matter: \"X\"\n  filed_on: 2026-12-04\n"

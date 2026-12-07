@@ -465,6 +465,11 @@ Dir.glob(File.join(ROOT, "_data", "utdrag", "*.yml")).sort.each do |path|
   sid   = File.basename(path, ".yml")
   label = rel(path)
   err "#{label}: no source '#{sid}' in _data/sources.yml." unless sources.key?(sid)
+  # Protects: dating a quote. A statute is quoted in its current wording, not
+  # as issued, so a statute with extracts must say which wording that is.
+  if %w[förordning lag direktiv].include?(sources.dig(sid, "kind").to_s) && sources.dig(sid, "lydelse").to_s.empty?
+    err "#{label}: '#{sid}' is a #{sources.dig(sid, 'kind')} with extracts but no `lydelse` (e.g. \"t.o.m. SFS 2026:1462\")."
+  end
   list = load_yaml(path) || []
   ids  = list.map { |u| u["id"].to_s }
   list.each_with_index do |u, i|
