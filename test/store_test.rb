@@ -118,7 +118,7 @@ class StoreTest < Minitest::Test
   # --- the check's rules on _data/dokument.yml
 
   SOURCES = "- id: f1\n  title: T\n  publisher: P\n  terms: T\n  upphov: foretag\n  omfattning: urval\n" \
-            "  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'a' * 64}\n"
+            "  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'a' * 64}\n  hela_handlingen: Hos domstolen.\n"
 
   def check(dokument)
     Dir.mktmpdir do |dir|

@@ -125,7 +125,7 @@ class CheckPublishableTest < Minitest::Test
   # ---------------------------------------------------------------- extracts
 
   SOURCE = "- id: s1\n  title: T\n  publisher: P\n  terms: Fri\n  upphov: myndighet\n  omfattning: urval\n" \
-           "  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'a' * 64}\n"
+           "  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'a' * 64}\n  hela_handlingen: Hos domstolen.\n"
   AMNEN = "- id: avgift\n  namn: Avgift\n"
 
   def extract(id, amne = "avgift", extra = "")
@@ -370,6 +370,20 @@ class CheckPublishableTest < Minitest::Test
     assert ok, out
   end
 
+# utelamnad marks a row for one of our own filings that the topic rule leaves out.
+def test_register_left_out_row_passes
+  ok, out = run_check(register("[s1, utelamnad]"))
+  assert ok, out
+end
+
+# A selection must be checkable: a source with no public copy, no url and not
+# on request says where the whole document can be had.
+def test_source_without_way_to_whole_document_fails
+  ok, out = run_check(reference(extract("u01")).merge("_data/sources.yml" => SOURCE.sub("  hela_handlingen: Hos domstolen.\n", "")))
+  refute ok
+  assert_match(/'s1' cannot be downloaded here and is not online; add hela_handlingen/, out)
+end
+
   def test_register_links_wrong_length_fail
     ok, out = run_check(register("[s1]"))
     refute ok
@@ -384,7 +398,7 @@ class CheckPublishableTest < Minitest::Test
 
   # begard:<id> marks a row asked for and not yet received; <id> is the request.
   REQUEST = "\n- id: b1\n  title: B\n  publisher: P\n  terms: Fri\n  upphov: egen\n  kind: begäran\n" \
-            "  omfattning: hel\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'b' * 64}\n"
+            "  omfattning: hel\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'b' * 64}\n  hela_handlingen: Hos domstolen.\n"
 
   def test_register_requested_row_passes
     files = register("[s1, \"begard:b1\"]")
@@ -442,7 +456,7 @@ class CheckPublishableTest < Minitest::Test
 
   WITHHELD = "  utlamnande: inte-utlamnad\n  grund: \"30 kap. 23 § OSL\"\n  utlamnande_kalla: s1\n" \
              "  kand_genom: [s1]\n  date: 2026-01-01\n"
-  MASKED = "  omfattning: urval\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'b' * 64}\n" \
+  MASKED = "  omfattning: urval\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'b' * 64}\n  hela_handlingen: Hos verket.\n" \
            "  utlamnande: maskad\n  grund: \"30 kap. 23 § OSL\"\n  utlamnande_kalla: s1\n"
 
   def release_files(extra)
