@@ -148,6 +148,36 @@
   public: true
   filed: false
 
+- id: regeringsformen-1974-152
+  title: "Kungörelse (1974:152) om beslutad ny regeringsform"
+  publisher: "Justitiedepartementet"
+  upphov: lagstiftare
+  kind: grundlag
+  omfattning: urval
+  date: 1974-02-28
+  lydelse: "t.o.m. SFS 2026:1895"
+  url: "https://rkrattsbaser.gov.se/sfst?bet=1974:152"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207133058/https://rkrattsbaser.gov.se/sfst?bet=1974:152"
+  terms: "Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
+- id: forordning-2021-1002
+  title: "Förordning (2021:1002) om nedskräpningsavgifter"
+  publisher: "Klimat- och näringslivsdepartementet"
+  upphov: lagstiftare
+  kind: förordning
+  omfattning: urval
+  date: 2021-11-03
+  lydelse: "t.o.m. SFS 2026:1464"
+  url: "https://rkrattsbaser.gov.se/sfst?bet=2021:1002"
+  retrieved: 2026-12-07
+  wayback: "https://web.archive.org/web/20261207133125/https://rkrattsbaser.gov.se/sfst?bet=2021:1002"
+  terms: "Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
 - id: miljobalken-1998-808
   title: "Miljöbalk (1998:808)"
   publisher: "Klimat- och näringslivsdepartementet"

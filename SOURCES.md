@@ -95,6 +95,28 @@ it can be had.
 - **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 
+## Kungörelse (1974:152) om beslutad ny regeringsform
+
+- **id** `regeringsformen-1974-152`
+- **Publisher** Justitiedepartementet
+- **Date** 1974-02-28
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=1974:152>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207133058/https://rkrattsbaser.gov.se/sfst?bet=1974:152>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Förordning (2021:1002) om nedskräpningsavgifter
+
+- **id** `forordning-2021-1002`
+- **Publisher** Klimat- och näringslivsdepartementet
+- **Date** 2021-11-03
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=2021:1002>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207133125/https://rkrattsbaser.gov.se/sfst?bet=2021:1002>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
 ## Miljöbalk (1998:808)
 
 - **id** `miljobalken-1998-808`
