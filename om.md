@@ -42,7 +42,7 @@ Handlingar från myndigheter och domstolar, och Heterodox AB:s egna handlingar, 
 
 Den som skriver i sin yrkesroll står med namn i de återgivna handlingarna. I webbplatsens egna texter beskrivs de efter roll. Maskeringen tar bort texten, den täcker den inte bara. Varje fil kontrolleras automatiskt efteråt.
 
-Våra maskeringar är magentafärgade fält, märkta ”maskerat” där fältet är stort nog. Svarta fält och andra markeringar fanns redan i handlingen när den lämnades ut eller togs emot.
+Våra maskeringar är magentafärgade fält, märkta ”maskerat” där fältet är stort nog. Svarta fält och andra markeringar fanns redan i handlingen när den lämnades ut eller togs emot. I utdragen på webbplatsen visas text som myndigheten har maskerat som ett svart fält märkt ”maskerat”. Där vi har utelämnat något inom ett utdrag står […].
 
 ### Om något bör tas bort
 

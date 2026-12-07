@@ -153,6 +153,12 @@ details.hash .hash-hel { font-size: 0.8rem; word-break: break-all; }
 .sammanhang { color: var(--muted); font-size: 0.95rem; margin: 0.2rem 0; }
 .anmarkning { font-size: 0.95rem; border-left: 3px solid var(--muted); padding-left: 0.6rem; margin: 0.4rem 0; }
 .anmarkning .etikett { font-weight: 600; }
+/* An authority's masking inside an extract, written [maskerat] in the data.
+   Drawn as the black box it is in the document; the brackets stay in the
+   text for copying and screen readers. Ours are magenta, and only in PDFs. */
+.nv-mask { background: #000; color: #fff; padding: 0 0.4em; font-size: 0.8em; letter-spacing: 0.03em; border-radius: 1px; white-space: nowrap; }
+@media (prefers-color-scheme: dark) { .nv-mask { outline: 1px solid var(--muted); } }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .tabell .tillagd { font-style: italic; border-left: 2px solid var(--muted); }
 .citat { margin: 0.5rem 0; padding: 0.5rem 1rem; border-left: 4px solid var(--raspberry); background: var(--pink-bg); }
 .citat p { margin: 0.4rem 0; }

@@ -4,11 +4,11 @@
   amnen: [avgiftssattning, provning-och-tillsyn]
   text: |-
     5 kap. 2 § punkt 3 – betalflöden
-    […]
-    - Tydlig redogörelse för hur ni avser att fakturera era anslutna producenter […]
-    - Beskrivning av […]
-    - Uppgifter om vilka avgifts- och faktureringsrutiner som ska tillämpas […]
-  anmarkning: "Handlingen gäller PiW:s ansökan i stort; här återges bara de avsnitt som rör avgifterna. Naturvårdsverket har maskat delar av texten; maskerade partier återges som […]."
+    [maskerat]
+    - Tydlig redogörelse för hur ni avser att fakturera era anslutna producenter [maskerat]
+    - Beskrivning av [maskerat]
+    - Uppgifter om vilka avgifts- och faktureringsrutiner som ska tillämpas [maskerat]
+  anmarkning: "Handlingen gäller PiW:s ansökan i stort; här återges bara de avsnitt som rör avgifterna. Naturvårdsverket har maskat delar av texten."
 
 - id: u02
   sida: "6–7"
@@ -16,10 +16,10 @@
   amnen: [avgiftssattning, provning-och-tillsyn]
   text: |-
     5 kap. 12 § punkt 1 intern kontroll av ersättning/avgiftsuttag
-    […]
+    [maskerat]
     - Beskrivning av onboardinprocess för nya producenter.
-    - Instruktioner och stöd ni avser att ge producenterna för att säkerställa att de rapporterar korrekta uppgifter. Detta inkluderar exempelvis vägledning om hur producenten ska fastställa vikten av de förpackningar som producenten släppt ut på marknaden och hur förpackningar ska klassificeras i rätt materialkategori samt […]
-  anmarkning: "Maskerade partier återges som […]."
+    - Instruktioner och stöd ni avser att ge producenterna för att säkerställa att de rapporterar korrekta uppgifter. Detta inkluderar exempelvis vägledning om hur producenten ska fastställa vikten av de förpackningar som producenten släppt ut på marknaden och hur förpackningar ska klassificeras i rätt materialkategori samt [maskerat]
+  anmarkning: "Naturvårdsverket har maskat delar av avsnittet."
 
 - id: u03
   sida: "7"
@@ -27,6 +27,6 @@
   amnen: [differentiering, provning-och-tillsyn]
   text: |-
     5 kap. 30 § materialåtervinningsbarhet vid bestämmande av förpackningsavgift
-    […]
+    [maskerat]
     Ni ombeds att ge exempel på förpackningar som kommer att klassificeras i de olika nivåerna.
-  anmarkning: "Maskerade partier återges som […]."
+  anmarkning: "Naturvårdsverket har maskat delar av avsnittet."
