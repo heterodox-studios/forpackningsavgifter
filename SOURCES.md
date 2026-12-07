@@ -17,7 +17,7 @@ it can be had.
 - **URL** <https://rkrattsbaser.gov.se/sfst?bet=2022%3A1274>
 - **Retrieved** 2026-12-04
 - **Archived** <https://web.archive.org/web/20261204180453/https://rkrattsbaser.gov.se/sfst?bet=2022%3A1274>
-- **Terms** Författningstext, fri att återge (1 kap. 1 § upphovsrättslagen 1960:729)
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 
 ## Europaparlamentets och rådets direktiv 2008/98/EG om avfall (konsoliderad)
@@ -81,7 +81,7 @@ it can be had.
 - **URL** <https://rkrattsbaser.gov.se/sfst?bet=1998:940>
 - **Retrieved** 2026-12-04
 - **Archived** <https://web.archive.org/web/20261204180520/https://rkrattsbaser.gov.se/sfst?bet=1998:940>
-- **Terms** Författningstext, fri att återge (1 kap. 1 § upphovsrättslagen 1960:729)
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 
 ## Förordning (2012:259) om miljösanktionsavgifter
@@ -92,7 +92,7 @@ it can be had.
 - **URL** <https://rkrattsbaser.gov.se/sfst?bet=2012:259>
 - **Retrieved** 2026-12-04
 - **Archived** <https://web.archive.org/web/20261204180546/https://rkrattsbaser.gov.se/sfst?bet=2012:259>
-- **Terms** Författningstext, fri att återge (1 kap. 1 § upphovsrättslagen 1960:729)
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 
 ## Förpackningsavgifter, version 20260608-01
