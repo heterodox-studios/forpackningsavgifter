@@ -95,7 +95,7 @@
   typ: handling
   sv: >-
     Naturvårdsverket bekräftar att begäran om tillsyn har kommit in och anger ärendenummer och handläggare.
-  sources: [nv-26-047294-epost-handlaggare]
+  sources: [nv-26-047294-epost-handlaggare-01]
 
 - date: 2026-05-21
   matter: "NV-26-022147"
@@ -119,7 +119,7 @@
   typ: handling
   sv: >-
     På en fråga om läget svarar handläggaren att ärendet ligger för bedömning hos jurist.
-  sources: [nv-26-047294-epost-handlaggare]
+  sources: [nv-26-047294-epost-handlaggare-02, nv-26-047294-epost-handlaggare-03]
 
 - date: 2026-07-03
   matter: "NV-26-047294"
@@ -143,7 +143,7 @@
   typ: handling
   sv: >-
     Naturvårdsverket lämnar ut diariekortet för NV-26-047294. Dagen efter uppger verket att det finns intern e-post mellan handläggare och jurist, och att den inte bedöms vara allmänna handlingar.
-  sources: [nv-26-078676-utlamnande]
+  sources: [nv-26-078676-utlamnande-01, nv-26-078676-utlamnande-02]
 
 - date: 2026-07-08
   matter: "NV-26-078676"
@@ -151,7 +151,7 @@
   typ: begaran
   sv: >-
     Förtydligad begäran om samma handlingar.
-  sources: [nv-26-078676-forfragan, nv-26-078676-oversandande]
+  sources: [nv-26-078676-forfragan-02, nv-26-078676-oversandande]
 
 - date: 2026-07-09
   matter: "NV-26-078676"
@@ -215,7 +215,7 @@
   typ: handling
   sv: >-
     Naturvårdsverket lämnar ut TMR:s ansökan, en komplettering, bilageförteckningen, beslutet om godkännande och diariekortet, delvis maskade. Övriga kompletteringar och bilagor om avgifterna bedöms omfattas av sekretess i sin helhet.
-  sources: [nv-02952-23-ansokan, nv-02952-23-komplettering-2023-06-12, nv-02952-23-bilageforteckning, nv-02952-23-beslut, nv-02952-23-diariekort, nv-26-080838-epost]
+  sources: [nv-02952-23-ansokan, nv-02952-23-komplettering-2023-06-12, nv-02952-23-bilageforteckning, nv-02952-23-beslut, nv-02952-23-diariekort, nv-26-080838-epost-01]
 
 - date: 2026-07-22
   matter: "NV-26-080840"
@@ -247,7 +247,7 @@
   typ: begaran
   sv: >-
     Heterodox AB frågar om underlaget till TMR:s godkännande visar att TMR tar ut någon avgift som helt eller delvis inte beror på mängden förpackningar.
-  sources: [nv-26-080838-epost]
+  sources: [nv-26-080838-epost-02]
 
 - date: 2026-07-27
   matter: "NV-26-080838"
@@ -255,7 +255,7 @@
   typ: handling
   sv: >-
     Naturvårdsverket svarar nej på frågan om underlaget till TMR:s godkännande visar någon avgift som inte beror på mängden.
-  sources: [nv-26-080838-epost]
+  sources: [nv-26-080838-epost-05]
 
 - date: 2026-07-27
   matter: "NV-26-080836"
@@ -271,7 +271,7 @@
   typ: handling
   sv: >-
     Naturvårdsverket lämnar ut ansökan, bilagorna, begäran om komplettering och diariekortet. Kompletteringen sekretessprövas först.
-  sources: [nv-26-022147-epost-2026-07, nv-26-022147-diariekort-2026-07-27, piw-ansokan-2026-03-24, piw-inskick-2026-03-24, nv-26-022147-kompletteringsbegaran]
+  sources: [nv-26-022147-epost-2026-07-01, nv-26-022147-epost-2026-07-07, nv-26-022147-diariekort-2026-07-27, piw-ansokan-2026-03-24, piw-inskick-2026-03-24, nv-26-022147-kompletteringsbegaran]
 
 - date: 2026-07-29
   matter: "NV-26-080836"
@@ -303,7 +303,7 @@
   typ: begaran
   sv: >-
     Upplysning om det rättsliga läget kring volymoberoende avgiftskomponenter ges in i den pågående prövningen av PiW:s ansökan, med kvantitativ bilaga.
-  sources: [nv-26-084512-upplysning, nv-26-084512-bilaga, nv-26-084512-epost-inlamnande]
+  sources: [nv-26-084512-upplysning, nv-26-084512-bilaga, nv-26-084512-epost-inlamnande-01]
 
 - date: 2026-08-12
   matter: "—"
@@ -319,7 +319,7 @@
   typ: handling
   sv: >-
     Skrivelsen har registrerats som ett eget ärende i stället för att läggas i ansökningsakten.
-  sources: [nv-26-084512-diariekort-2026-08-17, nv-26-084512-epost-inlamnande]
+  sources: [nv-26-084512-diariekort-2026-08-17, nv-26-084512-epost-inlamnande-03]
 
 - date: 2026-08-28
   matter: "NV-26-084512"
@@ -327,7 +327,7 @@
   typ: handling
   sv: >-
     Naturvårdsverket svarar att skrivelsen inte läggs upp i ansökningsärendet NV-26-022147 och inte kommuniceras med sökanden. Verket hänvisar till sitt utredningsansvar enligt 23 § förvaltningslagen.
-  sources: [nv-26-084512-epost]
+  sources: [nv-26-084512-epost-02]
 
 - date: 2026-08-28
   matter: "NV-26-022147"
@@ -351,7 +351,7 @@
   typ: begaran
   sv: >-
     Svar till handläggaren om skrivelsens placering, med tre frågor och en synpunkt enligt 23 § och 26 § förvaltningslagen.
-  sources: [nv-26-084512-epost]
+  sources: [nv-26-084512-epost-03]
 
 - date: 2026-09-03
   matter: "Joining a PRO"
@@ -367,7 +367,7 @@
   typ: handling
   sv: >-
     Enhetschefen bekräftar att skrivelsen kommit fram och utlovar återkoppling. Ingen av de tre frågorna besvaras.
-  sources: [nv-26-084512-epost]
+  sources: [nv-26-084512-epost-04]
 
 - date: 2026-09-07
   matter: "Joining a PRO"
@@ -375,7 +375,7 @@
   typ: begaran
   sv: >-
     Frågor till NPA före undertecknande: proportionering, avtalstid, och om Gröna Punkten kan väljas bort.
-  sources: [npa-producentservice-2026-09]
+  sources: [npa-producentservice-2026-09-03]
 
 - date: 2026-09-07
   matter: "—"
@@ -399,7 +399,7 @@
   typ: begaran
   sv: >-
     Rättelsenotis skickas in: bilagans siffror ligger lågt, eftersom den lägsta debiteringen om 500 kr inte var känd när den skrevs.
-  sources: [nv-26-084512-epost-rattelse]
+  sources: [nv-26-084512-epost-rattelse-08]
 
 - date: 2026-09-11
   matter: "NV-26-084512"
@@ -407,7 +407,7 @@
   typ: handling
   sv: >-
     Enhetschefen svarar på frågorna: skrivelsen ingår inte i underlaget för prövningen, och ingen hänvisning till den finns i NV-26-022147. Verket står fast vid sin bedömning av utredningsansvaret. Samma dag bekräftar handläggaren rättelsenotisen.
-  sources: [nv-26-084512-epost, nv-26-084512-epost-rattelse]
+  sources: [nv-26-084512-epost-05, nv-26-084512-epost-rattelse-09]
 
 - date: 2026-09-11
   matter: "M 6211-26"
@@ -415,7 +415,7 @@
   typ: handling
   sv: >-
     Domstolens föredragande jurist ber om telefonkontakt i målet. Samtalet hålls samma dag.
-  sources: [m-6211-26-epost-2026-09-11]
+  sources: [m-6211-26-epost-2026-09-11-01, m-6211-26-epost-2026-09-11-02]
 
 - date: 2026-09-15
   matter: "M 6211-26"
@@ -431,7 +431,7 @@
   typ: begaran
   sv: >-
     Heterodox AB begär beslut i NV-26-084512 om att skrivelsen ska ingå i underlaget för prövningen i NV-26-022147, och ställer åtta frågor.
-  sources: [nv-26-084512-epost]
+  sources: [nv-26-084512-epost-06]
 
 - date: 2026-10-05
   matter: "NV-26-047294"
@@ -447,7 +447,7 @@
   typ: begaran
   sv: >-
     Påminnelse om begäran om beslut. Enhetschefen svarar samma dag att verket inte kan säga när ett eventuellt beslut kommer, eller om det kommer före eller efter beslutet om ansökan. Diariekortet begärs ut och lämnas ut samma dag.
-  sources: [nv-26-084512-epost, nv-26-084512-begaran-diariekort, nv-26-084512-diariekort-2026-10-05]
+  sources: [nv-26-084512-epost-07, nv-26-084512-epost-08, nv-26-084512-begaran-diariekort, nv-26-084512-diariekort-2026-10-05]
 
 - date: 2026-10-05
   matter: "NV-26-022147"
@@ -463,7 +463,7 @@
   typ: begaran
   sv: >-
     Heterodox AB begär diariekortet för NV-26-080803 och en förteckning över ärenden med samband med M 6211-26 eller NV-26-047294. Registrator skickar fyra diariekort samma dag och svarar dagen efter att inga fler ärenden har hittats.
-  sources: [nv-26-080803-begaran-2026-10-05, nv-26-080803-diariekort-2026-10-05, nv-26-080803-registrator-2026-10, nv-26-084512-registrator-2026-10-06]
+  sources: [nv-26-080803-begaran-2026-10-05, nv-26-080803-diariekort-2026-10-05, nv-26-080803-registrator-2026-10-01, nv-26-080803-registrator-2026-10-02, nv-26-084512-registrator-2026-10-06]
 
 - date: 2026-10-06
   matter: "NV-26-084512"
@@ -503,7 +503,7 @@
   typ: begaran
   sv: >-
     Heterodox AB frågar om Naturvårdsverket i NV-26-022147 prövade om sökanden kan antas uppfylla 5 kap. 5 och 6 §§ förordningen (2022:1274), och om någon av dem var ett skäl till avslaget.
-  sources: [nv-26-084512-epost]
+  sources: [nv-26-084512-epost-09]
 
 - date: 2026-11-17
   matter: "NV-26-084512"
@@ -519,7 +519,7 @@
   typ: handling
   sv: >-
     På en fråga om målets status svarar domstolen att målet är under beredning.
-  sources: [m-6211-26-status-2026-11-18, m-6211-26-dagboksblad-2026-11-18]
+  sources: [m-6211-26-status-2026-11-18-01, m-6211-26-status-2026-11-18-02, m-6211-26-dagboksblad-2026-11-18]
 
 - date: 2026-11-19
   matter: "NV-26-113396"

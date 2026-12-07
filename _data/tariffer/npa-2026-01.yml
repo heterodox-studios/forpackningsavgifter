@@ -41,7 +41,7 @@ fasta_avgifter:
   namn: Årsavgift, utan licens för Gröna Punkten
   kr_per_ar: 2000
   valfri: false
-  utdrag: npa-producentservice-2026-09#u04
+  utdrag: npa-producentservice-2026-09-04#u01
 - id: licens_grona_punkten
   namn: Licens för Gröna Punkten, ingår i årsavgiften
   kr_per_ar: 500

@@ -161,6 +161,54 @@ it can be had.
 - **Terms** Svar från NPA:s producentservice. Citeras, sprids inte vidare.
 - **Status** filed in M 6211-26
 
+## Fråga till NPA om anslutningsavtalet inför anslutning
+
+- **id** `npa-producentservice-2026-09-01`
+- **Publisher** Heterodox AB
+- **Date** 2026-08-31
+- **Terms** E-post till NPA.
+- **Status** 
+
+## Svar om var anslutningsavtalet och villkoren finns
+
+- **id** `npa-producentservice-2026-09-02`
+- **Publisher** NPA
+- **Date** 2026-09-02
+- **Terms** Svar från NPA:s producentservice. Citeras, sprids inte vidare.
+- **Status** 
+
+## Frågor om årsavgiften, avtalstiden och Gröna Punkten
+
+- **id** `npa-producentservice-2026-09-03`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-07
+- **Terms** E-post till NPA.
+- **Status** 
+
+## Svar om årsavgiften, avtalstiden och Gröna Punkten
+
+- **id** `npa-producentservice-2026-09-04`
+- **Publisher** NPA
+- **Date** 2026-09-08
+- **Terms** Svar från NPA:s producentservice. Citeras, sprids inte vidare.
+- **Status** 
+
+## Följdfråga om tillägg och uppsägning
+
+- **id** `npa-producentservice-2026-09-05`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-08
+- **Terms** E-post till NPA.
+- **Status** 
+
+## Svar om tillägg och uppsägningstid
+
+- **id** `npa-producentservice-2026-09-06`
+- **Publisher** NPA
+- **Date** 2026-09-08
+- **Terms** Svar från NPA:s producentservice. Citeras, sprids inte vidare.
+- **Status** 
+
 ## Frågor och svar från webbinarium om avgifter den 18 april 2024
 
 - **id** `npa-faq-webbinarium-2024`
@@ -219,6 +267,30 @@ it can be had.
 - **SHA-256** `8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153`
 - **Terms** Allmän handling, handlingarna 0002–0004 i ärendet. Tre meddelanden, 12 maj–8 juni 2026.
 - **Status** filed in NV-26-047294
+
+## Mottagningsbekräftelse med ärendenummer
+
+- **id** `nv-26-047294-epost-handlaggare-01`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-05-12
+- **Terms** Allmän handling.
+- **Status** 
+
+## Fråga om läget i ärendet
+
+- **id** `nv-26-047294-epost-handlaggare-02`
+- **Publisher** Heterodox AB
+- **Date** 2026-06-08
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Svar: ärendet ligger hos jurist
+
+- **id** `nv-26-047294-epost-handlaggare-03`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-06-08
+- **Terms** Allmän handling.
+- **Status** 
 
 ## E-post med beslut om avslut
 
@@ -318,6 +390,86 @@ it can be had.
 - **Terms** Allmänna handlingar. Tio meddelanden. Getts in som bilaga S i mål M 6211-26.
 - **Status** filed in NV-26-080836
 
+## Svar på begäran om handlingarna i NPA:s godkännandeärende
+
+- **id** `nv-26-080836-epost-01`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-22
+- **Terms** Allmän handling.
+- **Status** 
+
+## Följdfråga om NPA tar ut avgift som inte beror på mängden
+
+- **id** `nv-26-080836-epost-02`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-23
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Besked om att ansvarig handläggare svarar nästa vecka
+
+- **id** `nv-26-080836-epost-03`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-23
+- **Terms** Allmän handling.
+- **Status** 
+
+## Svar om att det går bra att återkomma nästa vecka
+
+- **id** `nv-26-080836-epost-04`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-23
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Svar på följdfrågan: ja
+
+- **id** `nv-26-080836-epost-05`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-27
+- **Terms** Allmän handling.
+- **Status** 
+
+## Begäran om de handlingar som visar avgiften
+
+- **id** `nv-26-080836-epost-06`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-29
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Besked om ny sekretessprövning
+
+- **id** `nv-26-080836-epost-07`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-30
+- **Terms** Allmän handling.
+- **Status** 
+
+## Svar om NPA:s årsavgift, med bilaga 4 efter ny sekretessprövning
+
+- **id** `nv-26-080836-epost-08`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-31
+- **Terms** Allmän handling.
+- **Status** 
+
+## Tack för svaret och förteckningen
+
+- **id** `nv-26-080836-epost-09`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-31
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Svar: ingen orsak
+
+- **id** `nv-26-080836-epost-10`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-31
+- **Terms** Allmän handling.
+- **Status** 
+
 ## Bilaga 4 till ansökan: NPA:s mall för anslutningsavtal med allmänna villkor, instruktioner, förpackningsavgifter och uppförandekod (2023-06-12, maskad)
 
 - **id** `nv-02916-23-bilaga-4`
@@ -387,6 +539,46 @@ it can be had.
 - **Terms** Allmänna handlingar. Fem meddelanden.
 - **Status** filed in NV-26-080838
 
+## Svar på begäran om handlingarna i TMR:s godkännandeärende
+
+- **id** `nv-26-080838-epost-01`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-22
+- **Terms** Allmän handling.
+- **Status** 
+
+## Följdfråga om TMR tar ut avgift som inte beror på mängden
+
+- **id** `nv-26-080838-epost-02`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-23
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Besked om att ansvarig handläggare svarar nästa vecka
+
+- **id** `nv-26-080838-epost-03`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-23
+- **Terms** Allmän handling.
+- **Status** 
+
+## Svar om att det går bra att återkomma nästa vecka
+
+- **id** `nv-26-080838-epost-04`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-23
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Svar på följdfrågan: nej
+
+- **id** `nv-26-080838-epost-05`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-27
+- **Terms** Allmän handling.
+- **Status** 
+
 ## Begäran om dagboksblad och fråga – ärende NV-26-047294
 
 - **id** `nv-26-078676-begaran`
@@ -414,6 +606,30 @@ it can be had.
 - **Terms** Allmänna handlingar. Tre meddelanden, 6–7 juli 2026.
 - **Status** filed in NV-26-078676
 
+## Diariekortet för NV-26-047294
+
+- **id** `nv-26-078676-utlamnande-01`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-06
+- **Terms** Allmän handling.
+- **Status** 
+
+## Besked om intern e-post mellan handläggare och jurist
+
+- **id** `nv-26-078676-utlamnande-02`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-06
+- **Terms** Allmän handling.
+- **Status** 
+
+## Begäran om den interna e-posten
+
+- **id** `nv-26-078676-utlamnande-03`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-07
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
 ## Gällande er begäran: förfrågan om begärans omfattning och förtydligad begäran
 
 - **id** `nv-26-078676-forfragan`
@@ -422,6 +638,22 @@ it can be had.
 - **SHA-256** `e1c8038673c12ae6a0f6a5f2bc071d913acfe4d0753d6ec46671f2884d8934ce`
 - **Terms** Allmänna handlingar. Två meddelanden, 7–8 juli 2026.
 - **Status** filed in NV-26-078676
+
+## Fråga om begärans omfattning
+
+- **id** `nv-26-078676-forfragan-01`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-07
+- **Terms** Allmän handling.
+- **Status** 
+
+## Förtydligad begäran: samtliga diarieförda handlingar
+
+- **id** `nv-26-078676-forfragan-02`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-08
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
 
 ## Översändande av diarieförda handlingar i NV-26-047294
 
@@ -593,6 +825,62 @@ it can be had.
 - **Terms** Allmänna handlingar. Sju meddelanden.
 - **Status** filed in NV-26-084512
 
+## Upplysningen ges in i NV-26-022147
+
+- **id** `nv-26-084512-epost-inlamnande-01`
+- **Publisher** Heterodox AB
+- **Date** 2026-08-06
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Fråga om var skrivelsen har registrerats
+
+- **id** `nv-26-084512-epost-inlamnande-02`
+- **Publisher** Heterodox AB
+- **Date** 2026-08-17
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Svar: skrivelsen är ett eget ärende
+
+- **id** `nv-26-084512-epost-inlamnande-03`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-08-17
+- **Terms** Allmän handling.
+- **Status** 
+
+## Två följdfrågor om hänvisningen och andra ärenden
+
+- **id** `nv-26-084512-epost-inlamnande-04`
+- **Publisher** Heterodox AB
+- **Date** 2026-08-17
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Påminnelse om de två följdfrågorna
+
+- **id** `nv-26-084512-epost-inlamnande-05`
+- **Publisher** Heterodox AB
+- **Date** 2026-08-24
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Besked om svar i början av veckan
+
+- **id** `nv-26-084512-epost-inlamnande-06`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-08-24
+- **Terms** Allmän handling.
+- **Status** 
+
+## Svar om andra ärenden som rör ansökan
+
+- **id** `nv-26-084512-epost-inlamnande-07`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-08-28
+- **Terms** Allmän handling.
+- **Status** 
+
 ## Diariekort NV-26-084512, 17 augusti 2026
 
 - **id** `nv-26-084512-diariekort-2026-08-17`
@@ -611,6 +899,22 @@ it can be had.
 - **Terms** Allmänna handlingar. Nio meddelanden.
 - **Status** filed in NV-26-084512
 
+## Rättelse till bilagan om avgifternas effekt
+
+- **id** `nv-26-084512-epost-rattelse-08`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-10
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Svar: rättelsen läggs in i ärendet
+
+- **id** `nv-26-084512-epost-rattelse-09`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-09-11
+- **Terms** Allmän handling.
+- **Status** 
+
 ## E-posttråd om skrivelsens placering och begäran om beslut, 17 augusti–9 november 2026
 
 - **id** `nv-26-084512-epost`
@@ -619,6 +923,78 @@ it can be had.
 - **SHA-256** `1e71e3fcc2c9bc2174f1182f8ce88563e5d81b218c9babd7a1080f295825bb82`
 - **Terms** Allmänna handlingar. Nio meddelanden; de tidigare utskrifterna av samma tråd ingår i denna.
 - **Status** filed in NV-26-084512
+
+## Frågor om vad som händer med skrivelsen
+
+- **id** `nv-26-084512-epost-01`
+- **Publisher** Heterodox AB
+- **Date** 2026-08-17
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Svar: skrivelsen läggs inte i ansökningsärendet
+
+- **id** `nv-26-084512-epost-02`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-08-28
+- **Terms** Allmän handling.
+- **Status** 
+
+## Tre frågor och en synpunkt på utredningsansvaret
+
+- **id** `nv-26-084512-epost-03`
+- **Publisher** Heterodox AB
+- **Date** 2026-08-31
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Bekräftelse att e-posten kommit fram
+
+- **id** `nv-26-084512-epost-04`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-09-04
+- **Terms** Allmän handling.
+- **Status** 
+
+## Svar på de tre frågorna
+
+- **id** `nv-26-084512-epost-05`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-09-11
+- **Terms** Allmän handling.
+- **Status** 
+
+## Begäran om beslut i NV-26-084512, och åtta frågor
+
+- **id** `nv-26-084512-epost-06`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-18
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Påminnelse om begäran om beslut
+
+- **id** `nv-26-084512-epost-07`
+- **Publisher** Heterodox AB
+- **Date** 2026-10-05
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Svar: tidpunkt för beslut kan inte anges
+
+- **id** `nv-26-084512-epost-08`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-05
+- **Terms** Allmän handling.
+- **Status** 
+
+## Tre frågor om vad som prövades i NV-26-022147
+
+- **id** `nv-26-084512-epost-09`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-09
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
 
 ## Begäran om diariekort för NV-26-084512
 
@@ -682,6 +1058,62 @@ it can be had.
 - **SHA-256** `13230566415069cfa4ec980b8d2f64fc7e77a45e748e391739eaa81d4dd77978`
 - **Terms** Allmänna handlingar. Sju meddelanden.
 - **Status** filed in NV-26-022147
+
+## Delutlämnande, och besked att kompletteringen sekretessprövas
+
+- **id** `nv-26-022147-epost-2026-07-01`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-27
+- **Terms** Allmän handling.
+- **Status** 
+
+## Fråga om bilaga 5
+
+- **id** `nv-26-022147-epost-2026-07-02`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-28
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Svar: bilaga 5 är en sida
+
+- **id** `nv-26-022147-epost-2026-07-03`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-28
+- **Terms** Allmän handling.
+- **Status** 
+
+## Fråga om vad ansökan bestod av
+
+- **id** `nv-26-022147-epost-2026-07-04`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-28
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Erbjudande att skicka samtliga bilagor
+
+- **id** `nv-26-022147-epost-2026-07-05`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-28
+- **Terms** Allmän handling.
+- **Status** 
+
+## Ja tack till samtliga bilagor
+
+- **id** `nv-26-022147-epost-2026-07-06`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-28
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Ansökan och bilagorna 1–5
+
+- **id** `nv-26-022147-epost-2026-07-07`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-07-28
+- **Terms** Allmän handling.
+- **Status** 
 
 ## Ansökan om godkännande som producentansvarsorganisation för förpackningar, PiW
 
@@ -979,6 +1411,22 @@ it can be had.
 - **Terms** Allmänna handlingar. Två meddelanden.
 - **Status** filed in M 6211-26
 
+## Domstolens föredragande ber om telefonkontakt
+
+- **id** `m-6211-26-epost-2026-09-11-01`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-09-11
+- **Terms** Allmän handling.
+- **Status** 
+
+## Tack efter telefonsamtalet
+
+- **id** `m-6211-26-epost-2026-09-11-02`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-11
+- **Terms** E-post till mark- och miljödomstolen.
+- **Status** 
+
 ## Skrivelse om producentfrågan och sakfrågan i mål M 6211-26
 
 - **id** `m-6211-26-skrivelse-2026-09-15`
@@ -996,6 +1444,38 @@ it can be had.
 - **SHA-256** `58fb3611ca82a0955fc2913919c1ec3be080cedf207d76300b31491c21138c27`
 - **Terms** Bilaga till skrivelsen den 15 september 2026. Innehåller ett företags svar; inga utdrag.
 - **Status** filed in M 6211-26
+
+## Fråga om vem som betalar förpackningsavgiften för en köpt låda
+
+- **id** `m-6211-26-bilaga-z-01`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-14
+- **Terms** E-post till PacsOn Öst AB.
+- **Status** 
+
+## Svar med hänvisning till Naturvårdsverkets webbplats
+
+- **id** `m-6211-26-bilaga-z-02`
+- **Publisher** PacsOn Öst AB
+- **Date** 2026-09-14
+- **Terms** Svar från ett företag. Citeras, sprids inte vidare.
+- **Status** 
+
+## Förtydligad fråga: ingår avgiften i priset?
+
+- **id** `m-6211-26-bilaga-z-03`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-14
+- **Terms** E-post till PacsOn Öst AB.
+- **Status** 
+
+## Svar: avgiften ingår inte i priset
+
+- **id** `m-6211-26-bilaga-z-04`
+- **Publisher** PacsOn Öst AB
+- **Date** 2026-09-14
+- **Terms** Svar från ett företag. Citeras, sprids inte vidare.
+- **Status** 
 
 ## Begäran om diariekort och förteckning över ärenden med samband med M 6211-26 eller NV-26-047294
 
@@ -1024,6 +1504,30 @@ it can be had.
 - **Terms** Allmänna handlingar. Tre meddelanden.
 - **Status** filed in M 6211-26
 
+## Fyra diariekort
+
+- **id** `nv-26-080803-registrator-2026-10-01`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-05
+- **Terms** Allmän handling.
+- **Status** 
+
+## Förteckningen saknas, och en fråga om handling 0008
+
+- **id** `nv-26-080803-registrator-2026-10-02`
+- **Publisher** Heterodox AB
+- **Date** 2026-10-05
+- **Terms** E-post till Naturvårdsverket.
+- **Status** 
+
+## Besked att inga fler ärenden har hittats
+
+- **id** `nv-26-080803-registrator-2026-10-03`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-10-06
+- **Terms** Allmän handling.
+- **Status** 
+
 ## Fråga om målets status och domstolens svar, 18 november 2026
 
 - **id** `m-6211-26-status-2026-11-18`
@@ -1032,6 +1536,22 @@ it can be had.
 - **SHA-256** `05717e4d92a77c0e0a8c19ad155e72d350377dc130933097eb48014d74541429`
 - **Terms** Allmänna handlingar. Två meddelanden.
 - **Status** filed in M 6211-26
+
+## Fråga om målets status
+
+- **id** `m-6211-26-status-2026-11-18-01`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-18
+- **Terms** E-post till mark- och miljödomstolen.
+- **Status** 
+
+## Svar: målet är under beredning
+
+- **id** `m-6211-26-status-2026-11-18-02`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-11-18
+- **Terms** Allmän handling.
+- **Status** 
 
 ## Dagboksblad M 6211-26, 18 november 2026
 
@@ -1335,7 +1855,7 @@ it can be had.
 - **id** `kn-forarbeten-rk-arkiv-2026-11-27`
 - **Publisher** Regeringskansliet
 - **Date** 2026-11-27
-- **SHA-256** `71927439dfa3d170ed4539e962947d341d469aa2a7b1116e8b01415fa4c6cceb`
+- **SHA-256** `49ffecb70e6c866e0862e6d87e56b7859ff68f137e03b8153123940376aa05b6`
 - **Terms** Allmän handling. Tio av de tretton handlingarna är dubbletter av sådana som redan lämnats ut.
 - **Status** filed in Förarbeten till 2022:1274
 
@@ -1371,8 +1891,8 @@ it can be had.
 - **id** `kn-forarbeten-begaran-rapport`
 - **Publisher** Heterodox AB
 - **Date** 2026-11-27
-- **SHA-256** `6689793cb26b2b3105a4dead59b03f3cb67f54f461e544e3e7cf3bbaf82c6baf`
-- **Terms** E-post till Regeringskansliet. Kontrollsumman avser källtexten.
+- **SHA-256** `71927439dfa3d170ed4539e962947d341d469aa2a7b1116e8b01415fa4c6cceb`
+- **Terms** E-post till Regeringskansliet.
 - **Status** filed in Förarbeten till 2022:1274
 
 ## Svar med rapporten från Roland Berger, ärendet avslutat

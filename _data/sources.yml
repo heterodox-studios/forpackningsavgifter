@@ -248,6 +248,95 @@
   filed_on: 2026-09-10
   bilaga: X
 
+- id: npa-producentservice-2026-09-01
+  title: "Fråga till NPA om anslutningsavtalet inför anslutning"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "NPA, producentservice"
+  date: 2026-08-31
+  terms: "E-post till NPA."
+  del_av: npa-producentservice-2026-09
+  sidor: "1"
+  nr: 1
+
+- id: npa-producentservice-2026-09-02
+  title: "Svar om var anslutningsavtalet och villkoren finns"
+  publisher: "NPA"
+  upphov: foretag
+  kind: e-post
+  omfattning: hel
+  fran: "NPA, producentservice"
+  till: "Heterodox AB"
+  date: 2026-09-02
+  tid: "15.39"
+  terms: "Svar från NPA:s producentservice. Citeras, sprids inte vidare."
+  del_av: npa-producentservice-2026-09
+  sidor: "1"
+  nr: 2
+
+- id: npa-producentservice-2026-09-03
+  title: "Frågor om årsavgiften, avtalstiden och Gröna Punkten"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "NPA, producentservice"
+  date: 2026-09-07
+  tid: "17.10"
+  terms: "E-post till NPA."
+  del_av: npa-producentservice-2026-09
+  sidor: "1–2"
+  nr: 3
+
+- id: npa-producentservice-2026-09-04
+  title: "Svar om årsavgiften, avtalstiden och Gröna Punkten"
+  publisher: "NPA"
+  upphov: foretag
+  kind: e-post
+  omfattning: hel
+  fran: "NPA, producentservice"
+  till: "Heterodox AB"
+  date: 2026-09-08
+  tid: "13.12"
+  terms: "Svar från NPA:s producentservice. Citeras, sprids inte vidare."
+  del_av: npa-producentservice-2026-09
+  sidor: "2"
+  nr: 4
+
+- id: npa-producentservice-2026-09-05
+  title: "Följdfråga om tillägg och uppsägning"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "NPA, producentservice"
+  date: 2026-09-08
+  tid: "13.53"
+  terms: "E-post till NPA."
+  del_av: npa-producentservice-2026-09
+  sidor: "2"
+  nr: 5
+
+- id: npa-producentservice-2026-09-06
+  title: "Svar om tillägg och uppsägningstid"
+  publisher: "NPA"
+  upphov: foretag
+  kind: e-post
+  omfattning: hel
+  fran: "NPA, producentservice"
+  till: "Heterodox AB"
+  date: 2026-09-08
+  tid: "14.33"
+  terms: "Svar från NPA:s producentservice. Citeras, sprids inte vidare."
+  del_av: npa-producentservice-2026-09
+  sidor: "2"
+  nr: 6
+
 - id: npa-faq-webbinarium-2024
   title: "Frågor och svar från webbinarium om avgifter den 18 april 2024"
   publisher: "NPA"
@@ -336,6 +425,51 @@
   filed: true
   matter: "NV-26-047294"
   filed_on: 2026-06-08
+
+- id: nv-26-047294-epost-handlaggare-01
+  title: "Mottagningsbekräftelse med ärendenummer"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-05-12
+  tid: "10.43"
+  terms: "Allmän handling."
+  del_av: nv-26-047294-epost-handlaggare
+  sidor: "1"
+  nr: 1
+
+- id: nv-26-047294-epost-handlaggare-02
+  title: "Fråga om läget i ärendet"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, handläggare"
+  date: 2026-06-08
+  tid: "08.57"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-047294-epost-handlaggare
+  sidor: "2"
+  nr: 2
+
+- id: nv-26-047294-epost-handlaggare-03
+  title: "Svar: ärendet ligger hos jurist"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-06-08
+  tid: "09.59"
+  terms: "Allmän handling."
+  del_av: nv-26-047294-epost-handlaggare
+  sidor: "2"
+  nr: 3
 
 - id: nv-26-047294-beslut-epost
   title: "E-post med beslut om avslut"
@@ -794,6 +928,81 @@
 
 # --- NV-26-078676: begäran om handlingar om den juridiska bedömningen i NV-26-047294
 
+- id: nv-26-080838-epost-01
+  title: "Svar på begäran om handlingarna i TMR:s godkännandeärende"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-22
+  tid: "10.26"
+  terms: "Allmän handling."
+  del_av: nv-26-080838-epost
+  sidor: "1–2"
+  nr: 1
+
+- id: nv-26-080838-epost-02
+  title: "Följdfråga om TMR tar ut avgift som inte beror på mängden"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-07-23
+  tid: "08.14"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-080838-epost
+  sidor: "3"
+  nr: 2
+
+- id: nv-26-080838-epost-03
+  title: "Besked om att ansvarig handläggare svarar nästa vecka"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-23
+  tid: "11.55"
+  terms: "Allmän handling."
+  del_av: nv-26-080838-epost
+  sidor: "3"
+  nr: 3
+
+- id: nv-26-080838-epost-04
+  title: "Svar om att det går bra att återkomma nästa vecka"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-07-23
+  tid: "13.04"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-080838-epost
+  sidor: "4"
+  nr: 4
+
+- id: nv-26-080838-epost-05
+  title: "Svar på följdfrågan: nej"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-27
+  tid: "14.02"
+  terms: "Allmän handling."
+  del_av: nv-26-080838-epost
+  sidor: "4"
+  nr: 5
+
 - id: nv-26-078676-begaran
   title: "Begäran om dagboksblad och fråga – ärende NV-26-047294"
   publisher: "Heterodox AB"
@@ -842,6 +1051,51 @@
   matter: "NV-26-078676"
   filed_on: 2026-07-07
 
+- id: nv-26-078676-utlamnande-01
+  title: "Diariekortet för NV-26-047294"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-06
+  tid: "09.27"
+  terms: "Allmän handling."
+  del_av: nv-26-078676-utlamnande
+  sidor: "1"
+  nr: 1
+
+- id: nv-26-078676-utlamnande-02
+  title: "Besked om intern e-post mellan handläggare och jurist"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-06
+  tid: "16.08"
+  terms: "Allmän handling."
+  del_av: nv-26-078676-utlamnande
+  sidor: "1"
+  nr: 2
+
+- id: nv-26-078676-utlamnande-03
+  title: "Begäran om den interna e-posten"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-07-07
+  tid: "08.00"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-078676-utlamnande
+  sidor: "1"
+  nr: 3
+
 - id: nv-26-078676-forfragan
   title: "Gällande er begäran: förfrågan om begärans omfattning och förtydligad begäran"
   publisher: "Naturvårdsverket"
@@ -857,6 +1111,36 @@
   filed: true
   matter: "NV-26-078676"
   filed_on: 2026-07-08
+
+- id: nv-26-078676-forfragan-01
+  title: "Fråga om begärans omfattning"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-07
+  tid: "12.48"
+  terms: "Allmän handling."
+  del_av: nv-26-078676-forfragan
+  sidor: "1"
+  nr: 1
+
+- id: nv-26-078676-forfragan-02
+  title: "Förtydligad begäran: samtliga diarieförda handlingar"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-07-08
+  tid: "08.03"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-078676-forfragan
+  sidor: "1"
+  nr: 2
 
 - id: nv-26-078676-oversandande
   title: "Översändande av diarieförda handlingar i NV-26-047294"
@@ -1163,6 +1447,111 @@
   matter: "NV-26-084512"
   filed_on: 2026-08-28
 
+- id: nv-26-084512-epost-inlamnande-01
+  title: "Upplysningen ges in i NV-26-022147"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-08-06
+  tid: "16.02"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost-inlamnande
+  sidor: "1"
+  nr: 1
+
+- id: nv-26-084512-epost-inlamnande-02
+  title: "Fråga om var skrivelsen har registrerats"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-08-17
+  tid: "11.41"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost-inlamnande
+  sidor: "1–2"
+  nr: 2
+
+- id: nv-26-084512-epost-inlamnande-03
+  title: "Svar: skrivelsen är ett eget ärende"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, registrator"
+  till: "Heterodox AB"
+  date: 2026-08-17
+  tid: "11.57"
+  terms: "Allmän handling."
+  del_av: nv-26-084512-epost-inlamnande
+  sidor: "2"
+  nr: 3
+
+- id: nv-26-084512-epost-inlamnande-04
+  title: "Två följdfrågor om hänvisningen och andra ärenden"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-08-17
+  tid: "13.43"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost-inlamnande
+  sidor: "2–3"
+  nr: 4
+
+- id: nv-26-084512-epost-inlamnande-05
+  title: "Påminnelse om de två följdfrågorna"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-08-24
+  tid: "08.25"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost-inlamnande
+  sidor: "3"
+  nr: 5
+
+- id: nv-26-084512-epost-inlamnande-06
+  title: "Besked om svar i början av veckan"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-08-24
+  tid: "10.08"
+  terms: "Allmän handling."
+  del_av: nv-26-084512-epost-inlamnande
+  sidor: "3"
+  nr: 6
+
+- id: nv-26-084512-epost-inlamnande-07
+  title: "Svar om andra ärenden som rör ansökan"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-08-28
+  tid: "16.39"
+  terms: "Allmän handling."
+  del_av: nv-26-084512-epost-inlamnande
+  sidor: "3–4"
+  nr: 7
+
 - id: nv-26-084512-diariekort-2026-08-17
   title: "Diariekort NV-26-084512, 17 augusti 2026"
   publisher: "Naturvårdsverket"
@@ -1195,6 +1584,36 @@
   matter: "NV-26-084512"
   filed_on: 2026-09-11
 
+- id: nv-26-084512-epost-rattelse-08
+  title: "Rättelse till bilagan om avgifternas effekt"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-09-10
+  tid: "17.00"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost-rattelse
+  sidor: "4"
+  nr: 8
+
+- id: nv-26-084512-epost-rattelse-09
+  title: "Svar: rättelsen läggs in i ärendet"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-09-11
+  tid: "13.14"
+  terms: "Allmän handling."
+  del_av: nv-26-084512-epost-rattelse
+  sidor: "4"
+  nr: 9
+
 - id: nv-26-084512-epost
   title: "E-posttråd om skrivelsens placering och begäran om beslut, 17 augusti–9 november 2026"
   publisher: "Naturvårdsverket"
@@ -1210,6 +1629,141 @@
   filed: true
   matter: "NV-26-084512"
   filed_on: 2026-11-09
+
+- id: nv-26-084512-epost-01
+  title: "Frågor om vad som händer med skrivelsen"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, handläggare och enhetschef"
+  date: 2026-08-17
+  tid: "13.43"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost
+  sidor: "1"
+  nr: 1
+
+- id: nv-26-084512-epost-02
+  title: "Svar: skrivelsen läggs inte i ansökningsärendet"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-08-28
+  tid: "16.33"
+  terms: "Allmän handling."
+  del_av: nv-26-084512-epost
+  sidor: "1"
+  nr: 2
+
+- id: nv-26-084512-epost-03
+  title: "Tre frågor och en synpunkt på utredningsansvaret"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, handläggare"
+  date: 2026-08-31
+  tid: "12.27"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost
+  sidor: "2"
+  nr: 3
+
+- id: nv-26-084512-epost-04
+  title: "Bekräftelse att e-posten kommit fram"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, enhetschef"
+  till: "Heterodox AB"
+  date: 2026-09-04
+  tid: "08.30"
+  terms: "Allmän handling."
+  del_av: nv-26-084512-epost
+  sidor: "3"
+  nr: 4
+
+- id: nv-26-084512-epost-05
+  title: "Svar på de tre frågorna"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, enhetschef"
+  till: "Heterodox AB"
+  date: 2026-09-11
+  tid: "16.45"
+  terms: "Allmän handling."
+  del_av: nv-26-084512-epost
+  sidor: "3–4"
+  nr: 5
+
+- id: nv-26-084512-epost-06
+  title: "Begäran om beslut i NV-26-084512, och åtta frågor"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, enhetschef"
+  date: 2026-09-18
+  tid: "08.54"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost
+  sidor: "5–6"
+  nr: 6
+
+- id: nv-26-084512-epost-07
+  title: "Påminnelse om begäran om beslut"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, enhetschef"
+  date: 2026-10-05
+  tid: "09.39"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost
+  sidor: "6"
+  nr: 7
+
+- id: nv-26-084512-epost-08
+  title: "Svar: tidpunkt för beslut kan inte anges"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, enhetschef"
+  till: "Heterodox AB"
+  date: 2026-10-05
+  tid: "11.43"
+  terms: "Allmän handling."
+  del_av: nv-26-084512-epost
+  sidor: "6"
+  nr: 8
+
+- id: nv-26-084512-epost-09
+  title: "Tre frågor om vad som prövades i NV-26-022147"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, enhetschef"
+  date: 2026-11-09
+  tid: "13.07"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-084512-epost
+  sidor: "7"
+  nr: 9
 
 - id: nv-26-084512-begaran-diariekort
   title: "Begäran om diariekort för NV-26-084512"
@@ -1324,6 +1878,111 @@
   filed: true
   matter: "NV-26-022147"
   filed_on: 2026-07-28
+
+- id: nv-26-022147-epost-2026-07-01
+  title: "Delutlämnande, och besked att kompletteringen sekretessprövas"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-27
+  tid: "15.00"
+  terms: "Allmän handling."
+  del_av: nv-26-022147-epost-2026-07
+  sidor: "1"
+  nr: 1
+
+- id: nv-26-022147-epost-2026-07-02
+  title: "Fråga om bilaga 5"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, handläggare"
+  date: 2026-07-28
+  tid: "10.28"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-022147-epost-2026-07
+  sidor: "2"
+  nr: 2
+
+- id: nv-26-022147-epost-2026-07-03
+  title: "Svar: bilaga 5 är en sida"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-28
+  tid: "10.32"
+  terms: "Allmän handling."
+  del_av: nv-26-022147-epost-2026-07
+  sidor: "2"
+  nr: 3
+
+- id: nv-26-022147-epost-2026-07-04
+  title: "Fråga om vad ansökan bestod av"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, handläggare"
+  date: 2026-07-28
+  tid: "11.21"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-022147-epost-2026-07
+  sidor: "2–3"
+  nr: 4
+
+- id: nv-26-022147-epost-2026-07-05
+  title: "Erbjudande att skicka samtliga bilagor"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-28
+  tid: "11.25"
+  terms: "Allmän handling."
+  del_av: nv-26-022147-epost-2026-07
+  sidor: "3"
+  nr: 5
+
+- id: nv-26-022147-epost-2026-07-06
+  title: "Ja tack till samtliga bilagor"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, handläggare"
+  date: 2026-07-28
+  tid: "12.07"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-022147-epost-2026-07
+  sidor: "3"
+  nr: 6
+
+- id: nv-26-022147-epost-2026-07-07
+  title: "Ansökan och bilagorna 1–5"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-28
+  tid: "13.14"
+  terms: "Allmän handling."
+  del_av: nv-26-022147-epost-2026-07
+  sidor: "3"
+  nr: 7
 
 - id: piw-ansokan-2026-03-24
   title: "Ansökan om godkännande som producentansvarsorganisation för förpackningar, PiW"
@@ -1854,6 +2513,36 @@
   matter: "M 6211-26"
   filed_on: 2026-09-11
 
+- id: m-6211-26-epost-2026-09-11-01
+  title: "Domstolens föredragande ber om telefonkontakt"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: e-post
+  omfattning: hel
+  fran: "Mark- och miljödomstolen, föredragande jurist"
+  till: "Heterodox AB"
+  date: 2026-09-11
+  tid: "13.48"
+  terms: "Allmän handling."
+  del_av: m-6211-26-epost-2026-09-11
+  sidor: "1"
+  nr: 1
+
+- id: m-6211-26-epost-2026-09-11-02
+  title: "Tack efter telefonsamtalet"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen, föredragande jurist"
+  date: 2026-09-11
+  tid: "14.09"
+  terms: "E-post till mark- och miljödomstolen."
+  del_av: m-6211-26-epost-2026-09-11
+  sidor: "1"
+  nr: 2
+
 - id: m-6211-26-skrivelse-2026-09-15
   title: "Skrivelse om producentfrågan och sakfrågan i mål M 6211-26"
   publisher: "Heterodox AB"
@@ -1885,6 +2574,66 @@
   filed: true
   matter: "M 6211-26"
   filed_on: 2026-09-14
+
+- id: m-6211-26-bilaga-z-01
+  title: "Fråga om vem som betalar förpackningsavgiften för en köpt låda"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "PacsOn Öst AB"
+  date: 2026-09-14
+  tid: "09.48"
+  terms: "E-post till PacsOn Öst AB."
+  del_av: m-6211-26-bilaga-z
+  sidor: "1"
+  nr: 1
+
+- id: m-6211-26-bilaga-z-02
+  title: "Svar med hänvisning till Naturvårdsverkets webbplats"
+  publisher: "PacsOn Öst AB"
+  upphov: foretag
+  kind: e-post
+  omfattning: hel
+  fran: "PacsOn Öst AB"
+  till: "Heterodox AB"
+  date: 2026-09-14
+  tid: "12.55"
+  terms: "Svar från ett företag. Citeras, sprids inte vidare."
+  del_av: m-6211-26-bilaga-z
+  sidor: "1"
+  nr: 2
+
+- id: m-6211-26-bilaga-z-03
+  title: "Förtydligad fråga: ingår avgiften i priset?"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "PacsOn Öst AB"
+  date: 2026-09-14
+  tid: "13.14"
+  terms: "E-post till PacsOn Öst AB."
+  del_av: m-6211-26-bilaga-z
+  sidor: "2"
+  nr: 3
+
+- id: m-6211-26-bilaga-z-04
+  title: "Svar: avgiften ingår inte i priset"
+  publisher: "PacsOn Öst AB"
+  upphov: foretag
+  kind: e-post
+  omfattning: hel
+  fran: "PacsOn Öst AB"
+  till: "Heterodox AB"
+  date: 2026-09-14
+  tid: "13.24"
+  terms: "Svar från ett företag. Citeras, sprids inte vidare."
+  del_av: m-6211-26-bilaga-z
+  sidor: "2"
+  nr: 4
 
 - id: nv-26-080803-begaran-2026-10-05
   title: "Begäran om diariekort och förteckning över ärenden med samband med M 6211-26 eller NV-26-047294"
@@ -1934,6 +2683,51 @@
   matter: "M 6211-26"
   filed_on: 2026-10-06
 
+- id: nv-26-080803-registrator-2026-10-01
+  title: "Fyra diariekort"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, registrator"
+  till: "Heterodox AB"
+  date: 2026-10-05
+  tid: "15.52"
+  terms: "Allmän handling."
+  del_av: nv-26-080803-registrator-2026-10
+  sidor: "1"
+  nr: 1
+
+- id: nv-26-080803-registrator-2026-10-02
+  title: "Förteckningen saknas, och en fråga om handling 0008"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-10-05
+  tid: "17.03"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-080803-registrator-2026-10
+  sidor: "2"
+  nr: 2
+
+- id: nv-26-080803-registrator-2026-10-03
+  title: "Besked att inga fler ärenden har hittats"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, registrator"
+  till: "Heterodox AB"
+  date: 2026-10-06
+  tid: "08.30"
+  terms: "Allmän handling."
+  del_av: nv-26-080803-registrator-2026-10
+  sidor: "2"
+  nr: 3
+
 - id: m-6211-26-status-2026-11-18
   title: "Fråga om målets status och domstolens svar, 18 november 2026"
   publisher: "Nacka tingsrätt, mark- och miljödomstolen"
@@ -1949,6 +2743,36 @@
   filed: true
   matter: "M 6211-26"
   filed_on: 2026-11-18
+
+- id: m-6211-26-status-2026-11-18-01
+  title: "Fråga om målets status"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen"
+  date: 2026-11-18
+  tid: "15.03"
+  terms: "E-post till mark- och miljödomstolen."
+  del_av: m-6211-26-status-2026-11-18
+  sidor: "1"
+  nr: 1
+
+- id: m-6211-26-status-2026-11-18-02
+  title: "Svar: målet är under beredning"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: e-post
+  omfattning: hel
+  fran: "Mark- och miljödomstolen, avdelning 4"
+  till: "Heterodox AB"
+  date: 2026-11-18
+  tid: "15.46"
+  terms: "Allmän handling."
+  del_av: m-6211-26-status-2026-11-18
+  sidor: "1"
+  nr: 2
 
 - id: m-6211-26-dagboksblad-2026-11-18
   title: "Dagboksblad M 6211-26, 18 november 2026"
