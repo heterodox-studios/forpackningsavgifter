@@ -17,6 +17,10 @@
 #   join:       phrases; a paragraph starting with one is joined to the one
 #               before it (a break before a capital that join_lower cannot see).
 # $pages holds each paragraph's first page and $pages_end its last.
+# A list item that wrap-joining pulls into the paragraph before it (a Word
+# list exports as "-" plus a zero-width space) starts a new line in it, so
+# paragraph numbers do not move.
+LIST_ITEM = ["-\u200b", "\u2022"].freeze
 def wrap_len = (ENV["WRAP"] || 95).to_i
 def paras(text, start = nil, stop = nil, breaks = [], drop: [], join_lower: false, join: [])
   drop = drop.map { |d| Regexp.new(d) }
@@ -42,7 +46,8 @@ def paras(text, start = nil, stop = nil, breaks = [], drop: [], join_lower: fals
     end
     next if drop.any? { |d| l =~ d }
     if !out.empty? && ((prev_len >= wrap_len && !l.start_with?("- ", "• ")) || (join_lower && l.match?(/\A\p{Ll}/)))
-      out[-1] = out[-1].end_with?("-") ? out[-1] + l : out[-1] + " " + l
+      sep = l.start_with?(*LIST_ITEM) ? "\n" : " "
+      out[-1] = out[-1].end_with?("-") ? out[-1] + l : out[-1] + sep + l
       $pages_end[-1] = page
     else
       out << l
