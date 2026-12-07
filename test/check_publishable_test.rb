@@ -14,7 +14,16 @@ require "open3"
 class CheckPublishableTest < Minitest::Test
   SCRIPT = File.expand_path("../scripts/check_publishable.rb", __dir__)
 
-  def run_check(files)
+  # Unless a test passes its own _data/dokument.yml, or stored: false, every
+  # filed source in the fixture is given a private copy, so that tests about
+  # other rules are not refused for want of one.
+  def run_check(files, stored = true)
+    files = files.dup
+    if stored && !files.key?("_data/dokument.yml") && files["_data/sources.yml"]
+      ids = files["_data/sources.yml"].split(/^(?=- id: )/).select { |b| b.include?("\n  filed: true\n") && !b.include?("\n  del_av:") }
+                                       .map { |b| b[/\A- id: (\S+)/, 1] }
+      files["_data/dokument.yml"] = ids.map { |id| "- key: #{id}/a.pdf\n  sha256: #{'c' * 64}\n  bytes: 1\n  source_id: #{id}\n  redacted: false\n  privat: true\n" }.join unless ids.empty?
+    end
     Dir.mktmpdir do |dir|
       files.each do |path, body|
         full = File.join(dir, path)
@@ -271,6 +280,16 @@ class CheckPublishableTest < Minitest::Test
     assert ok, out
   end
 
+  # Every filed source has a stored copy, public or private.
+  def test_filed_source_without_copy_fails
+    filed = PUBLIC + "  filed: true\n  matter: \"X\"\n  filed_on: 2026-12-04\n"
+    ok, out = run_check({ "_data/sources.yml" => filed }, false)
+    refute ok
+    assert_match(/'p1' is filed but has no copy in either document store/, out)
+    ok, out = run_check("_data/sources.yml" => filed, "_data/dokument.yml" => COPY)
+    refute_match(/no copy in either document store/, out)
+  end
+
   # An e-mail thread is shown in date order: the first date in each extract's
   # sammanhang must not go backwards. An undated extract ("Samma e-post")
   # takes the date before it. Other kinds of source are not checked.
@@ -377,6 +396,7 @@ class CheckPublishableTest < Minitest::Test
       git.call("config", "user.name", "Test")
       git.call("config", "user.email", "test@example.invalid")
       write.call(reference(extract("u01") + extract("u02")))
+      write.call("_data/dokument.yml" => "- key: s1/a.pdf\n  sha256: #{'c' * 64}\n  bytes: 1\n  source_id: s1\n  redacted: false\n  privat: true\n")
       git.call("add", "-A")
       git.call("commit", "-q", "-m", "extracts")
 

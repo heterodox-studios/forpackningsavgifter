@@ -429,6 +429,17 @@ end
   end
 end
 
+# Protects: a filed source with nothing behind it. What was filed or received
+# in an ärende is the record, so each such source needs a copy in one of the two
+# stores, public or private. A withheld handling has none to keep, and a message
+# in a thread is kept as part of the thread's copy.
+stored = (data_file("dokument.yml") || []).map { |d| d["source_id"].to_s }.to_set
+sources.each_value do |s|
+  next unless s["filed"]
+  next if s["utlamnande"] == "inte-utlamnad" || s.key?("del_av")
+  err "_data/sources.yml: '#{s['id']}' is filed but has no copy in either document store; archive it." unless stored.include?(s["id"].to_s)
+end
+
 # ------------------------------------------------------------------ extracts
 #
 # Protects: verbatim extracts and their addresses. Every extract belongs to a
