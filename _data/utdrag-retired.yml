@@ -1,4 +1,13 @@
 # Retired extract ids. An extract id is permanent: once committed it is either
 # still in _data/utdrag/ or listed here, as "<source-id>#<id>", and it is never
 # used again. The check enforces both.
-[]
+- nv-26-080836-epost#u01
+- nv-26-080836-epost#u02
+- nv-26-080836-epost#u03
+- nv-26-080836-epost#u04
+- nv-26-080836-epost#u05
+- nv-26-080836-epost#u06
+- nv-26-080836-epost#u07
+- nv-26-080836-epost#u08
+- nv-26-080836-epost#u09
+- nv-26-080836-epost#u10

@@ -514,6 +514,156 @@
   matter: "NV-26-080836"
   filed_on: 2026-07-31
 
+- id: nv-26-080836-epost-01
+  title: "Svar på begäran om handlingarna i NPA:s godkännandeärende"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-22
+  tid: "10.21"
+  terms: "Allmän handling."
+  del_av: nv-26-080836-epost
+  sidor: "1–2"
+  nr: 1
+
+- id: nv-26-080836-epost-02
+  title: "Följdfråga om NPA tar ut avgift som inte beror på mängden"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-07-23
+  tid: "08.16"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-080836-epost
+  sidor: "2–3"
+  nr: 2
+
+- id: nv-26-080836-epost-03
+  title: "Besked om att ansvarig handläggare svarar nästa vecka"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-07-23
+  tid: "11.52"
+  terms: "Allmän handling."
+  del_av: nv-26-080836-epost
+  sidor: "3"
+  nr: 3
+
+- id: nv-26-080836-epost-04
+  title: "Svar om att det går bra att återkomma nästa vecka"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-07-23
+  tid: "13.04"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-080836-epost
+  sidor: "4"
+  nr: 4
+
+- id: nv-26-080836-epost-05
+  title: "Svar på följdfrågan: ja"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-27
+  tid: "14.22"
+  terms: "Allmän handling."
+  del_av: nv-26-080836-epost
+  sidor: "4"
+  nr: 5
+
+- id: nv-26-080836-epost-06
+  title: "Begäran om de handlingar som visar avgiften"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, handläggare"
+  date: 2026-07-29
+  tid: "11.57"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-080836-epost
+  sidor: "4–5"
+  nr: 6
+
+- id: nv-26-080836-epost-07
+  title: "Besked om ny sekretessprövning"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-30
+  tid: "09.16"
+  terms: "Allmän handling."
+  del_av: nv-26-080836-epost
+  sidor: "5"
+  nr: 7
+
+- id: nv-26-080836-epost-08
+  title: "Svar om NPA:s årsavgift, med bilaga 4 efter ny sekretessprövning"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-31
+  tid: "11.07"
+  terms: "Allmän handling."
+  del_av: nv-26-080836-epost
+  sidor: "6"
+  nr: 8
+
+- id: nv-26-080836-epost-09
+  title: "Tack för svaret och förteckningen"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, handläggare"
+  date: 2026-07-31
+  tid: "16.06"
+  terms: "E-post till Naturvårdsverket."
+  del_av: nv-26-080836-epost
+  sidor: "7"
+  nr: 9
+
+- id: nv-26-080836-epost-10
+  title: "Svar: ingen orsak"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket, handläggare"
+  till: "Heterodox AB"
+  date: 2026-07-31
+  tid: "16.28"
+  terms: "Allmän handling."
+  del_av: nv-26-080836-epost
+  sidor: "7"
+  nr: 10
+
 - id: nv-02916-23-bilaga-4
   title: "Bilaga 4 till ansökan: NPA:s mall för anslutningsavtal med allmänna villkor, instruktioner, förpackningsavgifter och uppförandekod (2023-06-12, maskad)"
   publisher: "NPA"
