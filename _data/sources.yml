@@ -91,6 +91,24 @@
   public: true
   filed: false
 
+- id: npa-avgiftssidan-2023-12
+  title: "Aktuella förpackningsavgifter (avgiftssidan på npa.se, december 2023)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: webbsida
+  omfattning: urval
+  lydelse: "som arkiverad i Wayback Machine den 4 december 2023"
+  url: "https://web.archive.org/web/20231204185437/https://npa.se/producentansvaret/forpackningsavgifter"
+  retrieved: 2026-07-22
+  sha256: "ee3559b5539f6b8f21659b93691b94bd18f11036a4dafda9467dcb27b1babba8"
+  wayback: "https://web.archive.org/web/20231204185437/https://npa.se/producentansvaret/forpackningsavgifter"
+  terms: "© NPA. Citeras, sprids inte vidare. Utskrift den 22 juli 2026 av den arkiverade sidan, ingiven som bilaga U i mål M 6211-26; kontrollsumman avser utskriften. Den nuvarande sidan på samma adress återges separat."
+  public: true
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: U
+
 - id: tmr-prislista-2026-08
   title: "PRISLISTA – avgifter fr.o.m. 2026-01-01 och 2027-01-01"
   publisher: "TMR"

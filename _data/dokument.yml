@@ -1106,6 +1106,12 @@
   source_id: npa-arsredovisning-2025
   redacted: false
   privat: true
+- key: npa-avgiftssidan-2023-12/npa-avgiftssidan-2023-12.pdf
+  sha256: ee3559b5539f6b8f21659b93691b94bd18f11036a4dafda9467dcb27b1babba8
+  bytes: 426717
+  source_id: npa-avgiftssidan-2023-12
+  redacted: false
+  privat: true
 - key: npa-faq-webbinarium-2024/npa-faq-webbinarium-2024.pdf
   sha256: 0fa70dd09b20c62768d0dd4c751f06b872a245eb0ce3f54d4069e30847c39b80
   bytes: 197504
