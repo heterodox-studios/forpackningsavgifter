@@ -95,6 +95,74 @@ it can be had.
 - **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 
+## Miljöbalk (1998:808)
+
+- **id** `miljobalken-1998-808`
+- **Publisher** Klimat- och näringslivsdepartementet
+- **Date** 1998-06-11
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=1998:808>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207131545/https://rkrattsbaser.gov.se/sfst?bet=1998:808>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Förvaltningslag (2017:900)
+
+- **id** `forvaltningslagen-2017-900`
+- **Publisher** Justitiedepartementet
+- **Date** 2017-09-28
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=2017:900>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207131602/https://rkrattsbaser.gov.se/sfst?bet=2017:900>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Offentlighets- och sekretessförordning (2009:641)
+
+- **id** `osf-2009-641`
+- **Publisher** Justitiedepartementet
+- **Date** 2009-05-28
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=2009:641>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207131621/https://rkrattsbaser.gov.se/sfst?bet=2009:641>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Miljötillsynsförordning (2011:13)
+
+- **id** `miljotillsynsforordningen-2011-13`
+- **Publisher** Klimat- och näringslivsdepartementet
+- **Date** 2011-01-20
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=2011:13>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207131805/https://rkrattsbaser.gov.se/sfst?bet=2011:13>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Naturvårdsverkets föreskrifter (NFS 2022:11) om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet
+
+- **id** `nfs-2022-11`
+- **Publisher** Naturvårdsverket
+- **Date** 2022-12-15
+- **URL** <https://www.naturvardsverket.se/globalassets/nfs/2022/nfs-2022-11.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `f982453b1c1898a3d490d85284b91bef891cde32744ccfc8d47e460cd98a7c1b`
+- **Archived** <https://web.archive.org/web/20261207131828/https://www.naturvardsverket.se/globalassets/nfs/2022/nfs-2022-11.pdf>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Konsekvensutredning gällande föreskrifter om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet
+
+- **id** `nv-konsekvensutredning-nfs-2022-11`
+- **Publisher** Naturvårdsverket
+- **Date** 2022-08-22
+- **URL** <https://www.naturvardsverket.se/contentassets/c27bc067805240b69d8fcebc18206296/konsekvensutredning-forpackningar.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `2e9119e4dda3ed8c20b3bf39bc986ce5289b36b29b66e1234dc0925c20a65f08`
+- **Archived** <https://web.archive.org/web/20261207131833/https://www.naturvardsverket.se/contentassets/c27bc067805240b69d8fcebc18206296/konsekvensutredning-forpackningar.pdf>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras.
+- **Status** public
+
 ## Förpackningsavgifter, version 20260608-01
 
 - **id** `npa-forpackningsavgifter-20260608-01`

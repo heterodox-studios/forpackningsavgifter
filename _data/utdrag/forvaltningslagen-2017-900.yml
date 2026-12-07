@@ -1,0 +1,10 @@
+# Extracts from förvaltningslagen (2017:900), in the wording given by `lydelse` in sources.yml.
+# Verbatim text; line breaks inside a paragraph are not part of the source.
+
+- id: u01
+  sida: "6 §"
+  sammanhang: "Bestämmelsen om myndigheternas serviceskyldighet."
+  amnen: [handlaggning]
+  text: |-
+    En myndighet ska se till att kontakterna med enskilda blir smidiga och enkla.
+    Myndigheten ska lämna den enskilde sådan hjälp att han eller hon kan ta till vara sina intressen. Hjälpen ska ges i den utsträckning som är lämplig med hänsyn till frågans art, den enskildes behov av hjälp och myndighetens verksamhet. Den ska ges utan onödigt dröjsmål.

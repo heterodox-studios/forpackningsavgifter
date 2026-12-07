@@ -1,0 +1,18 @@
+# Extracts from offentlighets- och sekretessförordningen (2009:641), in the wording given by `lydelse` in sources.yml.
+# Verbatim text; line breaks inside a paragraph are not part of the source.
+
+- id: u01
+  sida: "bilagan punkt 155"
+  sammanhang: "Punkt 155 i bilagan till offentlighets- och sekretessförordningen, i lydelsen från den 12 augusti 2026. Bilagan är en tabell med två kolumner, återgivna här efter varandra."
+  amnen: [handlaggning]
+  text: |-
+    Verksamheten består i: 155. utredning och tillståndsgivning enligt Europaparlamentets och rådets förordning (EU) 2025/40 av den 19 december 2024 om förpackningar och förpackningsavfall, om ändring av förordning (EU) 2019/1020 och direktiv (EU) 2019/904 och om upphävande av direktiv 94/62/EG och förordningen (2022:1274) om producentansvar för förpackningar eller enligt motsvarande äldre föreskrifter samt tillsyn enligt miljötillsynsförordningen (2011:13) i fråga om förpackningar
+    Särskilda begränsningar i sekretessen: sekretessen enligt 9 § första stycket 1 gäller inte om intresset av allmän kännedom om något förhållande som rör människors hälsa, miljön, redligheten i handeln eller ett liknande allmänintresse har sådan vikt att uppgiften bör lämnas ut
+
+- id: u02
+  sida: "bilagan punkt 155 (lydelse före den 12 augusti 2026)"
+  sammanhang: "Punkt 155 i bilagan, i den lydelse som gällde till den 12 augusti 2026."
+  amnen: [handlaggning]
+  text: |-
+    Verksamheten består i: 155. utredning och tillståndsgivning enligt förordningen (2022:1274) om producentansvar för förpackningar eller enligt motsvarande äldre föreskrifter samt tillsyn enligt miljötillsynsförordningen (2011:13) i fråga om förpackningar
+    Särskilda begränsningar i sekretessen: sekretessen enligt 9 § första stycket 1 gäller inte om intresset av allmän kännedom om något förhållande som rör människors hälsa, miljön, redligheten i handeln eller ett liknande allmänintresse har sådan vikt att uppgiften bör lämnas ut

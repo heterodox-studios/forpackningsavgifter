@@ -1,0 +1,60 @@
+# Extracts from Naturvårdsverkets föreskrifter (NFS 2022:11), as published (grundföreskrift;
+# Naturvårdsverket lists no amendments as of 7 December 2026). Verbatim text; line breaks
+# inside a paragraph are not part of the source.
+
+- id: u01
+  sida: "1 §"
+  sammanhang: "Bestämmelsen om föreskrifternas tillämpningsområde."
+  amnen: [differentiering, avgiftssattning]
+  text: |-
+    Dessa föreskrifter innehåller bestämmelser om hur en producentansvarsorganisation ska ta hänsyn till en förpacknings materialåtervinningsbarhet vid beräkning av den förpackningsavgift som en producent ska betala till en producentansvarsorganisation enligt 5 kap. 6 § förordningen (2022:1274) om producentansvar för förpackningar.
+    Dessa föreskrifter ska inte tillämpas på producentansvarsorganisationer som driver ett retursystem.
+
+- id: u02
+  sida: "4 §"
+  sammanhang: "Definitionen av kompositförpackning."
+  amnen: [differentiering]
+  text: |-
+    I dessa föreskrifter avses med kompositförpackning en förpackning med två eller flera skikt av olika material som inte kan separeras för hand och som utgör en integrerad enhet, bestående av en inre behållare och ett yttre hölje, som fylls, lagras, transporteras och töms som sådan.
+
+- id: u03
+  sida: "5 §"
+  sammanhang: "Bestämmelsen om att förpackningsavgiften ska ta hänsyn till materialåtervinningsbarhet."
+  amnen: [differentiering, avgiftssattning]
+  text: |-
+    När en producentansvarsorganisation beräknar den förpackningsavgift som en producent ska betala till en producentansvarsorganisation enligt 5 kap. 6 § förordningen (2022:1274) om producentansvar för förpackningar ska hänsyn tas till förpackningens materialåtervinningsbarhet utifrån vad som anges i 7–8 §§.
+
+- id: u04
+  sida: "6 §"
+  sammanhang: "Bestämmelsen om förpackningar som ska delas upp i olika material."
+  amnen: [differentiering]
+  text: |-
+    I de fall en förpackning är avsedd att efter användning delas upp och sorteras i olika material ska varje del bedömas utifrån sitt respektive materialslag.
+
+- id: u05
+  sida: "7 §"
+  sammanhang: "Bestämmelsen om högre ersättning för kompositförpackningar av papper och kartong."
+  amnen: [differentiering]
+  text: |-
+    En producentansvarsorganisation ska ta ut en högre ersättning från en producent av pappers- och kartongförpackningar i de fall då förpackningen är en kompositförpackning.
+    Trots vad som sägs i första stycket ska inte en högre ersättning tas ut i de fall mindre än fem procent av förpackningens totala massa består av annat material än papper.
+
+- id: u06
+  sida: "8 §"
+  sammanhang: "Bestämmelsen om högre ersättning för vissa plastförpackningar."
+  amnen: [differentiering]
+  text: |-
+    En producentansvarsorganisation ska ta ut en högre ersättning från en producent av plastförpackningar i de fall då förpackningen har sådana egenskaper eller beståndsdelar som påverkar dess materialåtervinningsbarhet enligt någon eller några av de punkter som anges i 1–5.
+    1. Förpackningen kan endast materialåtervinnas genom kompostering.
+    2. Förpackningen består av sådan infärgad svart plast som försvårar optisk materialidentifiering.
+    3. Förpackningen är en kompositförpackning och mer än fem procent av förpackningens totala massa består av annat material än plast.
+    4. Förpackningen har två eller flera skikt av olika plastpolymerer och mer än fem procent av förpackningens totala massa består av en eller flera olika plastpolymerer.
+    5. Förpackningen innehåller mer än fem procent fyllnadsmaterial, beräknat utifrån förpackningens totala massa.
+
+- id: u07
+  sida: "Ikraftträdande"
+  sammanhang: "Övergångsbestämmelserna."
+  amnen: [differentiering]
+  text: |-
+    1. Dessa föreskrifter träder i kraft den 5 januari 2023.
+    2. Föreskrifterna ska tillämpas första gången den 1 januari 2024.

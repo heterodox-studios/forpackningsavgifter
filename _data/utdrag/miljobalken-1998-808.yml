@@ -1,0 +1,46 @@
+# Extracts from miljöbalken (1998:808), in the wording given by `lydelse` in sources.yml.
+# Verbatim text; line breaks inside a paragraph are not part of the source.
+
+- id: u01
+  sida: "15 kap. 5 § 21–22"
+  sammanhang: "Definitionerna av producent och producentansvarsorganisation i miljöbalkens kapitel om avfall. Ledet före och de andra punkterna i paragrafen är utelämnade."
+  amnen: [sma-producenter]
+  text: |-
+    I denna balk avses med
+    21. producent: den som yrkesmässigt utvecklar, tillverkar, bearbetar, behandlar eller överlåter produkter eller som för in produkter till Sverige,
+    22. producentansvarsorganisation: en juridisk person som förebygger eller hanterar avfall från producenters produkter,
+
+- id: u02
+  sida: "15 kap. 34 §"
+  sammanhang: "Bemyndigandet att meddela föreskrifter om producentansvarsorganisationer, bland annat om kriterier för hur ersättningen från producenterna ska bestämmas."
+  amnen: [avgiftssattning]
+  text: |-
+    Regeringen eller den myndighet som regeringen bestämmer får meddela föreskrifter om
+    1. skyldighet för producenter att tillhandahålla eller anlita en producentansvarsorganisation,
+    2. förbud att yrkesmässigt överlåta eller saluföra produkter om produktens producent inte tillhandahåller eller har anlitat en producentansvarsorganisation,
+    3. tillstånd, godkännande eller anmälan för yrkesmässig drift av en producentansvarsorganisation,
+    4. kriterier för hur ersättning som en producentansvarsorganisation tar ut från producenterna ska bestämmas,
+    5. skyldighet för en producentansvarsorganisation att fullgöra sådana skyldigheter som kan föreskrivas för producenter enligt 32 och 33 §§,
+    6. skyldighet för en producentansvarsorganisation att hantera mer avfall än vad som motsvarar organisationens marknadsandel, under förutsättning att hanteringen avser avfall som producentansvarsorganisationen har rätt att få ersättning för, och
+    7. att de intäkter som en producentansvarsorganisation för förpackningar har, får användas endast för verksamhet som har samband med organisationens skyldigheter enligt 5 och 6 eller för att göra en utbetalning till de producenter som har anlitat organisationen. Lag (2026:507).
+
+- id: u03
+  sida: "15 kap. 38 §"
+  sammanhang: "Bestämmelsen om ersättning mellan producentansvarsorganisationer för förpackningar."
+  amnen: [avgiftssattning]
+  text: |-
+    Om flera producentansvarsorganisationer för förpackningar har godkänts, men endast en av organisationerna ska ansvara för insamling av förpackningsavfall från verksamheter och för information om avfallshanteringen, ska de andra producentansvarsorganisationerna betala skälig ersättning till den ansvariga organisationen för dess kostnader. Ersättningens storlek ska för varje ersättningsskyldig organisation beräknas på grundval av organisationens marknadsandel.
+    Den myndighet som regeringen bestämmer får besluta hur stor en producentansvarsorganisations marknadsandel ska anses vara. Lag (2026:507).
+
+- id: u04
+  sida: "30 kap. 2 §"
+  sammanhang: "Bestämmelsen om när en miljösanktionsavgift ska tas ut."
+  amnen: [statliga-avgifter]
+  text: |-
+    En miljösanktionsavgift skall tas ut även om överträdelsen inte har skett uppsåtligen eller av oaktsamhet.
+    Avgiften behöver dock inte tas ut om det vore oskäligt med hänsyn till
+    1. sjukdom som medfört att den avgiftsskyldige inte förmått att på egen hand eller genom att uppdra åt någon annan göra det som ålegat den avgiftsskyldige,
+    2. att överträdelsen berott på en omständighet som inte kunnat eller borde ha förutsetts eller som den avgiftsskyldige inte kunnat påverka,
+    3. vad den avgiftsskyldige har gjort för att undvika att en överträdelse skulle inträffa, eller
+    4. att överträdelsen har föranlett straff enligt bestämmelserna i 29 kap.
+    Miljösanktionsavgiften skall tillfalla staten. Lag (2006:1014).

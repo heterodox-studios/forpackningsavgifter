@@ -53,3 +53,8 @@
 - term: SFS
   full: Svensk författningssamling
   forklaring: "Samlingen där svenska lagar och förordningar kungörs. Numret, till exempel SFS 2022:1274, anger år och löpnummer."
+
+- term: NFS
+  full: Naturvårdsverkets författningssamling
+  forklaring: "Samlingen där Naturvårdsverkets föreskrifter kungörs. Numret, till exempel NFS 2022:11, anger år och löpnummer."
+  kalla: nfs-2022-11
