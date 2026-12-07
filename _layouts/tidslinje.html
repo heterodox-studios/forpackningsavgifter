@@ -1,4 +1,8 @@
 ---
 layout: page
 ---
+{%- assign t = site.data.spar | where: "id", page.spar | first -%}
+{%- if t.avgift %}
+<p>Om avgiften: <a href="{{ '/avgifterna/' | relative_url }}#{{ t.avgift }}">{{ t.namn }} på sidan Avgifterna</a>.</p>
+{%- endif %}
 {% include tidslinje.html spar=page.spar %}

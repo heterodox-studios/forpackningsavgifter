@@ -70,7 +70,7 @@ class CheckPublishableTest < Minitest::Test
     refute ok
   end
 
-  TIMELINE_HEAD = "- id: handlingar\n  namn: H\n"
+  TIMELINE_HEAD = "- id: handlingar\n  grupp: amne\n  namn: H\n"
 
   def timeline(spar, typ = "handling")
     "- date: 2026-01-01\n  matter: X\n  spar: [#{spar}]\n  typ: #{typ}\n  sv: Text.\n"
@@ -84,6 +84,17 @@ class CheckPublishableTest < Minitest::Test
 
   def test_known_track_passes
     ok, out = run_check("_data/spar.yml" => TIMELINE_HEAD, "_data/tidslinje.yml" => timeline("handlingar"))
+    assert ok, out
+  end
+
+  def test_track_groups
+    ok, out = run_check("_data/spar.yml" => "- id: x\n  grupp: annat\n  namn: X\n")
+    refute ok
+    assert_match(/grupp 'annat'/, out)
+    ok, out = run_check("_data/spar.yml" => "- id: x\n  grupp: avgift\n  namn: X\n")
+    refute ok
+    assert_match(/names no avgift section/, out)
+    ok, out = run_check("_data/spar.yml" => "- id: x\n  grupp: avgift\n  namn: X\n  avgift: x\n")
     assert ok, out
   end
 

@@ -1,19 +1,65 @@
 # Timeline tracks. Each timeline entry belongs to at least one; each track
-# gets a static page at /tidslinje/<id>/ and a filter button on /tidslinje/.
-# The check refuses a track id that is not listed here.
+# gets a static page at /tidslinje/<id>/ and a filter button on /tidslinje/,
+# in the row for its group. The check refuses a track id that is not listed
+# here, and a grupp that is not one of the three below.
+#
+# Fields
+#   id           the track id, used in tidslinje.yml and the URL
+#   grupp        amne, organisation or avgift
+#   namn         the button and page title
+#   beskrivning  the track page's ingress
+#   avgift       avgift tracks only: the section id on /avgifterna/, which
+#                links to the track and is linked back from it
 
-- id: mina-begaranden
-  namn: "Heterodox AB:s ärenden"
-  beskrivning: "Begäranden, skrivelser och överklaganden från Heterodox AB, och svaren på dem."
-- id: handlingar
-  namn: "Handlingar"
-  beskrivning: "Handlingar som har begärts ut, lämnats ut eller vägrats."
+- id: forarbeten
+  grupp: amne
+  namn: "Förarbeten till 2022:1274"
+  beskrivning: "Regeringens beredning av förordningen (2022:1274) om producentansvar för förpackningar: uppdrag, promemorior, remisser, underlag och beslutet."
 - id: lagstiftning
+  grupp: amne
   namn: "Lagstiftning"
-  beskrivning: "Författningar, förarbeten och remisser."
-- id: godkannande-och-tillsyn
+  beskrivning: "Författningarna och ändringar i dem efter 2022."
+- id: tillsyn
+  grupp: amne
   namn: "Godkännande och tillsyn"
-  beskrivning: "Naturvårdsverkets prövning av ansökningar om godkännande och tillsynen över producentansvarsorganisationerna."
-- id: avgifter-och-villkor
-  namn: "Avgifter och villkor"
-  beskrivning: "Producentansvarsorganisationernas publicerade avgifter, instruktioner och avtalsvillkor."
+  beskrivning: "Naturvårdsverkets prövning av ansökningar om godkännande och tillsynen över producentansvarsorganisationerna, och överklagandet och upplysningen som gäller dem."
+- id: bedomning
+  grupp: amne
+  namn: "Naturvårdsverkets bedömning av avgifterna"
+  beskrivning: "Det Naturvårdsverket har skrivit eller svarat om organisationernas avgifter, och frågorna till verket om dem."
+- id: utlamnande
+  grupp: amne
+  namn: "Utlämnande av handlingar"
+  beskrivning: "Begäranden om allmänna handlingar och besluten och svaren på dem."
+- id: npa
+  grupp: organisation
+  namn: "NPA"
+  beskrivning: "Händelser som gäller Näringslivets Producentansvar i Sverige AB (559420-2391)."
+- id: tmr
+  grupp: organisation
+  namn: "TMR"
+  beskrivning: "Händelser som gäller TMResponsibility AB (556685-2439)."
+- id: piw
+  grupp: organisation
+  namn: "PiW"
+  beskrivning: "Händelser som gäller Plaståtervinning i Wermland AB:s (556539-5695) ansökan om godkännande hos Naturvårdsverket."
+- id: per-kilo
+  grupp: avgift
+  namn: "Avgift per kilo"
+  beskrivning: "Händelser som gäller förpackningsavgiften per kilo."
+  avgift: per-kilo
+- id: arsavgift
+  grupp: avgift
+  namn: "Årsavgift"
+  beskrivning: "Händelser som gäller årsavgiften."
+  avgift: arsavgift
+- id: grona-punkten
+  grupp: avgift
+  namn: "Gröna Punkten"
+  beskrivning: "Händelser som gäller licensen för Gröna Punkten."
+  avgift: grona-punkten
+- id: lagsta
+  grupp: avgift
+  namn: "Lägsta avgift"
+  beskrivning: "Händelser som gäller den lägsta förpackningsavgiften och den lägsta debiteringen."
+  avgift: lagsta

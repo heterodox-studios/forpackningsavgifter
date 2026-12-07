@@ -329,6 +329,15 @@ end
 # backdated publication date, and each entry must rest on something publishable.
 TYPER = %w[begaran handling beslut lagstiftning].freeze
 spar_ids = (data_file("spar.yml") || []).map { |t| t["id"] }
+# Protects: the grouped filter. Each track sits in one of three rows, and a fee
+# track names the /avgifterna/ section it links to and from.
+SPAR_GRUPPER = %w[amne organisation avgift].freeze
+(data_file("spar.yml") || []).each do |t|
+  label = "_data/spar.yml: track '#{t['id']}'"
+  err "#{label} has grupp '#{t['grupp']}'; use one of #{SPAR_GRUPPER.join(', ')}." unless SPAR_GRUPPER.include?(t["grupp"])
+  err "#{label} is in grupp avgift but names no avgift section." if t["grupp"] == "avgift" && t["avgift"].to_s.empty?
+  err "#{label} names an avgift section but is not in grupp avgift." if t["grupp"] != "avgift" && t.key?("avgift")
+end
 if (timeline = data_file("tidslinje.yml"))
   # Protects: the reading order. Timelines render in file order, earliest
   # first, so entries on the same date appear in the order they are written.

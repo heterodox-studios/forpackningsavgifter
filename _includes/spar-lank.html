@@ -1,0 +1,6 @@
+{%- comment -%}
+  On /avgifterna/: a link from a fee section to its timeline track, if the
+  fee has one (a track in _data/spar.yml whose avgift is include.avgift).
+{%- endcomment -%}
+{%- assign t = site.data.spar | where: "avgift", include.avgift | first -%}
+{%- if t %}<p class="muted">Händelser om avgiften: <a href="{{ '/tidslinje/' | append: t.id | append: '/' | relative_url }}">tidslinjen {{ t.namn }}</a>.</p>{% endif -%}
