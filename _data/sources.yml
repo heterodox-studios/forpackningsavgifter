@@ -683,6 +683,102 @@
   filed: false
   matter: "KN2025/02333"
 
+- id: kn2025-02333-remissvar-konkurrensverket
+  title: "Yttrande över Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Konkurrensverket, Dnr 968/2025)"
+  publisher: "Konkurrensverket"
+  upphov: myndighet
+  kind: remissvar
+  omfattning: urval
+  date: 2026-03-30
+  url: "https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/konkurrensverket.pdf"
+  retrieved: 2026-12-07
+  sha256: "d42d393c423403a6f9b3ec40533e5932cd1f707486f07a6833d76a7d4cb06969"
+  wayback: "https://web.archive.org/web/20261207211416/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/konkurrensverket.pdf"
+  terms: "Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras. I utdragen är avstavningar vid radbrytning borttagna."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
+- id: kn2025-02333-remissvar-regelradet
+  title: "Yttrande över förslag om förpackningar och förpackningsavfall (Regelrådet)"
+  publisher: "Regelrådet"
+  upphov: myndighet
+  kind: remissvar
+  omfattning: urval
+  date: 2026-03-25
+  url: "https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/regelradet.pdf"
+  retrieved: 2026-12-07
+  sha256: "7fe86b02f725a43513a94b0b6e5ae846ffdd702fb47f36717b4f811a5242219c"
+  wayback: "https://web.archive.org/web/20261207211423/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/regelradet.pdf"
+  terms: "Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Regelrådet granskar kvaliteten på konsekvensutredningen, inte förslaget i sak. Citeras och arkiveras. I utdragen är avstavningar vid radbrytning borttagna."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
+- id: kn2025-02333-remissvar-returpack
+  title: "Remissvar, Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Returpack Svenska AB)"
+  publisher: "Returpack Svenska AB"
+  upphov: foretag
+  kind: remissvar
+  omfattning: urval
+  date: 2026-04-02
+  url: "https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/returpack-ab.pdf"
+  retrieved: 2026-12-07
+  sha256: "bdd365f37db1b35af57c80625f0979babd3f80e00d55db1fb2a2a2fd7d6f3716"
+  wayback: "https://web.archive.org/web/20261207211429/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/returpack-ab.pdf"
+  terms: "© Returpack Svenska AB. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare. I utdragen är avstavningar vid radbrytning borttagna."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
+- id: kn2025-02333-remissvar-skogsindustrierna
+  title: "Yttrande avseende Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Skogsindustrierna, R:SI2025-98)"
+  publisher: "Skogsindustrierna"
+  upphov: foretag
+  kind: remissvar
+  omfattning: urval
+  date: 2026-04-01
+  url: "https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/skogsindustrierna.pdf"
+  retrieved: 2026-12-07
+  sha256: "53b97a6b379db6b92464a5938527d947401983b91ab0507c26f35c6ca065b97f"
+  wayback: "https://web.archive.org/web/20261207211657/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/skogsindustrierna.pdf"
+  terms: "© Skogsindustrierna. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare. I utdragen är avstavningar vid radbrytning borttagna."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
+- id: kn2025-02333-remissvar-svensk-dagligvaruhandel
+  title: "Remissvar över Naturvårdsverkets andra delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Svensk Dagligvaruhandel)"
+  publisher: "Svensk Dagligvaruhandel"
+  upphov: foretag
+  kind: remissvar
+  omfattning: urval
+  date: 2026-04-01
+  url: "https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/svensk-dagligvaruhandel.pdf"
+  retrieved: 2026-12-07
+  sha256: "6ef73a88f2523086bb27c02e47e39dc0a22ae123c7aa582e692680e76e547a27"
+  wayback: "https://web.archive.org/web/20261207211702/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/svensk-dagligvaruhandel.pdf"
+  terms: "© Svensk Dagligvaruhandel. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare. I utdragen är avstavningar vid radbrytning borttagna."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
+- id: kn2025-02333-remissvar-ikea
+  title: "Yttrande IKEA Sverige: Remiss av Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall"
+  publisher: "IKEA Svenska Försäljnings AB"
+  upphov: foretag
+  kind: remissvar
+  omfattning: urval
+  date: 2026-04-01
+  url: "https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/ikea-sverige-ab.pdf"
+  retrieved: 2026-12-07
+  sha256: "8d778e63728036e4410733ab30ff26c2352fc4d497e3930b3102cd4bdf461828"
+  wayback: "https://web.archive.org/web/20261207211755/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/ikea-sverige-ab.pdf"
+  terms: "© IKEA Svenska Försäljnings AB. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare. I utdragen är avstavningar vid radbrytning borttagna."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
 # --- NV-26-047294: begäran om tillsyn av avgiftsstrukturerna
 
 - id: nv-26-047294-begaran

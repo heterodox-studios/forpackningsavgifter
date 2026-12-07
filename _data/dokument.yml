@@ -85,6 +85,20 @@
   redacted: false
   original_sha256: b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd
   url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/kn-skrivelse-2026-11-24/kn-skrivelse-2026-11-24.pdf
+- key: kn2025-02333-remissvar-konkurrensverket/kn2025-02333-remissvar-konkurrensverket.pdf
+  sha256: c3c62e75b82ed27d7e9667be2776a1aafbb060873ef069e9c377ad520a50b6b5
+  bytes: 8074378
+  source_id: kn2025-02333-remissvar-konkurrensverket
+  redacted: true
+  original_sha256: d42d393c423403a6f9b3ec40533e5932cd1f707486f07a6833d76a7d4cb06969
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/kn2025-02333-remissvar-konkurrensverket/kn2025-02333-remissvar-konkurrensverket.pdf
+- key: kn2025-02333-remissvar-regelradet/kn2025-02333-remissvar-regelradet.pdf
+  sha256: 57082b1e5f27399c525508d70b0eaf4c58837221931efe7b739eb300403f297f
+  bytes: 224363
+  source_id: kn2025-02333-remissvar-regelradet
+  redacted: true
+  original_sha256: 7fe86b02f725a43513a94b0b6e5ae846ffdd702fb47f36717b4f811a5242219c
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/kn2025-02333-remissvar-regelradet/kn2025-02333-remissvar-regelradet.pdf
 - key: m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf
   sha256: eb6db3041e18b82c5291898e93d4bc51757705335af7bc25d00f25b445c9b725
   bytes: 338977
@@ -919,6 +933,42 @@
   sha256: b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd
   bytes: 246268
   source_id: kn-skrivelse-2026-11-24
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-ikea/kn2025-02333-remissvar-ikea.pdf
+  sha256: 8d778e63728036e4410733ab30ff26c2352fc4d497e3930b3102cd4bdf461828
+  bytes: 136942
+  source_id: kn2025-02333-remissvar-ikea
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-konkurrensverket/kn2025-02333-remissvar-konkurrensverket.pdf
+  sha256: d42d393c423403a6f9b3ec40533e5932cd1f707486f07a6833d76a7d4cb06969
+  bytes: 7437506
+  source_id: kn2025-02333-remissvar-konkurrensverket
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-regelradet/kn2025-02333-remissvar-regelradet.pdf
+  sha256: 7fe86b02f725a43513a94b0b6e5ae846ffdd702fb47f36717b4f811a5242219c
+  bytes: 205871
+  source_id: kn2025-02333-remissvar-regelradet
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-returpack/kn2025-02333-remissvar-returpack.pdf
+  sha256: bdd365f37db1b35af57c80625f0979babd3f80e00d55db1fb2a2a2fd7d6f3716
+  bytes: 215331
+  source_id: kn2025-02333-remissvar-returpack
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-skogsindustrierna/kn2025-02333-remissvar-skogsindustrierna.pdf
+  sha256: 53b97a6b379db6b92464a5938527d947401983b91ab0507c26f35c6ca065b97f
+  bytes: 248827
+  source_id: kn2025-02333-remissvar-skogsindustrierna
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-svensk-dagligvaruhandel/kn2025-02333-remissvar-svensk-dagligvaruhandel.pdf
+  sha256: 6ef73a88f2523086bb27c02e47e39dc0a22ae123c7aa582e692680e76e547a27
+  bytes: 456509
+  source_id: kn2025-02333-remissvar-svensk-dagligvaruhandel
   redacted: false
   privat: true
 - key: m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf

@@ -1,0 +1,74 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Regelrådets ställningstagande, i början av yttrandet."
+  amnen: [avgiftssattning]
+  text: |-
+    Regelrådets ställningstagande
+    Regelrådet bedömer att konsekvensutredningen inte uppfyller kraven i förordningen (2024:183) om konsekvensutredningar.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Ur motiveringen till Regelrådets ställningstagande."
+  amnen: [sma-producenter]
+  text: |-
+    Vad gäller kostnader saknas uppgifter om och beräkningar av kostnadernas storlek på företagsnivå, hur de uppkommer i praktiken och hur de fördelas mellan olika typer av företag. Vidare är redovisningen av påverkan på konkurrens övergripande och gör det inte möjligt att bedöma hur konkurrensförhållandena faktiskt påverkas. Beskrivningen av intäkter är bristfällig.
+    När det gäller särskilda hänsyn till små och medelstora företag framgår att dessa företag uppmärksammas och att vissa lättnader har övervägts. Det framgår dock inte hur kraven och kostnaderna påverkar dessa företag i praktiken eller om de åtgärder som redovisas är tillräckliga i förhållande till deras särskilda förutsättningar.
+
+- id: u03
+  sida: "2"
+  sammanhang: "Avsnittet Innehållet i förslaget, under rubriken Producenter: Regelrådets sammanfattning av vad konsekvensutredningen säger."
+  amnen: [avgiftssattning]
+  text: |-
+    Det framgår också att producenter av engångsförpackningar ska betala förpackningsavgift till producentansvarsorganisationen samt att producenter av återanvändbara förpackningar ska betala avgift till det system för återanvändning där förpackningen ingår.
+
+- id: u04
+  sida: "2"
+  sammanhang: "Avsnittet Innehållet i förslaget, under rubriken Producentansvarsorganisationer."
+  amnen: [publicering]
+  text: |-
+    Det framgår vidare att dessa organisationer ska offentliggöra information på sina webbplatser, bland annat avseende ägarförhållanden, anslutna producenter, grunder för avgiftsberäkning samt principer för val av avfallsaktörer.
+
+- id: u05
+  sida: "3"
+  sammanhang: "Avsnittet Innehållet i förslaget, under rubriken Reglernas indirekta påverkan."
+  amnen: [statliga-avgifter]
+  text: |-
+    Av konsekvensutredningen framgår att kommunernas insamling finansieras genom producentavgifter och årsavgifter som belastar producentansvarsorganisationerna och därmed indirekt producenterna. Det framgår också att avgifterna ska fördelas utifrån marknadsandelar.
+
+- id: u06
+  sida: "6–7"
+  sammanhang: "Bedömningen av delaspekten Påverkan på företagens kostnader och intäkter."
+  amnen: [avgiftssattning, ovriga-avgifter]
+  text: |-
+    Av konsekvensutredningen framgår att förslaget innebär flera nya och utvidgade skyldigheter för olika typer av företag. Det gäller bland annat krav på anslutning till producentansvarsorganisationer och retursystem, rapportering och intern kontroll, informationskrav, höjda tillsynsavgifter samt skyldigheter kopplade till insamling, återvinning och användning av återanvändbara förpackningar. För vissa aktörer anges också att investeringar i system, sortering, utrustning och administrativa processer kan behövas.
+    Det framgår vidare att dessa krav kan medföra kostnader för företag, exempelvis i form av förpackningsavgifter, administrativa kostnader, investeringskostnader och löpande driftskostnader. Det anges bland annat att producenter kan få ökade avgifter till följd av utökade krav på insamling och återvinning, att tillsynsavgifter föreslås, att aktörer som säljer snabbmat och dryck för avhämtning kan få kostnader för inköp, tvätt och disk av återanvändbara förpackningar samt att producenter utanför EES ska anlita behörigt ombud, vilket innebär en ytterligare kostnad.
+    Samtidigt anges i flera delar att kostnadernas storlek beror på hur systemen utformas eller att de inte har kunnat uppskattas närmare. I vissa fall framgår uttryckligen att myndigheten saknar tillräckligt underlag för att bedöma de ekonomiska konsekvenserna, exempelvis för avfallsproducerande verksamheter och för delar av insamlingssystemet.
+    Förslagsställaren uppger att om att producenter ska täcka kostnader för insamling och hantering av förpackningar som på grund av sina farliga egenskaper klassificeras som farligt avfall innebär att en ny kostnad tillkommer för producenterna.
+    Vad gäller aktörer inom avfallsbranschen konstaterar förslagsställaren att man inte kan bedöma vilka ekonomiska konsekvenser förslaget får för dagens marknadsdrivna system. Gällande avfallsproducerande verksamheter skriver förslagsställaren att man inte har inte nog med underlag om kostnadsmodeller inklusive priser för att göra en komplett analys av konsekvenserna och hur de ekonomiska förutsättningarna kommer ändras för verksamheter jämfört mot idag.
+    Mot denna bakgrund konstaterar Regelrådet att konsekvensutredningen beskriver flera relevanta kostnadstyper och vissa möjliga intäktseffekter. Redovisningen gör det dock inte möjligt att förstå hur stora dessa effekter är eller hur de påverkar olika typer av företag i praktiken. Detta är särskilt problematiskt mot bakgrund av att förslaget innebär ett omfattande och i flera delar ingripande regelverk för berörda företag.
+    Enligt Regelrådet har förslagsställaren inte utrett konsekvenser av den ekonomiska påverkan som förslaget har på företag som påverkas av förslaget. Det hade varit behövligt med en analys av vilka företag som omfattas och hur de, utifrån sina förutsättningar dels på aggregerad nivå, dels som typföretag påverkas av förslaget och vilken kostnads- och intäktspåverkan detta ger upphov till.
+    Regelrådet finner att redovisningen av förslagets påverkan på företagens kostnader och intäkter är bristfällig.
+
+- id: u07
+  sida: "7–8"
+  sammanhang: "Bedömningen av delaspekten Påverkan på konkurrens."
+  amnen: [likabehandling]
+  text: |-
+    Påverkan på konkurrens
+    Det framgår att förslaget kan påverka konkurrensförhållanden mellan olika aktörer. Det anges exempelvis att de krav som ställs av den ansvariga producentansvarsorganisationen kan få betydelse för vilka aktörer som ges möjlighet att verka på marknaden och att det finns en risk för att konkurrensen påverkas om krav utformas på ett sätt som utesluter vissa aktörer. Det framgår också att fördelningen av kostnader och intäkter mellan producentansvarsorganisationer kan få konkurrensmässiga effekter.
+    Samtidigt anges att vissa delar av förslaget syftar till att skapa mer likvärdiga förutsättningar mellan aktörer, exempelvis genom materialneutrala regler och genom att krav utformas så att de inte är beroende av branschindelning.
+    Redovisningen av konkurrenseffekter är dock övergripande. Det framgår inte hur konkurrensen påverkas i praktiken, exempelvis i fråga om marknadsandelar, inträdesbarriärer eller hur olika typer av företag påverkas i förhållande till varandra. Det saknas även en närmare analys av hur den förändrade ansvarsfördelningen påverkar konkurrenssituationen mellan aktörer på marknaden.
+    Mot denna bakgrund konstaterar Regelrådet att konsekvensutredningen identifierar vissa relevanta konkurrensaspekter och möjliga effekter, men att redovisningen inte gör det möjligt att bedöma hur konkurrensförhållandena faktiskt påverkas.
+    Regelrådet konstaterar dock att redovisningen av konkurrenseffekter är övergripande och att det saknas en närmare analys av hur konkurrensen påverkas i praktiken.
+    Regelrådet finner att redovisningen av förslagets påverkan på konkurrensförhållandena för berörda företag är bristfällig.
+
+- id: u08
+  sida: "8"
+  sammanhang: "Bedömningen av delaspekten Särskilda hänsyn till små och medelstora företag."
+  amnen: [sma-producenter]
+  text: |-
+    Särskilda hänsyn till små och medelstora företag
+    Av konsekvensutredningen framgår att flera av de berörda branscherna till stor del består av små företag. Det anges exempelvis att cirka 80–85 procent av företagen inom restaurang-, hotell- och detaljhandelssektorn har färre än tio anställda. Det framgår också att Naturvårdsverket har övervägt vissa lättnader och undantag i regelverket, bland annat genom volymtrösklar och genom att frågan om undantag för mikroföretag har prövats i vissa delar. Det framgår vidare att förslaget innebär flera olika typer av krav för företag, bland annat kopplade till återanvändbara förpackningar, rapportering, informationsskyldigheter och avgifter, vilket kan medföra kostnader och administrativa konsekvenser.
+    Samtidigt framgår att det i flera delar inte går att fastställa hur många företag som faktiskt omfattas av förslaget. Det framgår inte heller beräkningar av hur de samlade kraven och kostnaderna påverkar små och medelstora företag i praktiken eller om dessa effekter skiljer sig mellan små och större företag.
+    Mot denna bakgrund konstaterar Regelrådet att små och medelstora företag uppmärksammas i konsekvensutredningen och att vissa lättnader har övervägts. Det framgår dock inte tillräckligt tydligt om dessa åtgärder är tillräckliga i förhållande till små företags särskilda förutsättningar eller hur den samlade belastningen påverkar dessa företag.
+    Regelrådet finner att beskrivningen av om särskild hänsyn kan tas till små- och medelstora vid reglernas utformning är bristfällig.
