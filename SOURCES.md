@@ -513,6 +513,41 @@ it can be had.
 - **Terms** Handling i Naturvårdsverkets ärende NV-02952-23, utlämnad delvis maskad. Citeras, sprids inte vidare.
 - **Status** filed in NV-26-080838
 
+## Bilaga 9.1 till TMR:s ansökan: ”Organisation”
+
+- **id** `nv-02952-23-bilaga-9-1`
+- **Publisher** TMResponsibility AB
+- **Terms** Allmän handling, inte utlämnad.
+- **Status** 
+
+## Bilaga 9.3 till TMR:s ansökan: ”Rapportering”
+
+- **id** `nv-02952-23-bilaga-9-3`
+- **Publisher** TMResponsibility AB
+- **Terms** Allmän handling, inte utlämnad.
+- **Status** 
+
+## Bilaga 9.4 till TMR:s ansökan: ”Rutiner för intern kontroll”
+
+- **id** `nv-02952-23-bilaga-9-4`
+- **Publisher** TMResponsibility AB
+- **Terms** Allmän handling, inte utlämnad.
+- **Status** 
+
+## Bilaga 10B till TMR:s ansökan: ”Prisguide”
+
+- **id** `nv-02952-23-bilaga-10b`
+- **Publisher** TMResponsibility AB
+- **Terms** Allmän handling, inte utlämnad.
+- **Status** 
+
+## Översiktlig kalkyl över kostnader och intäkter, TMR:s ansökan
+
+- **id** `nv-02952-23-kalkyl`
+- **Publisher** TMResponsibility AB
+- **Terms** Allmän handling, inte utlämnad.
+- **Status** 
+
 ## Beslut om godkännande av TMResponsibility AB som producentansvarsorganisation för förpackningar
 
 - **id** `nv-02952-23-beslut`
@@ -1230,6 +1265,38 @@ it can be had.
 - **SHA-256** `15e91c59f0730594c15794f14a959ae2306c8202476bdfd6e66990be78b9c3df`
 - **Terms** Allmän handling, utlämnad maskad genom beslutet i NV-26-100419.
 - **Status** filed in NV-26-022147
+
+## Handling 0008: ”Information från Näringslivets Producentansvar”
+
+- **id** `nv-26-022147-handling-0008`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-08-28
+- **Terms** Allmän handling, inte utlämnad.
+- **Status** 
+
+## Handling 0010: ”PiWs möjlighet att yttra sig om inkomna handlingar i ärendet”
+
+- **id** `nv-26-022147-handling-0010`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-08-28
+- **Terms** Allmän handling, inte utlämnad.
+- **Status** 
+
+## Handling 0013: ”Inkomna handlingar från miljöenheten i Arvika”
+
+- **id** `nv-26-022147-handling-0013`
+- **Publisher** Arvika kommun
+- **Date** 2026-09-01
+- **Terms** Allmän handling, inte utlämnad.
+- **Status** 
+
+## Handling 0015: ”PiWs möjlighet att yttra sig över handlingar från miljöenheten i Arvika kommun samt Naturvårdsverkets tjänsteanteckning”
+
+- **id** `nv-26-022147-handling-0015`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-09-04
+- **Terms** Allmän handling, inte utlämnad.
+- **Status** 
 
 ## Frågor om datum för handlingarna 0008 och 0010 i NV-26-022147
 

@@ -44,6 +44,8 @@ Den som skriver i sin yrkesroll står med namn i de återgivna handlingarna. I w
 
 Våra maskeringar är magentafärgade fält, märkta ”maskerat” där fältet är stort nog. Svarta fält och andra markeringar fanns redan i handlingen när den lämnades ut eller togs emot. I utdragen på webbplatsen visas text som myndigheten har maskerat som ett svart fält märkt ”maskerat”. Där vi har utelämnat något inom ett utdrag står […].
 
+För handlingar som vi har begärt ut anger källsidan hur myndigheten lämnade ut dem: i sin helhet, med maskning eller inte alls. Där myndigheten har maskat eller hållit inne något står också den grund myndigheten själv angav, med en länk till beslutet eller beskedet där grunden står. Skillnaden mellan beslut och besked spelar roll, eftersom bara ett beslut kan överklagas. Handlingar som myndighetens egna uppgifter visar finns, men som inte har lämnats ut, har en egen sida. Den återger bara vad myndighetens diarium eller svar säger om handlingen, och länkar till de handlingar där uppgiften står.
+
 ### Om något bör tas bort
 
 Finns det något i en handling som borde ha maskerats? Skriv till edmund@heterodox.se. Vi svarar och rättar så snart vi kan.

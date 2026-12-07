@@ -186,6 +186,8 @@ end
 # Protects: citations that cannot be checked. Every source has an id, a title,
 # a publisher and terms, and is public, filed in a matter, or on request.
 UPPHOV = %w[lagstiftare myndighet domstol foretag blandad eu egen].freeze
+# How an authority released a document asked for under the offentlighetsprincip.
+UTLAMNANDE = %w[hel maskad inte-utlamnad].freeze
 sources = {}
 # Sources with a copy in either document store; such a copy is the fallback
 # when the original goes and no Wayback capture exists.
@@ -209,7 +211,8 @@ if (list = data_file("sources.yml"))
     end
     # Whether the source is reproduced in full (written in the matter) or in
     # part (written elsewhere; only the passages on fees).
-    unless %w[hel urval].include?(s["omfattning"].to_s)
+    withheld = s["utlamnande"] == "inte-utlamnad"
+    unless withheld || %w[hel urval].include?(s["omfattning"].to_s)
       err "_data/sources.yml: '#{id}' has omfattning '#{s['omfattning']}', not hel or urval."
     end
     # A source reproduced in full must actually be reproduced: the page would
@@ -237,7 +240,7 @@ if (list = data_file("sources.yml"))
         err "_data/sources.yml: '#{id}' is part of a thread and may not have its own #{f}; it is the thread's." if s.key?(f)
       end
       err "_data/sources.yml: '#{id}' has sidor '#{s['sidor']}', not a page or a range like 2–3." unless s["sidor"].to_s.match?(/\A\d+([–-]\d+)?\z/)
-    elsif !(s["public"] || s["filed"] || s["on_request"])
+    elsif !(s["public"] || s["filed"] || s["on_request"] || withheld)
       err "_data/sources.yml: '#{id}' is neither public, filed nor on request. The sent-is-publishable rule forbids it."
     end
     # An on-request source is a document that is not online and was not filed
@@ -269,8 +272,38 @@ if (list = data_file("sources.yml"))
         err "_data/sources.yml: '#{id}' is filed but has no #{f}." if s[f].to_s.strip.empty?
       end
     end
+    # Release status: the form of release, the ground the authority gave and
+    # the letter or decision that gives it. A withheld document has no file:
+    # its page carries only what the record states, and the documents that
+    # show it exists.
+    if s.key?("utlamnande")
+      u = s["utlamnande"].to_s
+      err "_data/sources.yml: '#{id}' has utlamnande '#{u}', not one of #{UTLAMNANDE.join(', ')}." unless UTLAMNANDE.include?(u)
+      if %w[maskad inte-utlamnad].include?(u)
+        %w[grund utlamnande_kalla].each do |f|
+          err "_data/sources.yml: '#{id}' is #{u} but has no #{f}." if s[f].to_s.strip.empty?
+        end
+      end
+    end
+    if withheld
+      err "_data/sources.yml: '#{id}' is not released but has no kand_genom." if Array(s["kand_genom"]).empty?
+      %w[sha256 public filed url on_request omfattning].each do |f|
+        err "_data/sources.yml: '#{id}' is not released and may not have #{f}." if s.key?(f)
+      end
+      if (data_file(File.join("utdrag", "#{id}.yml")) || []).any?
+        err "_data/sources.yml: '#{id}' is not released but has extracts."
+      end
+    end
     if s["sha256"] && !s["sha256"].to_s.match?(/\A[0-9a-f]{64}\z/)
       err "_data/sources.yml: '#{id}' has a malformed sha256."
+    end
+  end
+  list.each do |s|
+    if s["utlamnande_kalla"] && !sources.key?(s["utlamnande_kalla"].to_s)
+      err "_data/sources.yml: '#{s['id']}' has utlamnande_kalla '#{s['utlamnande_kalla']}', which is not a source."
+    end
+    Array(s["kand_genom"]).each do |k|
+      err "_data/sources.yml: '#{s['id']}': kand_genom names '#{k}', which is not a source." unless sources.key?(k.to_s)
     end
   end
   # A thread is a real, filed file; messages do not nest; positions are unique.

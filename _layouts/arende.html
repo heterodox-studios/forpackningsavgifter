@@ -35,4 +35,14 @@ layout: default
   {%- else %}
   <p class="muted">Inga handlingar är förtecknade i det här ärendet.</p>
   {%- endif %}
+  {%- assign ej = site.data.sources | where: "matter", m | where: "utlamnande", "inte-utlamnad" -%}
+  {%- if ej.size > 0 %}
+  <h2 id="inte-utlamnade">Handlingar som inte har lämnats ut</h2>
+  <p class="muted">Handlingar som myndighetens egna uppgifter visar finns, men som myndigheten inte har lämnat ut. Varje sida anger den grund myndigheten har uppgett och var uppgiften om handlingen står.</p>
+  <ul class="lista-kallor">
+    {%- for s in ej %}
+    <li>{% if s.date %}<span class="muted">{{ s.date | date: "%Y-%m-%d" }}</span> {% endif %}<a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }} · inte utlämnad</span></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
 </article>

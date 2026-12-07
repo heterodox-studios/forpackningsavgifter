@@ -567,6 +567,9 @@
   filed: true
   matter: "NV-26-080836"
   filed_on: 2026-07-22
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080836-epost-01
 
 - id: nv-02916-23-komplettering-2023-06-12
   title: "Komplettering av ansökan, NPA, 12 juni 2023 (sekretessgranskad)"
@@ -599,6 +602,9 @@
   filed: true
   matter: "NV-26-080836"
   filed_on: 2026-07-22
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080836-epost-01
 
 - id: nv-02916-23-beslut
   title: "Beslut om godkännande av Näringslivets Producentansvar i Sverige AB som producentansvarsorganisation för förpackningar"
@@ -615,6 +621,9 @@
   filed: true
   matter: "NV-26-080836"
   filed_on: 2026-07-22
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080836-epost-01
 
 - id: nv-02916-23-diariekort
   title: "Diariekort NV-02916-23, utskrivet 2026-07-21"
@@ -813,6 +822,9 @@
   filed: true
   matter: "NV-26-080836"
   filed_on: 2026-07-31
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400) och 9 § offentlighets- och sekretessförordningen (2009:641)"
+  utlamnande_kalla: nv-26-080836-epost-08
 
 # --- NV-26-080838: TMR:s godkännandeakt (NV-02952-23)
 
@@ -846,6 +858,9 @@
   filed: true
   matter: "NV-26-080838"
   filed_on: 2026-07-22
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080838-epost-01
 
 - id: nv-02952-23-komplettering-2023-06-12
   title: "Komplettering av ansökan, TMR, 12 juni 2023 (sekretessgranskad)"
@@ -877,6 +892,64 @@
   filed: true
   matter: "NV-26-080838"
   filed_on: 2026-07-22
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080838-epost-01
+- id: nv-02952-23-bilaga-9-1
+  title: "Bilaga 9.1 till TMR:s ansökan: ”Organisation”"
+  publisher: "TMResponsibility AB"
+  upphov: foretag
+  kind: bilaga
+  matter: "NV-26-080838"
+  terms: "Allmän handling, inte utlämnad."
+  utlamnande: inte-utlamnad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080838-epost-01
+  kand_genom: [nv-02952-23-bilageforteckning, nv-26-080838-epost-01]
+- id: nv-02952-23-bilaga-9-3
+  title: "Bilaga 9.3 till TMR:s ansökan: ”Rapportering”"
+  publisher: "TMResponsibility AB"
+  upphov: foretag
+  kind: bilaga
+  matter: "NV-26-080838"
+  terms: "Allmän handling, inte utlämnad."
+  utlamnande: inte-utlamnad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080838-epost-01
+  kand_genom: [nv-02952-23-bilageforteckning, nv-26-080838-epost-01]
+- id: nv-02952-23-bilaga-9-4
+  title: "Bilaga 9.4 till TMR:s ansökan: ”Rutiner för intern kontroll”"
+  publisher: "TMResponsibility AB"
+  upphov: foretag
+  kind: bilaga
+  matter: "NV-26-080838"
+  terms: "Allmän handling, inte utlämnad."
+  utlamnande: inte-utlamnad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080838-epost-01
+  kand_genom: [nv-02952-23-bilageforteckning, nv-26-080838-epost-01]
+- id: nv-02952-23-bilaga-10b
+  title: "Bilaga 10B till TMR:s ansökan: ”Prisguide”"
+  publisher: "TMResponsibility AB"
+  upphov: foretag
+  kind: bilaga
+  matter: "NV-26-080838"
+  terms: "Allmän handling, inte utlämnad."
+  utlamnande: inte-utlamnad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080838-epost-01
+  kand_genom: [nv-02952-23-bilageforteckning, nv-26-080838-epost-01]
+- id: nv-02952-23-kalkyl
+  title: "Översiktlig kalkyl över kostnader och intäkter, TMR:s ansökan"
+  publisher: "TMResponsibility AB"
+  upphov: foretag
+  kind: kalkyl
+  matter: "NV-26-080838"
+  terms: "Allmän handling, inte utlämnad."
+  utlamnande: inte-utlamnad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080838-epost-01
+  kand_genom: [nv-26-080838-epost-01]
 
 - id: nv-02952-23-beslut
   title: "Beslut om godkännande av TMResponsibility AB som producentansvarsorganisation för förpackningar"
@@ -893,6 +966,9 @@
   filed: true
   matter: "NV-26-080838"
   filed_on: 2026-07-22
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080838-epost-01
 
 - id: nv-02952-23-diariekort
   title: "Diariekort NV-02952-23"
@@ -2078,6 +2154,9 @@
   filed: true
   matter: "NV-26-022147"
   filed_on: 2026-07-29
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400) och 9 § offentlighets- och sekretessförordningen (2009:641)"
+  utlamnande_kalla: nv-26-022147-utlamnande-komplettering
 
 - id: nv-26-022147-begaran-diariekort-2026-10-05
   title: "Begäran om diariekort för NV-26-022147"
@@ -2190,6 +2269,57 @@
   filed: true
   matter: "NV-26-022147"
   filed_on: 2026-10-15
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-100419-beslut
+- id: nv-26-022147-handling-0008
+  title: "Handling 0008: ”Information från Näringslivets Producentansvar”"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: handling
+  date: 2026-08-28
+  matter: "NV-26-022147"
+  terms: "Allmän handling, inte utlämnad."
+  utlamnande: inte-utlamnad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-100419-beslut
+  kand_genom: [nv-26-022147-diariekort-2026-10-05, nv-26-022147-diariekort-2026-11-02, nv-26-100419-beslut]
+- id: nv-26-022147-handling-0010
+  title: "Handling 0010: ”PiWs möjlighet att yttra sig om inkomna handlingar i ärendet”"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: handling
+  date: 2026-08-28
+  matter: "NV-26-022147"
+  terms: "Allmän handling, inte utlämnad."
+  utlamnande: inte-utlamnad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-100419-beslut
+  kand_genom: [nv-26-022147-diariekort-2026-10-05, nv-26-022147-diariekort-2026-11-02, nv-26-100419-beslut]
+- id: nv-26-022147-handling-0013
+  title: "Handling 0013: ”Inkomna handlingar från miljöenheten i Arvika”"
+  publisher: "Arvika kommun"
+  upphov: myndighet
+  kind: handling
+  date: 2026-09-01
+  matter: "NV-26-022147"
+  terms: "Allmän handling, inte utlämnad."
+  utlamnande: inte-utlamnad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-100419-beslut
+  kand_genom: [nv-26-022147-diariekort-2026-10-05, nv-26-022147-diariekort-2026-11-02, nv-26-100419-beslut]
+- id: nv-26-022147-handling-0015
+  title: "Handling 0015: ”PiWs möjlighet att yttra sig över handlingar från miljöenheten i Arvika kommun samt Naturvårdsverkets tjänsteanteckning”"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: handling
+  date: 2026-09-04
+  matter: "NV-26-022147"
+  terms: "Allmän handling, inte utlämnad."
+  utlamnande: inte-utlamnad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-100419-beslut
+  kand_genom: [nv-26-022147-diariekort-2026-10-05, nv-26-022147-diariekort-2026-11-02, nv-26-100419-beslut]
 
 - id: nv-26-104338-begaran
   title: "Frågor om datum för handlingarna 0008 och 0010 i NV-26-022147"

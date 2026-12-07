@@ -27,6 +27,10 @@ source_path: _data/sources.yml
   {%- assign n = site.data.utdrag[s.id] | size %}{% assign nd = site.data.sources | where: "del_av", s.id | size %}
   <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }}{% if s.bilaga %} · bilaga {{ s.bilaga }}{% endif %} · {% if nd > 0 %}{{ nd }} meddelanden{% elsif n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
   {%- endfor %}
+  {%- assign ej = site.data.sources | where: "matter", m | where: "utlamnande", "inte-utlamnad" -%}
+  {%- for s in ej %}
+  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }} · inte utlämnad</span></li>
+  {%- endfor %}
 </ul>
 </details>
 {%- endfor %}

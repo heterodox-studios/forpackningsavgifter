@@ -390,4 +390,74 @@ class CheckPublishableTest < Minitest::Test
       assert status.success?, out
     end
   end
+  # ------------------------------------------------------- release status
+  # s1 is the authority's letter stating the ground; s2 the document released
+  # or withheld.
+
+  def released(extra)
+    "- id: s2\n  title: D\n  publisher: P\n  terms: Fri\n  upphov: myndighet\n#{extra}"
+  end
+
+  WITHHELD = "  utlamnande: inte-utlamnad\n  grund: \"30 kap. 23 § OSL\"\n  utlamnande_kalla: s1\n" \
+             "  kand_genom: [s1]\n  date: 2026-01-01\n"
+  MASKED = "  omfattning: urval\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'b' * 64}\n" \
+           "  utlamnande: maskad\n  grund: \"30 kap. 23 § OSL\"\n  utlamnande_kalla: s1\n"
+
+  def release_files(extra)
+    { "_data/sources.yml" => SOURCE + released(extra), "_data/amnen.yml" => AMNEN }
+  end
+
+  def test_withheld_document_passes
+    ok, out = run_check(release_files(WITHHELD))
+    assert ok, out
+  end
+
+  def test_masked_document_passes
+    ok, out = run_check(release_files(MASKED))
+    assert ok, out
+  end
+
+  def test_unknown_release_status_fails
+    ok, out = run_check(release_files(MASKED.sub("utlamnande: maskad", "utlamnande: hemlig")))
+    refute ok
+    assert_match(/utlamnande 'hemlig'/, out)
+  end
+
+  def test_masked_without_ground_fails
+    ok, out = run_check(release_files(MASKED.sub(/  grund:.*\n/, "")))
+    refute ok
+    assert_match(/no grund/, out)
+  end
+
+  def test_ground_from_unknown_letter_fails
+    ok, out = run_check(release_files(MASKED.sub("utlamnande_kalla: s1", "utlamnande_kalla: okand")))
+    refute ok
+    assert_match(/utlamnande_kalla 'okand'/, out)
+  end
+
+  def test_withheld_without_evidence_fails
+    ok, out = run_check(release_files(WITHHELD.sub(/  kand_genom:.*\n/, "")))
+    refute ok
+    assert_match(/no kand_genom/, out)
+  end
+
+  def test_withheld_with_unknown_evidence_fails
+    ok, out = run_check(release_files(WITHHELD.sub("kand_genom: [s1]", "kand_genom: [okand]")))
+    refute ok
+    assert_match(/kand_genom names 'okand'/, out)
+  end
+
+  def test_withheld_with_checksum_fails
+    ok, out = run_check(release_files(WITHHELD + "  sha256: #{'c' * 64}\n"))
+    refute ok
+    assert_match(/not released and may not have sha256/, out)
+  end
+
+  def test_withheld_with_extracts_fails
+    files = release_files(WITHHELD)
+    files["_data/utdrag/s2.yml"] = extract("u01")
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/not released but has extracts/, out)
+  end
 end
