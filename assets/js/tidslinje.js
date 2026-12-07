@@ -12,7 +12,7 @@
   var base = links[0].getAttribute("href");
 
   function show(spar) {
-    list.querySelectorAll("li").forEach(function (li) {
+    list.querySelectorAll(":scope > li").forEach(function (li) {
       var tracks = (li.getAttribute("data-spar") || "").split(" ");
       li.hidden = spar !== "" && tracks.indexOf(spar) === -1;
     });
