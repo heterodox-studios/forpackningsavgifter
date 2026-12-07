@@ -239,6 +239,51 @@
   public: true
   filed: false
 
+- id: prop-2020-21-198
+  title: "Prop. 2020/21:198 Producentansvar och straffansvar för nedskräpning"
+  publisher: "Regeringen, Miljödepartementet"
+  upphov: lagstiftare
+  kind: proposition
+  omfattning: urval
+  date: 2021-05-25
+  url: "https://data.riksdagen.se/fil/8A044728-89E7-4ABA-9CC1-36A99BAD09D8"
+  retrieved: 2026-12-07
+  sha256: "8f66692347a8852d3c17c76d73994acfb5d07277f3ac2a5ac4de40d029b26912"
+  wayback: "https://web.archive.org/web/20261207132659/https://data.riksdagen.se/fil/8A044728-89E7-4ABA-9CC1-36A99BAD09D8"
+  terms: "Regeringens proposition, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
+- id: prop-2021-22-219
+  title: "Prop. 2021/22:219 Ordning och reda på avfallet"
+  publisher: "Regeringen, Miljödepartementet"
+  upphov: lagstiftare
+  kind: proposition
+  omfattning: urval
+  date: 2022-04-07
+  url: "https://data.riksdagen.se/fil/3FB62E02-4AC5-4826-B92C-E94448E4D191"
+  retrieved: 2026-12-07
+  sha256: "2ccf4aabb8fecab3ae046fbeed9686cb6597ed56888361b6ee1efe10d31c559f"
+  wayback: "https://web.archive.org/web/20261207132627/https://data.riksdagen.se/fil/3FB62E02-4AC5-4826-B92C-E94448E4D191"
+  terms: "Regeringens proposition, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
+- id: bet-2021-22-mju26
+  title: "Bet. 2021/22:MJU26 Ordning och reda på avfallet"
+  publisher: "Riksdagens miljö- och jordbruksutskott"
+  upphov: lagstiftare
+  kind: betänkande
+  omfattning: urval
+  date: 2022-06-10
+  url: "https://data.riksdagen.se/fil/E46282F5-AFE1-4FFC-8FEC-6B46677B45C0"
+  retrieved: 2026-12-07
+  sha256: "25a595b596c8299d390a02dfcaeb57bcf4088deceb1e9abd74fd250d9ccaf1d6"
+  wayback: "https://web.archive.org/web/20261207132645/https://data.riksdagen.se/fil/E46282F5-AFE1-4FFC-8FEC-6B46677B45C0"
+  terms: "Utskottsbetänkande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
 - id: npa-forpackningsavgifter-20260608-01
   title: "Förpackningsavgifter, version 20260608-01"
   publisher: "NPA"

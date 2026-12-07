@@ -163,6 +163,42 @@ it can be had.
 - **Terms** © Naturvårdsverket. Citeras och arkiveras.
 - **Status** public
 
+## Prop. 2020/21:198 Producentansvar och straffansvar för nedskräpning
+
+- **id** `prop-2020-21-198`
+- **Publisher** Regeringen, Miljödepartementet
+- **Date** 2021-05-25
+- **URL** <https://data.riksdagen.se/fil/8A044728-89E7-4ABA-9CC1-36A99BAD09D8>
+- **Retrieved** 2026-12-07
+- **SHA-256** `8f66692347a8852d3c17c76d73994acfb5d07277f3ac2a5ac4de40d029b26912`
+- **Archived** <https://web.archive.org/web/20261207132659/https://data.riksdagen.se/fil/8A044728-89E7-4ABA-9CC1-36A99BAD09D8>
+- **Terms** Regeringens proposition, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Prop. 2021/22:219 Ordning och reda på avfallet
+
+- **id** `prop-2021-22-219`
+- **Publisher** Regeringen, Miljödepartementet
+- **Date** 2022-04-07
+- **URL** <https://data.riksdagen.se/fil/3FB62E02-4AC5-4826-B92C-E94448E4D191>
+- **Retrieved** 2026-12-07
+- **SHA-256** `2ccf4aabb8fecab3ae046fbeed9686cb6597ed56888361b6ee1efe10d31c559f`
+- **Archived** <https://web.archive.org/web/20261207132627/https://data.riksdagen.se/fil/3FB62E02-4AC5-4826-B92C-E94448E4D191>
+- **Terms** Regeringens proposition, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Bet. 2021/22:MJU26 Ordning och reda på avfallet
+
+- **id** `bet-2021-22-mju26`
+- **Publisher** Riksdagens miljö- och jordbruksutskott
+- **Date** 2022-06-10
+- **URL** <https://data.riksdagen.se/fil/E46282F5-AFE1-4FFC-8FEC-6B46677B45C0>
+- **Retrieved** 2026-12-07
+- **SHA-256** `25a595b596c8299d390a02dfcaeb57bcf4088deceb1e9abd74fd250d9ccaf1d6`
+- **Archived** <https://web.archive.org/web/20261207132645/https://data.riksdagen.se/fil/E46282F5-AFE1-4FFC-8FEC-6B46677B45C0>
+- **Terms** Utskottsbetänkande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
 ## Förpackningsavgifter, version 20260608-01
 
 - **id** `npa-forpackningsavgifter-20260608-01`
