@@ -64,14 +64,23 @@ layout: default
       {%- assign rader = u.text | newline_to_br | split: "<br />" -%}
       {%- for r in rader %}{% assign t = r | strip %}{% if t != "" %}<p>{{ t | escape | replace: "[maskerat]", '<span class="nv-mask"><span class="sr">[</span>maskerat<span class="sr">]</span></span>' }}</p>{% endif %}{% endfor -%}
       {%- if u.tabell %}
+      {%- assign h = u.tabell[0] -%}
+      {%- if u.lankar and h[0] == "Nr" and h[2] == "Riktn." %}
+      {%- comment -%} An NV diariekort: the register's columns are stacked into two, text unchanged; the third column is ours. {%- endcomment %}
+      <div class="tabell"><table class="register">
+        <thead><tr><th>{{ h[0] | escape }}<br>{{ h[1] | escape }}<br>{{ h[2] | escape }}</th><th>{{ h[3] | escape }}<br>{{ h[4] | escape }}</th><th class="tillagd">På webbplatsen</th></tr></thead>
+        <tbody>{% for row in u.tabell offset: 1 %}{% assign ri = forloop.index0 %}<tr><td class="reg-nr">{{ row[0] | escape }}<br>{{ row[1] | escape }}<br>{{ row[2] | escape }}</td><td>{% if row[3] != "" %}<span class="reg-vem">{{ row[3] | escape }}</span><br>{% endif %}{{ row[4] | escape }}{% if row[5] and row[5] != "" %}<br><span class="reg-extra">{{ row[5] | escape }}</span>{% endif %}</td><td class="tillagd">{% assign l = u.lankar[ri] %}{% include lank.html l=l %}</td></tr>{% endfor %}</tbody>
+      </table></div>
+      {%- else %}
       <div class="tabell"><table>
         <thead><tr>{% for c in u.tabell[0] %}<th>{{ c | escape }}</th>{% endfor %}{% if u.lankar %}<th class="tillagd">På webbplatsen</th>{% endif %}</tr></thead>
-        <tbody>{% for row in u.tabell offset: 1 %}{% assign ri = forloop.index0 %}<tr>{% for c in row %}<td{% if forloop.index > 1 and c contains "," and c.size < 8 %} class="num"{% endif %}>{{ c | escape }}</td>{% endfor %}{% if u.lankar %}{% assign l = u.lankar[ri] %}<td class="tillagd">{% if l == "ej-begard" %}Inte begärd{% elsif l == "sekretess" %}Sekretess, inte utlämnad{% elsif l contains "begard:" %}{% assign rid = l | remove_first: "begard:" %}{% assign r = site.data.sources | where: "id", rid | first %}<a href="{{ "/referens/" | append: rid | append: "/" | relative_url }}">Begärd {{ r.date | date: "%Y-%m-%d" }}</a>{% elsif l and l != "" %}{% assign ls = site.data.sources | where: "id", l | first %}<a href="{{ '/referens/' | append: l | append: '/' | relative_url }}">{% if ls.utlamnande == "inte-utlamnad" %}Inte utlämnad{% else %}Visa{% endif %}</a>{% endif %}</td>{% endif %}</tr>{% endfor %}</tbody>
+        <tbody>{% for row in u.tabell offset: 1 %}{% assign ri = forloop.index0 %}<tr>{% for c in row %}<td{% if forloop.index > 1 and c contains "," and c.size < 8 %} class="num"{% endif %}>{{ c | escape }}</td>{% endfor %}{% if u.lankar %}{% assign l = u.lankar[ri] %}<td class="tillagd">{% include lank.html l=l %}</td>{% endif %}</tr>{% endfor %}</tbody>
       </table></div>
+      {%- endif %}
       {%- endif %}
     </blockquote>
     {%- if u.lankar %}
-    <p class="muted">Kolumnen ”På webbplatsen” är tillagd här och ingår inte i handlingen.</p>
+    <p class="muted">{% if u.tabell[0][0] == "Nr" and u.tabell[0][2] == "Riktn." %}Registrets kolumner är här samlade i två, med oförändrad text. {% endif %}Kolumnen ”På webbplatsen” är tillagd här och ingår inte i handlingen.</p>
     {%- endif %}
     {%- if u.anmarkning %}
     <p class="anmarkning"><span class="etikett">Anmärkning:</span> {{ u.anmarkning | escape | replace: "[maskerat]", '<span class="nv-mask"><span class="sr">[</span>maskerat<span class="sr">]</span></span>' }}</p>

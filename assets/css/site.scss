@@ -161,6 +161,8 @@ details.hash .hash-hel { font-size: 0.8rem; word-break: break-all; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .tabell .tillagd { font-style: italic; border-left: 2px solid var(--muted); }
 // The added column stays in view when a wide register scrolls sideways.
+.register .reg-nr { white-space: nowrap; }
+.register .reg-vem { color: var(--muted); font-size: 0.95em; }
 .tabell .tillagd { position: sticky; right: 0; background: var(--paper); }
 .citat { margin: 0.5rem 0; padding: 0.5rem 1rem; border-left: 4px solid var(--raspberry); background: var(--pink-bg); }
 .citat p { margin: 0.4rem 0; }
