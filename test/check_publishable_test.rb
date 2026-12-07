@@ -180,6 +180,52 @@ class CheckPublishableTest < Minitest::Test
     assert ok, out
   end
 
+  # A thread split into messages: the thread is the file, each message a source.
+  THREAD = SOURCE.sub("omfattning: urval", "omfattning: hel")
+
+  def message(extra = "", drop = [])
+    m = { "id" => "s1-01", "title" => "M", "publisher" => "P", "terms" => "Fri", "upphov" => "myndighet",
+          "omfattning" => "hel", "fran" => "A", "till" => "B", "date" => "2026-01-02", "del_av" => "s1",
+          "sidor" => "\"2–3\"", "nr" => "1" }
+    drop.each { |k| m.delete(k) }
+    "- " + m.map { |k, v| "#{k}: #{v}" }.join("\n  ") + "\n#{extra}"
+  end
+
+  def thread_files(msg)
+    { "_data/sources.yml" => THREAD + msg, "_data/amnen.yml" => AMNEN, "_data/utdrag/s1-01.yml" => extract("u01") }
+  end
+
+  def test_thread_with_messages_passes
+    ok, out = run_check(thread_files(message))
+    assert ok, out
+  end
+
+  def test_message_without_sidor_fails
+    ok, out = run_check(thread_files(message("", ["sidor"])))
+    refute ok
+    assert_match(/part of a thread but has no sidor/, out)
+  end
+
+  def test_message_with_own_checksum_fails
+    ok, out = run_check(thread_files(message("  sha256: #{'d' * 64}\n")))
+    refute ok
+    assert_match(/may not have its own sha256/, out)
+  end
+
+  def test_message_of_unknown_thread_fails
+    ok, out = run_check(thread_files(message.sub("del_av: s1", "del_av: okand")))
+    refute ok
+    assert_match(/unknown thread 'okand'/, out)
+  end
+
+  def test_split_thread_keeping_extracts_fails
+    files = thread_files(message)
+    files["_data/utdrag/s1.yml"] = extract("u01")
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/its extracts belong on the messages/, out)
+  end
+
   def test_reusing_a_retired_id_fails
     ok, out = run_check(reference(extract("u01"), "- s1#u01\n"))
     refute ok

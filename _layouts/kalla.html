@@ -2,6 +2,9 @@
 layout: default
 ---
 {%- assign k = page.kalla -%}
+{%- comment -%} A message in a thread (del_av) has no file of its own: filing, copies and checksum are the thread's. {%- endcomment -%}
+{%- if k.del_av %}{% assign f = site.data.sources | where: "id", k.del_av | first %}{% assign forsta_sida = k.sidor | split: "–" | first | split: "-" | first %}{% else %}{% assign f = k %}{% endif -%}
+{%- assign delar = site.data.sources | where: "del_av", k.id | sort: "nr" -%}
 {%- assign upphov = "lagstiftare:Författning,myndighet:Myndighet,domstol:Domstol,foretag:Företag eller organisation,blandad:Myndighet och företag,eu:Europeiska unionen,egen:Heterodox AB" | split: "," -%}
 <article class="page kalla">
   <p class="meta"><a href="{{ '/referens/' | relative_url }}">Referens</a></p>
@@ -11,24 +14,37 @@ layout: default
     <dt>Typ</dt><dd>{{ k.kind }}{% for p in upphov %}{% assign kv = p | split: ":" %}{% if kv[0] == k.upphov %} · {{ kv[1] }}{% endif %}{% endfor %}</dd>
     {%- if k.fran %}<dt>Från</dt><dd>{{ k.fran }}</dd>{% endif %}
     {%- if k.till %}<dt>Till</dt><dd>{{ k.till }}</dd>{% endif %}
-    {%- if k.date %}<dt>Datum</dt><dd>{{ k.date | date: "%Y-%m-%d" }}</dd>{% elsif k.datering %}<dt>Datum</dt><dd>{{ k.datering }}</dd>{% endif %}
-    {%- if k.filed %}{% assign mslug = k.matter | slugify: 'latin' %}<dt>Ingiven i</dt><dd><a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">{{ k.matter }}</a>{% if k.bilaga %}, bilaga {{ k.bilaga }}{% endif %}, {{ k.filed_on | date: "%Y-%m-%d" }}</dd>{% endif %}
+    {%- if k.date %}<dt>Datum</dt><dd>{{ k.date | date: "%Y-%m-%d" }}{% if k.tid %} kl. {{ k.tid }}{% endif %}</dd>{% elsif k.datering %}<dt>Datum</dt><dd>{{ k.datering }}</dd>{% endif %}
+    {%- if k.del_av %}<dt>Del av</dt><dd><a href="{{ '/referens/' | append: f.id | append: '/' | relative_url }}">{{ f.title }}</a>, s. {{ k.sidor }}</dd>{% endif %}
+    {%- if f.filed %}{% assign mslug = f.matter | slugify: 'latin' %}<dt>Ingiven i</dt><dd><a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">{{ f.matter }}</a>{% if f.bilaga %}, bilaga {{ f.bilaga }}{% endif %}, {{ f.filed_on | date: "%Y-%m-%d" }}</dd>{% endif %}
     {%- if k.url %}<dt>Original</dt><dd><a href="{{ k.url }}">{{ k.url | split: "/" | slice: 2 | first }}</a>{% if k.retrieved %} <span class="muted">(hämtad {{ k.retrieved | date: "%Y-%m-%d" }})</span>{% endif %}</dd>{% endif %}
     {%- if k.wayback %}<dt>Arkiverad</dt><dd><a href="{{ k.wayback }}">Internet Archive</a></dd>{% endif %}
-    {%- assign kopior = site.data.dokument | where: "source_id", k.id -%}
+    {%- assign kopior = site.data.dokument | where: "source_id", f.id -%}
     {%- assign publika_kopior = kopior | where_exp: "d", "d.privat != true" -%}
     {%- for d in publika_kopior -%}
-      <dt>Ladda ned</dt><dd><a href="{{ site.store_url | append: d.key }}">{{ d.key | split: "/" | last }}</a>{% if d.redacted %} (<a href="{{ "/om/" | relative_url }}#urval">personuppgifter maskerade i magenta</a>){% endif %}</dd>
+      <dt>Ladda ned</dt><dd><a href="{{ site.store_url | append: d.key }}{% if k.del_av %}#page={{ forsta_sida }}{% endif %}">{{ d.key | split: "/" | last }}</a>{% if k.del_av %} <span class="muted">(hela tråden; öppnas på s. {{ forsta_sida }})</span>{% endif %}{% if d.redacted %} (<a href="{{ "/om/" | relative_url }}#urval">personuppgifter maskerade i magenta</a>){% endif %}</dd>
     {%- endfor -%}
     {%- for d in kopior -%}
-      {%- if d.privat -%}<dt>Original</dt><dd><a href="{{ "/om/" | relative_url }}#urval">Arkiverat hos Heterodox AB</a>.{% if d.sha256 != k.sha256 %} SHA-256 {% include hash.html h=d.sha256 %}{% endif %}</dd>{%- endif -%}
+      {%- if d.privat -%}<dt>Original</dt><dd><a href="{{ "/om/" | relative_url }}#urval">Arkiverat hos Heterodox AB</a>.{% if d.sha256 != f.sha256 %} SHA-256 {% include hash.html h=d.sha256 %}{% endif %}</dd>{%- endif -%}
     {%- endfor -%}
-    <dt>Återges</dt><dd>{% if page.utdrag.size == 0 %}inga avsnitt ur handlingen återges här{% elsif k.omfattning == "hel" %}i sin helhet{% else %}i urval{% endif %} · <a href="{{ "/om/" | relative_url }}#urval">så väljs det</a></dd>
-    {%- if k.sha256 %}<dt>SHA-256</dt><dd>{% include hash.html h=k.sha256 %}</dd>{% endif %}
+    <dt>Återges</dt><dd>{% if delar.size > 0 %}meddelande för meddelande, se nedan{% elsif page.utdrag.size == 0 %}inga avsnitt ur handlingen återges här{% elsif k.omfattning == "hel" %}i sin helhet{% else %}i urval{% endif %} · <a href="{{ "/om/" | relative_url }}#urval">så väljs det</a></dd>
+    {%- if f.sha256 %}<dt>SHA-256</dt><dd>{% include hash.html h=f.sha256 %}{% if k.del_av %} <span class="muted">(hela tråden)</span>{% endif %}</dd>{% endif %}
     <dt>Villkor</dt><dd>{{ k.terms }}</dd>
   </dl>
   {%- if k.on_request %}
   <p class="anmarkning"><span class="etikett">Tillgänglighet:</span> {{ k.tillganglighet | escape }}</p>
+  {%- endif %}
+  {%- if delar.size > 0 %}
+  <h2>Meddelandena i tråden</h2>
+  <p class="muted">Tråden är en fil. Varje meddelande har en egen sida med sina utdrag.</p>
+  <ol class="lista-kallor">
+    {%- for s in delar %}
+    <li><span class="muted">{{ s.date | date: "%Y-%m-%d" }}{% if s.tid %} {{ s.tid }}{% endif %}</span> <a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.fran }} · s. {{ s.sidor }}</span></li>
+    {%- endfor %}
+  </ol>
+  {%- endif %}
+  {%- if k.del_av %}{% assign syskon = site.data.sources | where: "del_av", k.del_av | sort: "nr" %}{% assign i = 0 %}{% for s in syskon %}{% if s.id == k.id %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}{% assign prev = i | minus: 1 %}{% assign next = i | plus: 1 %}
+  <nav class="trad-nav muted">{% if i > 0 %}<a href="{{ '/referens/' | append: syskon[prev].id | append: '/' | relative_url }}">← Föregående meddelande</a>{% endif %}{% if next < syskon.size %}{% if i > 0 %} · {% endif %}<a href="{{ '/referens/' | append: syskon[next].id | append: '/' | relative_url }}">Nästa meddelande →</a>{% endif %}</nav>
   {%- endif %}
   {%- if page.utdrag.size > 0 %}
   {%- if k.omfattning == "hel" %}

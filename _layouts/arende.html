@@ -28,8 +28,8 @@ layout: default
   <p class="muted">I den ordning de skickades, kom in eller gavs in i ärendet.</p>
   <ul class="lista-kallor">
     {%- for s in handlingar %}
-    {%- assign n = site.data.utdrag[s.id] | size %}
-    <li><span class="muted">{{ s.filed_on | date: "%Y-%m-%d" }}</span> <a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }}{% if s.bilaga %} · bilaga {{ s.bilaga }}{% endif %} · {% if n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
+    {%- assign n = site.data.utdrag[s.id] | size %}{% assign nd = site.data.sources | where: "del_av", s.id | size %}
+    <li><span class="muted">{{ s.filed_on | date: "%Y-%m-%d" }}</span> <a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }}{% if s.bilaga %} · bilaga {{ s.bilaga }}{% endif %} · {% if nd > 0 %}{{ nd }} meddelanden{% elsif n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
     {%- endfor %}
   </ul>
   {%- else %}

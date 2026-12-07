@@ -191,6 +191,8 @@ sources = {}
 # when the original goes and no Wayback capture exists.
 copied = (data_file("dokument.yml") || []).map { |d| d["source_id"].to_s }
 if (list = data_file("sources.yml"))
+  # Threads that are split into messages (a message names its thread in del_av).
+  parted = list.filter_map { |s| s["del_av"]&.to_s }.uniq
   list.each_with_index do |s, i|
     id = s["id"].to_s
     if id.empty?
@@ -212,7 +214,7 @@ if (list = data_file("sources.yml"))
     end
     # A source reproduced in full must actually be reproduced: the page would
     # otherwise say "i sin helhet" over an empty Handlingen section.
-    if s["omfattning"] == "hel" && (data_file(File.join("utdrag", "#{id}.yml")) || []).empty?
+    if s["omfattning"] == "hel" && !parted.include?(id) && (data_file(File.join("utdrag", "#{id}.yml")) || []).empty?
       err "_data/sources.yml: '#{id}' is omfattning hel but has no extracts in _data/utdrag/#{id}.yml."
     end
     # An undated document carries a datering in words ("Odaterad (2019)")
@@ -224,7 +226,18 @@ if (list = data_file("sources.yml"))
         err "_data/sources.yml: '#{id}' has an empty datering."
       end
     end
-    unless s["public"] || s["filed"] || s["on_request"]
+    # A message in a thread has no file of its own: it is filed, copied and
+    # checksummed as part of the thread, and says where in the thread it is.
+    # Repeating those facts on the message would give them two homes.
+    if s.key?("del_av")
+      %w[sidor nr date fran till].each do |f|
+        err "_data/sources.yml: '#{id}' is part of a thread but has no #{f}." if s[f].to_s.strip.empty?
+      end
+      %w[sha256 filed matter filed_on public url on_request bilaga].each do |f|
+        err "_data/sources.yml: '#{id}' is part of a thread and may not have its own #{f}; it is the thread's." if s.key?(f)
+      end
+      err "_data/sources.yml: '#{id}' has sidor '#{s['sidor']}', not a page or a range like 2–3." unless s["sidor"].to_s.match?(/\A\d+([–-]\d+)?\z/)
+    elsif !(s["public"] || s["filed"] || s["on_request"])
       err "_data/sources.yml: '#{id}' is neither public, filed nor on request. The sent-is-publishable rule forbids it."
     end
     # An on-request source is a document that is not online and was not filed
@@ -258,6 +271,21 @@ if (list = data_file("sources.yml"))
     end
     if s["sha256"] && !s["sha256"].to_s.match?(/\A[0-9a-f]{64}\z/)
       err "_data/sources.yml: '#{id}' has a malformed sha256."
+    end
+  end
+  # A thread is a real, filed file; messages do not nest; positions are unique.
+  list.select { |s| s.key?("del_av") }.group_by { |s| s["del_av"].to_s }.each do |tid, msgs|
+    t = sources[tid]
+    if t.nil?
+      err "_data/sources.yml: #{msgs.map { |m| "'#{m['id']}'" }.join(', ')} name an unknown thread '#{tid}' in del_av."
+      next
+    end
+    err "_data/sources.yml: thread '#{tid}' is itself part of a thread; threads do not nest." if t.key?("del_av")
+    err "_data/sources.yml: thread '#{tid}' is neither filed nor public, so its messages have no checkable file." unless t["filed"] || t["public"]
+    nrs = msgs.map { |m| m["nr"] }
+    err "_data/sources.yml: thread '#{tid}' has messages with the same nr." if nrs.uniq.size != nrs.size
+    if (data_file(File.join("utdrag", "#{tid}.yml")) || []).any?
+      err "_data/utdrag/#{tid}.yml: thread '#{tid}' is split into messages; its extracts belong on the messages."
     end
   end
 end
@@ -358,6 +386,7 @@ end
     next
   end
   err "#{label} is not under its source's folder." unless key.start_with?("#{d['source_id']}/")
+  err "#{label}: '#{src['id']}' is part of a thread; the copy belongs to the thread." if src.key?("del_av")
   err "#{label} has a malformed sha256." unless d["sha256"].to_s.match?(/\A[0-9a-f]{64}\z/)
   if d["privat"]
     err "#{label} is private but has a url." if d.key?("url")

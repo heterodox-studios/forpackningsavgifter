@@ -24,8 +24,8 @@ source_path: _data/sources.yml
 <p class="muted"><a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">Ärendets sida, med tidslinjen</a></p>
 <ul class="lista-kallor">
   {%- for s in i_arendet %}
-  {%- assign n = site.data.utdrag[s.id] | size %}
-  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }}{% if s.bilaga %} · bilaga {{ s.bilaga }}{% endif %} · {% if n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
+  {%- assign n = site.data.utdrag[s.id] | size %}{% assign nd = site.data.sources | where: "del_av", s.id | size %}
+  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }}{% if s.bilaga %} · bilaga {{ s.bilaga }}{% endif %} · {% if nd > 0 %}{{ nd }} meddelanden{% elsif n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
   {%- endfor %}
 </ul>
 </details>
@@ -41,8 +41,8 @@ source_path: _data/sources.yml
 <h3>{{ kv[1] }}</h3>
 <ul class="lista-kallor">
   {%- for s in i_gruppen %}
-  {%- assign n = site.data.utdrag[s.id] | size %}
-  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }} · {% if n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
+  {%- assign n = site.data.utdrag[s.id] | size %}{% assign nd = site.data.sources | where: "del_av", s.id | size %}
+  <li><a href="{{ '/referens/' | append: s.id | append: '/' | relative_url }}">{{ s.title }}</a> <span class="muted">· {{ s.publisher }} · {% if nd > 0 %}{{ nd }} meddelanden{% elsif n > 0 %}{{ n }} utdrag{% else %}inga utdrag{% endif %}</span></li>
   {%- endfor %}
 </ul>
 {%- endif %}
