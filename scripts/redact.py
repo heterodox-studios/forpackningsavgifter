@@ -79,7 +79,7 @@ KEEP_DOMAINS = {
     "tmr.se",
 }
 # Phone numbers are masked for everyone except switchboards.
-KEEP_PHONES = {"010-698 10 00"}
+KEEP_PHONES = {"010-698 10 00", "+46 10 698 10 00", "+46106981000"}
 
 # Our boxes are magenta and labelled, so that a reader can tell them from the
 # black boxes an authority put in before releasing a document. The label is
@@ -96,8 +96,9 @@ def kept(email):
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 # Separators are spaces, tabs and hyphens, never a line break: in a register
 # a row number ("0001") at the end of one text line and a date on the next
-# would otherwise read as a phone number.
-PHONE = re.compile(r"(?:\+46[ \t]?\(0\)[ \t]?|\b0)\d{1,3}[ \t-]\d{2,3}[ \t-]?\d{2}[ \t-]?\d{2}\b")
+# would otherwise read as a phone number. A "+46" number is masked in any
+# spacing, since the prefix cannot be mistaken for a register number.
+PHONE = re.compile(r"\+46(?:[ \t-]?\d){8,10}\b|(?:\+46[ \t]?\(0\)[ \t]?|\b0)\d{1,3}[ \t-]\d{2,3}[ \t-]?\d{2}[ \t-]?\d{2}\b")
 PERSONNUMMER = re.compile(r"\b(?:19|20)?\d{6}[-+ ]?\d{4}\b")
 
 

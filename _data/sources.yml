@@ -2384,6 +2384,21 @@
   filed: true
   matter: "M 6211-26"
   filed_on: 2026-07-21
+- id: nv-26-080803-sammanstallning
+  title: "Sammanställning över inlämningen till mark- och miljödomstolen, NV-26-080803"
+  publisher: "Sveriges Domstolar"
+  upphov: myndighet
+  kind: sammanställning
+  omfattning: urval
+  fran: "Naturvårdsverket, via Sveriges Domstolars e-tjänst"
+  till: "Mark- och miljödomstolen vid Nacka tingsrätt"
+  date: 2026-07-21
+  sha256: "074665f5e7db8f552ff574ccf9816f6b30cc8d72848b511c7a7c09c4adaa30a7"
+  terms: "Allmän handling, kopia till Heterodox AB. Inte utlagd som fil: den är skannad och innehåller direktnummer."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-21
 
 - id: nv-26-047294-diariekort-2026-07-21
   title: "Diariekort NV-26-047294, 21 juli 2026"

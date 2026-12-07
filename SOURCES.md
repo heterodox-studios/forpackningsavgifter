@@ -1339,6 +1339,15 @@ it can be had.
 - **Terms** Allmän handling, kopia till Heterodox AB.
 - **Status** filed in M 6211-26
 
+## Sammanställning över inlämningen till mark- och miljödomstolen, NV-26-080803
+
+- **id** `nv-26-080803-sammanstallning`
+- **Publisher** Sveriges Domstolar
+- **Date** 2026-07-21
+- **SHA-256** `074665f5e7db8f552ff574ccf9816f6b30cc8d72848b511c7a7c09c4adaa30a7`
+- **Terms** Allmän handling, kopia till Heterodox AB. Inte utlagd som fil: den är skannad och innehåller direktnummer.
+- **Status** filed in M 6211-26
+
 ## Diariekort NV-26-047294, 21 juli 2026
 
 - **id** `nv-26-047294-diariekort-2026-07-21`
