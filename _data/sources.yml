@@ -1113,6 +1113,8 @@
   filed: true
   matter: "NV-26-080836"
   filed_on: 2026-07-22
+  utlamnande: hel
+  utlamnande_kalla: nv-26-080836-epost-01
 
 - id: nv-26-080836-epost
   title: "E-postväxling om utlämnande och följdfrågor om NPA:s avgifter, 22–31 juli 2026"
@@ -1353,6 +1355,9 @@
   filed: true
   matter: "NV-26-080838"
   filed_on: 2026-07-22
+  utlamnande: maskad
+  grund: "30 kap. 23 § offentlighets- och sekretesslagen (2009:400), 9 § offentlighets- och sekretessförordningen (2009:641) och punkt 155 i bilagan till förordningen"
+  utlamnande_kalla: nv-26-080838-epost-01
 
 - id: nv-02952-23-bilageforteckning
   hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02952-23. Hela handlingen kan begäras ut från Naturvårdsverket."
@@ -1461,6 +1466,8 @@
   filed: true
   matter: "NV-26-080838"
   filed_on: 2026-07-22
+  utlamnande: hel
+  utlamnande_kalla: nv-26-080838-epost-01
 
 - id: nv-26-080838-epost
   title: "E-postväxling om utlämnande och följdfråga om TMR:s avgifter, 22–27 juli 2026"
@@ -1842,6 +1849,8 @@
   filed: true
   matter: "NV-26-113396"
   filed_on: 2026-12-02
+  utlamnande: hel
+  utlamnande_kalla: nv-26-113396-svar
 
 - id: nv-26-113396-epost-npa
   title: "E-postväxling mellan Naturvårdsverket och NPA om fast avgift per producent, 29 augusti 2026"
@@ -1858,6 +1867,8 @@
   filed: true
   matter: "NV-26-113396"
   filed_on: 2026-12-02
+  utlamnande: hel
+  utlamnande_kalla: nv-26-113396-svar
 
 - id: nv-26-113396-epost-tmr
   title: "E-postväxling mellan Naturvårdsverket och TMR om fast avgift per producent, 29–31 augusti 2026"
@@ -1874,6 +1885,8 @@
   filed: true
   matter: "NV-26-113396"
   filed_on: 2026-12-02
+  utlamnande: hel
+  utlamnande_kalla: nv-26-113396-svar
 
 - id: nv-25-052932-inspektionsrapport
   title: "Inspektionsrapport från Naturvårdsverkets tillsynsbesök hos NPA (NV-25-052932)"
@@ -1890,6 +1903,8 @@
   filed: true
   matter: "NV-26-113396"
   filed_on: 2026-12-02
+  utlamnande: hel
+  utlamnande_kalla: nv-26-113396-svar
 
 - id: nv-25-052925-tillsynsrapport
   title: "Rapport från Naturvårdsverkets tillsynsbesök hos TMR (NV-25-052925)"
@@ -1906,6 +1921,8 @@
   filed: true
   matter: "NV-26-113396"
   filed_on: 2026-12-02
+  utlamnande: hel
+  utlamnande_kalla: nv-26-113396-svar
 
 - id: nv-25-057734-tillsynsplan-2026
   title: "Naturvårdsverkets tillsynsplan 2026, för tillsyn enligt miljöbalken (NV-25-057734)"
@@ -1920,6 +1937,8 @@
   filed: true
   matter: "NV-26-113396"
   filed_on: 2026-12-02
+  utlamnande: hel
+  utlamnande_kalla: nv-26-113396-svar
 
 - id: m2021-02118-promemoria-publicerad
   title: "En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (M2021/02118), publicerad på regeringen.se"
@@ -2585,6 +2604,8 @@
   filed: true
   matter: "NV-26-022147"
   filed_on: 2026-07-27
+  utlamnande: hel
+  utlamnande_kalla: nv-26-022147-epost-2026-07-01
 
 - id: piw-inskick-2026-03-24
   hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-022147. Hela handlingen kan begäras ut från Naturvårdsverket."
@@ -2602,6 +2623,8 @@
   filed: true
   matter: "NV-26-022147"
   filed_on: 2026-07-28
+  utlamnande: hel
+  utlamnande_kalla: nv-26-022147-epost-2026-07-07
 
 - id: nv-26-022147-kompletteringsbegaran
   hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-022147. Hela handlingen kan begäras ut från Naturvårdsverket."
@@ -2619,6 +2642,8 @@
   filed: true
   matter: "NV-26-022147"
   filed_on: 2026-07-27
+  utlamnande: hel
+  utlamnande_kalla: nv-26-022147-epost-2026-07-01
 
 - id: nv-26-022147-diariekort-2026-07-27
   title: "Diariekort NV-26-022147, 27 juli 2026"
@@ -2635,6 +2660,8 @@
   filed: true
   matter: "NV-26-022147"
   filed_on: 2026-07-27
+  utlamnande: hel
+  utlamnande_kalla: nv-26-022147-epost-2026-07-01
 
 - id: nv-26-022147-utlamnande-komplettering
   title: "Utlämnande av PiW:s komplettering, med förteckning över det som maskats"
