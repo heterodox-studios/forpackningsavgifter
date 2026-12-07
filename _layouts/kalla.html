@@ -28,6 +28,7 @@ layout: default
     {%- for d in kopior -%}
       {%- if d.privat -%}<dt>Original</dt><dd><a href="{{ "/om/" | relative_url }}#urval">Arkiverat hos Heterodox AB</a>.{% if d.sha256 != f.sha256 %} SHA-256 {% include hash.html h=d.sha256 %}{% endif %}</dd>{%- endif -%}
     {%- endfor -%}
+    {%- if f.hela_handlingen %}<dt>Hela handlingen</dt><dd>{{ f.hela_handlingen }}</dd>{% endif %}
     <dt>Återges</dt><dd>{% if k.utlamnande == "inte-utlamnad" %}handlingen är inte utlämnad{% elsif delar.size > 0 %}meddelande för meddelande, se nedan{% elsif page.utdrag.size == 0 %}inga avsnitt ur handlingen återges här{% elsif k.omfattning == "hel" %}i sin helhet{% else %}i urval{% endif %} · <a href="{{ "/om/" | relative_url }}#urval">så väljs det</a></dd>
     {%- if k.utlamnande %}{% assign uk = site.data.sources | where: "id", k.utlamnande_kalla | first %}<dt>Utlämnande</dt><dd>{% if k.utlamnande == "hel" %}Utlämnad i sin helhet{% elsif k.utlamnande == "maskad" %}Utlämnad med maskning av {{ uk.publisher | default: "myndigheten" }}{% else %}Inte utlämnad{% endif %}{% if k.grund %}, med stöd av {{ k.grund }}{% endif %}{% if uk %}, enligt <a href="{{ '/referens/' | append: uk.id | append: '/' | relative_url }}">{% if uk.kind == "beslut" %}beslut{% else %}besked{% endif %} {{ uk.date | date: "%Y-%m-%d" }}</a>{% endif %}</dd>{% endif %}
     {%- if k.kand_genom %}<dt>Känd genom</dt><dd>{% for kid in k.kand_genom %}{% assign kg = site.data.sources | where: "id", kid | first %}<a href="{{ '/referens/' | append: kid | append: '/' | relative_url }}">{{ kg.title }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</dd>{% endif %}
@@ -55,7 +56,7 @@ layout: default
   <p class="muted">Handlingen återges i sin helhet, ordagrant och i avsnitt. Hälsningsfraser, underskrifter, kontaktuppgifter och personuppgifter om enskilda är utelämnade. Raden under varje rubrik säger var i handlingen avsnittet står. Ärendenummer är länkade till ärendets sida här på webbplatsen; länkarna finns inte i handlingen.</p>
   {%- else %}
   <h2>Utdrag</h2>
-  <p class="muted">Utdrag ur handlingen, valda för att de rör avgifterna eller små producenter. Utdragen är ordagranna. Raden under varje rubrik säger var i källan stycket står. Ärendenummer är länkade till ärendets sida här på webbplatsen; länkarna finns inte i källan.</p>
+  <p class="muted">Utdrag ur handlingen, valda efter de ämnen som <a href="{{ "/om/" | relative_url }}#urval">beskrivs under Om</a>. Delar som inte rör avgifterna eller små producenter återges inte. Utdragen är ordagranna. Raden under varje rubrik säger var i källan stycket står. Ärendenummer är länkade till ärendets sida här på webbplatsen; länkarna finns inte i källan.</p>
   {%- endif %}
   {%- for u in page.utdrag %}
   <section class="utdrag" id="{{ u.id }}">

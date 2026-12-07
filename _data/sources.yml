@@ -333,6 +333,7 @@
   bilaga: W
 
 - id: npa-forpackningsavgifter-20251124-01
+  hela_handlingen: "Ingiven som bilaga P i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
   title: "Förpackningsavgifter gällande fr.o.m. 2026-01-01, version 20251124-01"
   publisher: "NPA"
   upphov: foretag
@@ -363,6 +364,7 @@
   filed: false
 
 - id: npa-anslutningsavtal
+  hela_handlingen: "Ingiven som bilaga O i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
   title: "Anslutningsavtal med bilaga 1 (ifyllt, inte undertecknat)"
   publisher: "NPA"
   upphov: foretag
@@ -377,6 +379,7 @@
   bilaga: O
 
 - id: npa-allmanna-villkor
+  hela_handlingen: "Ingiven som bilaga O i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
   title: "Allmänna villkor till anslutningsavtalet"
   publisher: "NPA"
   upphov: foretag
@@ -391,6 +394,7 @@
   bilaga: O
 
 - id: tmr-avtalsmall
+  hela_handlingen: "Ingiven som bilaga R i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
   title: "Avtal om producentansvar för förpackningar (avtalsmall)"
   publisher: "TMR"
   upphov: foretag
@@ -405,6 +409,7 @@
   bilaga: R
 
 - id: npa-producentservice-2026-09
+  hela_handlingen: "Ingiven som bilaga X i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
   title: "E-postväxling med NPA:s producentservice 2–8 september 2026"
   publisher: "NPA"
   upphov: foretag
@@ -725,6 +730,7 @@
   filed_on: 2026-07-20
 
 - id: nv-02916-23-ansokan
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02916-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Ansökan om godkännande som producentansvarsorganisation för förpackningar, NPA (sekretessgranskad)"
   publisher: "NPA"
   upphov: foretag
@@ -743,6 +749,7 @@
   utlamnande_kalla: nv-26-080836-epost-01
 
 - id: nv-02916-23-komplettering-2023-06-12
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02916-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Komplettering av ansökan, NPA, 12 juni 2023 (sekretessgranskad)"
   publisher: "NPA"
   upphov: foretag
@@ -762,6 +769,7 @@
   utlamnande_kalla: nv-26-080836-epost-01
 
 - id: nv-02916-23-komplettering-2023-10-09
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02916-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Komplettering av ansökan, NPA, 9 oktober 2023"
   publisher: "NPA"
   upphov: foretag
@@ -785,7 +793,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
-  omfattning: hel
+  omfattning: urval
   fran: "Naturvårdsverket"
   till: "NPA"
   date: 2023-10-24
@@ -982,6 +990,7 @@
   nr: 10
 
 - id: nv-02916-23-bilaga-4
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02916-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Bilaga 4 till ansökan: NPA:s mall för anslutningsavtal med allmänna villkor, instruktioner, förpackningsavgifter och uppförandekod (2023-06-12, maskad)"
   publisher: "NPA"
   upphov: foretag
@@ -1019,6 +1028,7 @@
   filed_on: 2026-07-20
 
 - id: nv-02952-23-ansokan
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02952-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Ansökan om godkännande som producentansvarsorganisation för förpackningar, TMR (sekretessgranskad)"
   publisher: "TMR"
   upphov: foretag
@@ -1037,6 +1047,7 @@
   utlamnande_kalla: nv-26-080838-epost-01
 
 - id: nv-02952-23-komplettering-2023-06-12
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02952-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Komplettering av ansökan, TMR, 12 juni 2023 (sekretessgranskad)"
   publisher: "TMR"
   upphov: foretag
@@ -1053,6 +1064,7 @@
   filed_on: 2026-07-22
 
 - id: nv-02952-23-bilageforteckning
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02952-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Bilageförteckning till ansökan, TMR (sekretessgranskad)"
   publisher: "TMR"
   upphov: foretag
@@ -1130,7 +1142,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
-  omfattning: hel
+  omfattning: urval
   fran: "Naturvårdsverket"
   till: "TMR"
   sha256: "efda5a920e7385bb73a2021196d3a5c4d3fba1f3f8c29390cae2058bbbd69d86"
@@ -2250,6 +2262,7 @@
   nr: 7
 
 - id: piw-ansokan-2026-03-24
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-022147. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Ansökan om godkännande som producentansvarsorganisation för förpackningar, PiW"
   publisher: "Plaståtervinning i Wermland AB"
   upphov: foretag
@@ -2266,6 +2279,7 @@
   filed_on: 2026-07-27
 
 - id: piw-inskick-2026-03-24
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-022147. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "PiW:s inskick av ansökan med bilagor 1–5"
   publisher: "Plaståtervinning i Wermland AB"
   upphov: foretag
@@ -2282,6 +2296,7 @@
   filed_on: 2026-07-28
 
 - id: nv-26-022147-kompletteringsbegaran
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-022147. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Begäran om komplettering till PiW"
   publisher: "Naturvårdsverket"
   upphov: myndighet
@@ -2330,6 +2345,7 @@
   filed_on: 2026-07-29
 
 - id: piw-kompletteringssvar
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-022147. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "PiW:s kompletteringssvar (maskat)"
   publisher: "Plaståtervinning i Wermland AB"
   upphov: foretag
@@ -2444,6 +2460,7 @@
   filed_on: 2026-10-14
 
 - id: nv-26-022147-handling-0009
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-022147. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Handling 0009: Begäran om ytterligare komplettering till PiW (maskad)"
   publisher: "Naturvårdsverket"
   upphov: myndighet
@@ -2627,7 +2644,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
-  omfattning: hel
+  omfattning: urval
   fran: "Naturvårdsverket"
   till: "Plaståtervinning i Wermland AB"
   date: 2026-10-26
@@ -2704,6 +2721,7 @@
   matter: "M 6211-26"
   filed_on: 2026-07-21
 - id: nv-26-080803-sammanstallning
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-080803. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Sammanställning över inlämningen till mark- och miljödomstolen, NV-26-080803"
   publisher: "Sveriges Domstolar"
   upphov: myndighet
@@ -2894,6 +2912,7 @@
   filed_on: 2026-09-15
 
 - id: m-6211-26-bilaga-z
+  hela_handlingen: "Ingiven i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
   title: "Bilaga Z: E-postväxling med en förpackningsleverantör, 14 september 2026"
   publisher: "Heterodox AB"
   upphov: egen
@@ -3499,6 +3518,7 @@
   filed_on: 2026-11-27
 
 - id: m2021-02118-233-epost
+  hela_handlingen: "Allmän handling i Regeringskansliets ärende M2021/02118, aktbilaga 233. Hela handlingen kan begäras ut från Regeringskansliet."
   title: "E-post från Svenskt Producentansvar till Miljödepartementet 2022-03-25, Förpackningsinsamling"
   publisher: "Svenskt Producentansvar"
   upphov: foretag
@@ -3513,6 +3533,7 @@
   filed_on: 2026-11-27
 
 - id: m2021-02118-233-presentation
+  hela_handlingen: "Allmän handling i Regeringskansliets ärende M2021/02118, aktbilaga 233. Hela handlingen kan begäras ut från Regeringskansliet."
   title: "Möte med Miljödepartementet om framtida förpackningsinsamling 2022-03-25 (presentation från Svenskt Producentansvar)"
   publisher: "Svenskt Producentansvar"
   upphov: foretag
@@ -3527,6 +3548,7 @@
   filed_on: 2026-11-27
 
 - id: m2021-02118-233-underlag
+  hela_handlingen: "Allmän handling i Regeringskansliets ärende M2021/02118, aktbilaga 233. Hela handlingen kan begäras ut från Regeringskansliet."
   title: "Kompletterande underlag till Miljödepartementet 2022-03-25 (Svenskt Producentansvar)"
   publisher: "Svenskt Producentansvar"
   upphov: foretag
@@ -3541,6 +3563,7 @@
   filed_on: 2026-11-27
 
 - id: m2021-02118-234-epost
+  hela_handlingen: "Allmän handling i Regeringskansliets ärende M2021/02118, aktbilaga 234. Hela handlingen kan begäras ut från Regeringskansliet."
   title: "E-post från Svenskt Producentansvar till Miljödepartementet 2022-03-10, Remissammanställning"
   publisher: "Svenskt Producentansvar"
   upphov: foretag
@@ -3555,6 +3578,7 @@
   filed_on: 2026-11-27
 
 - id: m2021-02118-234-remissammanstallning
+  hela_handlingen: "Allmän handling i Regeringskansliets ärende M2021/02118, aktbilaga 234. Hela handlingen kan begäras ut från Regeringskansliet."
   title: "Remissammanställning 2022-03-10 (Svenskt Producentansvar)"
   publisher: "Svenskt Producentansvar"
   upphov: foretag
@@ -3691,6 +3715,7 @@
   filed_on: 2026-11-27
 
 - id: roland-berger-2019
+  hela_handlingen: "Allmän handling hos Regeringskansliet, KN2026/01881-1. Hela handlingen kan begäras ut från Regeringskansliet."
   title: "Beräkning av kostnader och miljönytta med fastighetsnära insamling (Roland Berger, april 2019)"
   publisher: "Roland Berger"
   upphov: foretag

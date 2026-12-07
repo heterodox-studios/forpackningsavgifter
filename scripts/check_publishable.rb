@@ -192,6 +192,8 @@ sources = {}
 # Sources with a copy in either document store; such a copy is the fallback
 # when the original goes and no Wayback capture exists.
 copied = (data_file("dokument.yml") || []).map { |d| d["source_id"].to_s }
+# Sources with a public, downloadable copy.
+hosted = (data_file("dokument.yml") || []).reject { |d| d["privat"] }.map { |d| d["source_id"].to_s }
 if (list = data_file("sources.yml"))
   # Threads that are split into messages (a message names its thread in del_av).
   parted = list.filter_map { |s| s["del_av"]&.to_s }.uniq
@@ -252,6 +254,12 @@ if (list = data_file("sources.yml"))
         err "_data/sources.yml: '#{id}' is on request but has no #{f}." if s[f].to_s.strip.empty?
       end
       err "_data/sources.yml: '#{id}' is on request but has a url. Make it public instead." if s.key?("url")
+    end
+    # Extracts are a selection, and the selection must be checkable against the
+    # whole document. A source that is neither downloadable here, online, nor on
+    # request must say where the whole document can be had (hela_handlingen).
+    unless s.key?("del_av") || s["utlamnande"] == "inte-utlamnad" || hosted.include?(id) || s["url"] || s["on_request"]
+      err "_data/sources.yml: '#{id}' cannot be downloaded here and is not online; add hela_handlingen saying where the whole document can be had." if s["hela_handlingen"].to_s.strip.empty?
     end
     # A public source must be reachable and archived: fee pages are revised
     # quietly, and an unarchived citation rots. The archive is a Wayback

@@ -151,32 +151,6 @@
     Den producentansvarsorganisation som anlitas eller tillhandahålls ska vara godkänd av Naturvårdsverket i enlighet med 5 kap.
     Skyldigheten att anlita eller tillhandahålla en producentansvarsorganisation gäller även om producentens förpackning lämnas till ett marknadsdrivet system för materialåtervinning när den blir avfall. Förordning (2026:1462).
 
-- id: u14
-  sida: "4 kap. 2 § (lydelse före den 12 augusti 2026)"
-  sammanhang: "Bestämmelsen om dispens från kravet att anlita en producentansvarsorganisation, i den lydelse som gällde till den 12 augusti 2026."
-  amnen: [provning-och-tillsyn]
-  text: |-
-    Naturvårdsverket får i det enskilda fallet ge dispens från kravet i 1 § för viss tid, om
-    1. producenten säkerställer att minst 90 procent av de förpackningar som producenten tillhandahåller på marknaden roterar i ett marknadsdrivet system för återanvändning och tas om hand av systemet när de blir avfall, eller
-    2. samtliga förpackningar som producenten tillhandahåller på marknaden ska sorteras som farligt avfall när de blir avfall.
-    Innan beslut meddelas ska Naturvårdsverket ge producentansvarsorganisationerna tillfälle att yttra sig.
-
-- id: u15
-  sida: "4 kap. 3 §"
-  sammanhang: "Bestämmelsen om retursystem för dryck i plastflaska och metallburk."
-  amnen: [provning-och-tillsyn]
-  text: |-
-    För en producent som yrkesmässigt tappar dryck i plastflaska eller metallburk eller yrkesmässigt till Sverige för in dryck i sådan flaska eller burk ska den producentansvarsorganisation som avses i 1 § vara en producentansvarsorganisation som driver ett retursystem som flaskan eller burken ska ingå i.
-    Första stycket gäller inte i fråga om en plastflaska eller metallburk för sådan dryck som huvudsakligen består av mejeriprodukter. En producent av en sådan förpackning är dock inte befriad från kravet på att anlita eller tillhandahålla en producentansvarsorganisation.
-
-- id: u16
-  sida: "4 kap. 4 §"
-  sammanhang: "Bestämmelsen om dispens från kravet på retursystem."
-  amnen: [provning-och-tillsyn]
-  text: |-
-    Naturvårdsverket får i det enskilda fallet ge dispens från kravet i 3 § första stycket under en begränsad tid, om det med hänsyn till metallburkens eller plastflaskans utformning eller material finns särskilda skäl.
-    En sådan dispens innebär dock inte att producenten är befriad från kravet på att anlita eller tillhandahålla en producentansvarsorganisation.
-
 - id: u17
   sida: "4 kap. 5 §"
   sammanhang: "Bestämmelsen om producentens anmälan till Naturvårdsverket."
@@ -187,27 +161,6 @@
     2. uppgift om vilken producentansvarsorganisation som producenten har anlitat för producentens förpackning eller om Naturvårdsverket beslutat om dispens enligt 2 eller 4 §, och
     3. uppgift om på vilken grund producenten är producent enligt 1 kap. 6 §.
     Producenten ska snarast underrätta Naturvårdsverket om ändringar i fråga om de uppgifter som har lämnats.
-
-- id: u18
-  sida: "4 kap. 7 §"
-  sammanhang: "Bestämmelsen om producentombud för en producent som inte är etablerad i Sverige."
-  amnen: [handlaggning]
-  text: |-
-    En producent som inte är etablerad i Sverige får utse ett producentombud som är etablerat i Sverige. Producentombudet ska utses genom skriftlig fullmakt.
-    Producentombudet ska i stället för producenten fullgöra skyldigheterna i denna förordning och förordningen (2021:1002) om nedskräpningsavgifter i fråga om de produkter som omfattas av ombudets anmälan enligt 8 §.
-
-- id: u19
-  sida: "4 kap. 8 §"
-  sammanhang: "Bestämmelsen om producentombudets anmälan till Naturvårdsverket."
-  amnen: [handlaggning]
-  text: |-
-    Ett producentombud som har utsetts enligt 7 § ska göra en anmälan till Naturvårdsverket.
-    Anmälan ska innehålla
-    1. producentombudets namn, kontaktuppgifter och person- eller organisationsnummer, om sådant inte finns, skatteregistreringsnummer,
-    2. en kopia på fullmakten,
-    3. producentens namn, kontaktuppgifter och skatteregistreringsnummer, och
-    4. uppgift om vilken produkt som producentombudet ska ansvara för.
-    Producentombudet ska snarast underrätta Naturvårdsverket om ändringar i fråga om de uppgifter som har lämnats.
 
 - id: u20
   sida: "5 kap. 1 §"
@@ -227,33 +180,6 @@
     2. samla in, behandla och tillgängliggöra information om verksamheters förpackningsavfall enligt 7 kap.,
     3. finansiera det kommunala insamlingssystemet enligt 9 kap., och
     4. rapportera uppgifter enligt 11 kap. till Naturvårdsverket.
-
-- id: u22
-  sida: "5 kap. 3 §"
-  sammanhang: "Bestämmelsen om ansvarsområdet för en producentansvarsorganisation som driver ett retursystem."
-  amnen: [provning-och-tillsyn]
-  text: |-
-    En producentansvarsorganisation som driver ett retursystem ska, i stället för det som anges i 2 § första stycket, ha ett ansvarsområde som omfattar förpackningsavfall från plastflaskor och metallburkar som ingår i systemet.
-    En sådan producentansvarsorganisation ansvarar, i stället för det som anges i 2 § andra stycket, för separat insamling och behandling av avfallet, information enligt 15 § och rapportering till Naturvårdsverket enligt 11 kap. 6 §.
-
-- id: u23
-  sida: "5 kap. 8 §"
-  sammanhang: "Bestämmelsen om den säkerhet som en producentansvarsorganisation ska ställa."
-  amnen: [provning-och-tillsyn]
-  text: |-
-    En producentansvarsorganisation ska ställa en säkerhet som motsvarar kostnaderna för att under en period av en månad samla in det förpackningsavfall som producentansvarsorganisationen ansvarar för och för att behandla det förpackningsavfall som samlas in under fyra månader.
-    Vid beräkning av säkerhetens storlek ska kostnaderna enligt första stycket kunna minskas med hänsyn till
-    1. förpackningsavfallets positiva värde, och
-    2. om sökanden bedrivit motsvarande verksamhet under lång tid och verksamheten varit finansiellt stabil under denna tid.
-
-- id: u24
-  sida: "5 kap. 19 §"
-  sammanhang: "Bestämmelsen om vad en ansökan om godkännande ska innehålla när organisationen ska driva ett retursystem."
-  amnen: [provning-och-tillsyn]
-  text: |-
-    En ansökan om godkännande av en producentansvarsorganisation som avser att driva ett retursystem ska, utöver det som anges i 18 §, innehålla
-    1. en uppgift om vilken märkning som ska användas, och
-    2. villkoren för att anlita retursystemet.
 
 - id: u25
   sida: "5 kap. 23 §"
@@ -280,13 +206,6 @@
   amnen: [provning-och-tillsyn]
   text: |-
     Naturvårdsverket får, på eget initiativ, återkalla ett beslut om att godkänna en producentansvarsorganisation, om organisationen inte uppfyller kraven i denna förordning och bristerna är av väsentlig betydelse.
-
-- id: u28
-  sida: "5 kap. 29 §"
-  sammanhang: "Bestämmelsen om när Naturvårdsverket ska återkalla ett godkännande."
-  amnen: [provning-och-tillsyn]
-  text: |-
-    Naturvårdsverket ska återkalla ett beslut om att godkänna en producentansvarsorganisation, om organisationen inte längre avser att driva verksamhet enligt denna förordning.
 
 - id: u29
   sida: "8 kap. 2 §"
@@ -390,15 +309,6 @@
     a) för att rapportera till Europeiska kommissionen enligt 11 §, och
     b) för det digitala system för uppgifter om förpackningar och förpackningsavfall som avses i 13 §.
     Uppgifter om mängder enligt första stycket ska anges i vikt. Uppgifter enligt första stycket 2 a, b, d och e ska specificeras i fråga om hur mycket som har materialåtervunnits, återvunnits genom energiutvinning, återvunnits på annat sätt eller bortskaffats. Förordning (2022:1424).
-
-- id: u38
-  sida: "11 kap. 6 §"
-  sammanhang: "Bestämmelsen om rapportering från en producentansvarsorganisation som driver ett retursystem."
-  amnen: [handlaggning]
-  text: |-
-    En producentansvarsorganisation som driver ett retursystem ska, förutom uppgifterna i 5 §, på begäran av Naturvårdsverket lämna uppgifter om hur många plastflaskor och metallburkar som
-    1. ingår i retursystemet och har förts ut ur Sverige, eller
-    2. inte omfattas av retursystemet men som ändå tagits om hand av retursystemet när de har blivit avfall.
 
 - id: u39
   sida: "11 kap. 15 §"

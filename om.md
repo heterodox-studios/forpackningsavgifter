@@ -23,15 +23,28 @@ Webbplatsen ska göra det möjligt att kontrollera hur avgifterna är uppbyggda 
 
 Offentliga källor, och handlingar som har skickats till eller kommit från en myndighet, en domstol, en producentansvarsorganisation eller en ledamot av en lagstiftande församling. Handlingar som inte har skickats tas inte med.
 
-### I sin helhet eller i urval
+### Vad som återges
 
-Handlingar som har skrivits i ett ärende återges i sin helhet: e-post, begäranden, svar, beslut, inlagor och diariekort. Hälsningsfraser, underskrifter och kontaktuppgifter utelämnas. Handlingar som har skrivits för andra ändamål, som författningar, promemorior, rapporter, prislistor, avtal och ansökningar, återges bara i de avsnitt som rör avgifterna eller små producenter. Varje källsida anger vilket som gäller.
+Webbplatsen handlar om en enda fråga: hur avgifterna till producentansvarsorganisationerna för förpackningar är uppbyggda, och vad de innebär för små producenter. Det mesta i handlingarna handlar om annat, som insamling, återvinning, ekonomisk säkerhet och organisation. Därför återges bara de delar som rör något av följande:
 
-Webbplatsen handlar om de avgifter som producenter betalar till producentansvarsorganisationerna. Systemet som helhet är betydligt mer omfattande, och flera handlingar tar också upp frågor som inte rör avgifterna. När sådana delar saknar betydelse för avgifterna och kan vara känsliga för någon part utelämnas de här, och handlingen läggs inte ut som fil. Källsidan anger då att handlingen återges i urval. Den som vill se hela handlingen kan kontakta oss, eller begära ut den från myndigheten.
+- avgiften per kilo, årsavgiften, den lägsta avgiften, Gröna Punkten och övriga avgifter
+- hur avgifterna bestäms, ändras, differentieras och publiceras
+- likabehandling och proportionalitet mellan producenter
+- små producenter
+- avtalstid och uppsägning
+- avgifter till staten
+- Naturvårdsverkets prövning av och tillsyn över avgifterna
+- hur frågor om avgifterna har handlagts, och hur handlingar om dem har lämnats ut
 
-### Vad som går att ladda ned
+Urvalet görs efter de här ämnena och inget annat. Ett avsnitt tas med också när det talar emot vår uppfattning. Varje utdrag är märkt med sitt ämne. E-post och brev i ärenden om avgifterna handlar nästan alltid om avgifterna rakt igenom och återges därför hela, utan hälsningsfraser, underskrifter och kontaktuppgifter. Varje källsida anger om handlingen återges i sin helhet eller i urval.
 
-Handlingar från myndigheter och domstolar, och Heterodox AB:s egna handlingar, kan laddas ned. Där det behövs är personuppgifter maskerade. Handlingar som ett företag har skrivit läggs inte ut som filer. De citeras, och källsidan anger var de finns. Heterodox AB arkiverar ett oförändrat original av varje handling. Källsidan visar originalets kontrollsumma (SHA-256), så att den som har en egen kopia kan se om den är densamma.
+### Hela handlingen
+
+Urvalet ska gå att kontrollera mot hela handlingen. Handlingar från myndigheter och domstolar, och Heterodox AB:s egna handlingar, kan laddas ned. Där det behövs är personuppgifter maskerade. Ibland innehåller en myndighetshandling uppgifter som saknar betydelse för avgifterna men kan vara känsliga för någon part. Då läggs den inte ut som fil.
+
+Handlingar som ett företag har skrivit läggs inte ut som filer. Källsidan anger i stället hur hela handlingen går att se: genom en länk till företagets webbplats och en arkiverad kopia av sidan, genom att begära ut den från den myndighet eller domstol som har den, med ärendets diarienummer, eller genom att kontakta oss, om handlingen bara finns hos oss.
+
+Heterodox AB arkiverar ett oförändrat original av varje handling. Källsidan visar originalets kontrollsumma (SHA-256), så att den som har en egen kopia kan se om den är densamma.
 
 ### Vad som maskeras
 
