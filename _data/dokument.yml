@@ -22,6 +22,13 @@
   redacted: false
   original_sha256: 8385a91cec6998d7f52fbfc6b64ecf291f389fb25b4f2429ca950cd95a988896
   url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-begaran-handlingar/kn-forarbeten-begaran-handlingar.pdf
+- key: kn-forarbeten-begaran-rapport/kn-forarbeten-begaran-rapport.pdf
+  sha256: 154f4dd158eb3fb4984c2086b72a36c840d28eab59a6e4e423cc25d69c7fdc69
+  bytes: 88480
+  source_id: kn-forarbeten-begaran-rapport
+  redacted: false
+  original_sha256: 71927439dfa3d170ed4539e962947d341d469aa2a7b1116e8b01415fa4c6cceb
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-begaran-rapport/kn-forarbeten-begaran-rapport.pdf
 - key: kn-forarbeten-foljdfraga/kn-forarbeten-foljdfraga.pdf
   sha256: 3114937748bb29a4b35ce799cc101d801c880007f24b566bad85518110e6735f
   bytes: 80707
@@ -43,6 +50,13 @@
   redacted: true
   original_sha256: 5445e0c56afebc7631843aa210b51e700d2e8f4c6055e80fea651205a1c17b7d
   url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-rk-arkiv-2026-11-26/kn-forarbeten-rk-arkiv-2026-11-26.pdf
+- key: kn-forarbeten-rk-arkiv-2026-11-27/kn-forarbeten-rk-arkiv-2026-11-27.pdf
+  sha256: 2652fdeb363937c781103e5bf26362ae6acb578b865a2f2b1209ccea52dbacec
+  bytes: 191543
+  source_id: kn-forarbeten-rk-arkiv-2026-11-27
+  redacted: false
+  original_sha256: 49ffecb70e6c866e0862e6d87e56b7859ff68f137e03b8153123940376aa05b6
+  url: https://filer.forpackningsavgifter.heterodox.se/kn-forarbeten-rk-arkiv-2026-11-27/kn-forarbeten-rk-arkiv-2026-11-27.pdf
 - key: kn-forarbeten-svar-diarieforteckningar/kn-forarbeten-svar-diarieforteckningar.pdf
   sha256: df010b95c3220b31d2a5d3ab39478804d0579b586d5aaf5af88ebafa49251912
   bytes: 132300
@@ -825,6 +839,12 @@
   source_id: kn-forarbeten-begaran-handlingar
   redacted: false
   privat: true
+- key: kn-forarbeten-begaran-rapport/kn-forarbeten-begaran-rapport.pdf
+  sha256: 71927439dfa3d170ed4539e962947d341d469aa2a7b1116e8b01415fa4c6cceb
+  bytes: 89802
+  source_id: kn-forarbeten-begaran-rapport
+  redacted: false
+  privat: true
 - key: kn-forarbeten-foljdfraga/kn-forarbeten-foljdfraga.pdf
   sha256: 7781dde0915a6d7af8a4be6f30e406687278bf3f2b2c273115dec695e02a7a5e
   bytes: 81976
@@ -841,6 +861,12 @@
   sha256: 5445e0c56afebc7631843aa210b51e700d2e8f4c6055e80fea651205a1c17b7d
   bytes: 218131
   source_id: kn-forarbeten-rk-arkiv-2026-11-26
+  redacted: false
+  privat: true
+- key: kn-forarbeten-rk-arkiv-2026-11-27/kn-forarbeten-rk-arkiv-2026-11-27.pdf
+  sha256: 49ffecb70e6c866e0862e6d87e56b7859ff68f137e03b8153123940376aa05b6
+  bytes: 194771
+  source_id: kn-forarbeten-rk-arkiv-2026-11-27
   redacted: false
   privat: true
 - key: kn-forarbeten-svar-diarieforteckningar/kn-forarbeten-svar-diarieforteckningar.pdf

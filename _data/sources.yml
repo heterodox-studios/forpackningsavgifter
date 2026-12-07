@@ -2301,7 +2301,7 @@
   fran: "Regeringskansliet, arkivet"
   till: "Heterodox AB"
   date: 2026-11-27
-  sha256: "71927439dfa3d170ed4539e962947d341d469aa2a7b1116e8b01415fa4c6cceb"
+  sha256: "49ffecb70e6c866e0862e6d87e56b7859ff68f137e03b8153123940376aa05b6"
   terms: "Allmän handling. Tio av de tretton handlingarna är dubbletter av sådana som redan lämnats ut."
   public: false
   filed: true
@@ -2359,8 +2359,8 @@
   fran: "Heterodox AB"
   till: "Klimat- och näringslivsdepartementet"
   date: 2026-11-27
-  sha256: "6689793cb26b2b3105a4dead59b03f3cb67f54f461e544e3e7cf3bbaf82c6baf"
-  terms: "E-post till Regeringskansliet. Kontrollsumman avser källtexten."
+  sha256: "71927439dfa3d170ed4539e962947d341d469aa2a7b1116e8b01415fa4c6cceb"
+  terms: "E-post till Regeringskansliet."
   public: false
   filed: true
   matter: "Förarbeten till 2022:1274"
