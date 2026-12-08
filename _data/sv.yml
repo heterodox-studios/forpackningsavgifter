@@ -10,6 +10,9 @@ nav:
   - title: Tidslinjer
     url: /tidslinje/
     beskrivning: "Händelserna i datumordning, med ett filter per spår."
+  - title: Begäranden
+    url: /begaranden/
+    beskrivning: "Begäranden och frågor till myndigheter och domstolar, och vilka som ännu inte har besvarats."
   - title: Avgifterna
     url: /avgifterna/
     beskrivning: "Vilka avgifter en producent kan betala, och vem som tar ut dem."
