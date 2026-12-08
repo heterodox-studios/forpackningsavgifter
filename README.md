@@ -24,6 +24,10 @@ Extracts are verbatim, with page numbers and a one-line context that says where 
 
 Full-text extracts are built and checked with the scripts in `scripts/fulltext/`, run from the repository root. `paras.rb` numbers the paragraphs of a document's text; `build.rb` turns a spec (the document, where the text starts and ends, and which paragraphs make up each extract with its `sammanhang` and `amnen`) into `_data/utdrag/<source-id>.yml`; `verify.rb` then checks that every line of every extract occurs in the document, ignoring line wrapping. Each script's header gives the details. The specs name files in the author's own folders and are kept outside the repository; anyone holding a copy of a document can run `verify.rb` against our extracts with a spec of two lines, `source` and `file`.
 
+### Requests
+
+`/begaranden/` lists every request we have sent to an authority or a court and what came back, built by `_plugins/begaranden.rb` from `_data/sources.yml`. A request is a source with `kind: begäran`, or one of our own (`upphov: egen`) with `begar: true` — a follow-up question in an e-mail thread, say, marked on the message rather than the thread. An answer names the requests it deals with: `besvarar` (answered, including a refusal; closes the request), `delsvar` (part answered, or a holding reply) or `kvitterar` (acknowledged). A request with no `besvarar` pointing at it is shown as open, with the days counted to the build date. The check refuses an answer that is our own, names something that is not a request, is a thread split into messages, or was received before the request was sent. When a request goes out, add it with its date; when an answer is filed, add the field in the same change. The page says plainly that it can lag behind what has been sent and received.
+
 ### Document stores
 
 Two folders outside the repository, each laid out exactly as its bucket: `<source-id>/<filename>`, with an optional sidecar `<filename>.meta.yml` holding `source_id`, `redacted` (true when personal data is masked) and `original_sha256` (of the unredacted original).

@@ -331,6 +331,51 @@ if (list = data_file("sources.yml"))
   end
 end
 
+# ------------------------------------------------------------------ requests
+#
+# Protects: a request shown as open when it has been answered, or answered by
+# something that cannot answer it. A request is a source with kind begäran, or
+# one of our own with begar: true. An answer points at the requests it deals
+# with: besvarar (answered; closes it), delsvar (part answered, or a holding
+# reply) or kvitterar (acknowledged). /begaranden/ is built from these links.
+ANSWER_FIELDS = %w[besvarar delsvar kvitterar].freeze
+if (reqlist = data_file("sources.yml"))
+  split = reqlist.filter_map { |s| s["del_av"]&.to_s }.uniq
+  is_request = ->(s) { s && (s["kind"].to_s == "begäran" || s["begar"] == true) }
+  received = ->(s) { s["filed_on"] || s["date"] }
+  reqlist.each do |s|
+    id = s["id"].to_s
+    if s.key?("begar")
+      err "_data/sources.yml: '#{id}' has begar '#{s['begar']}'; the only value is true." unless s["begar"] == true
+      err "_data/sources.yml: '#{id}' has begar but is not ours (upphov egen)." unless s["upphov"] == "egen"
+    end
+    if is_request.(s)
+      err "_data/sources.yml: request '#{id}' has no date." unless s["date"]
+      err "_data/sources.yml: request '#{id}' is a thread split into messages; mark the message that asks." if split.include?(id)
+    end
+    ANSWER_FIELDS.each do |f|
+      next unless s.key?(f)
+      reqs = s[f]
+      unless reqs.is_a?(Array) && !reqs.empty?
+        err "_data/sources.yml: '#{id}' has #{f} that is not a list of request ids."
+        next
+      end
+      err "_data/sources.yml: '#{id}' answers a request but is our own (upphov egen)." if s["upphov"] == "egen"
+      err "_data/sources.yml: '#{id}' is a thread split into messages; put #{f} on the message that answers." if split.include?(id)
+      reqs.each do |r|
+        req = sources[r.to_s]
+        if req.nil?
+          err "_data/sources.yml: '#{id}': #{f} names '#{r}', which is not a source."
+        elsif !is_request.(req)
+          err "_data/sources.yml: '#{id}': #{f} names '#{r}', which is not a request (kind begäran or begar: true)."
+        elsif (a = received.(s)) && req["date"] && a.to_s < req["date"].to_s
+          err "_data/sources.yml: '#{id}': #{f} names '#{r}', sent #{req['date']}, but was received #{a}, before it."
+        end
+      end
+    end
+  end
+end
+
 # ------------------------------------------------------------------ timeline
 #
 # Protects: the chronological record. Event dates live here, never in a

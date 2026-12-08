@@ -398,7 +398,7 @@ end
 
   # begard:<id> marks a row asked for and not yet received; <id> is the request.
   REQUEST = "\n- id: b1\n  title: B\n  publisher: P\n  terms: Fri\n  upphov: egen\n  kind: begäran\n" \
-            "  omfattning: hel\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'b' * 64}\n  hela_handlingen: Hos domstolen.\n"
+            "  omfattning: urval\n  date: 2026-01-01\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-01\n  sha256: #{'b' * 64}\n  hela_handlingen: Hos domstolen.\n"
 
   def test_register_requested_row_passes
     files = register("[s1, \"begard:b1\"]")
@@ -534,5 +534,49 @@ end
                         "_data/arenden.yml" => "- namn: M 1-26\n  beskrivning: B.\n- namn: M 2-26\n  beskrivning: B.\n")
     refute ok
     assert_match(/'M 2-26' is not an ärende/, out)
+  end
+
+  # Answers point at requests with besvarar, delsvar or kvitterar; /begaranden/ is built from them.
+  def answer(field, target, extra = "")
+    "\n- id: a1\n  title: A\n  publisher: P\n  terms: Fri\n  upphov: myndighet\n  omfattning: urval\n" \
+      "  #{field}: [#{target}]\n  date: 2026-01-02\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-02\n" \
+      "  sha256: #{'d' * 64}\n  hela_handlingen: Hos domstolen.\n#{extra}"
+  end
+
+  def requests(answer_entry)
+    files = reference(extract("u01"))
+    files["_data/sources.yml"] += REQUEST + answer_entry
+    files
+  end
+
+  def test_answer_to_request_passes
+    ok, out = run_check(requests(answer("besvarar", "b1")))
+    assert ok, out
+  end
+
+  def test_answer_must_name_a_request
+    ok, out = run_check(requests(answer("delsvar", "s1")))
+    refute ok
+    assert_match(/delsvar names 's1', which is not a request/, out)
+  end
+
+  def test_answer_cannot_predate_request
+    ok, out = run_check(requests(answer("kvitterar", "b1").sub("filed_on: 2026-01-02", "filed_on: 2025-12-31")))
+    refute ok
+    assert_match(/was received 2025-12-31, before it/, out)
+  end
+
+  def test_own_source_cannot_answer
+    ok, out = run_check(requests(answer("besvarar", "b1").sub("upphov: myndighet", "upphov: egen")))
+    refute ok
+    assert_match(/answers a request but is our own/, out)
+  end
+
+  def test_begar_only_on_own_sources
+    files = reference(extract("u01"))
+    files["_data/sources.yml"] = files["_data/sources.yml"].sub("upphov: myndighet\n", "upphov: myndighet\n  begar: true\n  date: 2026-01-01\n")
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/has begar but is not ours/, out)
   end
 end

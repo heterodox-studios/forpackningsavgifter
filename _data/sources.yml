@@ -30,6 +30,14 @@
 #   filed_on   the date it was sent, received or filed in that matter
 #   bilaga     the bilaga letter, when it was filed as one
 #   fran, till sender and recipient, by role; for correspondence
+#   begar      true on one of our own sources that asks an authority or court
+#              for something (documents, an answer, a decision) without being
+#              kind begäran, which counts as a request already
+#   besvarar   on an answer: the requests it answers, which closes them
+#   delsvar    on an answer: the requests it answers in part, or puts off
+#   kvitterar  on an answer: the requests it acknowledges
+#              These three build /begaranden/; a request is open until some
+#              source names it in besvarar.
 #
 # A source that is neither public nor filed cannot be listed.
 
@@ -898,6 +906,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-047294-begaran]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -913,6 +922,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, handläggare"
@@ -928,6 +938,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-047294-epost-handlaggare-02]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -959,6 +970,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  besvarar: [nv-26-047294-begaran]
   omfattning: hel
   fran: "Naturvårdsverket, t.f. enhetschef vid enheten för producentansvarstillsyn och marknadskontroll"
   till: "Heterodox AB"
@@ -991,6 +1003,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  besvarar: [nv-26-047294-begaran-diariekort]
   omfattning: hel
   fran: "Naturvårdsverket, registrator"
   till: "Heterodox AB"
@@ -1103,6 +1116,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  delsvar: [nv-26-080836-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1137,6 +1151,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-080836-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1152,6 +1167,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
@@ -1167,6 +1183,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-080836-epost-02]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1197,6 +1214,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-080836-epost-02]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -1212,6 +1230,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, handläggare"
@@ -1227,6 +1246,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-080836-epost-06]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -1242,6 +1262,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-080836-epost-06]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -1493,6 +1514,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-080838-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1508,6 +1530,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
@@ -1523,6 +1546,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-080838-epost-02]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1553,6 +1577,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-080838-epost-02]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -1584,6 +1609,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-078676-begaran]
   omfattning: hel
   fran: "Naturvårdsverket, registrator"
   till: "Heterodox AB"
@@ -1616,6 +1642,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  delsvar: [nv-26-078676-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1631,6 +1658,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  delsvar: [nv-26-078676-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1646,6 +1674,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
@@ -1677,6 +1706,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  delsvar: [nv-26-078676-utlamnande-03]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1707,6 +1737,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  delsvar: [nv-26-078676-utlamnande-03]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1739,6 +1770,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  besvarar: [nv-26-078676-begaran, nv-26-078676-utlamnande-03]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1773,6 +1805,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-080840-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1807,6 +1840,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-113396-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1823,6 +1857,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-113396-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -1973,6 +2008,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
@@ -2071,6 +2107,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
@@ -2086,6 +2123,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-084512-epost-inlamnande-02]
   omfattning: hel
   fran: "Naturvårdsverket, registrator"
   till: "Heterodox AB"
@@ -2101,6 +2139,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
@@ -2131,6 +2170,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-084512-epost-inlamnande-04]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -2146,6 +2186,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-084512-epost-inlamnande-04]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -2239,6 +2280,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, handläggare och enhetschef"
@@ -2254,6 +2296,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-084512-epost-01]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -2269,6 +2312,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, handläggare"
@@ -2284,6 +2328,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-084512-epost-03]
   omfattning: hel
   fran: "Naturvårdsverket, enhetschef"
   till: "Heterodox AB"
@@ -2299,6 +2344,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-084512-epost-03]
   omfattning: hel
   fran: "Naturvårdsverket, enhetschef"
   till: "Heterodox AB"
@@ -2314,6 +2360,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, enhetschef"
@@ -2344,6 +2391,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  delsvar: [nv-26-084512-epost-06]
   omfattning: hel
   fran: "Naturvårdsverket, enhetschef"
   till: "Heterodox AB"
@@ -2359,6 +2407,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, enhetschef"
@@ -2390,6 +2439,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  besvarar: [nv-26-084512-begaran-diariekort]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -2438,6 +2488,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  besvarar: [nv-26-084512-epost-06, nv-26-084512-epost-09]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -2488,6 +2539,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  delsvar: [nv-26-022147-begaran]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -2503,6 +2555,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, handläggare"
@@ -2518,6 +2571,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-022147-epost-2026-07-02]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -2533,6 +2587,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, handläggare"
@@ -2548,6 +2603,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  delsvar: [nv-26-022147-epost-2026-07-04]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -2578,6 +2634,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-022147-epost-2026-07-04]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -2650,6 +2707,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  delsvar: [nv-26-022147-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -2668,6 +2726,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-022147-begaran]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -2719,6 +2778,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  besvarar: [nv-26-022147-begaran-diariekort-2026-10-05]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -2751,6 +2811,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-022147-begaran-0008-0015]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -2783,6 +2844,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  besvarar: [nv-26-022147-begaran-0008-0015]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -2883,6 +2945,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-104338-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -2899,6 +2962,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
@@ -2915,6 +2979,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-104338-kontrollfraga]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -2947,6 +3012,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  delsvar: [nv-26-022147-begaran-2026-11-02]
   omfattning: hel
   fran: "Naturvårdsverket, handläggare"
   till: "Heterodox AB"
@@ -2963,6 +3029,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  delsvar: [nv-26-022147-begaran-2026-11-02]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -2979,6 +3046,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: beslut
+  besvarar: [nv-26-022147-begaran-2026-11-02]
   omfattning: urval
   fran: "Naturvårdsverket"
   till: "Plaståtervinning i Wermland AB"
@@ -3344,6 +3412,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: diariekort
+  delsvar: [nv-26-080803-begaran-2026-10-05]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -3376,6 +3445,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  delsvar: [nv-26-080803-begaran-2026-10-05]
   omfattning: hel
   fran: "Naturvårdsverket, registrator"
   till: "Heterodox AB"
@@ -3391,6 +3461,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket, registrator"
@@ -3406,6 +3477,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-080803-begaran-2026-10-05, nv-26-080803-registrator-2026-10-02]
   omfattning: hel
   fran: "Naturvårdsverket, registrator"
   till: "Heterodox AB"
@@ -3437,6 +3509,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Mark- och miljödomstolen"
@@ -3452,6 +3525,7 @@
   publisher: "Nacka tingsrätt, mark- och miljödomstolen"
   upphov: domstol
   kind: e-post
+  besvarar: [m-6211-26-status-2026-11-18-01]
   omfattning: hel
   fran: "Mark- och miljödomstolen, avdelning 4"
   till: "Heterodox AB"
@@ -3501,6 +3575,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-114281-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -3517,6 +3592,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  besvarar: [nv-26-114281-begaran]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -3533,6 +3609,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Naturvårdsverket"
@@ -3549,6 +3626,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
+  kvitterar: [nv-26-114281-fragor]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -3583,6 +3661,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  besvarar: [kn-forarbeten-begaran-diarieforteckningar]
   omfattning: hel
   fran: "Regeringskansliet"
   till: "Heterodox AB"
@@ -3699,6 +3778,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  delsvar: [kn-forarbeten-begaran-handlingar]
   omfattning: hel
   fran: "Regeringskansliet, arkivet"
   till: "Heterodox AB"
@@ -3827,6 +3907,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  delsvar: [kn-forarbeten-begaran-handlingar]
   omfattning: hel
   fran: "Klimat- och näringslivsdepartementet"
   till: "Heterodox AB"
@@ -3932,6 +4013,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Klimat- och näringslivsdepartementet"
@@ -3948,6 +4030,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  besvarar: [kn-forarbeten-foljdfraga]
   omfattning: hel
   fran: "Klimat- och näringslivsdepartementet, rättssekretariatet"
   till: "Heterodox AB"
@@ -3964,6 +4047,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  besvarar: [kn-forarbeten-begaran-handlingar]
   omfattning: hel
   fran: "Regeringskansliet, arkivet"
   till: "Heterodox AB"
@@ -4022,6 +4106,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Klimat- och näringslivsdepartementet"
@@ -4038,6 +4123,7 @@
   publisher: "Regeringskansliet"
   upphov: myndighet
   kind: e-post
+  besvarar: [kn-forarbeten-begaran-rapport]
   omfattning: hel
   fran: "Klimat- och näringslivsdepartementet, rättssekretariatet"
   till: "Heterodox AB"

@@ -1,0 +1,53 @@
+---
+title: Begäranden
+permalink: /begaranden/
+ingress: "Begäranden och frågor som Heterodox AB har skickat till myndigheter och domstolar, och vad som har kommit tillbaka."
+source_path: _data/sources.yml
+---
+{%- assign alla = site.data.begaranden -%}
+{%- assign oppna = alla | where: "oppen", true | sort: "date" -%}
+{%- assign besvarade = alla | where: "oppen", false | sort: "date" | reverse -%}
+{%- assign byggd = site.data.begaranden_byggd | date: "%Y-%m-%d" -%}
+
+<div class="notis" role="note">
+<p><strong>Listan kan vara inaktuell.</strong> Den bygger på de begäranden och svar som har lagts in på webbplatsen. En begäran som har skickats, eller ett svar som har kommit, syns här först när den har lagts in, och det kan dröja. En begäran som står som obesvarad kan alltså redan ha fått svar.</p>
+<p>Sidan byggdes den {{ byggd }}. Antalet dagar för obesvarade begäranden räknas till den dagen.</p>
+</div>
+
+<p><em>Besvarad</em> betyder att myndigheten eller domstolen har svarat eller fattat beslut, inte att allt som begärdes lämnades ut. Ett avslag är också ett svar. En mottagningsbekräftelse eller ett besked om att svaret dröjer gör inte en begäran besvarad.</p>
+
+<h2 id="obesvarade">Obesvarade ({{ oppna.size }})</h2>
+{%- if oppna.size == 0 %}
+<p>Inga, enligt det som har lagts in.</p>
+{%- else %}
+<table>
+<thead><tr><th scope="col">Skickad</th><th scope="col">Begäran</th><th scope="col">Till</th><th scope="col">Senaste besked</th><th scope="col">Dagar</th></tr></thead>
+<tbody>
+{%- for b in oppna %}
+<tr id="{{ b.id }}">
+<td>{{ b.date | date: "%Y-%m-%d" }}</td>
+<td><a href="{{ '/referens/' | append: b.id | append: '/' | relative_url }}">{{ b.title }}</a>{% if b.matter %}{% assign ms = b.matter | slugify: 'latin' %}<br><span class="muted"><a href="{{ '/arenden/' | append: ms | append: '/' | relative_url }}">{{ b.matter }}</a></span>{% endif %}</td>
+<td>{{ b.till }}</td>
+<td>{% if b.senaste %}{{ b.senaste.date | date: "%Y-%m-%d" }}: <a href="{{ '/referens/' | append: b.senaste.id | append: '/' | relative_url }}">{% if b.senaste.typ == "kvittens" %}mottagningsbekräftelse{% else %}delsvar eller besked{% endif %}</a>{% else %}<span class="muted">Inget</span>{% endif %}</td>
+<td>{{ b.dagar }}</td>
+</tr>
+{%- endfor %}
+</tbody>
+</table>
+{%- endif %}
+
+<h2 id="besvarade">Besvarade ({{ besvarade.size }})</h2>
+<table>
+<thead><tr><th scope="col">Skickad</th><th scope="col">Begäran</th><th scope="col">Till</th><th scope="col">Besvarad</th><th scope="col">Dagar till svar</th></tr></thead>
+<tbody>
+{%- for b in besvarade %}
+<tr id="{{ b.id }}">
+<td>{{ b.date | date: "%Y-%m-%d" }}</td>
+<td><a href="{{ '/referens/' | append: b.id | append: '/' | relative_url }}">{{ b.title }}</a>{% if b.matter %}{% assign ms = b.matter | slugify: 'latin' %}<br><span class="muted"><a href="{{ '/arenden/' | append: ms | append: '/' | relative_url }}">{{ b.matter }}</a></span>{% endif %}</td>
+<td>{{ b.till }}</td>
+<td>{{ b.besvarad.date | date: "%Y-%m-%d" }}: <a href="{{ '/referens/' | append: b.besvarad.id | append: '/' | relative_url }}">{{ b.besvarad.title }}</a></td>
+<td>{{ b.dagar }}</td>
+</tr>
+{%- endfor %}
+</tbody>
+</table>
