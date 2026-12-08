@@ -3,5 +3,12 @@
   <div class="wrap">
     <a class="site-title" href="{{ '/' | relative_url }}">Förpackningsavgifter</a>
     <nav aria-label="{{ site.data.sv.nav_label }}"><ul>{% include nav-items.html %}</ul></nav>
+    {%- unless page.url == "/sok/" %}
+    <form class="sok-ruta" role="search" action="{{ '/sok/' | relative_url }}" method="get">
+      <label class="sr" for="sok-ruta-q">Sök på webbplatsen</label>
+      <input type="search" id="sok-ruta-q" name="q" placeholder="Sök">
+      <button type="submit">Sök</button>
+    </form>
+    {%- endunless %}
   </div>
 </header>

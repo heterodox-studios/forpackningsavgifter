@@ -1,0 +1,18 @@
+---
+title: Sök
+permalink: /sok/
+ingress: "Sök i källorna och i de ordagranna utdragen ur dem."
+source_path: _plugins/sok.rb
+---
+<form class="sok-form" role="search" action="{{ '/sok/' | relative_url }}" method="get">
+  <label for="sok-q">Sökord</label>
+  <input type="search" id="sok-q" name="q" autocomplete="off" spellcheck="false">
+  <button type="submit">Sök</button>
+</form>
+<p class="muted sok-hjalp">Alla ord måste finnas med. Delar av ord räknas, så <em>avgift</em> hittar också <em>förpackningsavgifter</em>. Sätt citattecken runt en fras: <em>"minsta debitering"</em>. Å, ä och ö kan skrivas som a och o.</p>
+
+<noscript><p>Sökningen kräver JavaScript. Utan det går det att bläddra bland källorna under <a href="{{ '/referens/' | relative_url }}">Referens</a>.</p></noscript>
+
+<div id="sok-resultat" aria-live="polite" data-index="{{ '/sok.json' | relative_url }}"></div>
+
+<script src="{{ '/assets/js/sok.js' | relative_url }}" defer></script>
