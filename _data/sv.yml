@@ -4,6 +4,21 @@
 nav:
   - title: Referens
     url: /referens/
+    beskrivning: "Källor med ordagranna utdrag, tidslinjer, ärenden, avgifterna och ordlistan, återgivna utan att ta ställning."
+  - title: Exempel
+    url: /exempel/
+    beskrivning: "Vad en liten, en medelstor och en stor producent betalar hos NPA och TMR under ett år."
+  - title: Kalkylator
+    url: /kalkylator/
+    beskrivning: "Räkna fram avgifterna hos NPA och TMR för era mängder."
+
+# The parts of the reference section, shown as a second row on every page
+# under /referens/ (_includes/referens-meny.html) and as cards on the start
+# page. The first item, the list of sources, is current on every page in the
+# section that none of the others claims (source pages, matter pages).
+referens_nav:
+  - title: Källor
+    url: /referens/
     beskrivning: "Källor med ordagranna utdrag, sorterade efter ärende och ämne."
   - title: Tidslinjer
     url: /referens/tidslinje/
@@ -14,15 +29,10 @@ nav:
   - title: Avgifterna
     url: /referens/avgifterna/
     beskrivning: "Vilka avgifter en producent kan betala, och vem som tar ut dem."
-  - title: Exempel
-    url: /exempel/
-    beskrivning: "Vad en liten, en medelstor och en stor producent betalar hos NPA och TMR under ett år."
-  - title: Kalkylator
-    url: /kalkylator/
-    beskrivning: "Räkna fram avgifterna hos NPA och TMR för era mängder."
   - title: Ordlista
     url: /referens/ordlista/
     beskrivning: "Förkortningar och begrepp, med fullständiga namn."
 
 skip_link: "Till innehållet"
 nav_label: "Huvudmeny"
+referens_nav_label: "Referensdelen"

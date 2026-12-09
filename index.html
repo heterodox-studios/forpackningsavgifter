@@ -7,8 +7,18 @@ layout: default
   <p>Den här webbplatsen samlar källor om de avgifter som producenter betalar inom producentansvaret för förpackningar i Sverige.</p>
 </section>
 {%- assign existing = site.pages | map: "url" -%}
+<h2>Referens</h2>
+<p class="muted">Handlingar och händelser, återgivna utan att ta ställning.</p>
 <ul class="cards">
-{%- for item in site.data.sv.nav -%}
+{%- for item in site.data.sv.referens_nav -%}
+  {%- if item.beskrivning and existing contains item.url -%}
+  <li><a class="card" href="{{ item.url | relative_url }}"><strong>{{ item.title }}</strong><span>{{ item.beskrivning }}</span></a></li>
+  {%- endif -%}
+{%- endfor -%}
+</ul>
+<h2>Räkna</h2>
+<ul class="cards">
+{%- for item in site.data.sv.nav offset: 1 -%}
   {%- if item.beskrivning and existing contains item.url -%}
   <li><a class="card" href="{{ item.url | relative_url }}"><strong>{{ item.title }}</strong><span>{{ item.beskrivning }}</span></a></li>
   {%- endif -%}

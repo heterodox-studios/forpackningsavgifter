@@ -1,7 +1,11 @@
-{%- comment -%} Emits the nav items whose page exists. {%- endcomment -%}
+{%- comment -%}
+Emits the nav items whose page exists. Referens is marked as the current
+section on every page under /referens/; its parts are in referens-meny.html.
+{%- endcomment -%}
 {%- assign existing = site.pages | map: "url" -%}
+{%- assign prefix = page.url | slice: 0, 10 -%}
 {%- for item in site.data.sv.nav -%}
   {%- if existing contains item.url -%}
-    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+    <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif item.url == '/referens/' and prefix == '/referens/' %} aria-current="true"{% endif %}>{{ item.title }}</a></li>
   {%- endif -%}
 {%- endfor -%}

@@ -1,0 +1,19 @@
+{%- comment -%}
+The second row of the menu, on every page under /referens/: the parts of
+the reference section (_data/sv.yml, referens_nav). An item is current when
+the page is it or lies under it; the first item, Källor, when no other is.
+{%- endcomment -%}
+{%- assign existing = site.pages | map: "url" -%}
+{%- assign aktiv = site.data.sv.referens_nav.first.url -%}
+{%- for item in site.data.sv.referens_nav offset: 1 -%}
+  {%- assign n = item.url | size -%}
+  {%- assign borjan = page.url | slice: 0, n -%}
+  {%- if borjan == item.url %}{% assign aktiv = item.url %}{% endif -%}
+{%- endfor -%}
+<nav class="undermeny" aria-label="{{ site.data.sv.referens_nav_label }}"><div class="wrap"><ul>
+{%- for item in site.data.sv.referens_nav -%}
+  {%- if existing contains item.url -%}
+  <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif aktiv == item.url %} aria-current="true"{% endif %}>{{ item.title }}</a></li>
+  {%- endif -%}
+{%- endfor -%}
+</ul></div></nav>

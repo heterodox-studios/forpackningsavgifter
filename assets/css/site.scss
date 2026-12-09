@@ -94,7 +94,11 @@ h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
 .site-header nav { order: 3; flex-basis: 100%; }
 .site-header .sok-ruta { order: 2; }
 .site-header nav a { text-decoration: none; }
-.site-header nav a[aria-current="page"] { color: var(--ink); border-bottom: 2px solid var(--violet); }
+.site-header nav a[aria-current] { color: var(--ink); border-bottom: 2px solid var(--violet); }
+// The reference section's own row, under the main menu (_includes/referens-meny.html).
+.site-header .undermeny { order: 0; flex-basis: auto; background: var(--paper); border-top: 1px solid var(--rule); }
+.site-header .undermeny .wrap { display: block; padding-top: 0.35rem; padding-bottom: 0.35rem; }
+.site-header .undermeny ul { gap: 0.1rem 1rem; font-size: 0.95rem; }
 
 // Landing
 .hero h1 span { display: block; font-size: 1.15rem; font-weight: 400; color: var(--muted); }
