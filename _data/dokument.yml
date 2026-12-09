@@ -162,6 +162,34 @@
   redacted: true
   original_sha256: 213767ebb8db491a22ab8da993a4afa2a4581efbed19d3b07d77de79cb2c53b7
   url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/m-6211-26-epost-2026-09-11/m-6211-26-epost-2026-09-11.pdf
+- key: m-6211-26-foljebrev-2026-07-20/m-6211-26-foljebrev-2026-07-20.pdf
+  sha256: 6af535c65d570403b3a0f68bb24392c3386ecf564caf6827e0f899b54a54fc54
+  bytes: 81882
+  source_id: m-6211-26-foljebrev-2026-07-20
+  redacted: true
+  original_sha256: 67fc9eff3354cf090bc8a42405bdc9f7d4cb0b965368a095aed343cd50539447
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/m-6211-26-foljebrev-2026-07-20/m-6211-26-foljebrev-2026-07-20.pdf
+- key: m-6211-26-foljebrev-2026-09-10/m-6211-26-foljebrev-2026-09-10.pdf
+  sha256: 936fb0943e103d69e33eb7aef68f895c12e8c5a5eaf8bd67150851d30adb9b3d
+  bytes: 80447
+  source_id: m-6211-26-foljebrev-2026-09-10
+  redacted: true
+  original_sha256: 6b77757b1928f16254bd81312507a83517fb69cda8cd40df2b178a2a8b86b96e
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/m-6211-26-foljebrev-2026-09-10/m-6211-26-foljebrev-2026-09-10.pdf
+- key: m-6211-26-foljebrev-2026-09-15/m-6211-26-foljebrev-2026-09-15.pdf
+  sha256: 6a756ec57997eec14e00d47907ac69b892dfea75b629d8f372ccea9b9251b281
+  bytes: 95467
+  source_id: m-6211-26-foljebrev-2026-09-15
+  redacted: true
+  original_sha256: f857c46324ef14ddd0b68c84e7b47bfcb764130a72acdea978159a094f2bca02
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/m-6211-26-foljebrev-2026-09-15/m-6211-26-foljebrev-2026-09-15.pdf
+- key: m-6211-26-innehallsforteckning/m-6211-26-innehallsforteckning.pdf
+  sha256: c5a541bdf7942b8f97e78d74c20608b7d4d545c83966290590be4bb6b90018bc
+  bytes: 85094
+  source_id: m-6211-26-innehallsforteckning
+  redacted: true
+  original_sha256: ee52aed3f4ec2c34bd67ef2c7a8cb0be2551e212d19b05128886fb967871ac5f
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/m-6211-26-innehallsforteckning/m-6211-26-innehallsforteckning.pdf
 - key: m-6211-26-komplettering/m-6211-26-komplettering.pdf
   sha256: 7a0afbdda295076a98759b6e067aab7397faa9f2dcb42d1e93a6c45d3efc8459
   bytes: 241367
@@ -498,6 +526,13 @@
   redacted: true
   original_sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
   url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-047294-epost-handlaggare/nv-26-047294-epost-handlaggare.pdf
+- key: nv-26-047294-medfoljande-epost/nv-26-047294-medfoljande-epost.pdf
+  sha256: 59ceeab22839dddccd990b1dae3a00a4c39695f682c21e0be52d3c705f4c337b
+  bytes: 167088
+  source_id: nv-26-047294-medfoljande-epost
+  redacted: true
+  original_sha256: 6f526ecc5ab319d38ec06b3f400e0f0b1ba35c4e85a4286995644a1bc7be8d4a
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-047294-medfoljande-epost/nv-26-047294-medfoljande-epost.pdf
 - key: nv-26-072914-konsekvensutredning/nv-26-072914-konsekvensutredning.pdf
   sha256: af83c0220137f7a25186c13b7f3d4d13c37e42ea8927fd21ec0ebcb21622a78e
   bytes: 1452632
@@ -841,6 +876,13 @@
   redacted: false
   original_sha256: 662b13d6fe62b51f694ba166eb6e807a7ead47f95b9c7dd7e035e2e9e26408a5
   url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-113396-svar/nv-26-113396-svar.pdf
+- key: nv-26-113396-svar-avgiftsmodeller/nv-26-113396-svar-avgiftsmodeller.pdf
+  sha256: 270c91f48e07cccfdce430168775399a1fe33769abd9308e6756f23eecbd9b2a
+  bytes: 158615
+  source_id: nv-26-113396-svar-avgiftsmodeller
+  redacted: true
+  original_sha256: f127ff0bf7f362147697078698846e3b5dee20eecf909cd4f8440511f43a4d7b
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-26-113396-svar-avgiftsmodeller/nv-26-113396-svar-avgiftsmodeller.pdf
 - key: nv-26-114281-begaran/nv-26-114281-begaran.pdf
   sha256: 8ff2eb015e45ac88049e92295b6479f386c4a9120ae9a9531c35b8a5d64415d2
   bytes: 68745
@@ -883,6 +925,13 @@
   redacted: false
   original_sha256: 503b4ed000db10fefe0b242db46b5c0757fe42acfa4e7187ef4692bf4b21e775
   url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-fordjupat-stod/nv-fordjupat-stod.pdf
+- key: nv-producentansvarsorganisationer-2026-07-19/nv-producentansvarsorganisationer-2026-07-19.pdf
+  sha256: b4169ff2a277cf400409dbb16d38facb43b7986bbc9baa34b657232377efa9f1
+  bytes: 4054461
+  source_id: nv-producentansvarsorganisationer-2026-07-19
+  redacted: true
+  original_sha256: 7a8a162a0d45ebbdfc93d9a96cbe00e7622876105fbb53ae69becdfaa5ddc102
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/nv-producentansvarsorganisationer-2026-07-19/nv-producentansvarsorganisationer-2026-07-19.pdf
 - key: sfs-2022-1274-utfardad/sfs-2022-1274-utfardad.pdf
   sha256: 490e308aa6d0c060e9eb1036df431355df50a0da399f609548e1821dbf28a507
   bytes: 1849212
@@ -1059,6 +1108,30 @@
   source_id: m-6211-26-epost-2026-09-11
   redacted: false
   privat: true
+- key: m-6211-26-foljebrev-2026-07-20/m-6211-26-foljebrev-2026-07-20.pdf
+  sha256: 67fc9eff3354cf090bc8a42405bdc9f7d4cb0b965368a095aed343cd50539447
+  bytes: 83079
+  source_id: m-6211-26-foljebrev-2026-07-20
+  redacted: false
+  privat: true
+- key: m-6211-26-foljebrev-2026-09-10/m-6211-26-foljebrev-2026-09-10.pdf
+  sha256: 6b77757b1928f16254bd81312507a83517fb69cda8cd40df2b178a2a8b86b96e
+  bytes: 81479
+  source_id: m-6211-26-foljebrev-2026-09-10
+  redacted: false
+  privat: true
+- key: m-6211-26-foljebrev-2026-09-15/m-6211-26-foljebrev-2026-09-15.pdf
+  sha256: f857c46324ef14ddd0b68c84e7b47bfcb764130a72acdea978159a094f2bca02
+  bytes: 96625
+  source_id: m-6211-26-foljebrev-2026-09-15
+  redacted: false
+  privat: true
+- key: m-6211-26-innehallsforteckning/m-6211-26-innehallsforteckning.pdf
+  sha256: ee52aed3f4ec2c34bd67ef2c7a8cb0be2551e212d19b05128886fb967871ac5f
+  bytes: 86533
+  source_id: m-6211-26-innehallsforteckning
+  redacted: false
+  privat: true
 - key: m-6211-26-komplettering/m-6211-26-komplettering.pdf
   sha256: c4f10657815184fd7a4c4931dc15527f5ad693a40d7b655cc65bc4e47b395c44
   bytes: 249411
@@ -1203,6 +1276,18 @@
   source_id: npa-avgiftssidan-2023-12
   redacted: false
   privat: true
+- key: npa-avgiftssidan-2026-07-16/npa-avgiftssidan-2026-07-16.pdf
+  sha256: a3ff2aaf349c433caa971fb78b79d17adeb69b703f358633c7fe0ee5d7acfa14
+  bytes: 325844
+  source_id: npa-avgiftssidan-2026-07-16
+  redacted: false
+  privat: true
+- key: npa-avgiftssidan-2026-09-04/npa-avgiftssidan-2026-09-04.pdf
+  sha256: 0e79cd80d073998a747d5fe695975b441624e88e79e5d25e5075a553521f82f4
+  bytes: 655245
+  source_id: npa-avgiftssidan-2026-09-04
+  redacted: false
+  privat: true
 - key: npa-faq-webbinarium-2024/npa-faq-webbinarium-2024.pdf
   sha256: 0fa70dd09b20c62768d0dd4c751f06b872a245eb0ce3f54d4069e30847c39b80
   bytes: 197504
@@ -1237,6 +1322,12 @@
   sha256: 725a553738989077df68c8f32269fe0b4bd830488d6fe94b9fee641a3af78e8e
   bytes: 135067
   source_id: npa-producentservice-2026-09
+  redacted: false
+  privat: true
+- key: npa-scrive-2026-09-07/npa-scrive-2026-09-07.pdf
+  sha256: 2ef2eca6bdd0dd7edb87c702f183a437c200819dfa10c4ec146a9d7755d4f0cd
+  bytes: 796482
+  source_id: npa-scrive-2026-09-07
   redacted: false
   privat: true
 - key: nv-02916-23-ansokan/nv-02916-23-ansokan.pdf
@@ -1489,6 +1580,12 @@
   sha256: 8a0ca8e94ba30000b6379e5a17a4b0962989050109701127af518e062ba48153
   bytes: 166854
   source_id: nv-26-047294-epost-handlaggare
+  redacted: false
+  privat: true
+- key: nv-26-047294-medfoljande-epost/nv-26-047294-medfoljande-epost.pdf
+  sha256: 6f526ecc5ab319d38ec06b3f400e0f0b1ba35c4e85a4286995644a1bc7be8d4a
+  bytes: 156208
+  source_id: nv-26-047294-medfoljande-epost
   redacted: false
   privat: true
 - key: nv-26-072914-konsekvensutredning/nv-26-072914-konsekvensutredning.pdf
@@ -1797,6 +1894,12 @@
   source_id: nv-26-113396-svar
   redacted: false
   privat: true
+- key: nv-26-113396-svar-avgiftsmodeller/nv-26-113396-svar-avgiftsmodeller.pdf
+  sha256: f127ff0bf7f362147697078698846e3b5dee20eecf909cd4f8440511f43a4d7b
+  bytes: 160516
+  source_id: nv-26-113396-svar-avgiftsmodeller
+  redacted: false
+  privat: true
 - key: nv-26-114281-begaran/nv-26-114281-begaran.pdf
   sha256: b09f87e21c7ab247c09d9f8b5483699ed49c348c0ad48d5e93c517c3075f67e1
   bytes: 69818
@@ -1833,10 +1936,22 @@
   source_id: nv-fordjupat-stod
   redacted: false
   privat: true
+- key: nv-producentansvarsorganisationer-2026-07-19/nv-producentansvarsorganisationer-2026-07-19.pdf
+  sha256: 7a8a162a0d45ebbdfc93d9a96cbe00e7622876105fbb53ae69becdfaa5ddc102
+  bytes: 4080432
+  source_id: nv-producentansvarsorganisationer-2026-07-19
+  redacted: false
+  privat: true
 - key: pacson-hamtbox-2026-09-14/pacson-hamtbox-2026-09-14.pdf
   sha256: da54d49dcfb4bd9c422c33d85ddc22ee3221eb3d3625f1a10b3ec8a1fa9bb954
   bytes: 824095
   source_id: pacson-hamtbox-2026-09-14
+  redacted: false
+  privat: true
+- key: pacson-wellada-2026-07-19/pacson-wellada-2026-07-19.pdf
+  sha256: f7a38378e77eb49f744aea0cbaaeb8a8552c9d7786252b4ecd421a8049a4a248
+  bytes: 536197
+  source_id: pacson-wellada-2026-07-19
   redacted: false
   privat: true
 - key: pacson-wellada-2026-09-14/pacson-wellada-2026-09-14.pdf
@@ -1887,6 +2002,12 @@
   source_id: tmr-arsredovisning-2025
   redacted: false
   privat: true
+- key: tmr-aterkallelse-2026-11-24/tmr-aterkallelse-2026-11-24.pdf
+  sha256: 4033ea475686b7eb9c83fdeb9647ebaffe6921e6d24552a0fe3cbb6b485f8e2f
+  bytes: 59019
+  source_id: tmr-aterkallelse-2026-11-24
+  redacted: false
+  privat: true
 - key: tmr-avtalsmall/tmr-avtalsmall.pdf
   sha256: c722ca6714a4e932a5475210baff6417935d551af323a2f3265dd1c7dd690d88
   bytes: 188136
@@ -1897,6 +2018,18 @@
   sha256: 150c22f9dedddc79b2169e08e14b2838cd77254c094426445eefae164d1870b5
   bytes: 318685
   source_id: tmr-avtalsmall-bilaga-2
+  redacted: false
+  privat: true
+- key: tmr-fragor-2026-11-24/tmr-fragor-2026-11-24.pdf
+  sha256: df64535c12939b28d5579f9852b8ec7fe0a4779bb591326407a8e809b7f6a8df
+  bytes: 161033
+  source_id: tmr-fragor-2026-11-24
+  redacted: false
+  privat: true
+- key: tmr-kund-2026-08-31/tmr-kund-2026-08-31.pdf
+  sha256: c8481eab73c7888786ba9fec265fef3dce732c1786596f383e635b10e648a360
+  bytes: 154143
+  source_id: tmr-kund-2026-08-31
   redacted: false
   privat: true
 - key: tmr-prislista-2026-01/tmr-prislista-2026-01.pdf
@@ -1921,5 +2054,11 @@
   sha256: dafbbfd1f53f162ad4bfb092ca152e8daa275c5bf1610ad5be0a11a5424898fc
   bytes: 180071
   source_id: tmr-prislista-2026-12
+  redacted: false
+  privat: true
+- key: tmr-svar-2026-11-19/tmr-svar-2026-11-19.pdf
+  sha256: 971454603827cff6af93e4da7ed3ecabcdc844d76c83eb550afbabe5b1105881
+  bytes: 107224
+  source_id: tmr-svar-2026-11-19
   redacted: false
   privat: true

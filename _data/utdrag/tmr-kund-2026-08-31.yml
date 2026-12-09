@@ -1,0 +1,70 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Heterodox AB:s fråga till TMR:s kundtjänst den 31 augusti 2026 kl. 15.43."
+  amnen: [publicering, sma-producenter]
+  text: |-
+    Hej,
+    Vi är en liten svensk tillverkare som ska tillhandahålla förpackningar på den svenska marknaden. Vi jämför våra alternativ inför anslutning.
+    Innan vi ansluter oss vill vi läsa igenom det som reglerar anslutningen. Var hittar vi kundavtalet och de allmänna villkoren, samt eventuella övriga villkorsdokument som gäller för en ansluten producent? Vi hittar dem inte på tmr.se.
+    Om de inte är publicerade tar vi gärna emot dem per e-post.
+
+- id: u02
+  sida: "1"
+  sammanhang: "Svar från Joakim Landqvist, TMR, den 2 september 2026 kl. 12.18, med avtalsmallen och bilaga 2 (prislista) bifogade."
+  amnen: [publicering]
+  text: |-
+    Hej Edmund,
+    Bifogat finner du ett avtal få påseende och bilaga 2(prislista).
+
+- id: u03
+  sida: "1"
+  sammanhang: "Heterodox AB:s fråga den 8 september 2026 kl. 14.14."
+  amnen: [minimiavgift, sma-producenter]
+  text: |-
+    Tack Joakim.
+    Om jag förstår rätt så kommer det kosta oss minst 4000 kr per år att vara ansluten. Detta är mycket för vår lilla verksamhet!
+    Finns det något sätt att sänka denna kostnaden?
+
+- id: u04
+  sida: "1"
+  sammanhang: "TMR:s svar den 10 september 2026 kl. 14.16."
+  amnen: [minimiavgift, likabehandling]
+  text: |-
+    Hej Edmund,
+    Tyvärr inte, alla TMRs kunder måste ha samma priser enligt lagstiftningen.
+
+- id: u05
+  sida: "2"
+  sammanhang: "Heterodox AB:s brev till TMR den 18 november 2026 kl. 14.54, med en begäran att minsta debiteringen tas bort och fyra frågor."
+  amnen: [minimiavgift, likabehandling, sma-producenter]
+  text: |-
+    Hej Joakim,
+    Tack för svaret den 10 september. Jag vill gärna ansluta Heterodox AB till TMR. Det enda som hindrar mig är minsta debiteringen på 1 000 kronor per kvartal, och jag ber er ta bort den.
+    Just nu har vi ingen försäljning, så i början blir det en minimal mängd förpackningar, troligen omkring 15 kg om året. Förhoppningsvis ökar det när vi växer.
+    Med ert kilopris för Papper A från 2027, 8,48 kronor, blir avgiften för 15 kg omkring 127 kronor om året. Med minsta debiteringen betalar vi 4 000 kronor.
+    Du skrev att alla TMR:s kunder måste ha samma priser enligt lagstiftningen. Jag antar att du menar följande:
+    5 kap. 5 § i förordningen (2022:1274): "En producentansvarsorganisation ska ge producenter oavsett storlek och ursprung möjlighet att uppfylla kravet i 4 kap. 1 § utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde enligt 2 eller 3 §."
+    Artikel 46.5 i EU-förordningen om förpackningar: "Producentansvarsorganisationerna ska säkerställa likabehandling av producenter oavsett ursprung eller storlek, utan att lägga en oproportionell börda på producenter av små mängder förpackningar, inbegripet förpackningar till förpackade produkter, inbegripet små och medelstora företag."
+    För oss som litet företag med små mängder förpackningar är det tryggt att lagen kräver att vi ska kunna delta utan att missgynnas av att vi tillhandahåller så lite. Att kilopriset för varje material är detsamma för alla era kunder är helt riktigt.
+    Problemet är att era villkor lägger en extra börda som bara drabbar producenterna med de minsta mängderna: minsta debiteringen.
+    Med minsta debiteringen beror det pris per kilo som man faktiskt betalar på hur mycket man tillhandahåller. Om vi kallar det som en producent med små mängder betalar utöver kilopriset för "påslaget", ser det ut så här för Papper A 2027:
+    0 kg om året: påslag 4 000 kronor (100 % av årskostnaden)
+    15 kg om året (vårt första år): 267 kronor per kilo, påslag 3 873 kronor (97 %) 100 kg om året: 40 kronor per kilo, påslag 3 152 kronor (79 %)
+    250 kg om året: 16 kronor per kilo, påslag 1 880 kronor (47 %)
+    472 kg om året eller mer: 8,48 kronor per kilo, påslag 0 kronor (0 %)
+    Listan förutsätter att försäljningen är jämnt fördelad över året. Eftersom minsta debiteringen gäller per kvartal betalar även en producent med 4 000 kronor om året i kiloavgift ett påslag om försäljningen är ojämn.
+    Två kunder som lämnar samma material till samma system betalar alltså olika pris per kilo, och skillnaden beror bara på hur mycket de tillhandahåller. Kostnaderna är inte desamma för alla kunder, och de är högst för just de producenter av små mängder som artikel 46.5 nämner.
+    Påslaget är alltså inte bara oproportionerligt, det slår omvänt: ju mindre mängd producenten tillhandahåller, desto större blir det. För producenter som tillhandahåller större mängder finns det inte alls.
+    Enligt 4 kap. 1 § förordningen (2022:1274), som 5 kap. 5 § hänvisar till, måste alla producenter anlita en producentansvarsorganisation, hur liten mängd förpackningar de än tillhandahåller, och det ska ske före det första tillhandahållandet. Minsta debiteringen drabbar därför alla nystartade producenter som tillhandahåller små mängder förpackningar.
+    Jag kan inte se hur minsta debiteringen är förenlig med lagstiftningen, och jag ber er därför att ta bort den.
+    Minsta debiteringen har funnits i er prislista sedan första kvartalet 2024, när ni började verka som godkänd producentansvarsorganisation. Jag vet inte vad tanken med den var då, men i dag går det att se vad den ger. Er förteckning den 12 januari 2026 hade 528 kunder och er nettoomsättning 2025 var 632 miljoner kronor.
+    Vilken del av er omsättning kommer från minsta debiteringen? Ett antagande, som troligen är för högt räknat, är att 30 procent av era kunder betalar minst halva minsta debiteringen. Det ger omkring 0,05 procent av er nettoomsättning.
+    Den absoluta övre gränsen får man om alla kunder utom en betalade hela minsta debiteringen, alltså inte tillhandahöll några förpackningar alls. Då skulle den ge 0,33 procent av nettoomsättningen. De verkliga siffrorna har bara ni.
+    Om ni i stället tog ut de 0,05 procenten genom kilopriset skulle Papper A höjas med mindre än ett halvt öre. Det är bokstavligen ett avrundningsfel: priset skulle fortfarande vara 8,48 kronor.
+    För en så liten del av er nettoomsättning tycker jag att ni borde stryka minsta debiteringen. Då skulle det vara utom allt tvivel att ni följer de relevanta bestämmelserna, och ni skulle visa andra producentansvarsorganisationer i EU att principen att förorenaren betalar kan tillämpas så att alla producenter, oavsett hur små mängder de tillhandahåller, kan vara med och bidra.
+    Mina frågor:
+    1. Kan ni ta bort minsta debiteringen? Om det inte är du som beslutar om prislistan, skicka gärna vidare till den som gör det.
+    Om inte:
+    2. Hur bedömer ni att minsta debiteringen är förenlig med 5 kap. 5 och 6 §§ förordningen (2022:1274) och med artikel 46.5? 3. Hur många av era kunder betalade minsta debiteringen under 2025?
+    4. Tas minsta debiteringen ut även för ett kvartal då kunden inte har tillhandahållit några förpackningar?
+    Enligt lag får vi inte börja sälja förrän vi har anslutit oss till en producentansvarsorganisation. Jag skulle därför uppskatta svar snarast.

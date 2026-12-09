@@ -4424,3 +4424,250 @@
   terms: "© Naturvårdsverket. Citeras och arkiveras. Sidan angav att den var granskad den 7 december 2026."
   public: true
   filed: false
+
+# --- Batch ingest 2026-12-09: documents moved out of the working folders
+
+- id: m-6211-26-foljebrev-2026-07-20
+  title: "Följebrev till överklagandet av NV-26-047294"
+  publisher: "Heterodox AB"
+  upphov: "egen"
+  kind: "e-post"
+  omfattning: "hel"
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-07-20
+  tid: "13.23"
+  sha256: "67fc9eff3354cf090bc8a42405bdc9f7d4cb0b965368a095aed343cd50539447"
+  terms: "E-post till Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-20
+
+- id: m-6211-26-foljebrev-2026-09-10
+  title: "Följebrev till kompletteringen i mål M 6211-26"
+  publisher: "Heterodox AB"
+  upphov: "egen"
+  kind: "e-post"
+  omfattning: "hel"
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen vid Nacka tingsrätt"
+  date: 2026-09-10
+  tid: "16.47"
+  sha256: "6b77757b1928f16254bd81312507a83517fb69cda8cd40df2b178a2a8b86b96e"
+  terms: "E-post till domstolen."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+
+- id: m-6211-26-foljebrev-2026-09-15
+  title: "Följebrev till skrivelsen om producentfrågan och sakfrågan i mål M 6211-26"
+  publisher: "Heterodox AB"
+  upphov: "egen"
+  kind: "e-post"
+  omfattning: "hel"
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen vid Nacka tingsrätt"
+  date: 2026-09-15
+  tid: "12.08"
+  sha256: "f857c46324ef14ddd0b68c84e7b47bfcb764130a72acdea978159a094f2bca02"
+  terms: "E-post till domstolen."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-15
+
+- id: m-6211-26-innehallsforteckning
+  title: "Innehållsförteckning till överklagandet av NV-26-047294"
+  publisher: "Heterodox AB"
+  upphov: "egen"
+  kind: "skrivelse"
+  omfattning: "hel"
+  date: 2026-07-20
+  sha256: "ee52aed3f4ec2c34bd67ef2c7a8cb0be2551e212d19b05128886fb967871ac5f"
+  terms: "Del av överklagandet, allmän handling."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-20
+
+- id: nv-26-047294-medfoljande-epost
+  title: "Medföljande e-post till anmälan den 8 maj 2026 (NV-26-047294, handling 001)"
+  publisher: "Naturvårdsverket"
+  upphov: "myndighet"
+  kind: "e-post"
+  omfattning: "hel"
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket, registrator"
+  date: 2026-05-08
+  tid: "15.52"
+  sha256: "6f526ecc5ab319d38ec06b3f400e0f0b1ba35c4e85a4286995644a1bc7be8d4a"
+  terms: "Naturvårdsverkets diarieförda utskrift, allmän handling. Ingiven med överklagandet i mål M 6211-26."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-20
+
+- id: nv-producentansvarsorganisationer-2026-07-19
+  title: "Producentansvarsorganisationer för förpackningar (Naturvårdsverkets sida, utskrift 19 juli 2026)"
+  publisher: "Naturvårdsverket"
+  upphov: "myndighet"
+  kind: "webbsida"
+  omfattning: "urval"
+  lydelse: "granskad 25 november 2025"
+  url: "https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/producentansvarsorganisationer-for-forpackningar/"
+  retrieved: 2026-07-19
+  sha256: "7a8a162a0d45ebbdfc93d9a96cbe00e7622876105fbb53ae69becdfaa5ddc102"
+  terms: "Utskrift av sidan den 19 juli 2026 kl. 18.04, ingiven som bilaga L i mål M 6211-26; kontrollsumman avser utskriften. Den nuvarande sidan återges separat."
+  public: true
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-20
+  bilaga: "L"
+
+- id: pacson-wellada-2026-07-19
+  title: "Wellåda slits 320x225x60 mm, brun/brun, art. 790043 (produktsida på pacson.se, 19 juli 2026)"
+  publisher: "PacsOn Öst AB"
+  upphov: "foretag"
+  kind: "webbsida"
+  omfattning: "urval"
+  date: 2026-07-19
+  url: "https://pacson.se/sortiment/emballage-och-forpackningar/wellador-kartonger/wellada-slits-320x225x60mm-brun"
+  retrieved: 2026-07-19
+  sha256: "f7a38378e77eb49f744aea0cbaaeb8a8552c9d7786252b4ecd421a8049a4a248"
+  terms: "© PacsOn. Citeras, sprids inte vidare. Utskrift av sidan den 19 juli 2026 kl. 08.33, ingiven som bilaga J i mål M 6211-26; kontrollsumman avser utskriften. Internet Archive har ingen fångst av sidan från den dagen, så utskriften är arkiverad hos Heterodox AB."
+  public: true
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-20
+  bilaga: "J"
+
+- id: npa-avgiftssidan-2026-07-16
+  title: "Aktuella förpackningsavgifter (avgiftssidan på npa.se, 16 juli 2026)"
+  publisher: "NPA"
+  upphov: "foretag"
+  kind: "webbsida"
+  omfattning: "urval"
+  date: 2026-07-16
+  url: "https://npa.se/producentansvaret/forpackningsavgifter"
+  retrieved: 2026-07-16
+  sha256: "a3ff2aaf349c433caa971fb78b79d17adeb69b703f358633c7fe0ee5d7acfa14"
+  terms: "© NPA. Citeras, sprids inte vidare. Utskrift av sidan den 16 juli 2026 kl. 20.32, ingiven som bilaga G i mål M 6211-26; kontrollsumman avser utskriften, som är arkiverad hos Heterodox AB. Den nuvarande sidan återges separat."
+  public: true
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-07-20
+  bilaga: "G"
+
+- id: npa-avgiftssidan-2026-09-04
+  title: "Aktuella förpackningsavgifter (avgiftssidan på npa.se, 4 september 2026)"
+  publisher: "NPA"
+  upphov: "foretag"
+  kind: "webbsida"
+  omfattning: "urval"
+  date: 2026-09-04
+  url: "https://npa.se/producentansvaret/forpackningsavgifter"
+  retrieved: 2026-09-04
+  sha256: "0e79cd80d073998a747d5fe695975b441624e88e79e5d25e5075a553521f82f4"
+  terms: "© NPA. Citeras, sprids inte vidare. Utskrift av sidan den 4 september 2026 kl. 14.14, ingiven som bilaga V i mål M 6211-26; kontrollsumman avser utskriften, som är arkiverad hos Heterodox AB. Den nuvarande sidan återges separat."
+  public: true
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: "V"
+
+- id: npa-scrive-2026-09-07
+  title: "Signeringssidan för NPA:s anslutningsavtal hos Scrive, 7 september 2026"
+  publisher: "NPA"
+  upphov: "foretag"
+  kind: "webbsida"
+  omfattning: "urval"
+  date: 2026-09-07
+  sha256: "2ef2eca6bdd0dd7edb87c702f183a437c200819dfa10c4ec146a9d7755d4f0cd"
+  terms: "Utskrift av signeringssidan i NPA:s avtalsflöde hos Scrive. Citeras, sprids inte vidare."
+  hela_handlingen: "Ingiven som bilaga N i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-09-10
+  bilaga: "N"
+
+- id: nv-26-113396-svar-avgiftsmodeller
+  title: "Svar från Regeringskansliet och Naturvårdsverket om avgiftsmodeller för små producenter"
+  publisher: "Regeringskansliet och Naturvårdsverket"
+  upphov: "myndighet"
+  kind: "e-post"
+  omfattning: "hel"
+  fran: "Eva Dalenstam, Regeringskansliet; Magdalena Salomonsson, Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-07
+  sha256: "f127ff0bf7f362147697078698846e3b5dee20eecf909cd4f8440511f43a4d7b"
+  terms: "Allmänna handlingar. Två svar på Heterodox AB:s e-post den 4 december 2026, som citeras först i utskriften och finns som egen handling."
+  public: false
+  filed: true
+  matter: "NV-26-113396"
+  filed_on: 2026-12-07
+
+- id: tmr-kund-2026-08-31
+  title: "E-postväxling med TMR om anslutningsvillkoren och minsta debiteringen, 31 augusti–18 november 2026"
+  publisher: "TMR"
+  upphov: "foretag"
+  kind: "e-post"
+  omfattning: "urval"
+  date: 2026-11-18
+  sha256: "c8481eab73c7888786ba9fec265fef3dce732c1786596f383e635b10e648a360"
+  terms: "E-postväxling med TMR:s kundtjänst. TMR:s svar citeras, sprids inte vidare."
+  public: false
+  filed: false
+  on_request: true
+  tillganglighet: "Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma."
+
+- id: tmr-svar-2026-11-19
+  title: "TMR:s svar om minsta debiteringen, 19 november 2026"
+  publisher: "TMR"
+  upphov: "foretag"
+  kind: "e-post"
+  omfattning: "hel"
+  fran: "TMR, Joakim Landqvist, med vd Jan Troell i kopia"
+  till: "Heterodox AB"
+  date: 2026-11-19
+  tid: "15.36"
+  sha256: "971454603827cff6af93e4da7ed3ecabcdc844d76c83eb550afbabe5b1105881"
+  terms: "Svar från TMR. Citeras, sprids inte vidare."
+  public: false
+  filed: false
+  on_request: true
+  tillganglighet: "Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma."
+
+- id: tmr-fragor-2026-11-24
+  title: "Följdfrågor till TMR om minsta debiteringen och TMR:s svar, 24 november 2026"
+  publisher: "TMR"
+  upphov: "foretag"
+  kind: "e-post"
+  omfattning: "urval"
+  date: 2026-11-24
+  tid: "10.49"
+  sha256: "df64535c12939b28d5579f9852b8ec7fe0a4779bb591326407a8e809b7f6a8df"
+  terms: "E-postväxling med TMR. TMR:s svar citeras, sprids inte vidare."
+  public: false
+  filed: false
+  on_request: true
+  tillganglighet: "Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma."
+
+- id: tmr-aterkallelse-2026-11-24
+  title: "Begäran om återkallelse av TMR:s svar den 24 november 2026"
+  publisher: "TMR"
+  upphov: "foretag"
+  kind: "e-post"
+  omfattning: "hel"
+  fran: "TMR, Joakim Landqvist"
+  till: "Heterodox AB"
+  date: 2026-11-24
+  tid: "10.51"
+  sha256: "4033ea475686b7eb9c83fdeb9647ebaffe6921e6d24552a0fe3cbb6b485f8e2f"
+  terms: "Meddelande från TMR. Citeras, sprids inte vidare."
+  public: false
+  filed: false
+  on_request: true
+  tillganglighet: "Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma."

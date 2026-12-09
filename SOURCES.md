@@ -2535,3 +2535,145 @@ it can be had.
 - **Terms** © Naturvårdsverket. Citeras och arkiveras. Sidan angav att den var granskad den 7 december 2026.
 - **Status** public
 
+## Följebrev till överklagandet av NV-26-047294
+
+- **id** `m-6211-26-foljebrev-2026-07-20`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-20
+- **SHA-256** `67fc9eff3354cf090bc8a42405bdc9f7d4cb0b965368a095aed343cd50539447`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in M 6211-26
+
+## Följebrev till kompletteringen i mål M 6211-26
+
+- **id** `m-6211-26-foljebrev-2026-09-10`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-10
+- **SHA-256** `6b77757b1928f16254bd81312507a83517fb69cda8cd40df2b178a2a8b86b96e`
+- **Terms** E-post till domstolen.
+- **Status** filed in M 6211-26
+
+## Följebrev till skrivelsen om producentfrågan och sakfrågan i mål M 6211-26
+
+- **id** `m-6211-26-foljebrev-2026-09-15`
+- **Publisher** Heterodox AB
+- **Date** 2026-09-15
+- **SHA-256** `f857c46324ef14ddd0b68c84e7b47bfcb764130a72acdea978159a094f2bca02`
+- **Terms** E-post till domstolen.
+- **Status** filed in M 6211-26
+
+## Innehållsförteckning till överklagandet av NV-26-047294
+
+- **id** `m-6211-26-innehallsforteckning`
+- **Publisher** Heterodox AB
+- **Date** 2026-07-20
+- **SHA-256** `ee52aed3f4ec2c34bd67ef2c7a8cb0be2551e212d19b05128886fb967871ac5f`
+- **Terms** Del av överklagandet, allmän handling.
+- **Status** filed in M 6211-26
+
+## Medföljande e-post till anmälan den 8 maj 2026 (NV-26-047294, handling 001)
+
+- **id** `nv-26-047294-medfoljande-epost`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-05-08
+- **SHA-256** `6f526ecc5ab319d38ec06b3f400e0f0b1ba35c4e85a4286995644a1bc7be8d4a`
+- **Terms** Naturvårdsverkets diarieförda utskrift, allmän handling. Ingiven med överklagandet i mål M 6211-26.
+- **Status** filed in M 6211-26
+
+## Producentansvarsorganisationer för förpackningar (Naturvårdsverkets sida, utskrift 19 juli 2026)
+
+- **id** `nv-producentansvarsorganisationer-2026-07-19`
+- **Publisher** Naturvårdsverket
+- **URL** <https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/producentansvarsorganisationer-for-forpackningar/>
+- **Retrieved** 2026-07-19
+- **SHA-256** `7a8a162a0d45ebbdfc93d9a96cbe00e7622876105fbb53ae69becdfaa5ddc102`
+- **Terms** Utskrift av sidan den 19 juli 2026 kl. 18.04, ingiven som bilaga L i mål M 6211-26; kontrollsumman avser utskriften. Den nuvarande sidan återges separat.
+- **Status** public · filed in M 6211-26
+
+## Wellåda slits 320x225x60 mm, brun/brun, art. 790043 (produktsida på pacson.se, 19 juli 2026)
+
+- **id** `pacson-wellada-2026-07-19`
+- **Publisher** PacsOn Öst AB
+- **Date** 2026-07-19
+- **URL** <https://pacson.se/sortiment/emballage-och-forpackningar/wellador-kartonger/wellada-slits-320x225x60mm-brun>
+- **Retrieved** 2026-07-19
+- **SHA-256** `f7a38378e77eb49f744aea0cbaaeb8a8552c9d7786252b4ecd421a8049a4a248`
+- **Terms** © PacsOn. Citeras, sprids inte vidare. Utskrift av sidan den 19 juli 2026 kl. 08.33, ingiven som bilaga J i mål M 6211-26; kontrollsumman avser utskriften. Internet Archive har ingen fångst av sidan från den dagen, så utskriften är arkiverad hos Heterodox AB.
+- **Status** public · filed in M 6211-26
+
+## Aktuella förpackningsavgifter (avgiftssidan på npa.se, 16 juli 2026)
+
+- **id** `npa-avgiftssidan-2026-07-16`
+- **Publisher** NPA
+- **Date** 2026-07-16
+- **URL** <https://npa.se/producentansvaret/forpackningsavgifter>
+- **Retrieved** 2026-07-16
+- **SHA-256** `a3ff2aaf349c433caa971fb78b79d17adeb69b703f358633c7fe0ee5d7acfa14`
+- **Terms** © NPA. Citeras, sprids inte vidare. Utskrift av sidan den 16 juli 2026 kl. 20.32, ingiven som bilaga G i mål M 6211-26; kontrollsumman avser utskriften, som är arkiverad hos Heterodox AB. Den nuvarande sidan återges separat.
+- **Status** public · filed in M 6211-26
+
+## Aktuella förpackningsavgifter (avgiftssidan på npa.se, 4 september 2026)
+
+- **id** `npa-avgiftssidan-2026-09-04`
+- **Publisher** NPA
+- **Date** 2026-09-04
+- **URL** <https://npa.se/producentansvaret/forpackningsavgifter>
+- **Retrieved** 2026-09-04
+- **SHA-256** `0e79cd80d073998a747d5fe695975b441624e88e79e5d25e5075a553521f82f4`
+- **Terms** © NPA. Citeras, sprids inte vidare. Utskrift av sidan den 4 september 2026 kl. 14.14, ingiven som bilaga V i mål M 6211-26; kontrollsumman avser utskriften, som är arkiverad hos Heterodox AB. Den nuvarande sidan återges separat.
+- **Status** public · filed in M 6211-26
+
+## Signeringssidan för NPA:s anslutningsavtal hos Scrive, 7 september 2026
+
+- **id** `npa-scrive-2026-09-07`
+- **Publisher** NPA
+- **Date** 2026-09-07
+- **SHA-256** `2ef2eca6bdd0dd7edb87c702f183a437c200819dfa10c4ec146a9d7755d4f0cd`
+- **Terms** Utskrift av signeringssidan i NPA:s avtalsflöde hos Scrive. Citeras, sprids inte vidare.
+- **Status** filed in M 6211-26
+
+## Svar från Regeringskansliet och Naturvårdsverket om avgiftsmodeller för små producenter
+
+- **id** `nv-26-113396-svar-avgiftsmodeller`
+- **Publisher** Regeringskansliet och Naturvårdsverket
+- **Date** 2026-12-07
+- **SHA-256** `f127ff0bf7f362147697078698846e3b5dee20eecf909cd4f8440511f43a4d7b`
+- **Terms** Allmänna handlingar. Två svar på Heterodox AB:s e-post den 4 december 2026, som citeras först i utskriften och finns som egen handling.
+- **Status** 
+
+## E-postväxling med TMR om anslutningsvillkoren och minsta debiteringen, 31 augusti–18 november 2026
+
+- **id** `tmr-kund-2026-08-31`
+- **Publisher** TMR
+- **Date** 2026-11-18
+- **SHA-256** `c8481eab73c7888786ba9fec265fef3dce732c1786596f383e635b10e648a360`
+- **Terms** E-postväxling med TMR:s kundtjänst. TMR:s svar citeras, sprids inte vidare.
+- **Status** 
+
+## TMR:s svar om minsta debiteringen, 19 november 2026
+
+- **id** `tmr-svar-2026-11-19`
+- **Publisher** TMR
+- **Date** 2026-11-19
+- **SHA-256** `971454603827cff6af93e4da7ed3ecabcdc844d76c83eb550afbabe5b1105881`
+- **Terms** Svar från TMR. Citeras, sprids inte vidare.
+- **Status** 
+
+## Följdfrågor till TMR om minsta debiteringen och TMR:s svar, 24 november 2026
+
+- **id** `tmr-fragor-2026-11-24`
+- **Publisher** TMR
+- **Date** 2026-11-24
+- **SHA-256** `df64535c12939b28d5579f9852b8ec7fe0a4779bb591326407a8e809b7f6a8df`
+- **Terms** E-postväxling med TMR. TMR:s svar citeras, sprids inte vidare.
+- **Status** 
+
+## Begäran om återkallelse av TMR:s svar den 24 november 2026
+
+- **id** `tmr-aterkallelse-2026-11-24`
+- **Publisher** TMR
+- **Date** 2026-11-24
+- **SHA-256** `4033ea475686b7eb9c83fdeb9647ebaffe6921e6d24552a0fe3cbb6b485f8e2f`
+- **Terms** Meddelande från TMR. Citeras, sprids inte vidare.
+- **Status** 
+

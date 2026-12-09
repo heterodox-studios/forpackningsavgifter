@@ -1,0 +1,27 @@
+- id: u01
+  sida: "2"
+  sammanhang: "Avsnittet ”Våra avgifter” på avgiftssidan, utskriven 4 september 2026 kl. 14.14."
+  amnen: [arsavgift]
+  text: |-
+    Våra avgifter
+    Alla producenter betalar en årsavgift på 2 500 kronor. Därefter tillkommer
+    förpackningsavgifter baserade på redovisade kilo. Alla priser på denna sida anges exklusive moms.
+
+- id: u02
+  sida: "3"
+  sammanhang: "Avsnittet ”Grunden för våra förpackningsavgifter” på samma sida."
+  amnen: [likabehandling]
+  text: |-
+    Grunden för våra förpackningsavgifter
+    Transparens och rättvisa är grundprinciperna för arbetet med våra
+    förpackningsavgifter. Hos oss är avgiftsnivåerna samma för alla, vi gör ingen skillnad mellan anslutna producenter. Våra avgifter justeras i normala fall årligen, och då vid årets början. Vi har som princip att informera om förändringar så tidigt som möjligt, senast tre månader innan de träder i kraft.
+
+- id: u03
+  sida: "4"
+  sammanhang: "Avsnitten om vad avgifterna täcker och ”Avgiften motsvarar förpackningens kostnader”, som saknades i utskriften den 16 juli 2026."
+  amnen: [avgiftssattning]
+  text: |-
+    Avgifterna som Näringslivets Producentansvar tar ut från dig som producent används för att täcka de kostnader som vi har som PRO. Förpackningsavgifterna utgör den absoluta merparten av våra intäkter, medan våra utgifter består av kostnader för insamling och återvinning, samt administrativa kostnader.
+    Avgiften motsvarar förpackningens kostnader
+    Förpackningsavgifterna ska belasta producenterna rättvist, så till vida att varje enskild förpackning ska beläggas med en förpackningsavgift. Vi arbetar efter principen att varje förpackning så långt som möjligt ska bära sina egen kostnader. Avgiften ska motsvara de kostnader förpackningen ger upphov till, minus de eventuella intäkter den genererar vid försäljning som återvunnen råvara.
+    Kostnader och intäkter som är direkt hänförliga till en specifik förpackning belastar alltså den förpackningen. Kostnader (och i undantagsfall intäkter) som inte är direkt hänförliga till den specifika förpackningen, till exempel för att insamlingen sker gemensamt för många förpackningar (exempelvis i fyrfackskärl) eller olika OH-kostnader, fördelas enligt en grundligt utarbetad modell.
