@@ -11,6 +11,11 @@
 #   former     the inflected forms matched in text (lower case; the first
 #              letter may also be upper case)
 
+- namn: Förpackningsavgift
+  avsnitt: forpackningsavgift
+  kort: "Enligt förordningen (2022:1274) allt som en producentansvarsorganisation tar ut från en producent; webbplatsen säger totalavgift. Prislistorna använder ordet för kiloavgiften, och NPA har använt det för ett lägsta belopp."
+  till: NPA eller TMR
+  former: [förpackningsavgift, förpackningsavgiften, förpackningsavgifter, förpackningsavgifterna]
 - namn: Kilopris
   avsnitt: per-kilo
   kort: "Priset per kilo för en kategori i prislistan. Det beror på material, på om förpackningen är förenlig med materialåtervinning och på om den är för privat bruk."
