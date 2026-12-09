@@ -48,6 +48,12 @@ jobs:
       - name: Tests for the document store scripts
         run: bundle exec ruby test/store_test.rb
 
+      - name: Every hosted copy is in the public bucket
+        run: bundle exec ruby scripts/check_store_urls.rb
+
+      - name: Tests for the store url check (local server only)
+        run: bundle exec ruby test/check_store_urls_test.rb
+
       - name: Tests for the link checker (local server only)
         run: bundle exec ruby test/check_links_test.rb
 
