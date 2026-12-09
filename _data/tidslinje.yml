@@ -18,7 +18,6 @@
 #   sources  optional list of source ids from _data/sources.yml
 
 
-
 - date: 2021-07-22
   matter: "Förarbeten till 2022:1274"
   spar: [forarbeten]
@@ -91,6 +90,24 @@
   sources: [m2022-01451-regeringsbeslut, m2022-01451-dagboksblad]
 
 
+- date: 2022-12-15
+  matter: "—"
+  spar: [lagstiftning, per-kilo]
+  typ: lagstiftning
+  sv: >-
+    Naturvårdsverket beslutar föreskrifter (NFS 2022:11) om hur en producentansvarsorganisation ska ta hänsyn till en förpacknings materialåtervinningsbarhet när den beräknar förpackningsavgiften enligt 5 kap. 6 § förordningen (2022:1274).
+  sources: [nfs-2022-11, nv-konsekvensutredning-nfs-2022-11]
+
+
+- date: 2023-10-24
+  matter: "—"
+  spar: [tillsyn, npa, tmr]
+  typ: beslut
+  sv: >-
+    Naturvårdsverket godkänner Näringslivets Producentansvar i Sverige AB (559420-2391) och TMResponsibility AB (556685-2439) som producentansvarsorganisationer för förpackningar. Båda godkännandena gäller till den 23 oktober 2033.
+  sources: [nv-02916-23-beslut, nv-02952-23-beslut]
+
+
 - date: 2024-04-18
   matter: "—"
   spar: [npa, arsavgift, lagsta]
@@ -98,6 +115,42 @@
   sv: >-
     NPA håller ett webbinarium om avgifter. Frågorna och svaren publiceras därefter i ett dokument.
   sources: [npa-faq-webbinarium-2024]
+
+
+- date: 2024-07-04
+  matter: "—"
+  spar: [npa, per-kilo]
+  typ: handling
+  sv: >-
+    NPA förklarar på sin webbplats varför förpackningsavgifterna har ökat: de ska spegla kostnaden, cirka två miljarder kronor, för att samla in och återvinna alla förpackningar, och varje materialslag ska bära sina egna kostnader.
+  sources: [npa-nyhet-varfor-dyrare]
+
+
+- date: 2024-12-19
+  matter: "—"
+  spar: [lagstiftning]
+  typ: lagstiftning
+  sv: >-
+    Europaparlamentet och rådet antar förordning (EU) 2025/40 om förpackningar och förpackningsavfall.
+  sources: [ppwr-2025-40]
+
+
+- date: 2025-11-20
+  matter: "KN2025/02333"
+  spar: [lagstiftning, bedomning]
+  typ: handling
+  sv: >-
+    Naturvårdsverket lämnar sin andra delredovisning om hur EU-förordningen om förpackningar ska kompletteras i svensk rätt, med förslag till författningar. Enligt förslaget ska förpackningsavgiften avse producentansvarsorganisationens kostnader för att fullgöra producentens skyldigheter avseende utökat producentansvar.
+  sources: [nv-25-004563-delredovisning-2]
+
+
+- date: 2025-12-12
+  matter: "—"
+  spar: [npa, per-kilo]
+  typ: handling
+  sv: >-
+    NPA meddelar att förpackningsavgifterna för 2026 sänks med totalt 270 miljoner kronor jämfört med de avgifter som tidigare kommunicerats, och att ytterligare 500 miljoner kronor av avgifterna för 2025 ska återföras i maj 2026.
+  sources: [npa-nyhet-sanker-avgifter-2026]
 
 
 - date: 2025-12-15
@@ -136,6 +189,24 @@
   sources: [piw-ansokan-2026-03-24, piw-inskick-2026-03-24]
 
 
+- date: 2026-03-25
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Regelrådet yttrar sig över Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar och bedömer att konsekvensutredningen inte uppfyller kraven i förordningen (2024:183) om konsekvensutredningar, bland annat eftersom uppgifter saknas om kostnaderna på företagsnivå och hur de fördelas mellan olika typer av företag.
+  sources: [kn2025-02333-remissvar-regelradet]
+
+
+- date: 2026-03-30
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Konkurrensverket yttrar sig över Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar och ifrågasätter bland annat att den största producentansvarsorganisationen delvis finansieras genom avgifter från sina konkurrenter.
+  sources: [kn2025-02333-remissvar-konkurrensverket]
+
+
 - date: 2026-03-31
   matter: "NV-26-022147"
   spar: [tillsyn, npa, piw]
@@ -143,6 +214,33 @@
   sv: >-
     En skrivelse från NPA kommer in till Naturvårdsverkets handläggare. Den diarieförs den 28 augusti 2026 i NV-26-022147 som handling 0008. Artiklar som skrivelsen länkar till kommer in i PDF-format den 25 maj.
   sources: [nv-26-104338-svar, nv-26-104338-svar-kontrollfraga, nv-26-100419-beslut]
+
+
+- date: 2026-03-31
+  matter: "KN2025/02333"
+  spar: [lagstiftning, npa]
+  typ: handling
+  sv: >-
+    NPA lämnar remissvar på Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. NPA motsätter sig bland annat att minst två procent av förpackningsavgifterna ska avsättas till avfallsförebyggande åtgärder och föreslår högst en halv procent.
+  sources: [kn2025-02333-remissvar-npa]
+
+
+- date: 2026-04-01
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    IKEA Sverige, Skogsindustrierna och Svensk Dagligvaruhandel lämnar remissvar på Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar, och Returpack Svenska AB den 2 april.
+  sources: [kn2025-02333-remissvar-ikea, kn2025-02333-remissvar-skogsindustrierna, kn2025-02333-remissvar-svensk-dagligvaruhandel, kn2025-02333-remissvar-returpack]
+
+
+- date: 2026-04-02
+  matter: "KN2025/02333"
+  spar: [lagstiftning, tmr]
+  typ: handling
+  sv: >-
+    TMR lämnar remissvar på Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. TMR tillstyrker förslaget om en minimiandel för avfallsförebyggande åtgärder men finner ”summan 2% oproportionerligt hög”.
+  sources: [kn2025-02333-remissvar-tmr]
 
 
 - date: 2026-05-08
