@@ -111,7 +111,7 @@
   // About 400 characters of a long paragraph around its first match, cut at
   // spaces so it neither starts nor ends mid-word.
   function trim(text, ts) {
-    var N = 400;
+    var N = 280;
     if (text.length <= N) return text;
     var f = fold(text), first = -1;
     ts.forEach(function (w) {
@@ -141,14 +141,14 @@
     });
   }
 
-  // The quoted text: the paragraphs that contain a match (at most three),
+  // The quoted text: the paragraphs that contain a match (at most two),
   // or the first paragraph if the match was only in the title or context.
   // An ellipsis paragraph stands for each run of paragraphs left out.
   function citat(r, ts) {
     var bq = elm("blockquote", "citat");
     bq.lang = r.l || "sv";
     var idx = [];
-    r.paras.forEach(function (p, i) { if (idx.length < 3 && has(p, ts)) idx.push(i); });
+    r.paras.forEach(function (p, i) { if (idx.length < 2 && has(p, ts)) idx.push(i); });
     if (!idx.length && r.paras.length) idx = [0];
     var prev = -1;
     idx.forEach(function (i) {
@@ -208,49 +208,48 @@
 
     if (u.length) {
       out.appendChild(elm("h2", null, "Utdrag (" + u.length + ")"));
-      // Each result is laid out as the extract is on its source page
-      // (_layouts/kalla.html), with the source named above it.
-      var list = elm("div", "sok-utdrag");
+      // Hits are grouped by document: the document once, as a heading, and
+      // its matching extracts under it, each laid out as on the source page
+      // (_layouts/kalla.html). Groups are ordered by their best hit.
+      var list = elm("div", "sok-utdrag"), groups = {}, order = [];
       u.slice(0, shown).forEach(function (h) {
-        var r = h.r, sec = elm("section", "utdrag sok-traff");
-        var src = sec.appendChild(elm("p", "sok-kalla"));
-        var a = src.appendChild(elm("a"));
-        a.href = r.s.split("#")[0];
-        mark(a, r.t, ts);
-        src.appendChild(elm("span", "muted", " · " + meta(r)));
-
-        var h3 = sec.appendChild(elm("h3"));
-        var id = h3.appendChild(elm("a", "ankare", r.s.split("#")[1]));
-        id.href = r.s;
-        if (r.st) {
-          h3.appendChild(document.createTextNode(" · "));
-          mark(h3, sida(r.st), ts);
-        }
-        if (r.c) {
-          // Written by Claude: marked as on the source pages, with the
-          // mark from _includes/ai.html.
-          var c = sec.appendChild(elm("p", "sammanhang"));
-          if (ai) c.appendChild(ai.content.cloneNode(true));
-          mark(c, r.c, ts);
-        }
-        sec.appendChild(citat(r, ts));
-        if (r.n) {
-          var n = sec.appendChild(elm("p", "anmarkning"));
-          if (ai) n.appendChild(ai.content.cloneNode(true));
-          n.appendChild(elm("span", "etikett", "Anmärkning:"));
-          n.appendChild(document.createTextNode(" "));
-          textMasked(n, r.n, ts);
-        }
-        if (r.am && r.am.length) {
-          var am = sec.appendChild(elm("p", "amnen", "Ämnen:"));
-          r.am.forEach(function (x, i) {
-            am.appendChild(document.createTextNode(" "));
-            var l = am.appendChild(elm("a", null, x[1]));
-            l.href = "/referens/#amne-" + x[0];
-            if (i < r.am.length - 1) am.appendChild(document.createTextNode(","));
-          });
-        }
-        list.appendChild(sec);
+        var key = h.r.s.split("#")[0];
+        if (!groups[key]) { groups[key] = []; order.push(key); }
+        groups[key].push(h.r);
+      });
+      order.forEach(function (key) {
+        var g = elm("section", "sok-grupp"), first = groups[key][0];
+        var head = g.appendChild(elm("h3", "sok-kalla"));
+        var a = head.appendChild(elm("a"));
+        a.href = key;
+        mark(a, first.t, ts);
+        g.appendChild(elm("p", "muted sok-meta", meta(first)));
+        groups[key].forEach(function (r) {
+          var sec = g.appendChild(elm("div", "utdrag sok-traff"));
+          var h4 = sec.appendChild(elm("h4"));
+          var id = h4.appendChild(elm("a", "ankare", r.s.split("#")[1]));
+          id.href = r.s;
+          if (r.st) {
+            h4.appendChild(document.createTextNode(" · "));
+            mark(h4, sida(r.st), ts);
+          }
+          if (r.c) {
+            // Written by Claude: marked as on the source pages, with the
+            // mark from _includes/ai.html.
+            var c = sec.appendChild(elm("p", "sammanhang"));
+            if (ai) c.appendChild(ai.content.cloneNode(true));
+            mark(c, r.c, ts);
+          }
+          sec.appendChild(citat(r, ts));
+          if (r.n && has(r.n, ts)) {
+            var n = sec.appendChild(elm("p", "anmarkning"));
+            if (ai) n.appendChild(ai.content.cloneNode(true));
+            n.appendChild(elm("span", "etikett", "Anmärkning:"));
+            n.appendChild(document.createTextNode(" "));
+            textMasked(n, r.n, ts);
+          }
+        });
+        list.appendChild(g);
       });
       out.appendChild(list);
       if (u.length > shown) {
