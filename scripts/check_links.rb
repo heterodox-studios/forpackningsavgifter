@@ -20,6 +20,9 @@
 #   Archive missing the Wayback capture does not load
 #   Could not check server error, timeout, or the site refuses automated
 #                   requests (401, 403, 429). Each is retried once.
+#   Superseded      the source has `ersatt_av: <id>`: the publisher reused its
+#                   address for a later version, so only the Wayback capture
+#                   is checked. The capture missing is still Archive missing.
 #   OK
 #
 # A Gone source also says what a reader can fall back on: the Wayback
@@ -113,6 +116,13 @@ end
 
 def check(s)
   id = s["id"]
+  if s["ersatt_av"]
+    return Result.new(id, "Archive missing", "superseded by #{s['ersatt_av']} and has no Wayback capture") if s["wayback"].to_s.empty?
+    wres, _, werr = fetch_retry(s["wayback"])
+    return Result.new(id, "Could not check", "archive #{s['wayback']}: #{werr}") if werr
+    return Result.new(id, "Archive missing", "#{s['wayback']}: HTTP #{wres.code}") unless wres.code.to_i == 200
+    return Result.new(id, "Superseded", "the address now serves #{s['ersatt_av']}; archive checked")
+  end
   res, final, err = fetch_retry(s["url"])
   return Result.new(id, "Could not check", "#{s['url']}: #{err}") if err
 
@@ -154,7 +164,7 @@ results = sources.map do |s|
   r
 end
 
-order = ["Gone", "Changed", "Archive missing", "Could not check", "OK"]
+order = ["Gone", "Changed", "Archive missing", "Could not check", "Superseded", "OK"]
 counts = order.to_h { |st| [st, results.count { |r| r.status == st }] }
 warns = results.count(&:warning)
 puts

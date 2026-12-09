@@ -118,6 +118,7 @@
   bilaga: U
 
 - id: tmr-prislista-2026-08
+  ersatt_av: tmr-prislista-2026-12
   title: "PRISLISTA – avgifter fr.o.m. 2026-01-01 och 2027-01-01"
   publisher: "TMR"
   upphov: foretag
@@ -150,6 +151,8 @@
   bilaga: H
 
 - id: tmr-prislista-2026-01
+  bilaga: F
+  ersatt_av: tmr-prislista-2026-12
   title: "PRISLISTA – avgifter fr.o.m. 2026-01-01"
   publisher: "TMR"
   upphov: foretag
@@ -950,6 +953,8 @@
 # --- NV-26-047294: begäran om tillsyn av avgiftsstrukturerna
 
 - id: nv-26-047294-begaran
+  bilaga: A
+  bilaga_i: "M 6211-26"
   title: "Begäran om tillsyn av producentansvarsorganisationers avgiftsstrukturer enligt SFS 2022:1274"
   publisher: "Heterodox AB"
   upphov: egen
@@ -1046,6 +1051,8 @@
   filed_on: 2026-07-03
 
 - id: nv-26-047294-beslut
+  bilaga: B
+  bilaga_i: "M 6211-26"
   title: "Beslut om avslut av tillsynsärende"
   publisher: "Naturvårdsverket"
   upphov: myndighet
@@ -1212,6 +1219,8 @@
   utlamnande_kalla: nv-26-080836-epost-01
 
 - id: nv-26-080836-epost
+  bilaga: S
+  bilaga_i: "M 6211-26"
   title: "E-postväxling om utlämnande och följdfrågor om NPA:s avgifter, 22–31 juli 2026"
   publisher: "Naturvårdsverket"
   upphov: myndighet
@@ -1385,6 +1394,8 @@
   nr: 10
 
 - id: nv-02916-23-bilaga-4
+  bilaga: T
+  bilaga_i: "M 6211-26"
   hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02916-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Bilaga 4 till ansökan: NPA:s mall för anslutningsavtal med allmänna villkor, instruktioner, förpackningsavgifter och uppförandekod (2023-06-12, maskad)"
   publisher: "NPA"
@@ -1848,6 +1859,8 @@
   filed_on: 2026-07-09
 
 - id: nv-26-078676-beslut
+  bilaga: D
+  bilaga_i: "M 6211-26"
   title: "Beslut om utlämnande av allmän handling"
   publisher: "Naturvårdsverket"
   upphov: myndighet
@@ -3165,6 +3178,7 @@
   filed_on: 2026-07-20
 
 - id: m-6211-26-avgifternas-effekt-2026-07
+  bilaga: C
   title: "Bilaga: Avgifternas effekt vid olika volymer (juli 2026)"
   publisher: "Heterodox AB"
   upphov: egen
@@ -3310,6 +3324,7 @@
   filed_on: 2026-09-10
 
 - id: m-6211-26-bilaga-m
+  bilaga: M
   title: "Bilaga M: Avgifternas effekt vid olika volymer (rättad lydelse)"
   publisher: "Heterodox AB"
   upphov: egen
@@ -3326,6 +3341,7 @@
   filed_on: 2026-09-10
 
 - id: m-6211-26-bilaga-y
+  bilaga: Y
   title: "Bilaga Y: NPA:s villkor enligt fyra källor (jämförelse)"
   publisher: "Heterodox AB"
   upphov: egen
@@ -3404,6 +3420,7 @@
   filed_on: 2026-09-15
 
 - id: m-6211-26-bilaga-z
+  bilaga: Z
   hela_handlingen: "Ingiven i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
   title: "Bilaga Z: E-postväxling med en förpackningsleverantör, 14 september 2026"
   publisher: "Heterodox AB"

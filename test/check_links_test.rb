@@ -92,6 +92,16 @@ class CheckLinksTest < Minitest::Test
     end
   end
 
+  def test_superseded_source_checks_only_its_archive
+    yaml = entry("old", "/changed.pdf") + "  ersatt_av: new\n" +
+           entry("old2", "/changed.pdf", archive: "/archive/missing") + "  ersatt_av: new\n"
+    code, out, = run_links(yaml)
+    assert_match(/Superseded\s+old\s+the address now serves new/, out)
+    assert_match(/Archive missing\s+old2/, out)
+    refute_match(/^Changed/, out)
+    assert_equal 1, code
+  end
+
   def test_all_well_exits_zero
     code, out, = run_links(entry("ok", "/ok.pdf"))
     assert_equal 0, code, out

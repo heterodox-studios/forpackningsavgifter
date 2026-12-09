@@ -145,6 +145,15 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/'s1' has utan_utdrag but also extracts/, out)
   end
 
+  def test_ersatt_av_must_name_a_source
+    files = reference(extract("s1"))
+    files["_data/sources.yml"] = SOURCE.sub("- id: s1\n", "- id: s1\n  ersatt_av: s9\n")
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/'s1' has ersatt_av 's9', which is not a source/, out)
+    assert_match(/'s1' has ersatt_av but no wayback capture/, out)
+  end
+
   def test_utdrag_i_must_point_at_extracts
     files = reference(extract("s1"))
     files.delete("_data/utdrag/s1.yml")

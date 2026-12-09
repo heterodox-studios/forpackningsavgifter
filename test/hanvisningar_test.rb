@@ -93,4 +93,41 @@ class HanvisningarTest < Minitest::Test
     l, = links("enligt 5 kap. 5 §", sid: "forordning-2022-1274")
     assert_equal ["/referens/forordning-2022-1274/#5-kap-5"], l.map { |x| x["url"] }
   end
+
+  BILAGOR = [
+    { "id" => "skrift", "upphov" => "egen", "matter" => "M 1-26", "title" => "Skrift" },
+    { "id" => "taxa", "upphov" => "foretag", "matter" => "M 1-26", "bilaga" => "F", "title" => "Taxa" },
+    { "id" => "avtal", "upphov" => "foretag", "matter" => "M 1-26", "bilaga" => "O", "title" => "Avtal" },
+    { "id" => "villkor", "upphov" => "foretag", "matter" => "M 1-26", "bilaga" => "O", "title" => "Villkor" },
+    { "id" => "nv-beslut-x", "upphov" => "myndighet", "matter" => "NV-1", "bilaga" => "B", "bilaga_i" => "M 1-26", "title" => "Beslut" },
+    { "id" => "annat", "upphov" => "foretag", "matter" => "NV-1", "title" => "Annat" },
+  ].freeze
+
+  def bilaga_links(sid, text)
+    l, = Hanvisningar.resolve(BILAGOR, { sid => [{ "id" => "s1", "text" => text }] }, [])
+    ((l[sid] || {})["s1"] || []).map { |x| [x["label"], x["url"]] }
+  end
+
+  def test_bilaga_in_the_same_matter
+    assert_equal [["Bilaga F", "/referens/taxa/"]], bilaga_links("skrift", "se bilaga F")
+  end
+
+  def test_bilaga_given_in_from_another_matter
+    assert_equal [["Bilaga B", "/referens/nv-beslut-x/"]], bilaga_links("skrift", "beslutet (bilaga B)")
+  end
+
+  def test_bilaga_of_two_documents_links_both
+    assert_equal %w[/referens/avtal/ /referens/villkor/], bilaga_links("skrift", "bilaga O").map(&:last)
+  end
+
+  def test_bilaga_in_another_matter_is_left_alone
+    assert_equal [], bilaga_links("annat", "se bilaga F")
+  end
+
+  def test_diarienummer_without_a_page_links_to_its_register
+    src = [{ "id" => "db", "upphov" => "myndighet", "kind" => "dagboksblad", "title" => "Dagboksblad M2021/02118 (numera KN2023/01167)" },
+           { "id" => "brev", "upphov" => "myndighet", "title" => "Brev" }]
+    l, = Hanvisningar.resolve(src, { "brev" => [{ "id" => "s1", "text" => "i ärende KN2023/01167" }] }, [])
+    assert_equal [["KN2023/01167", "/referens/db/"]], l["brev"]["s1"].map { |x| [x["label"], x["url"]] }
+  end
 end

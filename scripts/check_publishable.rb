@@ -280,6 +280,21 @@ if (list = data_file("sources.yml"))
       err "_data/sources.yml: '#{id}' has utan_utdrag: #{s['utan_utdrag'].inspect}; the only value is true." unless s["utan_utdrag"] == true
       err "_data/sources.yml: '#{id}' has utan_utdrag but also extracts in _data/utdrag/#{id}.yml." if File.exist?(File.join(ROOT, "_data", "utdrag", "#{id}.yml"))
     end
+    # `bilaga_i: <matter>`: the source belongs to one matter and was also given
+    # in as `bilaga` X in another. Both are needed, and the matter must exist.
+    if s.key?("bilaga_i")
+      err "_data/sources.yml: '#{id}' has bilaga_i but no bilaga letter." if s["bilaga"].to_s.strip.empty?
+      err "_data/sources.yml: '#{id}' has bilaga_i '#{s['bilaga_i']}', which is not an ärende in _data/arenden.yml." unless (data_file("arenden.yml") || []).any? { |a| a["namn"] == s["bilaga_i"] }
+    end
+    # `ersatt_av: <source-id>`: the publisher reused this source's address for
+    # a later version, which must itself be a source. The link check then
+    # checks only the Wayback capture, so one is required.
+    if s.key?("ersatt_av")
+      e = s["ersatt_av"].to_s
+      err "_data/sources.yml: '#{id}' has ersatt_av '#{e}', which is not a source." unless list.any? { |o| o["id"] == e }
+      err "_data/sources.yml: '#{id}' has ersatt_av itself." if e == id
+      err "_data/sources.yml: '#{id}' has ersatt_av but no wayback capture." if s["wayback"].to_s.empty?
+    end
     # `utdrag_i: <source-id>` says the part on the topics is extracted as a
     # source of its own (an application inside the e-mail that sent it).
     if s.key?("utdrag_i")

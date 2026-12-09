@@ -13,8 +13,13 @@
 #     article, when the act is named right after it in the same sentence, or
 #     when the extract is itself from that act and names no other;
 #   - an act, föreskrift, proposition, betänkande or EU act cited by number;
-#   - an ärende cited by its diarienummer, when it has a page here.
-# "kapitel 3.2", "avsnitt 4" and "bilaga P" point inside the citing document
+#   - an ärende cited by its diarienummer, when it has a page here, or else
+#     its register (dagboksblad, diariekort) when that is here;
+#   - "bilaga P", when the citing document belongs to a matter in which a
+#     source here was given in as bilaga P (`bilaga`, with `bilaga_i` when the
+#     source's own matter is another). A bilaga given in as two documents
+#     links to both.
+# "kapitel 3.2", "avsnitt 4" and "punkt 2" point inside the citing document
 # and are not resolved.
 #
 # The same module lists what is cited but not on the site:
@@ -50,6 +55,8 @@ module Hanvisningar
   PROP  = /\bprop(?:\.|osition)\s*(\d{4}\/\d{2}:\d+)/i
   BET   = /\bbet(?:\.|änkande)\s*(\d{4}\/\d{2}:[A-Za-zÅÄÖåäö]+\d+)/i
   EU    = /\b(?:direktiv|förordning|beslut)\s*(?:\(E[GU]\)\s*)?(?:nr\s*)?(\d{2,4}\/\d{1,4})(?:\/E[GU])?|\(EU\)\s*(?:nr\s*)?(\d{4}\/\d{1,4})/i
+  # "bilaga P", "Bilaga R2": a capital letter, optionally with a digit.
+  BILAGA = /\b[Bb]ilaga ([A-ZÅÄÖ]\d?)\b/
   DNR   = /\b(NV-\d{2}-\d{5,6}|NV-\d{5}-\d{2}|M\s?\d{4}-\d{2}|[A-Z]{1,2}\d{4}\/\d{5})\b/
   KAP   = /(\d+)\s*kap\.?\s*(\d+\s?[a-z]?)\s*(?:(?:–|-|och|,)\s*\d+\s?[a-z]?\s*)*§§?/
   PARA  = /(?<![\d.])(\d+\s?[a-z]?)\s*(?:(?:–|-|och|,)\s*\d+\s?[a-z]?\s*)*§§?/
@@ -73,6 +80,7 @@ module Hanvisningar
         elsif (m = t.match(/^Prop\.\s*(\d{4}\/\d{2}:\d+)/i)) then reg["prop. #{m[1]}"] ||= s
         elsif (m = t.match(/^Bet\.\s*(\d{4}\/\d{2}:\w+)/i)) then reg["bet. #{m[1]}"] ||= s
         elsif (m = t.match(/\((\d{4}:\d+)\)/)) then reg[m[1]] ||= s
+        elsif (m = t.match(/\ASFS (\d{4}:\d+)\b/)) then reg[m[1]] ||= s
         end
       when "eu"
         reg["EU #{m[1]}"] ||= s if (m = t.match(/(\d{2,4}\/\d{1,4})/))
@@ -138,6 +146,16 @@ module Hanvisningar
     own_code = reg.to_h { |code, s| [s["id"], code] }
     known_ids = sources.map { |s| s["id"] }.to_set
     matters = arenden.to_h { |a| [a["namn"].to_s.gsub(/\s+/, " "), a["namn"]] }
+    by_id = sources.to_h { |s| [s["id"], s] }
+    # A diarienummer's register (dagboksblad, diariekort): the first one whose
+    # title names the number, including a renumbering ("numera KN2023/01167").
+    registers = {}
+    sources.each do |s|
+      next unless %w[dagboksblad diariekort].include?(s["kind"].to_s)
+      s["title"].to_s.scan(DNR) { |(d)| registers[d.gsub(/\s+/, " ")] ||= s }
+    end
+    bilagor = Hash.new { |h, k| h[k] = [] }
+    sources.each { |s| bilagor[[(s["bilaga_i"] || s["matter"]).to_s, s["bilaga"].to_s]] << s if s["bilaga"] && (s["bilaga_i"] || s["matter"]) }
     links = Hash.new { |h, k| h[k] = {} }
     missing = Hash.new { |h, k| h[k] = [] }
 
@@ -193,12 +211,23 @@ module Hanvisningar
         text.scan(PROP) { c = "prop. #{$1}"; add.call("Prop. #{$1}", c) unless c == self_code }
         text.scan(BET) { c = "bet. #{$1}"; add.call("Bet. #{$1}", c) unless c == self_code }
         text.scan(EU) { c = "EU #{$1 || $2}"; add.call(code_label(c, reg), c) unless c == self_code }
+        src = by_id[sid] || {}
+        own_matter = (src["matter"] || by_id[src["del_av"].to_s]&.dig("matter")).to_s
+        text.scan(BILAGA) do
+          bilagor[[own_matter, $1]].each do |b|
+            next if b["id"] == sid || b["id"] == src["del_av"]
+            found << { "label" => "Bilaga #{$1}", "url" => "#{base}/referens/#{b['id']}/" }
+          end
+        end
         text.scan(DNR) do
           d = $1.gsub(/\s+/, " ")
           d = d.sub(/^M(\d)/, 'M \1') if d =~ /^M\d{4}-\d{2}$/
           if (namn = matters[d])
             slug = namn.downcase.gsub(/[^a-z0-9]+/, "-").gsub(/^-|-$/, "")
             found << { "label" => namn, "url" => "#{base}/referens/arenden/#{slug}/" }
+          elsif (reg_doc = registers[d])
+            # No ärende page, but the ärende's own register is here: link to it.
+            found << { "label" => d, "url" => "#{base}/referens/#{reg_doc['id']}/" } unless reg_doc["id"] == sid
           elsif known_ids.none? { |i| i.start_with?(d.downcase.gsub(/[^a-z0-9]+/, "-")) }
             missing["dnr #{d}"] << "#{sid}##{u['id']}"
           end
