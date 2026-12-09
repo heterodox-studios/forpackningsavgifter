@@ -598,20 +598,41 @@ end
 # from git, so this also catches an id deleted in the same commit.
 if Dir.exist?(File.join(ROOT, ".git"))
   ever = []
+  # Every version of every extract file in history. A file unchanged across
+  # commits has the same blob, so each distinct (blob, file) is read once, and
+  # all blobs are read through a single `git cat-file --batch`.
+  pairs = {}
   commits = `git -C "#{ROOT}" rev-list --all -- _data/utdrag 2>/dev/null`.split
   commits.each do |c|
-    files = `git -C "#{ROOT}" ls-tree -r --name-only #{c} -- _data/utdrag/ 2>/dev/null`.split("\n")
-    files.each do |f|
-      next unless f.end_with?(".yml")
+    `git -C "#{ROOT}" ls-tree -r #{c} -- _data/utdrag/ 2>/dev/null`.each_line do |line|
+      meta, f = line.chomp.split("\t", 2)
+      next unless f&.end_with?(".yml")
 
-      body = `git -C "#{ROOT}" show #{c}:#{f} 2>/dev/null`
-      begin
-        (YAML.safe_load(body, permitted_classes: [Date, Time]) || []).each do |u|
-          ever << "#{File.basename(f, '.yml')}##{u['id']}" if u.is_a?(Hash)
-        end
-      rescue Psych::SyntaxError
-        next
+      pairs[[meta.split[2], File.basename(f, ".yml")]] = true
+    end
+  end
+  blobs = pairs.keys.map(&:first).uniq
+  bodies = {}
+  IO.popen(["git", "-C", ROOT, "cat-file", "--batch"], "r+b") do |io|
+    blobs.each do |b|
+      io.puts b
+      io.flush
+      header = io.gets.split
+      next if header[1] == "missing"
+
+      bodies[b] = io.read(header[2].to_i).force_encoding("UTF-8")
+      io.read(1)
+    end
+  end
+  pairs.each_key do |b, name|
+    next unless bodies[b]
+
+    begin
+      (YAML.safe_load(bodies[b], permitted_classes: [Date, Time]) || []).each do |u|
+        ever << "#{name}##{u['id']}" if u.is_a?(Hash)
       end
+    rescue Psych::SyntaxError
+      next
     end
   end
   (ever.uniq - current - retired).each do |key|
