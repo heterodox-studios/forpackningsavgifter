@@ -124,7 +124,7 @@ it can be had.
 - **Publisher** Naturvårdsverket
 - **URL** <https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/producentansvarsorganisationer-for-forpackningar/>
 - **Retrieved** 2026-12-04
-- **Archived** <https://web.archive.org/web/20260510090447/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/producentansvarsorganisationer-for-forpackningar/>
+- **Archived** <https://web.archive.org/web/20261204180351/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/producentansvarsorganisationer-for-forpackningar/>
 - **Terms** © Naturvårdsverket. Citeras och arkiveras.
 - **Status** public
 
@@ -205,6 +205,17 @@ it can be had.
 - **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 
+## Offentlighets- och sekretesslag (2009:400)
+
+- **id** `osl-2009-400`
+- **Publisher** Justitiedepartementet
+- **Date** 2009-05-20
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=2009:400>
+- **Retrieved** 2026-12-09
+- **Archived** <https://web.archive.org/web/20261207043915/http://rkrattsbaser.gov.se/sfst?bet=2009%3A400>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
 ## Miljötillsynsförordning (2011:13)
 
 - **id** `miljotillsynsforordningen-2011-13`
@@ -225,6 +236,18 @@ it can be had.
 - **Retrieved** 2026-12-07
 - **SHA-256** `f982453b1c1898a3d490d85284b91bef891cde32744ccfc8d47e460cd98a7c1b`
 - **Archived** <https://web.archive.org/web/20261207131828/https://www.naturvardsverket.se/globalassets/nfs/2022/nfs-2022-11.pdf>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Naturvårdsverkets föreskrifter (NFS 2023:13) om skyldighet att lämna uppgifter om förpackningar och förpackningsavfall
+
+- **id** `nfs-2023-13`
+- **Publisher** Naturvårdsverket
+- **Date** 2023-11-09
+- **URL** <https://www.naturvardsverket.se/globalassets/nfs/2023/nfs-2023-13.pdf>
+- **Retrieved** 2026-12-09
+- **SHA-256** `f474ce5e756871edd6bb83bf9c9d1ae281463c38218fd466419d67aafe61be2d`
+- **Archived** <https://web.archive.org/web/20261209124701/https://www.naturvardsverket.se/globalassets/nfs/2023/nfs-2023-13.pdf>
 - **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 

@@ -1,0 +1,21 @@
+# Extracts from offentlighets- och sekretesslagen (2009:400), in the wording given by `lydelse` in sources.yml.
+# Verbatim text; line breaks inside a paragraph are not part of the source.
+
+- id: u01
+  sida: "10 kap. 3 §"
+  sammanhang: "Om en parts rätt att ta del av sekretessbelagt material i sitt eget mål eller ärende."
+  amnen: [handlaggning]
+  text: |-
+    Sekretess hindrar inte att en enskild eller en myndighet som är part i ett mål eller ärende hos domstol eller annan myndighet och som på grund av sin partsställning har rätt till insyn i handläggningen, tar del av en handling eller annat material i målet eller ärendet. En sådan handling eller ett sådant material får dock inte lämnas ut till parten i den utsträckning det av hänsyn till allmänt eller enskilt intresse är av synnerlig vikt att sekretessbelagd uppgift i materialet inte röjs. I sådana fall ska myndigheten på annat sätt lämna parten upplysning om vad materialet innehåller i den utsträckning det behövs för att parten ska kunna ta till vara sin rätt och det kan ske utan allvarlig skada för det intresse som sekretessen ska skydda.
+    Sekretess hindrar aldrig att en part i ett mål eller ärende tar del av en dom eller ett beslut i målet eller ärendet. Inte heller innebär sekretess någon begränsning i en parts rätt enligt rättegångsbalken att få del av alla omständigheter som läggs till grund för avgörande i ett mål eller ärende.
+    Om det i lag finns bestämmelser som avviker från första eller andra stycket gäller de bestämmelserna. Lag (2014:259).
+
+- id: u02
+  sida: "30 kap. 23 §"
+  sammanhang: "Sekretess för uppgifter om enskildas affärs- och driftförhållanden i statliga myndigheters tillsyn och liknande verksamhet, i den utsträckning regeringen meddelar föreskrifter om det. Föreskrifterna finns i bilagan till offentlighets- och sekretessförordningen, som 9 § i den förordningen hänvisar till."
+  amnen: [handlaggning]
+  text: |-
+    Sekretess gäller, i den utsträckning regeringen meddelar föreskrifter om det, i en statlig myndighets verksamhet som består i utredning, planering, prisreglering, tillståndsgivning, tillsyn eller stödverksamhet med avseende på produktion, handel, transportverksamhet eller näringslivet i övrigt
+    1. för uppgift om en enskilds affärs- eller driftförhållanden, uppfinningar eller forskningsresultat, om det kan antas att den enskilde lider skada om uppgiften röjs, och
+    2. för uppgift om andra ekonomiska eller personliga förhållanden än som avses i 1 för den som har trätt i affärsförbindelse eller liknande förbindelse med den som är föremål för myndighetens verksamhet.
+    För uppgift i en allmän handling gäller sekretessen i högst tjugo år.
