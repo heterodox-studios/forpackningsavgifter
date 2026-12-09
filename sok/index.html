@@ -13,6 +13,7 @@ source_path: _plugins/sok.rb
 
 <noscript><p>Sökningen kräver JavaScript. Utan det går det att bläddra bland källorna under <a href="{{ '/referens/' | relative_url }}">Referens</a>.</p></noscript>
 
+<template id="sok-ai">{% include ai.html %}</template>
 <div id="sok-resultat" aria-live="polite" data-index="{{ '/sok.json' | relative_url }}"></div>
 
 <script src="{{ '/assets/js/sok.js' | relative_url }}" defer></script>

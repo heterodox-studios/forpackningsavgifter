@@ -11,6 +11,7 @@
   var out = document.getElementById("sok-resultat");
   if (!input || !out) return;
 
+  var ai = document.getElementById("sok-ai");
   var VISA = 50;          // results shown before "Visa fler"
   var data = null;
   var shown = VISA;
@@ -111,9 +112,13 @@
       if (i !== -1 && (first === -1 || i < first)) first = i;
     });
     if (text.length <= 240) return text;
+    // Cut at spaces, so the snippet neither starts nor ends mid-word.
     var start = Math.max(0, (first === -1 ? 0 : first) - 80);
-    var s = text.slice(start, start + 240);
-    return (start > 0 ? "… " : "") + s + (start + 240 < text.length ? " …" : "");
+    if (start > 0) start = text.lastIndexOf(" ", start) + 1;
+    var end = start + 240;
+    if (end < text.length) { var sp = text.lastIndexOf(" ", end); if (sp > start) end = sp; }
+    var s = text.slice(start, end);
+    return (start > 0 ? "… " : "") + s + (end < text.length ? " …" : "");
   }
 
   function el(tag, cls, text) {
@@ -164,7 +169,13 @@
         mark(a, r.t + (r.st ? ", " + r.st : ""), ts);
         li.appendChild(el("p", "sok-titel")).appendChild(a);
         li.appendChild(el("p", "muted sok-meta", meta(r)));
-        if (r.c) mark(li.appendChild(el("p", "sok-sammanhang")), r.c, ts);
+        if (r.c) {
+          // The context line is written by Claude: label it as the source
+          // pages do, with the mark from _includes/ai.html.
+          var c = li.appendChild(el("p", "sok-sammanhang"));
+          if (ai) c.appendChild(ai.content.cloneNode(true));
+          mark(c, r.c, ts);
+        }
         mark(li.appendChild(el("blockquote")), snippet(r.x, ts), ts);
         ol.appendChild(li);
       });
