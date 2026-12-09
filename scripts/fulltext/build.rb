@@ -20,21 +20,23 @@
 # a layout table that pdftotext cannot keep is typed in by hand and checked
 # by eye, since verify.rb checks only `text`.
 #   sections:
-#     - {p: "0-6", sammanhang: "...", amnen: [..], anmarkning: "...", relaterat: [u01]}
+#     - {p: "0-6", sammanhang: "...", amnen: [..], anmarkning: "...", relaterat: [s3]}
 #     - {text: "literal lines", sida: "2", sammanhang: "...", amnen: [..]}
 #
 # A `p` section takes paragraphs a..b (numbered by paras.rb), one per line,
 # and its page is worked out from them unless `sida` is given. A `text`
 # section is for a passage fixed by hand: it must give `sida`, and should
-# carry an anmarkning saying what was fixed. Ids are u01, u02, ... in section
-# order, unless a section gives its own `id`: once published an id is
-# permanent, so a file rebuilt with new sections keeps its old ids that way
-# and lists sections in document order. Either all sections give `id` or none. Paragraphs no section uses are listed on stderr; each should be a
+# carry an anmarkning saying what was fixed. An extract's id is made from its
+# place in the document (slug.rb: "5 kap. 6 §" -> 5-kap-6, page 3 -> s3),
+# unless the section gives its own `id`. Once published an id is permanent,
+# so a section whose `sida` is corrected later must give its old id, and
+# sections are listed in document order. Paragraphs no section uses are listed on stderr; each should be a
 # greeting, a signature or a contact block. Then run verify.rb on the spec.
 #
 # Specs name files in the author's own folders and are kept out of git.
 require "yaml"
 require_relative "paras"
+require_relative "slug"
 def lit(s) = s.lines.map { |l| "    #{l.chomp}\n" }.join
 def q(s) = "\"" + s.gsub("\\", "\\\\").gsub("\"", "\\\"") + "\""
 ARGV.each do |spec_path|
@@ -50,6 +52,7 @@ ARGV.each do |spec_path|
   end
   out = +""
   used = []
+  sidor = []
   sp["sections"].each_with_index do |s, i|
     text = if s["text"]
              s["text"]
@@ -64,7 +67,8 @@ ARGV.each do |spec_path|
       pa == pb ? pa.to_s : "#{pa}–#{pb}"
     end
     out << "\n" unless i.zero?
-    out << "- id: #{s['id'] || format('u%02d', i + 1)}\n"
+    sidor << sida.to_s
+    out << "- id: @@ID#{i}@@\n"
     out << "  sida: #{q(sida.to_s)}\n"
     out << "  sammanhang: #{q(s['sammanhang'])}\n"
     out << "  amnen: [#{s['amnen'].join(', ')}]\n"
@@ -76,9 +80,13 @@ ARGV.each do |spec_path|
       s["tabell"].each { |row| out << "    - [#{row.map { |c| q(c.to_s) }.join(", ")}]\n" }
     end
   end
-  ids = sp["sections"].map { |s| s["id"] }
-  abort("#{sp['source']}: give `id` on every section or on none") unless ids.all? || ids.none?
-  abort("#{sp['source']}: duplicate id") if ids.all? && ids.uniq.size != ids.size
+  # A section's own `id` is kept; the others are made from their place in the
+  # document (slug.rb), avoiding the ids the spec gives.
+  given = sp["sections"].map { |s| s["id"]&.to_s }
+  abort("#{sp['source']}: duplicate id") if given.compact.uniq.size != given.compact.size
+  made = UtdragSlug.for_file(sidor.each_index.reject { |i| given[i] }.map { |i| sidor[i] }, given.compact)
+  ids = given.map { |g| g || made.shift }
+  out = out.gsub(/@@ID(\d+)@@/) { ids[$1.to_i] }
   skipped = (0...ps.size).to_a - used
   warn "#{sp['source']}: paragraphs not used: #{skipped.join(', ')}" unless skipped.empty? || sp["sections"].any? { |s| s["text"] }
   File.write("_data/utdrag/#{sp['source']}.yml", out)

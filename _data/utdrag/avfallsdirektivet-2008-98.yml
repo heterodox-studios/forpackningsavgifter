@@ -2,14 +2,14 @@
 # in the wording given by `lydelse` in sources.yml. Verbatim text; line breaks inside a paragraph are
 # not part of the source.
 
-- id: u01
+- id: artikel-3-21
   sida: "artikel 3.21"
   sammanhang: "Definitionen av system för utökat producentansvar i direktivets artikel om definitioner."
   amnen: [avgiftssattning]
   text: |-
     21. system för utökat producentansvar : en uppsättning åtgärder som medlemsstaterna vidtagit för att säkerställa att produkters producenter bär ekonomiskt ansvar eller ekonomiskt och organisatoriskt ansvar för hanteringen av avfallsledet i en produkts livscykel.
 
-- id: u02
+- id: artikel-8-1
   sida: "artikel 8.1"
   sammanhang: "Artikel 8 om utökat producentansvar, punkt 1."
   amnen: [avgiftssattning]
@@ -19,7 +19,7 @@
     Om sådana åtgärder omfattar införandet av system för utökat producentansvar ska de allmänna minimikraven i artikel 8a tillämpas.
     Medlemsstaterna får besluta att produkters producenter som på eget initiativ tar det ekonomiska eller det ekonomiska och organisatoriska ansvaret för hanteringen av avfallsledet i en produkts livscykel bör tillämpa vissa eller samtliga av de allmänna minimikraven i artikel 8a.
 
-- id: u03
+- id: artikel-8a-1
   sida: "artikel 8a.1"
   sammanhang: "Artikel 8a om allmänna minimikrav för system för utökat producentansvar, punkt 1."
   amnen: [avgiftssattning]
@@ -30,14 +30,14 @@
     c) säkerställa att ett rapporteringssystem inrättas för att samla in uppgifter om produkter som släpps ut på medlemsstatens marknad av produkters producenter som omfattas av utökat producentansvar och uppgifter om insamling och behandling av avfall från dessa produkter, i tillämpliga fall med angivande av avfallsflödena samt andra uppgifter som är relevanta för tillämpningen av led b,
     d) säkerställa likabehandling av produkters producenter oavsett deras ursprung eller storlek, utan att lägga en oproportionerlig regelbörda på producenter, inbegripet små och medelstora företag, av små mängder produkter.
 
-- id: u04
+- id: artikel-8a-2
   sida: "artikel 8a.2"
   sammanhang: "Artikel 8a, punkt 2."
   amnen: [avgiftssattning]
   text: |-
     2. Medlemsstaterna ska vidta de åtgärder som krävs för att se till att avfallsinnehavare som omfattas av de system för utökat producentansvar som inrättats i enlighet med artikel 8.1 informeras om avfallsförebyggande åtgärder, anläggningar för återanvändning och förberedelse för återanvändning, återtagande- och insamlingssystem samt förebyggande av nedskräpning. Medlemsstaterna ska också vidta åtgärder för att skapa incitament för avfallsinnehavarna att ta ansvar för att lämna sitt avfall till de system för separat insamling som finns tillgängliga, särskilt, när så är lämpligt, genom ekonomiska incitament eller föreskrifter.
 
-- id: u05
+- id: artikel-8a-3
   sida: "artikel 8a.3"
   sammanhang: "Artikel 8a, punkt 3, om vad producenterna och producentansvarsorganisationerna ska se till."
   amnen: [avgiftssattning, publicering, provning-och-tillsyn]
@@ -54,7 +54,7 @@
     ii) de ekonomiska bidrag som betalas av produkters producenter per såld enhet eller per ton av produkten som släpps ut på marknaden,
     iii) förfarandet för val av aktörer för avfallshantering.
 
-- id: u06
+- id: artikel-8a-4
   sida: "artikel 8a.4"
   sammanhang: "Artikel 8a, punkt 4, om producenternas ekonomiska bidrag."
   amnen: [avgiftssattning, differentiering]
@@ -74,7 +74,7 @@
     och förutsatt att de återstående kostnaderna bärs av de ursprungliga avfallsproducenterna eller distributörerna.
     Detta undantag får inte användas för att sänka den andel av kostnaderna som bärs av produkters producenter inom system för utökat producentansvar som inrättats före den 4 juli 2018.
 
-- id: u07
+- id: artikel-8a-5-8a-8
   sida: "artikel 8a.5–8a.8"
   sammanhang: "Artikel 8a, punkterna 5–8, om övervakning, dialog, befintliga system och konfidentialitet."
   amnen: [provning-och-tillsyn]
@@ -88,7 +88,7 @@
     C5 För batterier enligt definitionen i artikel 3.1.1 i Europaparlamentets och rådets förordning (EU) 2023/1542 () ska medlemsstaterna vidta åtgärder för att säkerställa att system för utökat producentansvar som har inrättats före den 4 juli 2018 uppfyller kraven i denna artikel senast den … 18 augusti 2025.
     8. Tillhandahållandet av information till allmänheten enligt denna artikel ska inte påverka konfidentialiteten för kommersiellt känsliga uppgifter i överensstämmelse med relevant unionsrätt och nationell rätt.
 
-- id: u08
+- id: artikel-14
   sida: "artikel 14"
   sammanhang: "Artikel 14 om kostnader för avfallshantering."
   amnen: [avgiftssattning]

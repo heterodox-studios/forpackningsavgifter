@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Dagboksbladets huvud, utskrivet ur Regeringskansliets diarium den 26 november 2026. Uppgifterna står i kolumner i handlingen och är här ställda under varandra."
   amnen: [handlaggning]
@@ -15,7 +15,7 @@
     - ["Arkivreferens", "RK Delarkiv"]
     - ["Avslutatdatum", "2021-07-22"]
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Handlingarna i ärendet, i den ordning de står på utskriften."
   amnen: [handlaggning]

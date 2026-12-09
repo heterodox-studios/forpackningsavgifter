@@ -1,4 +1,4 @@
-- id: u01
+- id: s4
   sida: "4"
   sammanhang: "Ansökningsformuläret, svaret i rutan under 1.4 ”Finansiering av det kommunala insamlingssystemet”."
   amnen: [avgiftssattning]
@@ -8,7 +8,7 @@
     Likviditetsmässigt kommer den innestående, upparbetade, likviditet TMR har tillgänglig att löpande finansiera de utgifter som belastar TMR, enligt bilaga 8.
   anmarkning: "Ansökan är inskannad. Avsnitten är avskrivna efter sidbilden, eftersom pdf-filens textlager är ofullständigt. Sidnumren är pdf-filens; formulärets egen numrering ligger en sida efter."
 
-- id: u02
+- id: s5
   sida: "5"
   sammanhang: "Svaret i rutan under 2.1 ”Användning av intäkter (4 §)”."
   amnen: [avgiftssattning, provning-och-tillsyn]
@@ -21,15 +21,15 @@
 
     TMR kommer kvartalsvis att stämma av intäkter och utgifter för insamling och behandling per materialslag. Eventuellt överskott kommer att reserveras för återbetalning till producenter.
 
-- id: u03
+- id: s6
   sida: "6"
   sammanhang: "Svaret i rutan under 2.2 ”Likabehandling av producenter (5 §)”."
   amnen: [likabehandling]
   text: |-
     TMR tillämpar enhetliga villkor för samtliga anslutna producenter. Den producent som avser att i egenskap av producent tillhandahålla en förpackning på den svenska marknaden får ansluta sig till TMR om producentens förpackningar omfattas av TMR:s ansvarsområde enligt 5 kap. 2 §.
-  relaterat: [u04]
+  relaterat: [s6b]
 
-- id: u04
+- id: s6b
   sida: "6"
   sammanhang: "Svaret i rutan under 2.3 ”Förpackningsavgifter (6-7 §§)”, hela rutan."
   amnen: [avgift-per-kg, avgiftssattning, differentiering, avgiftsandringar]
@@ -47,5 +47,5 @@
 
     För att motverka misstag med dubbeldebitering av förpackningsavgifter har TMR en process för nya kunder där TMR och producenten gemensamt går igenom redovisningsmetod och ansvar avseende vilka förpackningar producenten ska erlägga avgift för respektive om annan producent i kedjan kan ha det ansvaret. Vid längre leveranskedjor följer TMR upp ansvar genom kontroll av företag och registerkontroller. Denna process tillämpas oavsett i vilket land producenten har sin hemvist. Uppföljning av ansvar hos producent sker därefter löpande.
   anmarkning: "Avskriven efter sidbilden; pdf-filens textlager är ofullständigt i rutan. Bilagorna 10B och 9.3, som rutan hänvisar till, har Naturvårdsverket inte lämnat ut med hänvisning till sekretess (Naturvårdsverkets svar den 22 juli 2026 i NV-26-080838)."
-  relaterat: [u03]
+  relaterat: [s6]
 

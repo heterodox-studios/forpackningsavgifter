@@ -1,7 +1,7 @@
 # Extracts from NPA's page on labelling, npa.se/vart-erbjudande/mark-dina-forpackningar,
 # checked against the page as crawled on 2026-12-07.
 
-- id: u01
+- id: grona-punkten-symbol-betald-forpackningsavgift
   sida: "Avsnittet Gröna punkten – symbol för betald förpackningsavgift"
   sammanhang: "Avsnittets fyra första stycken."
   amnen: [grona-punkten]
@@ -14,7 +14,7 @@
 
     För att få använda Gröna Punkten på dina förpackningar krävs bland annat att du är ansluten till ett insamlingssystem.
 
-- id: u02
+- id: pagaende-regelutveckling-inom-eu
   sida: "Avsnittet Pågående regelutveckling inom EU"
   sammanhang: "Avsnittets två första stycken."
   amnen: [grona-punkten]

@@ -77,13 +77,13 @@ layout: default
   {%- if page.utdrag.size >= 4 %}
   <nav class="utdragslista" aria-label="Utdragen på sidan"><ol>
   {%- for u in page.utdrag %}
-    <li><a href="#{{ u.id }}" title="{{ u.sammanhang | escape }}"><span class="ankare">{{ u.id }}</span> {% include sida.html sida=u.sida %}</a></li>
+    <li><a href="#{{ u.id }}" title="{{ u.sammanhang | escape }}">{% include sida.html sida=u.sida %}</a></li>
   {%- endfor %}
   </ol></nav>
   {%- endif %}
   {%- for u in page.utdrag %}
   <section class="utdrag" id="{{ u.id }}">
-    <h3><a class="ankare" href="#{{ u.id }}">{{ u.id }}</a> · {% include sida.html sida=u.sida %} <button type="button" class="kopiera" data-id="{{ u.id }}" hidden>Kopiera länk</button></h3>
+    <h3><a class="ankare" href="#{{ u.id }}">{% include sida.html sida=u.sida %}</a> <button type="button" class="kopiera" data-id="{{ u.id }}" hidden>Kopiera länk</button></h3>
     <p class="sammanhang">{% include ai.html %}{{ u.sammanhang }}</p>
     <blockquote class="citat" lang="{% if k.id contains 'pro-europe' %}en{% else %}sv{% endif %}">
       {%- assign rader = u.text | newline_to_br | split: "<br />" -%}

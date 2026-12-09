@@ -164,7 +164,6 @@ details.hash .hash-hel { font-size: 0.8rem; word-break: break-all; }
 .brodsmulor li + li::before { content: "›"; margin-right: 0.25rem; }
 .utdrag:target { background: var(--lavender-bg); outline: 0.5rem solid var(--lavender-bg); }
 .utdrag h3 { font-size: 1rem; margin: 0.5rem 0 0.25rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
-.ankare { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .kopiera, .kopiera-hash { font: inherit; font-size: 0.85rem; color: var(--violet); background: none; border: 1px solid var(--violet); border-radius: 0.3rem; padding: 0.05rem 0.5rem; cursor: pointer; }
 .sammanhang { color: var(--muted); font-size: 0.95rem; margin: 0.2rem 0; }
 .anmarkning { font-size: 0.95rem; border-left: 3px solid var(--muted); padding-left: 0.6rem; margin: 0.4rem 0; }
@@ -292,5 +291,4 @@ a.avgiftsnamn { text-decoration-style: dotted; }
   .utdragslista a { text-decoration: none; color: var(--muted); display: block; }
   .utdragslista a:hover, .utdragslista a:focus { color: var(--raspberry); }
   .utdragslista a[aria-current] { color: var(--ink); font-weight: 600; }
-  .utdragslista .ankare { font-variant-numeric: tabular-nums; margin-right: 0.25rem; }
 }

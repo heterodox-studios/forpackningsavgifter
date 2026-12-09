@@ -1,4 +1,4 @@
-- id: u01
+- id: s2
   sida: "2"
   sammanhang: "Avsnittet ”Våra avgifter” på avgiftssidan, utskriven 16 juli 2026 kl. 20.32."
   amnen: [arsavgift]
@@ -7,7 +7,7 @@
     Alla producenter betalar en årsavgift på 2 500 kronor. Därefter tillkommer
     förpackningsavgifter baserade på redovisade kilo. Alla priser på denna sida anges exklusive moms.
 
-- id: u02
+- id: s3
   sida: "3"
   sammanhang: "Avsnittet ”Grunden för våra förpackningsavgifter” på samma sida."
   amnen: [likabehandling]

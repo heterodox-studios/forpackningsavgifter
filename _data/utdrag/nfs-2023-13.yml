@@ -2,7 +2,7 @@
 # förpackningar och förpackningsavfall, in the wording given by `lydelse` in sources.yml.
 # Verbatim text; line breaks inside a paragraph are not part of the source.
 
-- id: u01
+- id: paragraf-5
   sida: "5 §"
   sammanhang: "Hur uppgifterna enligt förordningen (2022:1274) och föreskrifterna ska lämnas till Naturvårdsverket."
   amnen: [provning-och-tillsyn]

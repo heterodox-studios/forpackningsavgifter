@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Naturvårdsverkets svar den 1 december 2026, med tabellen över producenter som inte har rapporterat."
   amnen: [provning-och-tillsyn, publicering]
@@ -14,7 +14,7 @@
     - ["Returpack AB", "47"]
     - ["TMResponsibility AB", "47"]
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Samma svar, efter tabellen."
   amnen: [handlaggning]

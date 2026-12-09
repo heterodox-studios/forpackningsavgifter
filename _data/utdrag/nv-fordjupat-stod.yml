@@ -1,4 +1,4 @@
-- id: u01
+- id: s9
   sida: "9"
   sammanhang: "Avsnittet ”Avgifter”, underrubriken ”Förpackningsavgift”."
   amnen: [avgiftssattning, avgift-per-kg, differentiering]
@@ -9,7 +9,7 @@
     Producentansvarsorganisationen tar också hänsyn till förpackningarnas materialåtervinningsbarhet vid beräkning av avgiften.
     Vänd dig till din producentansvarsorganisation för att få veta vad som gäller i ditt fall.
 
-- id: u02
+- id: s9-10
   sida: "9–10"
   sammanhang: "Avsnittet ”Avgifter”, underrubriken ”Tillsynsavgift”."
   amnen: [statliga-avgifter, sma-producenter]
@@ -26,7 +26,7 @@
     Bestämmelserna om tillsynsavgiften ﬁnns i 7 kap. 8 s § förordning (1998:940) om avgifter för prövning och tillsyn enligt miljöbalken.
   anmarkning: "”7 kap. 8 s §” står så i källan, också i den arkiverade versionen av sidan."
 
-- id: u03
+- id: s10-11
   sida: "10–11"
   sammanhang: "Avsnittet ”Avgifter”, underrubriken ”Nedskräpningsavgifter”."
   amnen: [statliga-avgifter]
@@ -39,7 +39,7 @@
     SYFTET MED NEDSKRÄPNINGSAVGIFTER
     Nedskräpningsavgifter införs i Sverige enligt principen att förorenaren betalar. Den som sätter vissa engångsprodukter av plast på marknaden ska vara med och betala kommunens städkostnader.
 
-- id: u04
+- id: s11
   sida: "11"
   sammanhang: "Avsnittet ”Avgifter”, underrubriken ”Betalning av avgifterna”."
   amnen: [statliga-avgifter]

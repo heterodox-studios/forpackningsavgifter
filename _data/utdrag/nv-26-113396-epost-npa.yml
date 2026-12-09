@@ -1,20 +1,20 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Naturvårdsverkets handläggare till NPA den 29 augusti 2026 kl. 11.17, hela frågan utom hälsning och underskrift."
   amnen: [arsavgift, sma-producenter, provning-och-tillsyn]
   text: |-
     Vi får frågor från andra länder om vad det kostar att vara producent i SE. Jag ser ju er prislista med avgifter per kilogram men visst finns det en fast avgift också? Per producent. Är den differentierad beroende på företagets storlek?
-  relaterat: [u02]
+  relaterat: [s1b]
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "NPA:s svar samma dag kl. 12.20, hela svaret utom hälsning och underskrift."
   amnen: [arsavgift, sma-producenter]
   text: |-
     Vi har en årlig anslutningsavgift på 2500 kr. Lika för alla.
-  relaterat: [u01]
+  relaterat: [s1]
 
-- id: u03
+- id: s1c
   sida: "1"
   sammanhang: "Naturvårdsverkets handläggare till NPA samma dag kl. 13.15, hela meddelandet utom hälsningen."
   amnen: [handlaggning]

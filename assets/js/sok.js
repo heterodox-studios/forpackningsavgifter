@@ -227,12 +227,11 @@
         groups[key].forEach(function (r) {
           var sec = g.appendChild(elm("div", "utdrag sok-traff"));
           var h4 = sec.appendChild(elm("h4"));
-          var id = h4.appendChild(elm("a", "ankare", r.s.split("#")[1]));
+          // The location is the link to the extract, as on the source page.
+          var id = h4.appendChild(elm("a", "ankare"));
           id.href = r.s;
-          if (r.st) {
-            h4.appendChild(document.createTextNode(" · "));
-            mark(h4, sida(r.st), ts);
-          }
+          if (r.st) mark(id, sida(r.st), ts);
+          else id.textContent = "Utdraget";
           if (r.c) {
             // Written by Claude: marked as on the source pages, with the
             // mark from _includes/ai.html.

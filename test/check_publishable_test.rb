@@ -138,12 +138,12 @@ class CheckPublishableTest < Minitest::Test
   end
 
   def test_valid_extracts_pass
-    ok, out = run_check(reference(extract("u01") + extract("u02", "avgift", "  relaterat: [u01]\n")))
+    ok, out = run_check(reference(extract("s1") + extract("s2", "avgift", "  relaterat: [s1]\n")))
     assert ok, out
   end
 
   def test_extract_file_for_unknown_source_fails
-    files = reference(extract("u01"))
+    files = reference(extract("s1"))
     files["_data/utdrag/okand.yml"] = files.delete("_data/utdrag/s1.yml")
     ok, out = run_check(files)
     refute ok
@@ -151,23 +151,23 @@ class CheckPublishableTest < Minitest::Test
   end
 
   def test_malformed_and_duplicate_ids_fail
-    ok, out = run_check(reference(extract("x1") + extract("u01") + extract("u01")))
+    ok, out = run_check(reference(extract("u07") + extract("s1") + extract("s1")))
     refute ok
-    assert_match(/not of the form u01/, out)
+    assert_match(/'u07', not made from its place/, out)
     assert_match(/used 2 times/, out)
   end
 
   def test_unknown_topic_and_dangling_relation_fail
-    ok, out = run_check(reference(extract("u01", "okant", "  relaterat: [u09]\n")))
+    ok, out = run_check(reference(extract("s1", "okant", "  relaterat: [s9]\n")))
     refute ok
     assert_match(/unknown amne 'okant'/, out)
-    assert_match(/relaterat 'u09'/, out)
+    assert_match(/relaterat 's9'/, out)
   end
 
   MISSPELT = "Näringslivets Producentansvar AB"
 
   def misspelt_extract(extra = "")
-    "- id: u01\n  sida: \"1\"\n  sammanhang: S.\n  amnen: [avgift]\n  text: |-\n    Enligt #{MISSPELT}.\n#{extra}"
+    "- id: s1\n  sida: \"1\"\n  sammanhang: S.\n  amnen: [avgift]\n  text: |-\n    Enligt #{MISSPELT}.\n#{extra}"
   end
 
   def test_misspelt_name_in_quoted_text_needs_a_note
@@ -194,7 +194,7 @@ class CheckPublishableTest < Minitest::Test
   end
 
   def test_full_text_source_with_extracts_passes
-    files = reference(extract("u01"))
+    files = reference(extract("s1"))
     files["_data/sources.yml"] = SOURCE.sub("omfattning: urval", "omfattning: hel")
     ok, out = run_check(files)
     assert ok, out
@@ -212,7 +212,7 @@ class CheckPublishableTest < Minitest::Test
   end
 
   def thread_files(msg)
-    { "_data/sources.yml" => THREAD + msg, "_data/amnen.yml" => AMNEN, "_data/utdrag/s1-01.yml" => extract("u01") }
+    { "_data/sources.yml" => THREAD + msg, "_data/amnen.yml" => AMNEN, "_data/utdrag/s1-01.yml" => extract("s1") }
   end
 
   def test_thread_with_messages_passes
@@ -240,14 +240,14 @@ class CheckPublishableTest < Minitest::Test
 
   def test_split_thread_keeping_extracts_fails
     files = thread_files(message)
-    files["_data/utdrag/s1.yml"] = extract("u01")
+    files["_data/utdrag/s1.yml"] = extract("s1")
     ok, out = run_check(files)
     refute ok
     assert_match(/its extracts belong on the messages/, out)
   end
 
   def test_reusing_a_retired_id_fails
-    ok, out = run_check(reference(extract("u01"), "- s1#u01\n"))
+    ok, out = run_check(reference(extract("s1"), "- s1#s1\n"))
     refute ok
     assert_match(/retired but in use again/, out)
   end
@@ -294,7 +294,7 @@ class CheckPublishableTest < Minitest::Test
   # A statute with extracts says which wording they quote.
   def test_statute_extracts_need_lydelse
     src = "- id: f1\n  title: F\n  publisher: P\n  terms: Fri\n  upphov: lagstiftare\n  kind: förordning\n  omfattning: urval\n  public: false\n"
-    ex = "- id: u01\n  sida: \"1 §\"\n  sammanhang: \"S.\"\n  amnen: [avgiftssattning]\n  text: |-\n    Text.\n"
+    ex = "- id: s1\n  sida: \"1 §\"\n  sammanhang: \"S.\"\n  amnen: [avgiftssattning]\n  text: |-\n    Text.\n"
     files = { "_data/sources.yml" => src, "_data/amnen.yml" => "- id: avgiftssattning\n  namn: A\n", "_data/utdrag/f1.yml" => ex }
     _, out = run_check(files)
     assert_match(/no `lydelse`/, out)
@@ -318,7 +318,7 @@ class CheckPublishableTest < Minitest::Test
   def thread(kind, *dates)
     src = SOURCE.sub("  upphov: myndighet\n", "  upphov: myndighet\n  kind: #{kind}\n")
     ex = dates.each_with_index.map do |d, i|
-      "- id: u0#{i + 1}\n  sida: \"1\"\n  sammanhang: \"#{d}\"\n  amnen: [avgift]\n  text: |-\n    Citat.\n"
+      "- id: s#{i + 1}\n  sida: \"1\"\n  sammanhang: \"#{d}\"\n  amnen: [avgift]\n  text: |-\n    Citat.\n"
     end.join
     reference(ex).merge("_data/sources.yml" => src)
   end
@@ -326,7 +326,7 @@ class CheckPublishableTest < Minitest::Test
   def test_thread_out_of_date_order_fails
     ok, out = run_check(thread("e-post", "Svar den 7 september 2026.", "Fråga den 28 augusti 2026."))
     refute ok
-    assert_match(/s1\.yml#u02 is dated 2026-08-28, before 2026-09-07 above it/, out)
+    assert_match(/s1\.yml#s2 is dated 2026-08-28, before 2026-09-07 above it/, out)
   end
 
   def test_thread_in_date_order_with_undated_extract_passes
@@ -360,7 +360,7 @@ class CheckPublishableTest < Minitest::Test
 
   # A register extract may link each table row to a source, or give a status.
   def register(lankar)
-    ex = "- id: u01\n  sida: \"1\"\n  sammanhang: S.\n  amnen: [avgift]\n  text: |-\n    Register.\n" \
+    ex = "- id: s1\n  sida: \"1\"\n  sammanhang: S.\n  amnen: [avgift]\n  text: |-\n    Register.\n" \
          "  tabell:\n    - [Nr, Handling]\n    - [\"1\", A]\n    - [\"2\", B]\n  lankar: #{lankar}\n"
     reference(ex)
   end
@@ -379,7 +379,7 @@ end
 # A selection must be checkable: a source with no public copy, no url and not
 # on request says where the whole document can be had.
 def test_source_without_way_to_whole_document_fails
-  ok, out = run_check(reference(extract("u01")).merge("_data/sources.yml" => SOURCE.sub("  hela_handlingen: Hos domstolen.\n", "")))
+  ok, out = run_check(reference(extract("s1")).merge("_data/sources.yml" => SOURCE.sub("  hela_handlingen: Hos domstolen.\n", "")))
   refute ok
   assert_match(/'s1' cannot be downloaded here and is not online; add hela_handlingen/, out)
 end
@@ -403,7 +403,7 @@ end
   def test_register_requested_row_passes
     files = register("[s1, \"begard:b1\"]")
     files["_data/sources.yml"] += REQUEST
-    files["_data/utdrag/b1.yml"] = extract("u01")
+    files["_data/utdrag/b1.yml"] = extract("s1")
     ok, out = run_check(files)
     assert ok, out
   end
@@ -431,17 +431,41 @@ end
       git.call("init", "-q")
       git.call("config", "user.name", "Test")
       git.call("config", "user.email", "test@example.invalid")
+      write.call(reference(extract("s1") + extract("s2")))
+      write.call("_data/dokument.yml" => "- key: s1/a.pdf\n  sha256: #{'c' * 64}\n  bytes: 1\n  source_id: s1\n  redacted: false\n  privat: true\n")
+      git.call("add", "-A")
+      git.call("commit", "-q", "-m", "extracts")
+
+      write.call("_data/utdrag/s1.yml" => extract("s1"))
+      out, status = Open3.capture2e("ruby", SCRIPT, dir)
+      refute status.success?
+      assert_match(/'s1#s2' has disappeared/, out)
+
+      write.call("_data/utdrag-retired.yml" => "- s1#s2\n")
+      out, status = Open3.capture2e("ruby", SCRIPT, dir)
+      assert status.success?, out
+    end
+  end
+
+  def test_numbered_ids_from_before_the_slugs_are_not_required_to_stay
+    Dir.mktmpdir do |dir|
+      write = lambda do |files|
+        files.each do |path, body|
+          full = File.join(dir, path)
+          FileUtils.mkdir_p(File.dirname(full))
+          File.write(full, body)
+        end
+      end
+      git = ->(*args) { Open3.capture2e("git", "-C", dir, *args) }
+      git.call("init", "-q")
+      git.call("config", "user.name", "Test")
+      git.call("config", "user.email", "test@example.invalid")
       write.call(reference(extract("u01") + extract("u02")))
       write.call("_data/dokument.yml" => "- key: s1/a.pdf\n  sha256: #{'c' * 64}\n  bytes: 1\n  source_id: s1\n  redacted: false\n  privat: true\n")
       git.call("add", "-A")
       git.call("commit", "-q", "-m", "extracts")
 
-      write.call("_data/utdrag/s1.yml" => extract("u01"))
-      out, status = Open3.capture2e("ruby", SCRIPT, dir)
-      refute status.success?
-      assert_match(/'s1#u02' has disappeared/, out)
-
-      write.call("_data/utdrag-retired.yml" => "- s1#u02\n")
+      write.call("_data/utdrag/s1.yml" => extract("s1") + extract("s2"))
       out, status = Open3.capture2e("ruby", SCRIPT, dir)
       assert status.success?, out
     end
@@ -511,7 +535,7 @@ end
 
   def test_withheld_with_extracts_fails
     files = release_files(WITHHELD)
-    files["_data/utdrag/s2.yml"] = extract("u01")
+    files["_data/utdrag/s2.yml"] = extract("s1")
     ok, out = run_check(files)
     refute ok
     assert_match(/not released but has extracts/, out)
@@ -530,7 +554,7 @@ end
   end
 
   def test_quoted_word_in_extract_context_passes
-    ok, out = run_check("_data/utdrag/x.yml" => "- id: u01\n  sammanhang: \"Under rubriken ”Avgiften bör vara rimlig”.\"\n  text: T.\n")
+    ok, out = run_check("_data/utdrag/x.yml" => "- id: s1\n  sammanhang: \"Under rubriken ”Avgiften bör vara rimlig”.\"\n  text: T.\n")
     refute_match(/takes a position/, out)
   end
 
@@ -574,7 +598,7 @@ end
   end
 
   def requests(answer_entry)
-    files = reference(extract("u01"))
+    files = reference(extract("s1"))
     files["_data/sources.yml"] += REQUEST + answer_entry
     files
   end
@@ -603,7 +627,7 @@ end
   end
 
   def test_begar_only_on_own_sources
-    files = reference(extract("u01"))
+    files = reference(extract("s1"))
     files["_data/sources.yml"] = files["_data/sources.yml"].sub("upphov: myndighet\n", "upphov: myndighet\n  begar: true\n  date: 2026-01-01\n")
     ok, out = run_check(files)
     refute ok

@@ -1,7 +1,7 @@
 # Extracts from förvaltningslagen (2017:900), in the wording given by `lydelse` in sources.yml.
 # Verbatim text; line breaks inside a paragraph are not part of the source.
 
-- id: u01
+- id: paragraf-6
   sida: "6 §"
   sammanhang: "Bestämmelsen om myndigheternas serviceskyldighet."
   amnen: [handlaggning]

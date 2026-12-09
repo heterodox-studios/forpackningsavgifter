@@ -1,4 +1,4 @@
-- id: u02
+- id: s4
   sida: "4"
   sammanhang: "Svar på fråga 2.1, ”Användning av intäkter (4 §)”, hela svaret."
   amnen: [avgiftssattning, avgiftsandringar]
@@ -8,7 +8,7 @@
     PiW kommer att kunna redovisa hur intäkter har använts genom intern redovisningsstruktur med separata konton/kostnadsställen för producentansvarsverksamheten samt genom årlig sammanställning som kan granskas.
   anmarkning: "Svaret är längre än rutan i formuläret, där bara de första raderna syns. Texten är fältets hela innehåll."
 
-- id: u03
+- id: s5
   sida: "5"
   sammanhang: "Svar på fråga 2.2, ”Likabehandling av producenter (5 §)”, hela svaret."
   amnen: [likabehandling, avgiftssattning, publicering, avgiftsandringar]
@@ -18,14 +18,14 @@
     PiW kommer att ha rutiner för att hantera klagomål och tvister samt för att dokumentera avvikelser och beslut, så att likabehandling kan följas upp och vid behov kontrolleras i efterhand.
   anmarkning: "Svaret är längre än rutan i formuläret, där bara de första raderna syns. Texten är fältets hela innehåll."
 
-- id: u01
+- id: s5b
   sida: "5"
   sammanhang: "Svar på fråga 2.3, ”Förpackningsavgifter (6-7 §§)”, första stycket."
   amnen: [avgift-per-kg]
   text: |-
     PiW kommer att beräkna och ta ut förpackningsavgifter i enlighet med 5 kap. 6–7 §§ förpackningsförordningen. Avgiften baseras på de mängder förpackningar (kg) som producenten tillhandahåller på den svenska marknaden, uppdelat per materialslag (papper/kartong, plast, metall, glas, trä samt övrigt förpackningsmaterial).
 
-- id: u04
+- id: s5c
   sida: "5"
   sammanhang: "Svar på fråga 2.3, ”Förpackningsavgifter (6-7 §§)”, resten av svaret."
   amnen: [avgift-per-kg, differentiering]
@@ -34,9 +34,9 @@
     PiW kommer att ta hänsyn till förpackningens materialåtervinningsbarhet vid beräkning av förpackningsavgiften i enlighet med Naturvårdsverkets föreskrifter (NFS 2022:11).
     För att uppfylla 5 kap. 7 § kommer PiW att ha rutiner i portal och fakturering för att identifiera fall där det finns annan producent för samma förpackning och säkerställa att inte båda producenterna debiteras full förpackningsavgift för samma förpackning när båda anlitar PiW. Detta hanteras genom obligatorisk deklaration i portal (om annan producent finns), angivande av motpart och ansvarsfördelning samt intern kontroll/stickprov och avvikelsehantering.
   anmarkning: "Svaret är längre än rutan i formuläret, där bara de första raderna syns. Texten är fältets hela innehåll."
-  relaterat: [u01]
+  relaterat: [s5b]
 
-- id: u05
+- id: s10
   sida: "10"
   sammanhang: "Svar på frågan om ekonomiska förutsättningar, första stycket."
   amnen: [avgiftssattning]

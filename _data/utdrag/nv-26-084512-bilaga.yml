@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Bilaga till Heterodox AB:s upplysning den 6 augusti 2026 i ärende NV-26-022147: rubriken och bilagans syfte."
   amnen: [arsavgift, sma-producenter]
@@ -7,7 +7,7 @@
     Bilaga till upplysning i ärende NV-26-022147 · Heterodox AB
     Bilagans syfte. Bilagan visar vad en avgiftsmodell som kombinerar en fast årsavgift per producent med en rörlig avgift per kilogram innebär, räknat per kilogram och per försändelse, för en producent som tillhandahåller små mängder förpackningar. Den visar också hur stor del av avgiften som därvid bestäms utan att den redovisade mängden inverkar. Det är mekanismen som visas, inte nivåerna. Inget påstående görs om avgiftsnivåerna i den modell ärendet avser; dessa är maskade i det utlämnade materialet och fastställs enligt ansökan först inför driftstart.
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Samma bilaga, avsnittet ”1. Mekanismen”."
   amnen: [arsavgift, avgift-per-kg]
@@ -18,7 +18,7 @@
     - ["Total årlig kostnad", "Effektiv kostnad per kilogram", "Andel som är oberoende av mängden"]
     - ["F + r × m", "r + F / m", "F / (F + r × m)"]
 
-- id: u03
+- id: s1c
   sida: "1"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, avgift-per-kg]
@@ -26,7 +26,7 @@
     Termen F/m är hela skillnaden mot en rent proportionell avgift. Den är noll först vid oändlig volym och växer utan gräns när volymen faller. Kilogramtaxan är densamma för alla producenter; det belopp som faktiskt bärs per kilogram är det inte. En producent som redovisar en tiondel så mycket som en annan bär tio gånger så stor fast avgift per kilogram.
     Den tredje kolumnen ser på samma sak från ett annat håll och besvarar frågan hur stor del av den ersättning producenten betalar som bestäms utan att den redovisade mängden inverkar. Andelen närmar sig 100 procent när volymen går mot noll.
 
-- id: u04
+- id: s1-2
   sida: "1–2"
   sammanhang: "Samma bilaga, avsnittet ”2. Vad det innebär för en liten producent”."
   amnen: [arsavgift, sma-producenter]
@@ -40,14 +40,14 @@
     - ["Fem kartonger per vardag", "1 300", "204,8 kg", "3 866 kr", "64,7 %", "18,88 kr/kg", "2,97 kr"]
     - ["Tio kartonger per vardag", "2 600", "409,5 kg", "5 231 kr", "47,8 %", "12,78 kr/kg", "2,01 kr"]
 
-- id: u05
+- id: s2
   sida: "2"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, sma-producenter]
   text: |-
     Beräknat på 52 veckor respektive 260 vardagar per år. Kolumnen Varav fast avgift visar hur stor del av årsbeloppet som utgörs av den fasta årsavgiften. Kolumnen längst till höger visar hur stor del av producentens sammanlagda årliga betalning till organisationen som belastar varje enskild försändelse.
 
-- id: u06
+- id: s2b
   sida: "2"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, sma-producenter]
@@ -56,7 +56,7 @@
     Kartongens inköpspris anförs inte som ett mått på vad avgiften borde vara — avgiften avser insamling och behandling, inte inköpet — utan som en fast referenspunkt som läsaren själv kan värdera. Vid en kartong i veckan uppgår avgiften till omkring sju gånger vad kartongen kostar.
   anmarkning: "Figuren i handlingen återges inte här. Värdena den bygger på står i tabellen i avsnitt 2."
 
-- id: u07
+- id: s3
   sida: "3"
   sammanhang: "Samma bilaga, avsnittet ”3. Hur stor del av avgiften som inte beror på mängden”."
   amnen: [arsavgift, sma-producenter]
@@ -67,7 +67,7 @@
     Uttryckt i mängd: den fasta och den rörliga delen är lika stora vid 375 kg per år, vilket med denna kartong motsvarar omkring 2 380 kartonger per år eller nio per vardag. Under den nivån utgör den fasta delen mer än hälften av avgiften.
   anmarkning: "Figuren i handlingen återges inte här. Andelarna står i kolumnen ”Varav fast avgift” i tabellen i avsnitt 2."
 
-- id: u08
+- id: s4
   sida: "4"
   sammanhang: "Samma bilaga, avsnittet ”4. Kurvorna”."
   amnen: [arsavgift, avgift-per-kg, sma-producenter]
@@ -76,7 +76,7 @@
     Figur 3. Effektiv kostnad per kilogram mot redovisad mängd. Kurvan närmar sig taxan men når den aldrig, eftersom den fasta avgiften alltid tillkommer. Punkterna markerar utleveranstakterna i tabellen ovan.
   anmarkning: "Figuren i handlingen återges inte här. Kurvan följer formeln i avsnitt 1 med de värden som anges i avsnitt 5."
 
-- id: u09
+- id: s5
   sida: "5"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, avgift-per-kg, sma-producenter]
@@ -85,7 +85,7 @@
     Den övre panelen visar saken från fördelningssidan. I en kostnadstäckande modell ändrar den fasta komponenten inte den totala summa som organisationen tar in. Den flyttar en del av summan från producenter med stora volymer till producenter med små. Den nedre panelen visar hur stor den delen är för varje enskild producent.
   anmarkning: "Figuren i handlingen återges inte här. Kurvorna följer formlerna i avsnitt 1 med de värden som anges i avsnitt 5."
 
-- id: u10
+- id: s5-6
   sida: "5–6"
   sammanhang: "Samma bilaga, avsnittet ”5. Underlaget för siffrorna”."
   amnen: [arsavgift, avgift-per-kg]
@@ -96,7 +96,7 @@
     Andelen i avsnitt 3 beror på förhållandet mellan F och r × m och alltså både på den fasta avgiftens storlek och på taxan. Vid en annan fast avgift eller en annan taxa flyttas brytpunkten, men formen på sambandet är densamma: andelen faller monotont med mängden och går mot noll först vid mycket stora volymer.
     Eventuella avtals- eller mängdrabatter är inte beaktade. Antagandet att transportkartongen är den enda förpackningen påverkar var på kurvorna en viss utleveranstakt hamnar — ytterligare förpackningar ger fler kilo — men inte mönstret som sådant, eftersom den fasta avgiften är oberoende av vikt.
 
-- id: u11
+- id: s6
   sida: "6"
   sammanhang: "Samma bilaga, avsnittet ”6. Källor”."
   amnen: [avgift-per-kg]

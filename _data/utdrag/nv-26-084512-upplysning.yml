@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Skrivelsens inledande sammanfattning, under rubriken ”Skrivelsen i korthet”."
   amnen: [arsavgift, provning-och-tillsyn]
@@ -6,7 +6,7 @@
     Skrivelsen i korthet
     Ansökan beskriver under punkt 2.3, som besvarar 5 kap. 6–7 §§, en avgift som helt bygger på rapporterad mängd. Kompletteringen den 8 juli 2026 tillför därutöver en fast årsavgift per producent. Hur den bestäms och vad den ska täcka framgår inte av det material som lämnats ut, trots att en ansökan enligt 5 kap. 18 § 2 ska innehålla uppgifter om hur organisationen avser att uppfylla 5 kap. 6 §. Jag hemställer att ansökan kompletteras på den punkten och att bedömningen enligt 5 kap. 20 § omfattar den komponenten, med skäl som framgår av beslutet. Jag motsätter mig inte att ansökan bifalls, är inte part och begär inget beslut för egen del.
 
-- id: u02
+- id: s1-2
   sida: "1–2"
   sammanhang: "Avsnitt 1, ”Vad jag begär”."
   amnen: [arsavgift, avgiftssattning, provning-och-tillsyn]
@@ -21,7 +21,7 @@
     Det är ingen begäran om att en rättsfråga ska prövas på mitt initiativ. Bedömningen ska göras ändå, och ett godkännande får enligt 5 kap. 20 § tredje stycket förenas med de villkor som behövs.
     Jag skriver som ställföreträdare för Heterodox AB, org.nr 559424-1092, en anslutningsskyldig producent enligt 4 kap. 1 § förordningen (2022:1274) om producentansvar för förpackningar. Bolaget avser att tillhandahålla små mängder förpackningar på den svenska marknaden och att för det ändamålet anlita en producentansvarsorganisation (PRO). Jag är anmälare i ärende NV-26-047294, som gällde de redan godkända organisationernas avgiftsstrukturer och är överklagat i mål M 6211-26 vid Mark- och miljödomstolen. Denna skrivelse gäller inte de organisationerna och inte det ärendet. Utgången i målet kan inte heller avvaktas här: prövningen enligt 5 kap. 20 § ska göras i detta ärende, och beslutet ska enligt 5 kap. 21 § andra stycket meddelas senast den 31 oktober 2026. Bedömningen av denna ansökan ska därför göras på eget underlag, oavsett målets utgång.
 
-- id: u03
+- id: s2-3
   sida: "2–3"
   sammanhang: "Avsnitt 2, ”Varför frågan uppkommer i detta ärende”: förordningens bestämmelser om avgiftsberäkning och likabehandling, och EU-rätten."
   amnen: [avgift-per-kg, differentiering, likabehandling, sma-producenter, provning-och-tillsyn]
@@ -45,7 +45,7 @@
     Producentansvarsorganisationerna ska säkerställa likabehandling av producenter oavsett ursprung eller storlek, utan att lägga en oproportionell börda på producenter av små mängder förpackningar, inbegripet förpackningar till förpackade produkter, inbegripet små och medelstora företag.
     Ansökan avser driftstart den 1 januari 2027, och beslutet ska enligt 5 kap. 21 § andra stycket meddelas senast den 31 oktober 2026 för att gälla nästkommande år. Artikel 46.5 är alltså tillämplig när beslutet meddelas och under hela den tid godkännandet avser. De bestämmelser som berörs här ändras inte den dagen — förordningen (2026:1462) lämnar 5 kap. oförändrat — men 5 kap. 5 § ska därefter tolkas i ljuset av artikel 46.5. Artikeln åberopas som tolkningsdata, inte som ett kontrollmoment vid godkännandet; den anges inte bland de förhållanden som enligt artikel 47.3 ska säkerställas genom godkännandeförfarandet.
 
-- id: u04
+- id: s4-5
   sida: "4–5"
   sammanhang: "Avsnitt 3, ”Fyra iakttagelser”, och 3.1, ”Beräkningen av den fasta komponenten”."
   amnen: [arsavgift, avgift-per-kg, avgiftssattning]
@@ -66,7 +66,7 @@
     -​    PiW:s egen definition av objektiva parametrar (s. 6), lämnad på Naturvårdsverkets fråga under 5 kap. 5 §, avser ”mätbara, verifierbara och dokumenterbara uppgifter som ligger till grund för producentens rapporterade förpackningsmängder och PiW:s avgiftsberäkning”, med en punktlista där de synliga punkterna avser vikt i kilogram per materialslag, materialslag, klassning av materialåtervinningsbarhet samt privat bruk eller annat än privat bruk. En avgift som utgår per producent oberoende av rapporterad mängd är inte en uppgift av det slag definitionen anger.
     Hur beräknas den fasta årsavgiften, och hur förhåller sig den beräkningen till 5 kap. 6 §?
 
-- id: u05
+- id: s5
   sida: "5"
   sammanhang: "Avsnitt 3.2, ”Vad den fasta avgiften är avsedd att täcka”."
   amnen: [arsavgift, avgiftssattning]
@@ -77,7 +77,7 @@
     Administration anges alltså som en kostnad som täcks av den mängdbaserade avgiften. Ändamålet med den fasta årsavgiften är maskat i kompletteringen; den mening på s. 2 som anger vad den avser att täcka avslutas med ett maskat avsnitt.
     Vilka kostnader är den fasta årsavgiften avsedd att täcka, när ansökan på två ställen anger att den mängdbaserade avgiften är satt att täcka organisationens kostnader inklusive administration?
 
-- id: u06
+- id: s5-6
   sida: "5–6"
   sammanhang: "Avsnitt 3.3, ”Utfallet för producenter av olika storlek”."
   amnen: [arsavgift, likabehandling, sma-producenter]
@@ -91,7 +91,7 @@
     Bifogad bilaga visar mekanismen och vad den innebär för en producent med små volymer. Den visar också hur stor del av det producenten betalar som därvid bestäms utan att den redovisade mängden inverkar. Med de nivåer som används i bilagan — en annan organisations publicerade taxa, eftersom PiW:s nivåer är maskade och fastställs först inför driftstart — utgör den fasta delen för en e-handlare som skickar en kartong i veckan 97,9 procent av årsbeloppet, vid en kartong per vardag 90,2 procent, och först vid omkring nio försändelser per vardag sjunker den under hälften. Den andelen är inte ett mått på avgiftens nivå, som denna skrivelse inte gäller, utan på hur stor del av beräkningen som sker utan att mängden inverkar.
     Hur förhåller sig en sådan struktur till kravet att villkoren inte får diskriminera med avseende på storlek?
 
-- id: u07
+- id: s6-7
   sida: "6–7"
   sammanhang: "Avsnitt 3.4, ”Naturvårdsverkets egen vägledning”."
   amnen: [arsavgift, publicering, avgiftssattning]
@@ -109,7 +109,7 @@
     Sidan Fördjupat stöd till företag med producentansvar beskriver på motsvarande sätt en enda betalning: ”[s]om producent betalar du en ersättning (förpackningsavgift) till den producentansvarsorganisation som du anlitat”, med mängd och materialåtervinningsbarhet som beräkningsgrunder. På samma sida beskrivs däremot nedskräpningsavgifterna uttryckligen som bestående av ”en fast årsavgift och en rörlig produktavgift”. Där regelverket avser en fast årsavgift anges det alltså uttryckligen — och det görs inte i fråga om förpackningsavgiften.
     Hur förhåller sig en fast årsavgift per producent till den beskrivning av förpackningsavgiften som Naturvårdsverkets egen vägledning ger?
 
-- id: u08
+- id: s7-8
   sida: "7–8"
   sammanhang: "Avsnitt 4, ”Min uppfattning, och invändningarna mot den”."
   amnen: [arsavgift, avgift-per-kg, likabehandling, provning-och-tillsyn]
@@ -125,7 +125,7 @@
     Den tredje invändningen är att prövningen enligt 5 kap. 20 § avser vad organisationen kan antas uppfylla, att de slutliga avgifterna enligt kompletteringen fastställs först inför driftstart, och att avgiftssättningen därför skulle kunna hanteras genom tillsyn efter ett godkännande. Men Naturvårdsverket har i detta ärende redan tagit ställning till var redogörelsen hör hemma: verket begärde den 21 maj 2026 en redogörelse för ”hur avgifterna konkret ska beräknas” — i ansökan, inte i efterhand. Det som begärts för den rörliga delen kan inte gärna undvaras för den fasta. En prövning som skjuts till tillsyn skulle dessutom göras mot ett godkännande som redan omfattar modellen.
     Genom denna skrivelse och bilagan är mekanismens effekt för producenter med små volymer dokumenterad i ärendet. Vilken bedömning Naturvårdsverket än gör enligt 5 kap. 20 § görs den därmed med frågan väckt och underlaget i akten.
 
-- id: u09
+- id: s8
   sida: "8"
   sammanhang: "Avsnitt 5, ”Vad jag inte begär”."
   amnen: [handlaggning]
@@ -134,7 +134,7 @@
     Jag motsätter mig inte att ansökan bifalls, och jag är inte part i ärendet. Skrivelsen innehåller ingen begäran om beslut, partsställning eller handlingar, och de maskade uppgifterna efterfrågas inte. Något ställningstagande rörande de redan godkända organisationerna efterfrågas inte heller.
     Jag förväntar mig inte något särskilt svar på skrivelsen. Beslutet i ärendet är den plats där ett ställningstagande hör hemma, och det är där jag — och den som senare tar del av akten — kommer att söka det.
 
-- id: u10
+- id: s8-9
   sida: "8–9"
   sammanhang: "Avsnitt 6, ”Hemställan”."
   amnen: [arsavgift, provning-och-tillsyn]
@@ -150,7 +150,7 @@
     Naturvårdsverket har redan efterfrågat den konkretionen på angränsande punkter: dels ”hur avgifterna konkret ska beräknas” under 5 kap. 2 § punkt 3, dels rutinerna för att säkerställa ”att den ersättning som kommer att tas ut från era anslutna producenter uppfyller de krav som anges i 5 kap. 6 §” under 5 kap. 12 § punkt 1. De synliga delarna av båda svaren avser kilogramtaxan. Samma frågor kan ställas om den fasta årsavgiften.
     Jag hoppas att detta kan vara till hjälp, och att Naturvårdsverket finner skäl att närmare granska avgiftsstrukturens effekt innan ärendet avgörs.
 
-- id: u11
+- id: s9
   sida: "9"
   sammanhang: "Avsnitt 7, ”Handlingar”: de handlingar och sidor i vägledningen som skrivelsen hänvisar till."
   amnen: [handlaggning]
@@ -166,7 +166,7 @@
     -​   Fördjupat stöd till företag med producentansvar, granskad den 22 januari 2025 — avsnitten Förpackningsavgift och Nedskräpningsavgifter. naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpa ckningar/stod-till-foretag-med-producentansvar/fordjupat-stod-till-forpackningsproduc enter/
     Sidhänvisningarna avser den sekretessprövade version som lämnades ut till mig den 29 juli 2026. Den versionen är rasterad och saknar textskikt; citaten är avlästa manuellt ur sidåtergivningarna. Där en mening eller punktlista som citeras gränsar till ett maskat avsnitt anges det.
 
-- id: u12
+- id: s10
   sida: "10"
   sammanhang: "Sista sidan, om bilagan."
   amnen: [arsavgift, sma-producenter]

@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Kompletteringens huvud."
   amnen: [handlaggning]
@@ -7,7 +7,7 @@
     Överklagat beslut: Naturvårdsverkets beslut den 3 juli 2026 i ärende NV-26-047294
   anmarkning: "Huvudet anger också mottagare, datum och klagandena, Heterodox AB (559424-1092) och Johan Edmund von der Burg, med personnummer, adress och telefonnummer. Personnummer, adress och telefonnummer återges inte."
 
-- id: u02
+- id: s1-2
   sida: "1–2"
   sammanhang: "Avsnitt 1, ”Vad denna skrivelse är, och vad den inte är”."
   amnen: [handlaggning, arsavgift, minimiavgift]
@@ -24,7 +24,7 @@
     Samtliga mängder och kilopriser i denna skrivelse avser pappersförpackningar förenliga med materialåtervinning (NPA art. 3110, TMR Papper A) — det materialslag bolaget avser att tillhandahålla och det bilaga M räknar på. Angivna brytpunkter i kilogram gäller därför det materialslaget.
     Förordningen gäller för varje organisation för sig. I denna skrivelse och i bilaga M redovisas de två organisationerna bredvid varandra, vilket inbjuder till jämförelse. Förordningens krav handlar dock inte om vilken av dem som passar en producent bäst. Varje organisation ska uppfylla kraven för sig.
 
-- id: u03
+- id: s2-3
   sida: "2–3"
   sammanhang: "Avsnitt 2, ”Två förhållanden”."
   amnen: [publicering, arsavgift, minimiavgift, avtalstid, provning-och-tillsyn]
@@ -43,7 +43,7 @@
     Vi påstår inte att handlingen förbisågs. Vi vet inte vad verket gjorde med den, och det är invändningen: blev skillnaden inte uppmärksammad är det en utredningsbrist enligt 23 § förvaltningslagen; blev den det utan att redovisas är det en motiveringsbrist enligt 32 §. Vad som behövs är att ärendet handläggs på nytt, mot det underlag som finns.
     Vi lämnade det underlag vi kunde. En part som inleder ett ärende ska enligt 23 § andra stycket ge in den utredning parten vill åberopa, så långt det är möjligt. Anmälan byggde på de publicerade taxorna — det underlag 5 kap. 11 § 3 ålägger organisationerna att tillgängliggöra. Behövdes ett förtydligande från oss, ska myndigheten enligt tredje stycket genom frågor och påpekanden verka för att framställningen kompletteras. Några frågor ställdes inte.
 
-- id: u04
+- id: s4
   sida: "4"
   sammanhang: "Avsnitt 3, ”Vad vår bild har ändrats till”, med tabellen över NPA:s villkor."
   amnen: [arsavgift, grona-punkten, minimiavgift, avtalstid, publicering]
@@ -61,7 +61,7 @@
     - ["Uppsägningstid", "maskad", "inget angivet", "sex månader", "sex månader; direkt om producentansvaret upphör"]
     - ["Lägsta kostnad för en anslutning", "går inte att räkna fram", "går inte att räkna fram", "6 000 kr", "5 000 kr, eller 2 500 kr om producentansvaret upphör och avtalet sägs upp före årsskiftet"]
 
-- id: u05
+- id: s5
   sida: "5"
   sammanhang: "Samma avsnitt, efter tabellen, med tabellen över TMR:s villkor."
   amnen: [minimiavgift, avtalstid, publicering]
@@ -76,7 +76,7 @@
     - ["Avtalstid", "inte känd", "ingen bindningstid, omfattar minst tre kvartal"]
     - ["Uppsägningstid", "inte känd", "sex månader"]
 
-- id: u06
+- id: s5-8
   sida: "5–8"
   sammanhang: "Avsnitt 4, ”Vad som behöver beaktas”."
   amnen: [arsavgift, minimiavgift, grona-punkten, avtalstid, likabehandling, sma-producenter, avgift-per-kg]
@@ -108,7 +108,7 @@
     Naturvårdsverket handlägger dessutom nu en ansökan om godkännande som producentansvarsorganisation (NV-26-022147) och har registrerat vår upplysning om avgifternas effekt i det ärendet som NV-26-084512. Frågan om vad 5 kap. 5 och 6 §§ kräver av en avgiftsstruktur är alltså aktuell hos verket medan detta mål pågår. Vi yrkar ingenting som rör de ärendena.
     Om dessa villkor är förenliga med 5 kap. 5 och 6 §§ för en producent med små volymer är inte vår sak att avgöra. Men frågan måste ställas, och beslutet den 3 juli 2026 ställer den inte.
 
-- id: u07
+- id: s8-9
   sida: "8–9"
   sammanhang: "Avsnitt 5, ”Rättelse av uppgift i bilaga C”, med tabellen över ändringarna i överklagandet."
   amnen: [arsavgift, minimiavgift, handlaggning]
@@ -127,14 +127,14 @@
     - ["4.3", "en e-handlare med en kartong per vardag betalar 10,67 kr per kartong till NPA", "11,54 kr"]
     - ["6", "NPA tar ut \"två avgifter\" — årsavgift och volymbaserad förpackningsavgift", "till dessa kommer den lägsta debiteringen om 500 kr per år"]
 
-- id: u08
+- id: s9
   sida: "9"
   sammanhang: "Samma avsnitt, efter tabellen."
   amnen: [arsavgift, minimiavgift]
   text: |-
     Inga andra belopp i överklagandet berörs, och samtliga uppgifter om TMR står kvar oförändrade. Rättelsen höjer den lägsta kostnad överklagandet gäller, och gör alltså slutsatsen i bilagan starkare, inte svagare.
 
-- id: u09
+- id: s9-10
   sida: "9–10"
   sammanhang: "Avsnitt 6, ”Bolagets läge sedan överklagandet gavs in”."
   amnen: [handlaggning, sma-producenter]
@@ -144,7 +144,7 @@
     Överklagandets uppgift att någon annan väg till prövning inte finns är därmed inte längre ett påstående. Vi ansökte, vi fick handlingarna, och vi frågade därefter NPA om det som handlingarna inte besvarade. Underlaget stämmer inte inbördes: den samlade kostnaden går fortfarande inte att fastställa, eftersom den beror på vilken av de tre lydelserna som gäller. Vad som däremot går att fastställa är storleksordningen, och den redovisas i avsnitten 3 och 4. Vid bolagets volymer gör den anslutningen ekonomiskt omöjlig att försvara. Det gäller vid båda de belopp som nu är i fråga: även 2 500 kr är mer än tjugo gånger den mängdbaserade avgift bolagets planerade volym ger. Kostnaden ligger till helt övervägande del i de delar av avgiften som inte följer mängden — och det är de delarna vi menar inte uppfyller förordningens krav. Vad bolaget avstår från är alltså inte anslutningen som sådan, utan att binda sig till en kostnad som drivs av avgifter vars förenlighet med 5 kap. 5 och 6 §§ ännu inte har prövats. Det är den prövningen Naturvårdsverket har att göra vid en förnyad handläggning.
     5 kap. 5 § ålägger organisationen att ge producenter "möjlighet att uppfylla kravet i 4 kap. 1 §". Den för vilken det redan är möjligt behöver inte få det gjort möjligt; bestämmelsen riktar sig alltså mot producenten före anslutningen, och skyddet måste därmed omfatta den som ansöker. Läst tillsammans med 4 kap. 1 §, som gäller före tillhandahållandet, träffar regleringen just det skede bolaget befinner sig i — och det är i det skedet frågorna uppkom.
 
-- id: u10
+- id: s10
   sida: "10"
   sammanhang: "Avsnitt 7, ”Sammanfattning”."
   amnen: [likabehandling, sma-producenter, provning-och-tillsyn]
@@ -154,7 +154,7 @@
     Det är detta 5 kap. 5 och 6 §§ förpackningsförordningen är till för. Om strukturen är förenlig med bestämmelserna är en fråga Naturvårdsverket har att utreda, och som beslutet den 3 juli 2026 inte utreder.
     Yrkandena är oförändrade. Vi yrkar att Mark- och miljödomstolen upphäver Naturvårdsverkets beslut den 3 juli 2026 i ärende NV-26-047294 och återförvisar ärendet till Naturvårdsverket för fortsatt handläggning av anmälan i dess helhet.
 
-- id: u11
+- id: s10-11
   sida: "10–11"
   sammanhang: "Avsnitt 8, ”Bilagor”, och ort och datum."
   amnen: [handlaggning]

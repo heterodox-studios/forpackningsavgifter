@@ -1,4 +1,4 @@
-- id: u01
+- id: s2
   sida: "2"
   sammanhang: "Anslutningsavtalet, avsnitt 5 ”Avtalstid”."
   amnen: [avtalstid]
@@ -10,14 +10,14 @@
     5.4 Om rätt till förtida upphörande i vissa fall se Allmänna Villkor.
   anmarkning: "Bilaga 4 till NPA:s komplettering den 12 juni 2023. Sidorna är till stor del bilder, och avsnitten är avskrivna efter sidbilden. Resten av punkt 5.1 är maskad av Naturvårdsverket."
 
-- id: u02
+- id: s3
   sida: "3"
   sammanhang: "Anslutningsavtalets bilaga 1 ”Avtalets omfattning”, punkt 1.2."
   amnen: [avgiftssattning, publicering]
   text: |-
     1.2 Producenten ska till NPA betala de avgifter som NPA debiterar och som framgår av NPAs webbplats, npa.se.
 
-- id: u03
+- id: s4
   sida: "4"
   sammanhang: "Allmänna villkor till anslutningsavtalet, punkterna 8 och 10."
   amnen: [grona-punkten, ovriga-avgifter]
@@ -27,7 +27,7 @@
     Utebliven eller försenad redovisning
     10. Om Producenten inte redovisar sina förpackningsvolymer i tid, har NPA rätt till en förseningsavgift. Förseningsavgiften motsvarar den ränta som skulle gälla vid försenad betalning enligt gällande räntelag, baserat på avgiften för den försenade rapporterad volym, dock alltid minst det belopp i SEK som anges i Instruktioner.
 
-- id: u04
+- id: s5
   sida: "5"
   sammanhang: "Allmänna villkor, punkterna 16–25 under rubrikerna ”Avgifter” och ”Fakturering och betalning”."
   amnen: [arsavgift, ovriga-avgifter, avgiftsandringar, avgiftssattning]
@@ -49,7 +49,7 @@
     25. För påminnelser pga. utebliven, felaktig eller ofullständig redovisning eller betalning har NPA rätt att debitera en påminnelseavgift samt erhålla ersättning för NPA:s verifierade faktiska kostnader i anledning därav.
   anmarkning: "Resten av punkterna 18 och 19 är maskad av Naturvårdsverket."
 
-- id: u05
+- id: s5-6
   sida: "5–6"
   sammanhang: "Allmänna villkor, punkterna 29–31 under rubriken ”Förtida upphörande” och början av sidan 3(3)."
   amnen: [avtalstid, avgiftsandringar]
@@ -60,7 +60,7 @@
     31. Vid avgiftshöjningar enligt punkt 19 ska
   anmarkning: "Resten av punkterna 29, 30 och 31 är maskad av Naturvårdsverket."
 
-- id: u06
+- id: s15
   sida: "15"
   sammanhang: "NPA:s Instruktioner, avsnitt 2.5 ”När ska det redovisas?” och avsnitt 3 ”Fakturering”."
   amnen: [arsavgift, grona-punkten, ovriga-avgifter, avgift-per-kg]
@@ -83,7 +83,7 @@
     3.1.2. Förseningsavgift vid sen betalning
     För avgifter som inte erlagts i rätt tid har Näringslivets Producentansvar rätt att debitera dröjsmålsränta enligt gällande räntelag. Se vidare i allmänna villkor.
 
-- id: u07
+- id: s18
   sida: "18"
   sammanhang: "Sidan ”Förpackningsavgifter”, texten före tabellerna."
   amnen: [avgiftssattning, likabehandling, sma-producenter, differentiering]
@@ -97,9 +97,9 @@
 
     Förpackningsavgifter, giltiga från och med 1 januari 2024*;
   anmarkning: "Handlingen skriver ”Näringslivets Producentansvar” och på ett ställe ”Näringslivets producentansvar”; det registrerade namnet är Näringslivets Producentansvar i Sverige AB (559420-2391)."
-  relaterat: [u08, u09, u10]
+  relaterat: [s18b, s18-19, s19]
 
-- id: u08
+- id: s18b
   sida: "18"
   sammanhang: "Samma sida, tabellen ”Förpackningsavgifter - Privat bruk”."
   amnen: [avgift-per-kg, differentiering]
@@ -122,7 +122,7 @@
     - ["8130", Förpackningar av övriga material, "10,00", ""]
   anmarkning: "Kolumnen Materialåtervinning visar symboler i handlingen; de återges här med ord."
 
-- id: u09
+- id: s18-19
   sida: "18–19"
   sammanhang: "Tabellen ”Förpackningsavgifter – Annat än för privat bruk”, som fortsätter på nästa sida, och förklaringen under den."
   amnen: [avgift-per-kg, differentiering]
@@ -146,7 +146,7 @@
     - ["8230", Förpackningar av övriga material, "0,05", ""]
   anmarkning: "I handlingen står förklaringen under tabellen. Symbolerna återges med ord."
 
-- id: u10
+- id: s19
   sida: "19"
   sammanhang: "Texten efter tabellerna, med fotnoten till rubriken på sidan 18."
   amnen: [arsavgift, minimiavgift, grona-punkten, avgiftsandringar]
@@ -160,4 +160,4 @@
     *Förpackningsavgifterna för 2024 är bland annat baserade på nu kända vägledningar från Naturvårdsverket som anger hur mycket den kommunala insamlingen kommer kosta samt förordningens nya reglering kring hur PRO ska ta emot förpackningsavfall från verksamheter. Naturvårdsverket kommer kvartalsvis meddela nya förutsättningar kopplat till bl a utbygganden av den kommunal insamling och de så kallade marknadsandelarna. Även nivån på ersättning till respektive kommun för deras insamlingssystem (återvinningsstationer, fastighetsnärainsamling o.d.) uppdateras.
 
     Kostnaderna kan komma att ändras kvartalsvis och avgifterna kommer i så fall behöva anpassas.
-  relaterat: [u07]
+  relaterat: [s18]

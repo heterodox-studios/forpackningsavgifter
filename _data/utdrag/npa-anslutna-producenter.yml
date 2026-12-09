@@ -2,14 +2,14 @@
 # npa.se/producentansvaret/anslutna-producenter, checked against the page as
 # crawled on 2026-12-07.
 
-- id: u01
+- id: konkurrens-lika-villkor
   sida: "Avsnittet Konkurrens på lika villkor"
   sammanhang: "Stycket efter en punktlista om att vara anmäld till Naturvårdsverket och ansluten till en godkänd producentansvarsorganisation."
   amnen: [likabehandling]
   text: |-
     Det är en fråga om konkurrens på lika villkor för en rättvis och fungerande marknad. Producenter som tar sitt ansvar ska inte behöva finansiera insamling och återvinning av förpackningar satta på marknaden av producenter som inte uppfyller lagkraven. Friåkning bidrar till en snedvriden konkurrens bland producenter, speciellt när kostnaden för återvinning ökar med de högre ställda krav som den nya förordningen ställer på producenter.
 
-- id: u02
+- id: lika-alla
   sida: "Avsnittet Lika för alla"
   sammanhang: "Avsnittets enda stycke."
   amnen: [likabehandling, sma-producenter]

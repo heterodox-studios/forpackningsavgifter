@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Naturvårdsverkets svar den 2 december 2026: de handlingar som lämnas ut."
   amnen: [handlaggning]
@@ -9,7 +9,7 @@
     Tillsynsmeddelande NPA 2025
     Tillsynsmeddelande TMR 2025
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Samma svar: om tillsynen 2026, godkännandena och rättsliga analyser."
   amnen: [handlaggning, provning-och-tillsyn]
@@ -18,7 +18,7 @@
     När det gäller begäran av allmänna handlingar gällande godkännande av PRO-er och material som berör detta finns inga övriga allmänna handlingar utöver de som lämnats ut i ärende med NV-26-080836 (begäran om utlämnande) och NV-26-080838 (begäran om utlämnande).
     När det gäller begäran om allmän handling gällande allmän handling om bedömningar hur avgiftsmodell följer reglerna, rättsliga analyser, promemorior och föredragningar om vad 5 kap. 5 och 6 §§ och artikel 46.5 innebär, finns inga rättsliga analyser eller föredragningar att lämnas ut, men Promemorian från Miljödepartementet 2021 ”En förbättrad förpackningsinsamling – nya roller för kommuner och producenter” bifogas.
 
-- id: u03
+- id: s1c
   sida: "1"
   sammanhang: "Samma svar: den del av begäran som inte anses gälla allmänna handlingar."
   amnen: [handlaggning, provning-och-tillsyn]
@@ -26,7 +26,7 @@
     Följande delar av din begäran är inte allmänna handlingar enligt 2 kap 10 § TF, dessa handlingar kommer därför inte lämnas ut:
     - intern vägledning, rutiner och checklistor för prövning av ansökningar och för tillsyn
 
-- id: u04
+- id: s1d
   sida: "1"
   sammanhang: "Samma svar: de delar av begäran som avslås som potentiella handlingar."
   amnen: [handlaggning, sma-producenter, likabehandling]
@@ -36,7 +36,7 @@
     - analyser och andra handlingar om hur avgifterna, och den samlade kostnaden för att vara ansluten, påverkar producenter av små mängder förpackningar och små företag, och vad som är en oproportionell börda för dem enligt artikel 46.5
     - analyser och andra handlingar om när avgifter eller andra villkor diskriminerar producenter på grund av storlek eller ursprung enligt 5 kap. 5 §
 
-- id: u05
+- id: s1e
   sida: "1"
   sammanhang: "Samma svar: upplysningen om särskilt beslut."
   amnen: [handlaggning]

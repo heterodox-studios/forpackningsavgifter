@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Artikeln och priset överst på produktsidan."
   amnen: [ovriga-avgifter]
@@ -9,7 +9,7 @@
     7,49 kr/ st
   anmarkning: "Sidan anger ingen förpackningsavgift. Orden NPA, TMR, avgift och producentansvar förekommer inte på någon av utskriftens sex sidor."
 
-- id: u02
+- id: s5
   sida: "5"
   sammanhang: "Tabellen ”Specifikation” på produktsidan, hela tabellen."
   amnen: [ovriga-avgifter]

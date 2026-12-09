@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Begäran den 4 december 2026 till Naturvårdsverkets registrator: vad som begärs."
   amnen: [handlaggning, arsavgift, minimiavgift]
@@ -9,7 +9,7 @@
     3. Vägledningar, och utkast till vägledningar, från Europeiska kommissionen eller andra, till exempel EU:s expertgrupper eller andra länders myndigheter, om producentansvarsavgifter. Särskilt sådana om minimikraven i artikel 8a i avfallsdirektivet och om artikel 46 i förordning (EU) 2025/40.
     4. Naturvårdsverkets svar på handlingarna under 1–3.
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Samma begäran: avgränsning."
   amnen: [handlaggning]

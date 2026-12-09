@@ -1,6 +1,6 @@
 # Extracts from PackUK's 2025 base fees page on GOV.UK. Verbatim; the page is in English.
 
-- id: u01
+- id: avsnitt-1
   sida: "Avsnitt 1"
   sammanhang: "Inledningen: vad dokumentet omfattar och inte omfattar."
   amnen: [avgiftssattning, statliga-avgifter]
@@ -13,7 +13,7 @@
 
     costs associated with meeting packaging recycling targets e.g. through the purchase of Packaging Waste Recycling Notes
 
-- id: u02
+- id: avsnitt-3-methodology
   sida: "Avsnitt 3, Methodology"
   sammanhang: "Hur grundavgiften (base fee) beräknas."
   amnen: [avgift-per-kg, avgiftssattning]

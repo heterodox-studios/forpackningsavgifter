@@ -1,6 +1,6 @@
 # Extracts from NPA, avgiftssidan på npa.se som arkiverad i Wayback Machine den 4 december 2023; utskrift 22 juli 2026, ingiven som bilaga U i mål M 6211-26.
 
-- id: u01
+- id: s1-2
   sida: "1–2"
   sammanhang: "Sidans inledning under rubriken ”Förpackningsavgifter”."
   amnen: [likabehandling, sma-producenter, avgiftssattning]
@@ -8,21 +8,21 @@
     Varje förpackning ska bära sin egen kostnad. Prissättningen ska vara transparent och rättvis. Kostnaden för att samla in och behandla en förpackning från en liten producent är samma som för en stor producent, därför betalar alla producenter som är anslutna till Näringslivets Producentansvar samma förpackningasvgift.
     Insamling av förpackningar från hushåll kommer från och med 1 januari 2024 utföras av kommunerna och insamlingskostanden kommer att debiteras av Näringslivets Producentansvar. Insamlingen och återvinningen av förpackningar finansieras av förpackningsavgifter. Näringslivets Producentansvar delar inte ut någon vinst till sina ägare – det du betalar används för att öka återvinningen i Sverige.
 
-- id: u02
+- id: s3
   sida: "3"
   sammanhang: "Avsnittet ”Aktuella förpackningsavgifter”."
   amnen: [arsavgift, minimiavgift, avgift-per-kg]
   text: |-
     Alla producenter betalar en årsavgift på 2 500 kronor. Därefter tillkommer förpackningsavgifter baserade på redovisade kilo. Alla priser på denna sida anges exklusive moms. Lägsta totalbelopp för en producent är 3 000 kronor per kalenderår. I det ingår årsavgift och förpackningsavgifter.
 
-- id: u03
+- id: s3-4
   sida: "3–4"
   sammanhang: "Avsnittet ”Förpackningsavgifter för 2024”."
   amnen: [avgiftssattning, avgiftsandringar]
   text: |-
     Förpackningsavgifterna för 2024 är bland annat baserade på nu kända vägledningar från Naturvårdsverket som anger hur mycket den kommunala insamlingen kommer kosta samt förordningens nya reglering kring hur producentansvarsorganisationerna ska ta emot förpackningsavfall från verksamheter. Naturvårdsverket kommer kvartalsvis meddela nya förutsättningar kopplat till bl. a. utbyggnad av kommunal insamling och de så kallade marknadsandelarna. Även nivån på ersättning till respektive kommun för deras insamlingssystem (återvinningsstationer, fastighetsnära insamling o.d.) uppdateras. Kostnaderna kan komma att ändras kvartalsvis och avgifterna kommer i så fall behöva anpassas.
 
-- id: u04
+- id: s4
   sida: "4"
   sammanhang: "Tabellen ”Förpackningsavgifter – Privat bruk”."
   amnen: [avgift-per-kg, differentiering]
@@ -44,7 +44,7 @@
     - ["8120", "Keramikförpackningar", "10,00", ""]
     - ["8130", "Förpackningar av övriga material", "10,00", ""]
 
-- id: u05
+- id: s4-5
   sida: "4–5"
   sammanhang: "Tabellen ”Förpackningsavgifter – Annat än för privat bruk”."
   amnen: [avgift-per-kg, differentiering]
@@ -65,7 +65,7 @@
     - ["8220", "Keramikförpackningar", "0,05", ""]
     - ["8230", "Förpackningar av övriga material", "0,05", ""]
 
-- id: u06
+- id: s5-6
   sida: "5–6"
   sammanhang: "Avsnittet ”Differentierade avgifter driver utvecklingen framåt”."
   amnen: [differentiering]

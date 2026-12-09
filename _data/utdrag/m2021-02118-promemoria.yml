@@ -1,15 +1,15 @@
-- id: u01
+- id: s168
   sida: "168"
   sammanhang: "Avsnitt 9.9.3, ”Skälen för förslaget”, första meningen: om förslaget som blev 5 kap. 5 §."
   amnen: [likabehandling, sma-producenter]
   text: |-
     Enligt avfallsdirektivet ska medlemsstaterna säkerställa likabehandling av produkters producenter oavsett deras ursprung eller storlek utan att lägga en oproportionerlig regelbörda på producenter av små mängder produkter (artikel 8a.1 d).
-  relaterat: [u02]
+  relaterat: [s169]
 
-- id: u02
+- id: s169
   sida: "169"
   sammanhang: "Avsnitt 9.9.4, ”Beräkning av förpackningsavgifterna”, första stycket under ”Skälen för förslaget”: om förslaget som blev 5 kap. 6 §."
   amnen: [avgift-per-kg, likabehandling, sma-producenter]
   text: |-
     I principen om likabehandling ligger att ersättning som enskilda producenter ska betala till en producentansvarsorganisation (förpackningsavgifter) ska spegla principen om att förorenaren betalar. En producent som släpper ut färre produkter på marknaden bör därför betala en mindre andel av kostnaderna. En bestämmelse som innebär att en producentansvarsorganisation ska ta hänsyn till mängden produkter som producenten släpper ut på den svenska marknaden bör därför införas i förordningen.
-  relaterat: [u01]
+  relaterat: [s168]

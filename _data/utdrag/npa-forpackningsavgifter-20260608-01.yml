@@ -2,7 +2,7 @@
 # Tables are reproduced row by row; spacing inside numbers in the PDF's text
 # layer (for example "202 6- 06 - 08") is normalised.
 
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Sidhuvudet på s. 1, ovanför avgiftstabellerna."
   amnen: [publicering, avgiftsandringar]
@@ -12,7 +12,7 @@
     Publicerade på npa.se 2026-06-16
     Gällande fr.o.m. 2027-01-01
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Tabellen för privat bruk på s. 1. Avgift SEK/kg, med tre kolumner för gällande datum."
   amnen: [avgift-per-kg, differentiering]
@@ -34,7 +34,7 @@
     - ["8120", "Keramikförpackningar", "", "13,70", "15,70", "15,70"]
     - ["8130", "Förpackningar av övriga material", "", "13,70", "15,70", "15,70"]
 
-- id: u03
+- id: s2
   sida: "2"
   sammanhang: "Tabellen för annat än privat bruk på s. 2. Avgift SEK/kg, med två kolumner för gällande datum."
   amnen: [avgift-per-kg, differentiering]

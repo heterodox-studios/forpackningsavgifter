@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Heterodox AB:s fråga till TMR:s kundtjänst den 31 augusti 2026 kl. 15.43."
   amnen: [publicering, sma-producenter]
@@ -8,7 +8,7 @@
     Innan vi ansluter oss vill vi läsa igenom det som reglerar anslutningen. Var hittar vi kundavtalet och de allmänna villkoren, samt eventuella övriga villkorsdokument som gäller för en ansluten producent? Vi hittar dem inte på tmr.se.
     Om de inte är publicerade tar vi gärna emot dem per e-post.
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Svar från Joakim Landqvist, TMR, den 2 september 2026 kl. 12.18, med avtalsmallen och bilaga 2 (prislista) bifogade."
   amnen: [publicering]
@@ -16,7 +16,7 @@
     Hej Edmund,
     Bifogat finner du ett avtal få påseende och bilaga 2(prislista).
 
-- id: u03
+- id: s1c
   sida: "1"
   sammanhang: "Heterodox AB:s fråga den 8 september 2026 kl. 14.14."
   amnen: [minimiavgift, sma-producenter]
@@ -25,7 +25,7 @@
     Om jag förstår rätt så kommer det kosta oss minst 4000 kr per år att vara ansluten. Detta är mycket för vår lilla verksamhet!
     Finns det något sätt att sänka denna kostnaden?
 
-- id: u04
+- id: s1d
   sida: "1"
   sammanhang: "TMR:s svar den 10 september 2026 kl. 14.16."
   amnen: [minimiavgift, likabehandling]
@@ -33,7 +33,7 @@
     Hej Edmund,
     Tyvärr inte, alla TMRs kunder måste ha samma priser enligt lagstiftningen.
 
-- id: u05
+- id: s2
   sida: "2"
   sammanhang: "Heterodox AB:s brev till TMR den 18 november 2026 kl. 14.54, med en begäran att minsta debiteringen tas bort och fyra frågor."
   amnen: [minimiavgift, likabehandling, sma-producenter]

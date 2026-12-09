@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Rapportens inledning: vem besöket gällde och vad som granskades."
   amnen: [provning-och-tillsyn, likabehandling]
@@ -12,7 +12,7 @@
     - information som producentansvarsorganisationer ska göra tillgänglig.
   anmarkning: "Rapporten anger TMResponsibility Nordic AB (559351-2436). Den är adresserad till TMResponsibility AB, som är den godkända producentansvarsorganisationen (556685-2439)."
 
-- id: u02
+- id: s1-2
   sida: "1–2"
   sammanhang: "Rapporten, under rubriken ”Resultat”, den första av två brister."
   amnen: [provning-och-tillsyn, publicering]
@@ -20,7 +20,7 @@
     1. Det saknades tillgänglig information på TMR:s webbplats gällande hur den ersättning som tas ut från en producent ska beräknas, angett i kronor per såld förpackning som ingår i ett retursystem och per kilogram för övriga förpackningar.
     Enligt 5 kap. 11 § punkt 3 i förordning (2022:1274) om producentansvar för förpackningar ska producentansvarsorganisationen göra ovanstående information tillgänglig. I dagsläget finns denna information tillgänglig för befintliga kunder, som kan ta del av bedömningsgrunderna när de loggar in på TMR:s kundsida. Naturvårdsverket anser att information om vad som ingår i respektive förpackningskategori ska offentliggöras för att skapa transparens på marknaden.
 
-- id: u03
+- id: s4-5
   sida: "4–5"
   sammanhang: "Bilaga 1, ”Kontrollerade punkter”: de bestämmelser om avgifterna som granskades."
   amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg]

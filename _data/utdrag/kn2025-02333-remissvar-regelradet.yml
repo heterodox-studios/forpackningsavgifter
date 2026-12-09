@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Regelrådets ställningstagande, i början av yttrandet."
   amnen: [avgiftssattning]
@@ -6,7 +6,7 @@
     Regelrådets ställningstagande
     Regelrådet bedömer att konsekvensutredningen inte uppfyller kraven i förordningen (2024:183) om konsekvensutredningar.
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Ur motiveringen till Regelrådets ställningstagande."
   amnen: [sma-producenter]
@@ -14,28 +14,28 @@
     Vad gäller kostnader saknas uppgifter om och beräkningar av kostnadernas storlek på företagsnivå, hur de uppkommer i praktiken och hur de fördelas mellan olika typer av företag. Vidare är redovisningen av påverkan på konkurrens övergripande och gör det inte möjligt att bedöma hur konkurrensförhållandena faktiskt påverkas. Beskrivningen av intäkter är bristfällig.
     När det gäller särskilda hänsyn till små och medelstora företag framgår att dessa företag uppmärksammas och att vissa lättnader har övervägts. Det framgår dock inte hur kraven och kostnaderna påverkar dessa företag i praktiken eller om de åtgärder som redovisas är tillräckliga i förhållande till deras särskilda förutsättningar.
 
-- id: u03
+- id: s2
   sida: "2"
   sammanhang: "Avsnittet Innehållet i förslaget, under rubriken Producenter: Regelrådets sammanfattning av vad konsekvensutredningen säger."
   amnen: [avgiftssattning]
   text: |-
     Det framgår också att producenter av engångsförpackningar ska betala förpackningsavgift till producentansvarsorganisationen samt att producenter av återanvändbara förpackningar ska betala avgift till det system för återanvändning där förpackningen ingår.
 
-- id: u04
+- id: s2b
   sida: "2"
   sammanhang: "Avsnittet Innehållet i förslaget, under rubriken Producentansvarsorganisationer."
   amnen: [publicering]
   text: |-
     Det framgår vidare att dessa organisationer ska offentliggöra information på sina webbplatser, bland annat avseende ägarförhållanden, anslutna producenter, grunder för avgiftsberäkning samt principer för val av avfallsaktörer.
 
-- id: u05
+- id: s3
   sida: "3"
   sammanhang: "Avsnittet Innehållet i förslaget, under rubriken Reglernas indirekta påverkan."
   amnen: [statliga-avgifter]
   text: |-
     Av konsekvensutredningen framgår att kommunernas insamling finansieras genom producentavgifter och årsavgifter som belastar producentansvarsorganisationerna och därmed indirekt producenterna. Det framgår också att avgifterna ska fördelas utifrån marknadsandelar.
 
-- id: u06
+- id: s6-7
   sida: "6–7"
   sammanhang: "Bedömningen av delaspekten Påverkan på företagens kostnader och intäkter."
   amnen: [avgiftssattning, ovriga-avgifter]
@@ -49,7 +49,7 @@
     Enligt Regelrådet har förslagsställaren inte utrett konsekvenser av den ekonomiska påverkan som förslaget har på företag som påverkas av förslaget. Det hade varit behövligt med en analys av vilka företag som omfattas och hur de, utifrån sina förutsättningar dels på aggregerad nivå, dels som typföretag påverkas av förslaget och vilken kostnads- och intäktspåverkan detta ger upphov till.
     Regelrådet finner att redovisningen av förslagets påverkan på företagens kostnader och intäkter är bristfällig.
 
-- id: u07
+- id: s7-8
   sida: "7–8"
   sammanhang: "Bedömningen av delaspekten Påverkan på konkurrens."
   amnen: [likabehandling]
@@ -62,7 +62,7 @@
     Regelrådet konstaterar dock att redovisningen av konkurrenseffekter är övergripande och att det saknas en närmare analys av hur konkurrensen påverkas i praktiken.
     Regelrådet finner att redovisningen av förslagets påverkan på konkurrensförhållandena för berörda företag är bristfällig.
 
-- id: u08
+- id: s8
   sida: "8"
   sammanhang: "Bedömningen av delaspekten Särskilda hänsyn till små och medelstora företag."
   amnen: [sma-producenter]

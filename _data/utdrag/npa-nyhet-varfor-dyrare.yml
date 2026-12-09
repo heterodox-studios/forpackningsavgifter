@@ -2,7 +2,7 @@
 # npa.se/om-oss/nyheter/aktuellt/varfor-blir-det-dyrare, checked against the
 # page as crawled on 2026-12-07.
 
-- id: u01
+- id: tredje-fjarde-stycket
   sida: "Tredje och fjärde stycket"
   sammanhang: "Efter en uppräkning av vilka kostnader avgifterna täcker."
   amnen: [avgiftssattning, likabehandling]
@@ -11,7 +11,7 @@
 
     Principen är att varje materialslag ska bära sina egna kostnader. Det ska inte förekomma korssubventionering mellan materialslag. Alla materialslag hanteras konkurrensneutralt och avgifterna är lika för alla.
 
-- id: u02
+- id: femte-stycket
   sida: "Femte stycket"
   sammanhang: "Om differentieringen efter återvinningsbarhet."
   amnen: [differentiering]

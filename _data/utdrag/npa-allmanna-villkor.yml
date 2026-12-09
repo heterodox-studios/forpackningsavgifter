@@ -2,35 +2,35 @@
 # presented for signature on 3 September 2026 and filed in bilaga O in
 # M 6211-26. The document is set in two columns; points are quoted whole.
 
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Punkt 8, i avsnittet Varumärken."
   amnen: [grona-punkten]
   text: |-
     8. Under förutsättningen att NPA har licensrätt till det registrerade figurvarumärket ”Gröna Punkten” i Sverige, erhåller Producenten genom ingående av Anslutningsavtalet en icke exklusiv licens till att använda varumärket ”Gröna Punkten”, enligt Instruktioner. En administrativ avgift tas ut för NPA:s upplåtelse av licensen.
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Punkt 10 under rubriken Utebliven eller försenad redovisning."
   amnen: [ovriga-avgifter]
   text: |-
     10. Om Producenten inte redovisar sina förpackningsvolymer i tid, har NPA rätt till en förseningsavgift. Förseningsavgiften motsvarar den ränta som skulle gälla vid försenad betalning enligt gällande räntelag, baserat på avgiften för den försenade rapporterad volym, dock alltid minst det belopp i SEK som anges i Instruktioner.
 
-- id: u03
+- id: s1c
   sida: "1"
   sammanhang: "Punkt 12, i avsnittet ”Felaktig redovisning”."
   amnen: [ovriga-avgifter]
   text: |-
     12. Har Producenten, utan att ursäktligt skäl kan påvisas, lämnat felaktig redovisning eller underlåtit att redovisa, så att avgifter därmed undanhållits från NPA, har NPA rätt att debitera en påminnelseavgift samt en straffavgift uppgående till två (2) gånger de rättade förpackningsavgifterna. NPA har rätt att debitera Producenten för de avgifter som undanhållits från NPA till följd av felaktig redovisning.
 
-- id: u04
+- id: s2
   sida: "2"
   sammanhang: "Punkt 17, första punkten under rubrikerna Avgifter och Allmänt."
   amnen: [arsavgift, avgift-per-kg, publicering]
   text: |-
     17. Producenten ska erlägga en årsavgift samt förpackningsavgifter för respektive materialslag liksom andra avgifter. Vid var tid gällande avgifter framgår på NPA:s webbplats, npa.se.
 
-- id: u05
+- id: s2b
   sida: "2"
   sammanhang: "Punkterna 18 och 19, om justering och höjning av avgifter."
   amnen: [avgiftsandringar]
@@ -38,21 +38,21 @@
     18. I det fall att Naturvårdsverket eller annan offentlig myndighet justerar grunden för beräkningen av den ersättning producentansvarsorganisationerna ska erlägga för den kommunala insamlingen kommer justering av förpackningsavgifterna göras i samband med att sådan ändring träder i kraft. Detsamma ska gälla om Naturvårdsverket eller annan offentlig myndighet gör efterhandsjustering av redan betalda ersättningar till kommunen varvid Producenten ska erlägga sådant efterjusterad förpackningsavgift på nästkommande faktura.
     19. Höjning av avgifter på annan grund än det som redogörs för i punkt 18 ska aviseras skriftligen senast tre (3) månader före den nya avgiftens ikraftträdande.
 
-- id: u06
+- id: s2c
   sida: "2"
   sammanhang: "Punkt 21 under rubriken Fakturering och betalning."
   amnen: [minimiavgift, sma-producenter]
   text: |-
     21. Förpackningsavgifter som understiger 500 SEK faktureras konsoliderat årsvis.
 
-- id: u07
+- id: s2d
   sida: "2"
   sammanhang: "Punkt 24 under rubriken Fakturering och betalning."
   amnen: [ovriga-avgifter]
   text: |-
     24. För avgifter som inte erlagts i rätt tid har NPA rätt att debitera dröjsmålsränta enligt gällande räntelag.
 
-- id: u08
+- id: s3
   sida: "3"
   sammanhang: "Punkt 31, i avsnittet Förtida upphörande."
   amnen: [avtalstid, avgiftsandringar]

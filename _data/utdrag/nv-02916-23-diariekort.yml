@@ -1,4 +1,4 @@
-- id: u01
+- id: s1-3
   sida: "1–3"
   sammanhang: "Utskrift ur Naturvårdsverkets e-arkiv den 21 juli 2026, ärendets egenskaper. Uppgifterna står under varandra på utskriften, rubrik över värde."
   amnen: [handlaggning, provning-och-tillsyn]
@@ -51,7 +51,7 @@
     - ["ÄNDRAD DATUM", ""]
   anmarkning: "Fält utan värde är tomma på utskriften. Återgivet efter sidbilden: pdf-filens textlager är maskinläst och tappar på flera ställen å, ä och ö."
 
-- id: u02
+- id: s3-4
   sida: "3–4"
   sammanhang: "Samma utskrift: förteckningen över handlingarna i ärendet, som står utan egen rubrik direkt efter fältet ”ÄNDRAD DATUM”."
   amnen: [handlaggning, provning-och-tillsyn]

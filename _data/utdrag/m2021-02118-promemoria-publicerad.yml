@@ -1,21 +1,21 @@
 # Extracts from promemoria M2021/02118, En förbättrad förpackningsinsamling – nya roller för kommuner och producenter,
 # from the PDF published on regeringen.se. Verbatim; line-break hyphens rejoined, page numbers dropped. `sida` is the printed page.
 
-- id: u06
+- id: s28
   sida: "28"
   sammanhang: "Förslaget till förordning om producentansvar för förpackningar, 5 kap. 2 §."
   amnen: [avgiftssattning]
   text: |-
     2 § En producentansvarsorganisation för förpackningar får inte dela ut vinst till ägarna.
 
-- id: u07
+- id: s28b
   sida: "28"
   sammanhang: "Förslaget till förordning, 5 kap. 5 §, under rubriken Likabehandling av producenter."
   amnen: [likabehandling]
   text: |-
     5 § En producentansvarsorganisation ska ge producenter oavsett storlek och ursprung möjlighet att uppfylla kravet i 4 kap. 1 och 2 §§ utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde enligt 3 eller 4 §.
 
-- id: u08
+- id: s28c
   sida: "28"
   sammanhang: "Förslaget till förordning, 5 kap. 6 §, under rubriken Ersättning från producenter till en producentansvarsorganisation."
   amnen: [avgiftssattning, avgift-per-kg, differentiering]
@@ -23,77 +23,77 @@
     6 § Vid beräkningen av den ersättning som en producentansvarsorganisation tar ut från en enskild producent (förpackningsavgifter) ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden. Hänsyn ska också tas till bland annat förpackningarnas 1. återanvändbarhet, 2. materialåtervinningsbarhet, och 3. innehåll av återvunnet material.
   anmarkning: "Första stycket har i stort sett samma lydelse som 5 kap. 6 § i den beslutade förordningen (2022:1274)."
 
-- id: u09
+- id: s29
   sida: "29"
   sammanhang: "Förslaget till förordning, 5 kap. 9 §."
   amnen: [publicering]
   text: |-
     9 § En producentansvarsorganisation ska på sin webbplats tillgängliggöra information om 1. vem eller vilka som är producentansvarsorganisationens ägare, 2. vilka producenter som har anlitat producentansvarsorganisationen, 3. hur den ersättning som producenterna ska betala till producentansvarsorganisationen beräknas, per såld förpackning eller per kilogram förpackningar som släpps ut på marknaden, 4. på vilka grunder producentansvarsorganisationen väljer att anlita aktörer för att hantera avfall, och 5. hur insamlingssystemets verksamhet bidrar till att nå materialåtervinningsmålen och målen om minskad nedskräpning i 2 kap.
 
-- id: u10
+- id: s29b
   sida: "29"
   sammanhang: "Förslaget till förordning, 5 kap. 10 §."
   amnen: [avgiftssattning]
   text: |-
     10 § En producentansvarsorganisation ska ha rutiner för intern kontroll för att säkerställa 1. att den ersättning som tas ut av producenterna uppfyller de krav som anges i 6 § och de föreskrifter som har meddelats med stöd av 28 §, 2. kvaliteten på de uppgifter som ska samlas in och rapporteras till Naturvårdsverket enligt 10 kap. 6 § och 3. att kraven i Europaparlamentets och rådets förordning (EG) nr 1013/2006 av den 14 juni 2006 om transport av avfall uppfylls.
 
-- id: u11
+- id: s32
   sida: "32"
   sammanhang: "Förslaget till förordning, 5 kap. 28 §."
   amnen: [avgiftssattning, differentiering]
   text: |-
     28 § Naturvårdsverket får meddela föreskrifter om kriterier för hur den ersättning som avses i 6 § ska bestämmas.
 
-- id: u12
+- id: s40
   sida: "40"
   sammanhang: "Förslaget till förordning, 9 kap. 1 §, om avgifter som en producentansvarsorganisation betalar."
   amnen: [statliga-avgifter, arsavgift]
   text: |-
     1 § En producentansvarsorganisation för förpackningar ska betala avgifter för att finansiera 1. den verksamhet som kommunerna bedriver enligt 6 kap., och 2. Naturvårdsverkets verksamhet enligt denna förordning, utom den del som avser prövning enligt 5 kap. och tillsyn som avses i 11 kap. 1 §, Avgifter för kommunernas verksamhet tas ut som en producentavgift och avgifter för Naturvårdsverkets verksamhet som en årsavgift.
 
-- id: u13
+- id: s40b
   sida: "40"
   sammanhang: "Förslaget till förordning, 9 kap. 4 §."
   amnen: [statliga-avgifter, arsavgift]
   text: |-
     4 § Årsavgiftens storlek ska bestämmas genom att beloppet 2,5 miljoner kronor fördelas mellan producentansvarsorganisationerna. Beloppet ska fördelas utifrån ett medelvärde av producentansvarsorganisationernas marknadsandelar enligt 8 kap. 2 § andra stycket under året.
 
-- id: u14
+- id: s42
   sida: "42"
   sammanhang: "Förslaget till förordning, 9 kap. 17 §."
   amnen: [statliga-avgifter]
   text: |-
     17 § Om det inte finns någon godkänd producentansvarsorganisation ska i stället producenterna betala producentavgifter och årsavgifter. Kommunernas kostnader ska då även omfatta behandlingen och materialåtervinningen av förpackningsavfallet. Kostnaderna ska fördelas mellan producenterna utifrån deras respektive marknadsandel av alla förpackningar som släppts ut på marknaden.
 
-- id: u15
+- id: s43
   sida: "43"
   sammanhang: "Förslaget till förordning, 10 kap. 2 §."
   amnen: [sma-producenter]
   text: |-
     2 § En producent som årligen släpper ut mindre än 1 000 kilogram förpackningar på den svenska marknaden behöver inte rapportera in uppgifter till Naturvårdsverket enligt 1 §. Undantaget från rapporteringsplikten gäller inte förpackningar som omfattas av avgiftsskyldigheten enligt 8 § förordningen (2021:1002) om nedskräpningsavgifter.
 
-- id: u16
+- id: s97
   sida: "97"
   sammanhang: "Beskrivning av dåvarande förhållanden, avsnitt 7.9, om FTI:s avgifter."
   amnen: [avgift-per-kg, avgiftssattning]
   text: |-
     FTI:s förpackningsavgifter skiljer sig markant mellan verksamhetsförpackningar och service- respektive konsumentförpackningar, då den förstnämnda inte inkluderar någon avgift för behandling av avfallet. För verksamhetsförpackningar av plast är avgiften 3 öre per kg medan den för service- respektive hushållsförpackningar varierar mellan 5,52 och 8,56 kronor per kg. Avgifterna för serviceförpackningar (t.ex. matlådor som fylls på en lunchrestaurang, pizzakartonger) är beräknade utifrån ett antagande att 90 procent av förpackningarna hamnar i insamlingssystemet för hushåll medan resterande del hamnar i systemet för verksamheter.
 
-- id: u17
+- id: s100
   sida: "100"
   sammanhang: "Beskrivning av dåvarande förhållanden, avsnitt 7.10, om retursystemet."
   amnen: [avgiftssattning]
   text: |-
     Typiskt tar Returpack in avgifter från anslutna företags petflaskor på 250–300 miljoner kronor per år. Hanteringsersättningar till handeln uppgår till cirka 500 miljoner kronor och kostnaderna för insamling och transport till återvinningsanläggningen i Norrköping cirka 200 miljoner kronor. Aluminiumburkar är mer värda än petflaskor och har periodvis genererat goda inkomster. Återvinning av petflaskor har alltid varit en förlustaffär, som måste finansieras via en administrativ avgift som tas ut av de producenter och importörer som är anslutna till pantsystemet. Även den pant som inte har betalats ut till kunder blir en intäkt, som hjälper till att finansiera verksamheten. Utan denna intäkt skulle avgifterna för de deltagande företagen vara större.
 
-- id: u18
+- id: s102
   sida: "102"
   sammanhang: "Beskrivning av dåvarande förhållanden, avsnitt 7.10, om Jordbruksverkets avgift för retursystemet."
   amnen: [statliga-avgifter, sma-producenter]
   text: |-
     Jordbruksverket utövar tillsyn över att bestämmelserna i retursystemsförordningen följs och tar i det syftet ut en anslutningsavgift av varje producent på 10 000 kronor. Avgiften upplevs som orättvis av de mindre producenterna. Jordbruksverket har därför föreslagit att anslutningsavgifterna i stället ska differentieras till mellan 2 000 och 40 000 kronor beroende på antalet anslutna flaskor och burkar (Jordbruksverkets skrivelse med ändringsförslag avseende retursystemet för flaskor och burkar, M2015/03109). Anslutna företag är också enligt Returpacks anslutningsvillkor skyldiga att erlägga ett säkerhetsbelopp till Returpack motsvarande tre månaders försäljning.
 
-- id: u19
+- id: s109
   sida: "109"
   sammanhang: "Beskrivning av dåvarande förhållanden, avsnitt 7.14, om fördelningen av insamlingskostnader mellan materialslag."
   amnen: [avgiftssattning]
@@ -101,42 +101,42 @@
     FTI och Svenska Metallkretsen har uppmärksammat Miljödepartementet på hur metallförpackningarnas förpackningsavgifter kan påverkas av en utbyggd fastighetsnära insamling i allmänhet och av insamling via 4-fackssystem vid småhus i synnerhet. Den modell för fördelning av kostnaden för insamling som är framförhandlad mellan de fyra materialbolagen bygger på principen att kostnaden bör fördelas lika mellan de fyra materialslagen. (Insamlingskostnaden drivs av att ett fack blir fullt och att ett fack blir fullt beror enbart på tilldelad volym). Samtidigt är det stor skillnad mellan olika materialslag gällande hur stora volymer som sätts på marknaden i produkter riktade till hushållen. År 2020 rörde det sig om närmare 200 000 ton pappersförpackningar och 115 000 ton plastförpackningar, att jämföra med 17 000 ton metallförpackningar. Således blir 4-fackssystemets påverkan på respektive materialslags förpackningsavgifter högst varierande (FTI, ”Metallförpackningar”, presentation, maj 2021).
   anmarkning: "Ett bindestreck vid radbrytning har behållits där ordet skrivs med bindestreck på andra ställen i promemorian."
 
-- id: u20
+- id: s109b
   sida: "109"
   sammanhang: "Avsnitt 7.14, fortsättning."
   amnen: [avgift-per-kg, avgiftsandringar]
   text: |-
     De ökande kostnaderna som en utbyggnad av den fastighetsnära insamlingen medför kommer att behöva finansieras av höjda förpackningsavgifter. Metallförpackningar används i stor utsträckning till varor med låg enhetskostnad, vilket gör att förpackningsavgiften utgör en inte oväsentlig del av varans pris. Ett exempel på en sådan vara är krossade tomater, som kan kosta cirka 5 kronor och där förpackningsavgiften blir 21 öre, motsvarande cirka 4 procent. (Förpackningsavgift stålplåt - hushåll 4,20 kronor per kilogram; konservburk 50 gram).
 
-- id: u21
+- id: s114
   sida: "114"
   sammanhang: "Utblick, avsnitt 8.1 Belgien."
   amnen: [avgift-per-kg, sma-producenter]
   text: |-
     FostPlus tar in avgifter från producenterna baserat på materialslag och mängder förpackningar satta på marknaden. Producenter har en skyldighet att ansluta sig till en producentansvarsorganisation om de sätter ut mer än 300 kg emballage årligen.
 
-- id: u22
+- id: s114-115
   sida: "114–115"
   sammanhang: "Utblick, avsnitt 8.1 Belgien, om förpackningskommissionen."
   amnen: [sma-producenter, provning-och-tillsyn]
   text: |-
     Förpackningskommissionens roll består bland annat i att bevaka att industrin tar sitt ansvar och att bevaka medborgarnas intressen. Till exempel är det viktigt att inte bara godkänna insamlingssystemen utifrån de ackrediterade organisationernas förslag utan också att kräva förbättringar eller utvidgning när så är nödvändigt. Kommissionen bevakar också att alla avgifter är korrekta och rättvisa, särskilt för de mindre företagen. Vidare granskar kommissionen att de data som rapporteras in är korrekta samt utövar tillsyn för att identifiera och sanktionera friåkare.
 
-- id: u23
+- id: s118
   sida: "118"
   sammanhang: "Avsnitt 8.6 Utvärderingar av konkurrens mellan producentansvarsorganisationer, med hänvisning till OECD 2016."
   amnen: [avgiftssattning]
   text: |-
     Huvudargumenten till förmån för att tillåta vinstdrivande producentansvarsorganisationerna är att vinstincitamentet förväntas driva organisationerna att vara effektiva. Om systemet för utökat producentansvar är ordentligt strukturerat kommer samhällsmål att uppnås på ett mer kostnadseffektivt sätt. Således är argumenten för vinstdrivande organisationer sammanflätade med de argument som allmänt gäller till stöd för konkurrens. Till exempel kan icke-vinstdrivande organisationer tillåta höga administrativa kostnader eller höga löner, en företeelse som är i vart fall är mer ovanlig hos vinstdrivande organisationer på grund av press från aktieägarna. Andra argumenterar emellertid att producenternas ägande av organisationerna eller en noggrann övervakning av producentansvarsorganisationernas finanser och agerande kan åstadkomma effektivitet. Konkurrens mellan organisationerna oberoende av deras legala status, kan också reducera oönskade effekter (OECD, ”Extended Producer Responsibility. Updated Guidance for Efficient Waste Management”, 2016).
 
-- id: u24
+- id: s118-119
   sida: "118–119"
   sammanhang: "Avsnitt 8.6, fortsättning."
   amnen: [avgiftssattning]
   text: |-
     En särskild drivkraft för framväxten av konkurrerande producentansvarsorganisationer, som ofta är vinstdrivande, har varit producenternas oro över vad som uppfattas som alltför stora finansiella överskott hos producentansvarsorganisationerna. Uppgifter från t.ex. European Portable Battery Association visade att i slutet av 1990-talet ackumulerade vissa organisationer finansiella överskott med 15–65 procent av intäkterna. I ett annat fall erhöll vissa producentansvarsorganisationer som ansvarar för elektrisk och elektronisk utrustning i EU avgifter baserade på mängden försäljning av ny utrustning, medan de inte spenderade motsvarande belopp på hanteringen av de mindre kvantiteter utrustning som lämnades som avfall, vilket ledde till stora reserver. Vissa producenter såg storleken på överskotten som obefogade och arbetade för att införa konkurrerande producentansvarsorganisationer som ett sätt att utöva prispress på de avgifter som producenterna betala till organisationerna.
 
-- id: u25
+- id: s119
   sida: "119"
   sammanhang: "Avsnitt 8.6, fortsättning, om ett manifest från en grupp producentansvarsorganisationer 2013."
   amnen: [likabehandling, sma-producenter]
@@ -151,21 +151,21 @@
 
     • Icke-vinstdrivande arbete i en producentansvarsorganisations verksamhet (som utbildning, förebyggande arbete, investeringar) är enklare att driva igenom i avsaknad av vinstintresse eftersom dessa aktiviteter kan vara kostsamma.
 
-- id: u26
+- id: s158
   sida: "158"
   sammanhang: "Skälen för förslaget i avsnitt 9.8 om att en producent ska anlita en producentansvarsorganisation."
   amnen: [avgiftssattning]
   text: |-
     En producentansvarsorganisation tar ut en ersättning, s.k. förpackningsavgift, för avfallshanteringen av de producenter som anlitar organisationen. Det är på det sättet som producenterna tar ekonomiskt ansvar för avfallshanteringen. Hanteringen av förpackningsavfallet blir då inte beroende av rådande materialpriser på råvarumarknaden utan det finns en garanti för täckning av kostnaderna för en miljömässigt godtagbar hantering även i de fall råvarupriser är negativa. Förslagen i denna promemoria innebär att det skulle kunna finnas flera producentansvarsorganisationer. Det är inte heller ovanligt att en producent producerar förpackningar som hör hemma i både den vanliga förpackningsinsamlingen och i retursystemet. En sådan producent behöver vara med i minst två producentansvarsorganisationer.
 
-- id: u27
+- id: s162
   sida: "162"
   sammanhang: "Promemorians överväganden om vinstdrivande producentansvarsorganisationer."
   amnen: [avgiftssattning]
   text: |-
     En icke vinstdrivande producentansvarsorganisations finansiella resultat ska över tiden vara noll. Detta betyder att organisationen anpassar förpackningsavgifterna till utvecklingen av kostnaderna för insamling och behandling. Om kostnaderna kan sänkas, t.ex. genom effektivisering, är det producentkollektivet som gynnas av det genom sänkta avgifter. En vinstdrivande producentansvarsorganisation behöver däremot över tiden generera ett överskott till sina aktieägare. Organisationen behöver därför se till att kostnaden för insamling och behandling är lägre än de förpackningsavgifter som tas in. Samtidigt konkurrerar den vinstdrivande producentansvarsorganisationen med andra producentansvarsorganisationer om producenternas intresse genom storleken på förpackningsavgiften. Syftet med en reglering om producentansvar är att kostnaderna ska minskas genom effektiviseringar som samtidigt är positiva, eller åtminstone neutrala, ur miljösynpunkt. Generellt gäller att en producentansvarsorganisation behöver se till att kostnaden för insamling och behandling täcks av de förpackningsavgifter som tas in. Utöver det så behöver en vinstdrivande producentansvarsorganisation generera ett överskott till sina aktieägare. Vid ett krav från ägarna att dela ut vinst kan det uppstå ett incitament att inte fullt ut ta sitt ansvar för insamlingen eller att välja en behandling som är sämre för miljön.
 
-- id: u28
+- id: s164
   sida: "164"
   sammanhang: "Promemorians återgivning av TMR:s synpunkter i aktörsdialogen."
   amnen: [likabehandling]
@@ -173,112 +173,112 @@
     När det särskilt gäller hur avgifter kan tas ut från producenter anser TMR att det självklart är så att ett företag som – likt FTI – har en dominerande ställning i konkurrenslagens mening inte får diskriminera mellan likvärdiga kunder (producenter) men att detta krav inte gäller ickedominerande företag. Vidare betyder enligt TMR inte likabehandling att alla företag måste betala samma avgift. Även likabehandling som uppfyller konkurrensrättsliga krav ger utrymme för att beakta volymskillnader, funktionsskillnader etc. så länge dessa skillnader på objektiva grunder medför olika kostnader för leverantören vid utförandet av tjänsten. Emligt TMR är ”pris efter prestation” den vägledande principen, inte ”one size fits all”, för att stimulera utveckling samt kostnads- och resurseffektivitet (TMR:s kommentar till dokumentet ”Avfall Sveriges och producenternas gemensamma uppfattningar 2021-04-21”, skrivelse till Miljödepartementet).
   anmarkning: "Stavningen ”Emligt” finns i källan."
 
-- id: u29
+- id: s166
   sida: "166"
   sammanhang: "Promemorians överväganden om krav på producenternas ägande av en producentansvarsorganisation."
   amnen: [likabehandling, differentiering]
   text: |-
     Ett argument för ett krav på att producenterna ska äga en producentansvarsorganisation är att det kan motverka drivkrafter inom producentansvarsorganisationer att, t.ex., korssubventionera sin konkurrenskraft för att stärka denna för vissa förpackningsslag. Avfallsdirektivets minimikrav innebär emellertid att systemen ska behandla alla producenter lika, oavsett deras storlek eller ursprung. Systemen ska även anpassa de ekonomiska bidragen med hänsyn till produkternas återanvändbarhet, materialåtervinningsbarhet m.m. genom att tillämpa en livscykelstrategi (se avsnitt 9.9.4) samt ska offentliggöra information om de ekonomiska bidrag (förpackningsavgifter) som betalas av produkters producenter (se avsnitt 9.9.7). Dessa krav bör tillsammans motverka nämnda drivkrafter.
 
-- id: u30
+- id: s168
   sida: "168"
   sammanhang: "Skälen för förslaget i avsnitt 9.9.3 om likabehandling av producenter."
   amnen: [likabehandling, sma-producenter]
   text: |-
     Skälen för förslaget: Enligt avfallsdirektivet ska medlemsstaterna säkerställa likabehandling av produkters producenter oavsett deras ursprung eller storlek utan att lägga en oproportionerlig regelbörda på producenter av små mängder produkter (artikel 8a.1 d).
 
-- id: u31
+- id: s168-169
   sida: "168–169"
   sammanhang: "Förslaget i avsnitt 9.9.4 Beräkning av förpackningsavgifterna."
   amnen: [avgiftssattning, avgift-per-kg, differentiering]
   text: |-
     Förslag: En producentansvarsorganisation ska vid beräkningen av den ersättning som en enskild producent ska betala till organisationen ta hänsyn till vikten på de förpackningar som producenten släpper ut eller tillhandahåller på den svenska marknaden. Hänsyn ska också tas till bland annat förpackningarnas återanvändbarhet, materialåtervinningsbarhet och innehåll av återvunnet material. Naturvårdsverket ska få meddela föreskrifter om kriterier för hur ersättningen ska bestämmas.
 
-- id: u32
+- id: s169
   sida: "169"
   sammanhang: "Skälen för förslaget i avsnitt 9.9.4."
   amnen: [avgiftssattning, likabehandling, avgift-per-kg]
   text: |-
     Skälen för förslaget: I principen om likabehandling ligger att ersättning som enskilda producenter ska betala till en producentansvarsorganisation (förpackningsavgifter) ska spegla principen om att förorenaren betalar. En producent som släpper ut färre produkter på marknaden bör därför betala en mindre andel av kostnaderna. En bestämmelse som innebär att en producentansvarsorganisation ska ta hänsyn till mängden produkter som producenten släpper ut på den svenska marknaden bör därför införas i förordningen.
 
-- id: u33
+- id: s169b
   sida: "169"
   sammanhang: "Skälen i avsnitt 9.9.4, fortsättning, om kommissionens utkast till vägledning."
   amnen: [avgiftssattning, differentiering]
   text: |-
     Av utkastet till vägledning framgår att vissa kostnader för producentansvarsorganisationen ingår i det som kommissionen kallar för ”base fee”, på svenska en grundavgift. En möjlig tolkning är att kommissionen i grundavgiften inkluderar samtliga kostnader för att utföra det uppdrag som organisationen har från producenterna förutom kostnaderna för behandling av avfallet. Grundavgiften ska sättas på ett kostnadseffektivt sätt men i övrigt avgör producentansvarsorganisationen själv grunderna för beräkningen av denna del av avgiften.
 
-- id: u34
+- id: s170
   sida: "170"
   sammanhang: "Skälen i avsnitt 9.9.4, fortsättning, om Naturvårdsverkets föreskrifter."
   amnen: [differentiering]
   text: |-
     Med stöd av bemyndigandet i miljöbalken bör det i den nya förordningen införas en bestämmelse om att en producentansvarsorganisation när ersättningen bestäms ska ta hänsyn till bland annat förpackningarnas återanvändbarhet, materialåtervinningsbarhet och innehåll av återvunnet material. Vidare bör Naturvårdsverket få meddela föreskrifter om kriterier för hur ersättningen ska bestämmas. På så sätt kan Naturvårdsverket precisera de kriterier som anges i förordningen, men också besluta om ytterligare kriterier. Naturvårdsverket kan även ange på vilket sätt de uppräknade kriterierna i förordningen ska påverka avgiften. Vid utarbetandet av föreskrifter bör Naturvårdsverket beakta kommissionens kommande vägledning om minimikraven i avfallsdirektivet.
 
-- id: u35
+- id: s172
   sida: "172"
   sammanhang: "Skälen för förslaget i avsnitt 9.9.7 om offentliggörande av information."
   amnen: [publicering, likabehandling]
   text: |-
     Att offentliggöra dessa uppgifter bidrar till att skapa en transparens på marknaden. Producenterna kan t.ex. bilda sig en uppfattning om hur avgifterna som producenterna betalar till producentansvarsorganisationen beräknas och på så vis avgöra om de behandlas lika som andra producenter i detta avseende. För att information ska vara lättillgänglig bör den publiceras på en webbplats.
 
-- id: u36
+- id: s173
   sida: "173"
   sammanhang: "Skälen för förslaget i avsnitt 9.9.8 om rutiner för internkontroll."
   amnen: [avgiftssattning, differentiering]
   text: |-
     Direktivet kräver även att kontrollen ska säkerställa att producenten uppfyller de krav om kostnader för avfallshanteringen som anges i direktivet (artikel 8a.3 d i)). Om producenterna fullgör sina skyldigheter kollektivt innebär dessa krav att avgiften som en enskild producent ska betala till det kollektiva systemet differentieras om det är möjligt (artikel 8a.4 b, se vidare avsnitt 9.9.4). Rutinen för internkontroll bör därför även säkerställa att beräkningen av producenternas avgifter är i överensstämmelse med de krav som anges i förordningen och i Naturvårdsverket kommande föreskrifter.
 
-- id: u37
+- id: s187
   sida: "187"
   sammanhang: "Skälen för förslaget i avsnitt 9.11.2 om producentavgift och årsavgift till Naturvårdsverket."
   amnen: [statliga-avgifter, arsavgift]
   text: |-
     Årsavgiften till Naturvårdsverket bör täcka Naturvårdsverkets arbete som inte täcks av prövnings- och tillsynsavgiften (se avsnitt 9.10). Det handlar om arbete för beräkningar och beslut för att korrekta avgifter ska kunna krävas in och även det arbete som behövs för att tilldela kommunerna den ersättning de har rätt till. I befintliga liknande system i Europa betecknas denna uppgift som ”clearing-house”, dvs. en uppgift som avser att se över att det är rättvisa och konkurrensneutrala förhållanden mellan konkurrerande producentansvarsorganisationer. Denna uppgift går utöver tillsyn och behöver också finansieras av producenterna. Eftersom Naturvårdsverket ansvarar för de uppgifter som kommer att ligga till grund för fastställandet av underlaget för ersättningen till kommunerna är det en naturlig och kostnadseffektiv lösning att myndigheten också ansvarar för att besluta om både ersättningarnas och avgifternas storlek. När det gäller årsavgiften bör dock det totala beloppet framgå av förordningen. I denna del bör Naturvårdsverket således besluta om en fördelning av en redan fastlagd ersättning.
 
-- id: u38
+- id: s192
   sida: "192"
   sammanhang: "Skälen för förslaget i avsnitt 9.12 Rapportering."
   amnen: [sma-producenter]
   text: |-
     Rapporteringsbestämmelser i 2018 års förordning bör föras över till den nya förordningen. Enligt minimikraven för system för utökat producentansvar i avfallsdirektivet (artikel 8a.1 d,) ska medlemsstaterna säkerställa likabehandling av produkters producenter oavsett deras ursprung eller storlek, utan att lägga en oproportionerlig regelbörda på producenter, inbegripet små och medelstora företag, av små mängder produkter. Mot bakgrund av avfallsdirektivet bör det övervägas om det är möjligt och ändamålsenligt att införa en gräns för små producenter där de kan undantas från rapporteringskravet för att underlätta deras administrativa börda.
 
-- id: u39
+- id: s193
   sida: "193"
   sammanhang: "Skälen i avsnitt 9.12, fortsättning."
   amnen: [sma-producenter]
   text: |-
     Naturvårdsverket anser att gränsen bör ligga på under 1 000 kilogram för samtliga materialslag och att gränsen bör gälla för den totala mängden förpackningar som en enskild producent sätter på marknaden, oavsett material. Baserat på uppgifterna som erhållits från insamlingssystemen bedömer Naturvårdsverkets avfallsstatistikgrupp att en gräns på under 1 000 kilogram, enligt ovan, är rimlig. Gränsvärdet kommer medföra en minskad administrativ börda för uppgiftslämnarna utan att påverka tillförlitligheten i statistiken i för stor utsträckning.
 
-- id: u01
+- id: s195
   sida: "195"
   sammanhang: "Promemorians förslag i avsnitt 9.13.3, Små producenter ska slippa betala tillsynsavgift."
   amnen: [statliga-avgifter, sma-producenter]
   text: |-
     Förslag: Producenter som årligen släpper ut mindre än 1000 kilogram förpackningsmaterial på den svenska marknaden ska inte behöva betala tillsynsavgift. För dessa producenter ska det räcka med en anmälan till producentregistret. Lättnaden ska inte gälla för producenter av engångsplastprodukter. Tillsynsavgiften för producenter ska samtidigt höjas till 1 250 kronor per år.
 
-- id: u02
+- id: s195-196
   sida: "195–196"
   sammanhang: "Inledningen till skälen för förslaget i avsnitt 9.13.3."
   amnen: [sma-producenter, likabehandling]
   text: |-
     Skälen för förslaget: Enligt avfallsdirektivets allmänna minimikrav för system för utökat producentansvar, artikel 8a.1 d, ska medlemsstaterna säkerställa likabehandling av produkters producenter oavsett deras ursprung eller storlek, utan att lägga en oproportionerlig regelbörda på producenter, inbegripet små och medelstora företag, av små mängder produkter. Bestämmelserna bör, t.ex., motverka att producentansvarsorganisationer tar ut proportionerligt högre avgifter för små producenter jämfört med större.
 
-- id: u03
+- id: s196
   sida: "196"
   sammanhang: "Skälen, fortsättning: den dåvarande tillsynsavgiften på 500 kronor räknad per vara för en liten producent."
   amnen: [statliga-avgifter, sma-producenter]
   text: |-
     I det regelverk som gäller nu betalar alla producenter en tillsynsavgift på för närvarande 500 kronor. För små producenter av förpackade varor som sätter ut, t.ex., ett 50-tal förpackade varor årligen, innebär en tillsynsavgift på 500 kronor att varje vara belastas med cirka 10 kronor. I andra länder förekommer det att lagstiftningen drar en nedre gräns för ansvar vid en viss vikt. Till exempel innebär reglerna i Belgien att producentansvaret börjar gälla först när producenten överskrider över 300 kilogram förpackningar per år. I samband med framtagandet av förslagen i denna promemoria har det också kommit in synpunkter från ett antal biodlare, grönsaksodlare och saftproducenter om att mindre volymer av sådan produktion borde kunna undantas.
 
-- id: u04
+- id: s196b
   sida: "196"
   sammanhang: "Skälen, fortsättning: vad en viktgräns skulle innebära för små och övriga producenter."
   amnen: [statliga-avgifter, sma-producenter]
   text: |-
     Genom en viktgräns vid vilken en producent undantas från skyldigheter skulle det kunna förhindras att både avgifterna i sig och tidsåtgången för administration belastar de aktuella små företagen mer än större företag i proportion till deras omsättning. Kostnaderna för tillsyn som helhet och de undantagna producenternas förpackningar i synnerhet skjuts över på det övriga kollektivet. I stället får övriga producenter en något större börda.
 
-- id: u05
+- id: s196-197
   sida: "196–197"
   sammanhang: "Skälen, sista delen: varför avgiften föreslås höjas till 1 250 kronor."
   amnen: [statliga-avgifter, sma-producenter]
@@ -286,63 +286,63 @@
     I engångsplastpromemorian ingick ett förslag att höja nuvarande tillsynsavgift från 500 kronor till 1 000 kronor. I och med att ett undantag införs för små producenter är det rimligt att justera upp det beloppet till 1 250 kronor för att säkerställa att Naturvårdsverket täcker sina totala kostnader för tillsynen. Det är samtidigt brukligt att differentiera tillsynsavgifter utifrån företagens storlek, vilken ofta står i någorlunda proportion till tillsynsbehovet. För tillsyn av producenter inom retursystemet har Jordbruksverket därför föreslagit en differentiering i sex olika kategorier där avgiften varierar, beroende på antalet flaskor och burkar som släpps ut på marknaden, mellan 2 000 kronor och 40 000 kronor (se avsnitt 9.13.4). Naturvårdsverket bör därför se över nuvarande tillsynsavgifter i beaktande av avgifterna för retursystem och återkomma till regeringen med ett förslag. Naturvårdsverket har samtidigt anledning att ge högsta prioritet åt att utveckla föreskrifter, vägledning och förfaranden som är oundgängliga för genomförandet av denna promemorias förslag. Det är därför rimligt att en översyn av tillsynsavgifterna får ske om några år. För att underlätta för producenterna och minimera den administrativa bördan är det en fördel att gränsen för att undantas från att rapportera och betala tillsynsavgift är densamma.
   anmarkning: "Avgiften på 1 250 kronor och gränsen på 1 000 kilogram finns i dag i 7 kap. 8 s § förordningen (1998:940), införd genom förordning (2022:1302)."
 
-- id: u40
+- id: s199
   sida: "199"
   sammanhang: "Skälen för förslaget i avsnitt 9.14 om miljösanktionsavgifter."
   amnen: [statliga-avgifter, sma-producenter]
   text: |-
     En överträdelse av denna bestämmelse, vilken är av väsentlig betydelse för fullgörandet av producentansvaret, bör leda till en miljösanktionsavgift. En lämplig nivå på avgiften är 30 000 kronor. Förpackningsproducenternas storlek varierar mycket. En sanktionsavgift på 30 000 kr kan tyckas liten för en stor producent. För de riktigt stora företagen kan det därför vara lämpligt att också använda möjligheten att meddela förelägganden vid vite för att åstadkomma rättelse. Miljösanktionsavgifter avser alltid förfluten tid och en överträdelse som redan har hänt medan ett vitesföreläggande syftar till att få till stånd en förbättring för framtiden.
 
-- id: u41
+- id: s213
   sida: "213"
   sammanhang: "Konsekvensanalysen, avsnitt 11.5.2."
   amnen: [avgiftssattning]
   text: |-
     Avsikten med förslagen i denna promemoria i sin helhet är bl.a. att tillsynen och överblickbarheten över producentansvaret ska förbättras. Tillsammans med kravet på att producenter ska registrera sig hos Naturvårdsverket, vilket började gälla 1 januari 2021, bör förslaget leda till att fler producenter kommer med och betalar för insamlingen. När kostnaderna därmed kan fördelas på fler producenter leder det till att bördan för varje enskild producent minskar.
 
-- id: u42
+- id: s213b
   sida: "213"
   sammanhang: "Konsekvensanalysen, avsnitt 11.5.2, under rubriken Producentavgift, årsavgift och tillsynsavgift."
   amnen: [statliga-avgifter, arsavgift]
   text: |-
     Producentansvarsorganisationerna ska kvartalsvis betala en producentavgift till Naturvårdsverket för ersättning till kommunerna (se avsnitt 9.11.2) som motsvarar kommunernas kostnader för insamling och information. Naturvårdsverket ska enligt förslaget ta ut en årsavgift på 2,5 miljoner kr av producentansvarsorganisationerna gemensamt och en årlig tillsynsavgift på 270 000 kronor av respektive producentansvarsorganisation. Kostnaderna för dessa avgifter kommer producentansvarsorganisationerna i sin tur att föra vidare till sina anslutna producenter. Det bör i sammanhanget noteras att alternativa sätt att organisera en förbättrad insamling, t.ex. genom en statligt styrd upphandlingsmodell (se avsnitt 10) också skulle vara förenade med utökade, och sannolikt högre, administrativa kostnader.
 
-- id: u43
+- id: s214
   sida: "214"
   sammanhang: "Konsekvensanalysen, avsnitt 11.5.2, under rubriken Administrativa kostnader."
   amnen: [avgiftssattning, differentiering]
   text: |-
     Producentansvarsorganisationerna kommer även fortsatt att behöva debitera producenterna en förpackningsavgift. Producentansvarsorganisationerna behöver anpassa avgifterna till de kriterier för differentiering vilka tas fram av Naturvårdsverket (se avsnitt 9.9.4). Sammantaget bedöms de administrativa kostnaderna för producenter och producentansvarsorganisationers interna transaktioner öka jämfört med dagens situation.
 
-- id: u44
+- id: s216-217
   sida: "216–217"
   sammanhang: "Konsekvensanalysen, under rubriken Särskilda hänsyn till små företag."
   amnen: [sma-producenter, statliga-avgifter]
   text: |-
     Avfallsdirektivets minimikrav på utökade producentansvar, innebär bl.a. att medlemsstaterna ska säkerställa likabehandling av produkters producenter oavsett deras ursprung eller storlek. Förslaget innebär att producenter som årligen sätter ut förpackningar vars sammanlagda vikt underskrider 1 000 kg inte ska behöva rapportera in uppgifter till Naturvårdsverket. Dessa producenter ska också slippa att betala årlig tillsynsavgift, som för närvarande ligger på 500 kr men som föreslås höjas till 1 250 kr. Producenter av engångsplastprodukter och plastflaskor och metallburkar undantas från lättnaden. Enligt en preliminär och icke-kvalitetssäkrad analys av Naturvårdsverket skulle det kunna handla om 20−40 procent av de i dag registrerade producenterna som på detta sätt får en lättnad.
 
-- id: u45
+- id: s225
   sida: "225"
   sammanhang: "Konsekvensanalysen för verksamheter, avsnitt 11.6."
   amnen: [avgiftssattning]
   text: |-
     I dag tar producentansvarsorganisationerna en avgift på verksamhetsförpackningar som enbart motsvarar producentansvarsorganisationernas administrativa kostnader. Det är troligt att organisationerna kommer att höja avgifterna för att bära kostnaden för utbyggnad och drift av mottagningsstationer i landet.
 
-- id: u46
+- id: s230
   sida: "230"
   sammanhang: "Konsekvensanalysen, avsnitt 11.11.1, om retursystemet."
   amnen: [statliga-avgifter, sma-producenter]
   text: |-
     Förslaget att tillsynsavgiften bör differentieras utifrån producenternas volymer gör att avgiften blir mer rättvist för mindre producenter. Det bedöms nödvändigt för att möta minimikraven i EU avfallsdirektivs minimikrav om proportionerlig behandling av producenterna. I nuvarande lagstiftning ska företag betala en årlig avgift uppgående till 10 000 kr/kalenderår oavsett hur många burkar eller flaskor de säljer. För att öka flexibilitet i systemet samt att göra det mer ekonomiskt rättvist har Jordbruksverket föreslagit en differentierad avgift utifrån antalet behållare och år.
 
-- id: u47
+- id: s232
   sida: "232"
   sammanhang: "Konsekvensanalysen, avsnitt 11.12.3, om differentierade avgifter."
   amnen: [differentiering]
   text: |-
     Differentiering av avgifter ska ske genom en omfördelning av kostnaderna inom producentkollektivet. De totala kostnaderna för producenterna ska förbli oförändrade. Fastighetsägare, hushåll eller verksamheter kommer därför inte att indirekt bära några kostnader totalt sett, såsom är fallet för de ökade kostnaderna för insamling.
 
-- id: u48
+- id: s233
   sida: "233"
   sammanhang: "Konsekvensanalysen, avsnitt 11.13.1, om icke-vinstdrivande producentansvarsorganisationer."
   amnen: [avgiftssattning]
@@ -350,7 +350,7 @@
     Det är upp till medlemsländerna att, för respektive producentansvarssystem, avgöra om producentansvarsorganisationer ska vara icke-vinstdrivande (eng. ”non profit”) eller vinstdrivande (eng. ”profit”). Som framgår i avsnitt 8.6 är det vanligt förekommande i andra länder att staten påbjuder eller främjar icke vinstdrivande producentansvarsorganisationer. Utifrån de få studier i vilka man försökt jämföra vinstdrivande och icke-vinstdrivande system har det inte varit möjligt att se några skillnader i prestanda eller kostnader. Det saknas alltså vetenskapligt stöd för att det ena eller andra vägvalet presterar bättre än det andra.
   anmarkning: "Ett bindestreck vid radbrytning har behållits där ordet skrivs med bindestreck på andra ställen i promemorian."
 
-- id: u49
+- id: s233b
   sida: "233"
   sammanhang: "Konsekvensanalysen, avsnitt 11.13.2."
   amnen: [avgiftssattning]

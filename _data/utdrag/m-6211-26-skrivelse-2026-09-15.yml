@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Skrivelsens huvud."
   amnen: [handlaggning]
@@ -7,7 +7,7 @@
     Överklagat beslut: Naturvårdsverkets beslut den 3 juli 2026 i ärende NV-26-047294
   anmarkning: "Huvudet anger också mottagare, datum och klagandena, Heterodox AB (559424-1092) och Johan Edmund von der Burg, med personnummer, adress och telefonnummer. Personnummer, adress och telefonnummer återges inte."
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Inledningen, ”Angående producentfrågan och sakfrågan”."
   amnen: [handlaggning]
@@ -15,7 +15,7 @@
     Angående producentfrågan och sakfrågan
     Vid telefonsamtal den 11 september 2026 tog domstolens föredragande upp frågan om bolaget är producent. Vi sade också att vi inte begär att domstolen prövar avgifterna, varpå det upplystes att domstolen ibland måste ta ställning i sakfrågan för att kunna avgöra om ärendet ska återförvisas. Detta är vårt svar på båda punkterna. Vi ger in det på eget initiativ. Inga nya yrkanden. En bilaga, Z.
 
-- id: u03
+- id: s1-2
   sida: "1–2"
   sammanhang: "Avsnitt 1, ”Vad bolaget gör”."
   amnen: [sma-producenter, arsavgift, minimiavgift, avtalstid]
@@ -34,7 +34,7 @@
     Kostnaden är inte en engångsföreteelse. Den lägsta vi kan räkna fram är hos NPA: 2 500 kr per påbörjat kalenderår, och 3 000 kr om avtalet undertecknas som det presenteras. Avtalstiden löper till utgången av 2027. Oavsett det exakta beloppet står det klart att vid de mängder vi väntar oss utgör den del av avgiften som följer förpackningsmängden en bråkdel av summan.
     Betalar vi en gång finns i praktiken ingen väg tillbaka. Avgifterna tas ut enligt publicerade taxor som inte förhandlas, av organisationer som är godkända, och den prövning mot 5 kap. 5 och 6 §§ som anmälan begärde har inte gjorts. Det är i den meningen beslutet angår oss och har gått oss emot: det lämnar oss med en återkommande och oproportionerlig kostnad att betala varje år, utan att frågan vi ställde har prövats.
 
-- id: u04
+- id: s2-3
   sida: "2–3"
   sammanhang: "Avsnitt 2, ”Två upplysningar om bilaga M”."
   amnen: [sma-producenter, avgift-per-kg]
@@ -48,7 +48,7 @@
     Vi tar inte ställning till om det svaret är riktigt. Det avgörande är att det är det svar en liten köpare får när han frågar, och att han varken har anledning eller möjlighet att ifrågasätta det. Han får beskedet att han själv ska ansluta sig, betala och rapportera, och han rättar sig efter det.
     Ett litet företag möts alltså i dag av kravet att självt ansluta sig och redovisa för att avgiften ska bli betald — den situation bilaga M beskriver.
 
-- id: u05
+- id: s3
   sida: "3"
   sammanhang: "Avsnitt 3, ”Saken är vår, och vi har drivit den mer än en gång”."
   amnen: [handlaggning, provning-och-tillsyn]
@@ -59,7 +59,7 @@
     Om Plaståtervinning i Wermland AB eller deras ansökan säger vi ingenting. Den prövningen är Naturvårdsverkets sak och vi har ingen invändning mot bolaget, bara mot den avgiftsstruktur ansökan bygger på.
     Vi nämner det av ett skäl. Det är inte ett allmänt intresse vi driver, utan en fråga vi har lagt egen tid på att få prövad två gånger, i två forum, varav ett där vi inte är part. Vi gör det därför att vi själva kommer att betala de avgifter frågan gäller. Handlingarna ges inte in här, men kan ges in om domstolen vill ta del av dem.
 
-- id: u06
+- id: s3-4
   sida: "3–4"
   sammanhang: "Avsnitt 4, ”Om domstolen tar ställning i sakfrågan”."
   amnen: [handlaggning, arsavgift, minimiavgift]
@@ -72,7 +72,7 @@
     Frågan kommer sannolikt tillbaka. Vår skrivelse om den pågående ansökan kommer enligt besked från Naturvårdsverket den 11 september 2026 inte att ingå i underlaget för prövningen i NV-26-022147, och Naturvårdsverket har bekräftat att det inte finns någon hänvisning till NV-26-084512 därifrån. Båda ärendena har samma handläggare, och i vilken ordning de behandlas vet vi inte. Vi pekar bara på följden: ansökan gäller en organisation vars avgiftsstruktur liknar de nu godkändas, och den kan komma att prövas utan att vår fråga om just den strukturen beaktas. Sker det står frågan oprövad efter ännu ett godkännande.
     Vi hemställer därför att domstolen, om den överväger att avgöra någon av dessa frågor till vår nackdel, bereder oss tillfälle att yttra oss innan det sker. Något mer begär vi inte, och yrkandena i överklagandet är oförändrade.
 
-- id: u07
+- id: s4
   sida: "4"
   sammanhang: "Bilageförteckningen efter underskriften."
   amnen: [handlaggning]

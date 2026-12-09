@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Dagboksbladets huvud, utskrivet den 18 november 2026. Uppgifterna står i kolumner i handlingen och är här ställda under varandra."
   amnen: [handlaggning]
@@ -17,7 +17,7 @@
     - ["Akten bevaras:", ""]
   anmarkning: "Under rubriken ”Avgöranden i målet” finns bara kolumnrubrikerna; målet var inte avgjort."
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Aktörerna i målet."
   amnen: [handlaggning]
@@ -29,7 +29,7 @@
     - ["2", Johan Edmund von der Burg, Klagande]
     - ["3", "Naturvårdsverket, NV", Motpart]
 
-- id: u03
+- id: s1-3
   sida: "1–3"
   sammanhang: "Händelserna i målet. Kolumnen ”Samband” anger (E) på varje rad, som enligt dagboksbladet betyder elektroniskt inkommen handling."
   amnen: [handlaggning]

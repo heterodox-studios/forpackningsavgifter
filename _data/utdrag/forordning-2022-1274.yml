@@ -1,7 +1,7 @@
 # Extracts from förordning (2022:1274), in the wording given by `lydelse` in sources.yml.
 # Verbatim text; line breaks inside a paragraph are not part of the source.
 
-- id: u10
+- id: 1-kap-1
   sida: "1 kap. 1 §"
   sammanhang: "Bestämmelsen om förordningens innehåll och syfte."
   amnen: [avgiftssattning]
@@ -18,7 +18,7 @@
     5. nå materialåtervinningsmålen i 2 kap., och
     6. minska nedskräpningen.
 
-- id: u11
+- id: 1-kap-6-lydelse-fore-12-augusti
   sida: "1 kap. 6 § (lydelse före den 12 augusti 2026)"
   sammanhang: "Definitionen av producent, i den lydelse som gällde till den 12 augusti 2026."
   amnen: [sma-producenter]
@@ -30,14 +30,14 @@
     4. för in en förpackning till Sverige, eller
     5. från ett annat land än Sverige säljer en förpackning eller en förpackad vara till en slutlig användare i Sverige.
 
-- id: u12
+- id: 1-kap-6
   sida: "1 kap. 6 §"
   sammanhang: "Definitionen av producent och andra begrepp, i lydelsen från den 12 augusti 2026, som hänvisar till förordning (EU) 2025/40."
   amnen: [sma-producenter]
   text: |-
     Med förpackning, producent, system för återanvändning och systemansvarig avses i denna förordning detsamma som i förordning 2025/40. Förordning (2026:1462).
 
-- id: u13
+- id: 4-kap-1
   sida: "4 kap. 1 §"
   sammanhang: "Bestämmelsen om producentens skyldighet att anlita en producentansvarsorganisation."
   amnen: [sma-producenter, provning-och-tillsyn]
@@ -46,7 +46,7 @@
     Den producentansvarsorganisation som anlitas eller tillhandahålls ska vara godkänd av Naturvårdsverket i enlighet med 5 kap.
     Skyldigheten att anlita eller tillhandahålla en producentansvarsorganisation gäller även om producentens förpackning lämnas till ett marknadsdrivet system för materialåtervinning när den blir avfall. Förordning (2026:1462).
 
-- id: u17
+- id: 4-kap-5
   sida: "4 kap. 5 §"
   sammanhang: "Bestämmelsen om producentens anmälan till Naturvårdsverket."
   amnen: [handlaggning, sma-producenter]
@@ -57,14 +57,14 @@
     3. uppgift om på vilken grund producenten är producent enligt 1 kap. 6 §.
     Producenten ska snarast underrätta Naturvårdsverket om ändringar i fråga om de uppgifter som har lämnats.
 
-- id: u20
+- id: 5-kap-1
   sida: "5 kap. 1 §"
   sammanhang: "Bestämmelsen om en producentansvarsorganisations syfte."
   amnen: [avgiftssattning]
   text: |-
     En producentansvarsorganisation för förpackningar ska ha som syfte att förebygga och hantera förpackningsavfall.
 
-- id: u21
+- id: 5-kap-2
   sida: "5 kap. 2 §"
   sammanhang: "Bestämmelsen om en producentansvarsorganisations ansvarsområde."
   amnen: [avgiftssattning]
@@ -76,28 +76,28 @@
     3. finansiera det kommunala insamlingssystemet enligt 9 kap., och
     4. rapportera uppgifter enligt 11 kap. till Naturvårdsverket.
 
-- id: u01
+- id: 5-kap-4
   sida: "5 kap. 4 §"
   sammanhang: "Bestämmelsen om hur en producentansvarsorganisation får använda sina intäkter."
   amnen: [avgiftssattning]
   text: |-
     En producentansvarsorganisation får använda sina intäkter endast för verksamhet som har samband med organisationens skyldigheter enligt denna förordning eller annan författning eller för att göra en utbetalning till de producenter som har anlitat organisationen.
 
-- id: u02
+- id: 5-kap-5
   sida: "5 kap. 5 §"
   sammanhang: "Bestämmelsen under rubriken Likabehandling av producenter."
   amnen: [likabehandling, sma-producenter]
   text: |-
     En producentansvarsorganisation ska ge producenter oavsett storlek och ursprung möjlighet att uppfylla kravet i 4 kap. 1 § utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde enligt 2 eller 3 §.
 
-- id: u03
+- id: 5-kap-6
   sida: "5 kap. 6 §"
   sammanhang: "Bestämmelsen under rubriken Förpackningsavgifter."
   amnen: [avgift-per-kg, avgiftssattning, likabehandling]
   text: |-
     Vid beräkningen av den ersättning som en producentansvarsorganisation tar ut från en producent (förpackningsavgiften) ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden.
 
-- id: u04
+- id: 5-kap-7
   sida: "5 kap. 7 §"
   sammanhang: "Bestämmelsen om förpackningar som har fler än en producent."
   amnen: [avgift-per-kg]
@@ -106,7 +106,7 @@
 
     Första stycket gäller endast om producenterna har anlitat samma producentansvarsorganisation.
 
-- id: u05
+- id: 5-kap-11
   sida: "5 kap. 11 §"
   sammanhang: "Bestämmelsen om vilken information en producentansvarsorganisation ska göra tillgänglig på sin webbplats."
   amnen: [publicering, avgift-per-kg]
@@ -123,7 +123,7 @@
 
     5. hur producentansvarsorganisationens verksamhet bidrar till att nå materialåtervinningsmålen och målet för minskad nedskräpning i 2 kap.
 
-- id: u06
+- id: 5-kap-12
   sida: "5 kap. 12 §"
   sammanhang: "Bestämmelsen om rutiner för intern kontroll."
   amnen: [avgiftssattning, provning-och-tillsyn]
@@ -136,7 +136,7 @@
 
     3. att kraven i Europaparlamentets och rådets förordning (EU) 2024/1157 av den 11 april 2024 om transport av avfall, om ändring av förordningarna (EU) nr 1257/2013 och (EU) 2020/1056 och om upphävande av förordning (EG) nr 1013/2006 uppfylls. Förordning (2026:364).
 
-- id: u07
+- id: 5-kap-18
   sida: "5 kap. 18 §"
   sammanhang: "Bestämmelsen om vad en ansökan om godkännande ska innehålla."
   amnen: [provning-och-tillsyn]
@@ -151,7 +151,7 @@
 
     Ansökan ska vara inlämnad senast den 31 mars året innan verksamheten ska påbörjas.
 
-- id: u08
+- id: 5-kap-20
   sida: "5 kap. 20 §"
   sammanhang: "Bestämmelsen om när ett godkännande får ges."
   amnen: [provning-och-tillsyn]
@@ -166,7 +166,7 @@
 
     Ett godkännande får förenas med de villkor som behövs och ska begränsas till att avse viss tid, dock längst till tio år.
 
-- id: u25
+- id: 5-kap-23
   sida: "5 kap. 23 §"
   sammanhang: "Bestämmelsen om vad Naturvårdsverket ska informera om på sin webbplats."
   amnen: [publicering, provning-och-tillsyn]
@@ -177,7 +177,7 @@
     3. vilken märkning som används inom det system som avses i 2, och
     4. vilka dispenser som beviljats enligt 4 kap. 2 och 4 §§.
 
-- id: u26
+- id: 5-kap-26
   sida: "5 kap. 26 §"
   sammanhang: "Bestämmelsen om omprövning av villkor i ett godkännande."
   amnen: [provning-och-tillsyn]
@@ -185,14 +185,14 @@
     Naturvårdsverket får, på eget initiativ, ompröva ett villkor som ett godkännande är förenat med, om det behövs för att producentansvars-organisationen ska uppfylla kraven i denna förordning.
     Naturvårdsverket får även ompröva ett villkor om en producentansvarsorganisation har ansökt om det.
 
-- id: u27
+- id: 5-kap-27
   sida: "5 kap. 27 §"
   sammanhang: "Bestämmelsen om att Naturvårdsverket får återkalla ett godkännande."
   amnen: [provning-och-tillsyn]
   text: |-
     Naturvårdsverket får, på eget initiativ, återkalla ett beslut om att godkänna en producentansvarsorganisation, om organisationen inte uppfyller kraven i denna förordning och bristerna är av väsentlig betydelse.
 
-- id: u09
+- id: 5-kap-30
   sida: "5 kap. 30 §"
   sammanhang: "Bemyndigandet för Naturvårdsverket att meddela föreskrifter om förpackningsavgift."
   amnen: [differentiering, avgiftssattning]
@@ -207,14 +207,14 @@
 
     4. omständigheter utöver de som anges i 1-3 och som innebär att en förpacknings miljöpåverkan under dess livscykel beaktas.
 
-- id: u29
+- id: 8-kap-2
   sida: "8 kap. 2 §"
   sammanhang: "Bestämmelsen om vad som avses med förpackningar avsedda för privat bruk."
   amnen: [avgift-per-kg]
   text: |-
     Med förpackningar som är avsedda för privat bruk avses i detta kapitel förpackningar som normalt används av privatpersoner eller som är avsedda att användas av både privatpersoner och verksamheter.
 
-- id: u30
+- id: 8-kap-5
   sida: "8 kap. 5 §"
   sammanhang: "Bestämmelsen om hur den sammanvägda marknadsandelen fastställs."
   amnen: [statliga-avgifter]
@@ -224,7 +224,7 @@
     1. är avsedda för privat bruk, och
     2. inte är sådana som avses i 1.
 
-- id: u31
+- id: 10-kap-1
   sida: "10 kap. 1 §"
   sammanhang: "Bestämmelsen om de avgifter som en producentansvarsorganisation ska betala."
   amnen: [statliga-avgifter]
@@ -234,7 +234,7 @@
     2. Naturvårdsverkets verksamhet enligt denna förordning, utom den del som avser prövning enligt 5 kap. och tillsyn som avses i 12 kap. 1 §.
     Avgifter för kommunernas verksamhet tas ut som en producentavgift och avgifter för Naturvårdsverkets verksamhet som en årsavgift.
 
-- id: u32
+- id: 10-kap-2
   sida: "10 kap. 2 §"
   sammanhang: "Bestämmelsen om hur producentavgiftens storlek bestäms."
   amnen: [statliga-avgifter]
@@ -243,21 +243,21 @@
     Kostnaden för ersättningen för insamlingen ska fördelas mellan producentansvarsorganisationerna utifrån organisationernas marknadsandelar enligt 8 kap. 4 § andra stycket 1.
     Kostnaden för ersättningen för kommunens information enligt 6 kap. 16 § ska fördelas mellan producentansvarsorganisationerna utifrån organisationernas sammanvägda marknadsandelar enligt 8 kap. 5 § andra stycket 1.
 
-- id: u33
+- id: 10-kap-3
   sida: "10 kap. 3 §"
   sammanhang: "Bestämmelsen om årsavgiften till staten och hur den fördelas mellan producentansvarsorganisationerna."
   amnen: [statliga-avgifter, arsavgift]
   text: |-
     Årsavgift ska tas ut med sammanlagt 2,5 miljoner kronor, fördelat mellan producentansvarsorganisationerna utifrån deras sammanvägda marknadsandelar under året enligt 8 kap. 5 § andra stycket 1.
 
-- id: u34
+- id: 10-kap-14
   sida: "10 kap. 14 §"
   sammanhang: "Bestämmelsen om avgifter när det inte finns någon godkänd producentansvarsorganisation."
   amnen: [statliga-avgifter]
   text: |-
     Om det inte finns någon godkänd producentansvarsorganisation ska producenterna betala producentavgifter och årsavgifter.
 
-- id: u35
+- id: 10-kap-15
   sida: "10 kap. 15 §"
   sammanhang: "Bestämmelsen om hur Naturvårdsverket fördelar kostnaderna när det inte finns någon godkänd producentansvarsorganisation."
   amnen: [statliga-avgifter]
@@ -265,7 +265,7 @@
     Om det inte finns någon godkänd producentansvarsorganisation ska Naturvårdsverket fördela kostnaderna för kommunernas ersättning mellan producenterna utifrån deras marknadsandelar.
     En producents marknadsandel avser den andel förpackningar som en producent har tillhandahållit på marknaden i förhållande till den totala mängden förpackningar som har tillhandahållits på marknaden.
 
-- id: u36
+- id: 11-kap-1
   sida: "11 kap. 1 §"
   sammanhang: "Bestämmelsen om producentens årliga rapport till Naturvårdsverket."
   amnen: [handlaggning, sma-producenter]
@@ -292,7 +292,7 @@
     b) tillhandahålls som primära förpackningar för livsmedel som säljs i lösvikt.
     Uppgifterna som ska lämnas enligt första stycket 1 ska anges i vikt och specificeras i varje ingående förpackningsmaterial. Uppgifterna som ska lämnas enligt första stycket 1 e ska även anges i antal. Uppgifterna som ska lämnas enligt första stycket 2-4 ska specificeras i varje produktkategori. Förordning (2026:1462).
 
-- id: u37
+- id: 11-kap-5
   sida: "11 kap. 5 §"
   sammanhang: "Bestämmelsen om producentansvarsorganisationens årliga rapport till Naturvårdsverket."
   amnen: [handlaggning]
@@ -310,7 +310,7 @@
     b) för det digitala system för uppgifter om förpackningar och förpackningsavfall som avses i 13 §.
     Uppgifter om mängder enligt första stycket ska anges i vikt. Uppgifter enligt första stycket 2 a, b, d och e ska specificeras i fråga om hur mycket som har materialåtervunnits, återvunnits genom energiutvinning, återvunnits på annat sätt eller bortskaffats. Förordning (2022:1424).
 
-- id: u39
+- id: 11-kap-15
   sida: "11 kap. 15 §"
   sammanhang: "Bemyndigandet för Naturvårdsverket att meddela föreskrifter om undantag från rapporteringsplikten."
   amnen: [sma-producenter, handlaggning]

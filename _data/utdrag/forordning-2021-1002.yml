@@ -1,7 +1,7 @@
 # Extracts from förordning (2021:1002) om nedskräpningsavgifter, in the wording given by `lydelse` in sources.yml.
 # Verbatim text; line breaks inside a paragraph are not part of the source.
 
-- id: u01
+- id: paragraf-8
   sida: "8 §"
   sammanhang: "Vilka producenter som ska betala nedskräpningsavgifter."
   amnen: [statliga-avgifter]
@@ -22,7 +22,7 @@
 
     7. tunna plastbärkassar. Förordning (2025:56).
 
-- id: u02
+- id: paragraf-9
   sida: "9 §"
   sammanhang: "Nedskräpningsavgifternas två delar."
   amnen: [statliga-avgifter, arsavgift]
@@ -41,7 +41,7 @@
 
     2. från 2025 av producenter av de produkter som avses i 8 a § 3 och 4. Förordning (2025:56).
 
-- id: u03
+- id: paragraf-11
   sida: "11 §"
   sammanhang: "Vilka kostnader årsavgifterna ska täcka."
   amnen: [statliga-avgifter, arsavgift]
@@ -54,7 +54,7 @@
 
     3. att lämna information till konsumenter enligt 29 § förordningen (2021:996) om engångsprodukter.
 
-- id: u04
+- id: paragraf-12
   sida: "12 §"
   sammanhang: "Hur produktavgiftens storlek ska bestämmas."
   amnen: [statliga-avgifter, avgiftssattning]

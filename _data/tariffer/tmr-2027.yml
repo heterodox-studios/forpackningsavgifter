@@ -33,17 +33,17 @@ per_kg:
     ovrigt: 0.23
 source_id: tmr-prislista-2026-08
 utdrag:
-- u04
-- u05
+- s1d
+- s2
 fasta_avgifter: []
 minimiavgift:
   kr: 1000
   period: kvartal
-  utdrag: tmr-prislista-2026-08#u02
+  utdrag: tmr-prislista-2026-08#s1b
 adminavgifter:
 - namn: Dröjsmålsränta och förseningsavgift vid sen betalning
-  utdrag: tmr-prislista-2026-08#u03
+  utdrag: tmr-prislista-2026-08#s1c
 bindning:
   regel: tillsvidare
   uppsagningstid_manader: 6
-  utdrag: tmr-avtalsmall#u05
+  utdrag: tmr-avtalsmall#s4

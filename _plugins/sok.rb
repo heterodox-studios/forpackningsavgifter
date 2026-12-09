@@ -6,7 +6,7 @@
 # published there. Field names are short because the file is downloaded.
 #
 #   sources:  { s: url, t: title, p: publisher, d: date, a: ärende }
-#   extracts: { s: url with #uNN, t: source title, p: publisher, d: date,
+#   extracts: { s: url with #<extract id>, t: source title, p: publisher, d: date,
 #               a: ärende, st: place in the source, c: sammanhang,
 #               x: text, one line per paragraph as on the source page,
 #               n: anmärkning, am: [[ämne id, name]], tb: true if the extract

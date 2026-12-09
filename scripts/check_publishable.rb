@@ -521,7 +521,13 @@ end
 # listed source, says where in the source it sits, and carries known topics.
 # Its id is its permanent address (/referens/<source>/#<id>): once committed,
 # an id either stays or is listed in _data/utdrag-retired.yml, and a retired
-# id is never used again.
+# id is never used again. Ids are made from the extract's place in the
+# document (scripts/fulltext/slug.rb): 5-kap-6, artikel-46-5, s3, s3b. The
+# numbered ids used before 9 December 2026 (u01, u02 ...) were all replaced
+# at once, before the site was shared; the history rule below skips them,
+# and the form rule refuses them, so none can come back.
+UTDRAG_ID = /\A[a-z0-9]+(?:-[a-z0-9]+)*\z/
+GAMLA_ID  = /\Au\d+\z/
 LANK_STATUS = %w[ej-begard sekretess utelamnad].freeze
 MANADER = %w[januari februari mars april maj juni juli augusti september oktober november december].freeze
 amnen_ids = (data_file("amnen.yml") || []).map { |a| a["id"] }
@@ -540,8 +546,8 @@ Dir.glob(File.join(ROOT, "_data", "utdrag", "*.yml")).sort.each do |path|
   ids  = list.map { |u| u["id"].to_s }
   list.each_with_index do |u, i|
     id = u["id"].to_s
-    unless id.match?(/\Au\d{2,}\z/)
-      err "#{label}: extract #{i + 1} has id '#{id}', not of the form u01."
+    if !id.match?(UTDRAG_ID) || id.match?(GAMLA_ID)
+      err "#{label}: extract #{i + 1} has id '#{id}', not made from its place in the document (5-kap-6, s3; see scripts/fulltext/slug.rb)."
       next
     end
     %w[sida sammanhang text].each do |f|
@@ -642,7 +648,7 @@ if Dir.exist?(File.join(ROOT, ".git"))
 
     begin
       (YAML.safe_load(bodies[b], permitted_classes: [Date, Time]) || []).each do |u|
-        ever << "#{name}##{u['id']}" if u.is_a?(Hash)
+        ever << "#{name}##{u['id']}" if u.is_a?(Hash) && !u["id"].to_s.match?(GAMLA_ID)
       end
     rescue Psych::SyntaxError
       next

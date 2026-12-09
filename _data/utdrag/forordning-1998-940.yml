@@ -1,21 +1,21 @@
 # Extracts from förordning (1998:940), in the wording given by `lydelse` in sources.yml.
 # Verbatim text; line breaks inside a paragraph are not part of the source.
 
-- id: u01
+- id: 7-kap-8-p
   sida: "7 kap. 8 p §"
   sammanhang: "Avgiften för Naturvårdsverkets handläggning av en ansökan om godkännande."
   amnen: [statliga-avgifter, provning-och-tillsyn]
   text: |-
     Den som ansöker om att en producentansvarsorganisation ska godkännas enligt 5 kap. 20 § förordningen (2022:1274) om producentansvar för förpackningar ska betala en avgift till Naturvårdsverket med 225 000 kronor för verkets handläggning. Förordning (2022:1302).
 
-- id: u02
+- id: 7-kap-8-q
   sida: "7 kap. 8 q §"
   sammanhang: "Den årliga avgiften för tillsynen över en producentansvarsorganisation."
   amnen: [statliga-avgifter, provning-och-tillsyn]
   text: |-
     En producentansvarsorganisation för förpackningar som inte driver ett retursystem enligt förordningen (2022:1274) om producentansvar för förpackningar ska för varje kalenderår betala en avgift till Naturvårdsverket med 270 000 kronor för verkets tillsynsverksamhet. Förordning (2022:1302).
 
-- id: u04
+- id: 7-kap-8-r
   sida: "7 kap. 8 r §"
   sammanhang: "Bestämmelsen om den årliga tillsynsavgiften till Naturvårdsverket för producenter av plastflaskor och metallburkar i ett retursystem."
   amnen: [statliga-avgifter]
@@ -26,7 +26,7 @@
     3. med 30 000 kronor för 1 000 001-10 000 000 flaskor eller burkar, och
     4. med 40 000 kronor för fler än 10 000 000 flaskor eller burkar. Förordning (2022:1302).
 
-- id: u03
+- id: 7-kap-8-s
   sida: "7 kap. 8 s §"
   sammanhang: "Den årliga tillsynsavgiften för producenter."
   amnen: [statliga-avgifter, sma-producenter]

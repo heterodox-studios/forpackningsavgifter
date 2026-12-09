@@ -1,6 +1,6 @@
 # Extracts from TMR, BILAGA 2 PRISLISTA (2 s.), fr.o.m. 2027-01-01; bilaga till TMR:s avtalsmall, ingiven som bilaga R2 i mål M 6211-26.
 
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Inledningen under rubriken ”FÖRPACKNINGSAVGIFTER”."
   amnen: [avgift-per-kg, differentiering, avgiftssattning]
@@ -9,7 +9,7 @@
     Förpackningsavgifter för papper och plast är indelade efter hur återvinningsbar förpackningsmaterialet är. Ju lättare det är att återvinna förpackningsmaterialet desto lägre förpackningsavgift.
     TMResponsibility AB är en godkänd producentansvarsorganisation och får inte dela ut vinst.
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Avsnittet REDOVISNING/FAKTURERING."
   amnen: [minimiavgift, sma-producenter]
@@ -17,14 +17,14 @@
     Senast den 25:e i kalendermånaden efter utgången av respektive kvartal/månad ska Kunden till TMR rapportera den faktiska volymen förpackningar i kilo enligt nedan angivna kategorier som företaget tillfört den svenska marknaden under det gångna kvartalet/månaden. Redovisningen ska rapporteras i TMR:s portal, https://portal.tmr.se/
     TMR ska fakturera kunden förpackningsavgifter kvartalsvis/månatligt i efterskott baserat på erhållen redovisning. Minsta debitering per kvartal är 1000 kr.
 
-- id: u03
+- id: s1c
   sida: "1"
   sammanhang: "Avsnittet BETALNINGSVILLKOR."
   amnen: [ovriga-avgifter]
   text: |-
     Betalning ska ske inom 30 dagar från fakturadatum (förfallodag). Vid sen eller utebliven betalning förbehåller TMR sig rätten att debitera dröjsmålsränta och förseningsavgift enligt tillämplig lag.
 
-- id: u04
+- id: s1d
   sida: "1"
   sammanhang: "Tabellen för privat bruk under rubriken ”PRISLISTA FRÅN 1 JANUARI 2027”."
   amnen: [avgift-per-kg, differentiering]
@@ -45,7 +45,7 @@
     - ["Trä (inkl.kork) för engångsbruk", "14,50"]
     - ["Övrigt", "24,40"]
 
-- id: u05
+- id: s2
   sida: "2"
   sammanhang: "Tabellen för ej privat bruk på s. 2."
   amnen: [avgift-per-kg, differentiering]
@@ -69,7 +69,7 @@
     - ["Trä (inkl. kork) i retur/återanvändningssystem", "0,05"]
     - ["Övrigt", "0,23"]
 
-- id: u06
+- id: s2b
   sida: "2"
   sammanhang: "Stycket eller styckena under tabellen på s. 2."
   amnen: [avgiftssattning, avgiftsandringar, differentiering]

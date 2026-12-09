@@ -1,4 +1,4 @@
-- id: u01
+- id: s3
   sida: "3"
   sammanhang: "Enhetschefens svar den 11 september 2026."
   amnen: [provning-och-tillsyn, handlaggning]
@@ -6,9 +6,9 @@
     Hej Edmund,
     Nedan ser du svar på dina tre frågor nedan. Se våra svar i gult i ditt mail nedan.
     Vi har läst dina efterföljande synpunkter rörande tolkningen av 23 § förvaltningslagen i detta fall. Vi står fast vid vår bedömning av utredningsansvaret, se vårt tidigare mailsvar den 28 augusti.
-  relaterat: [u02]
+  relaterat: [s4]
 
-- id: u02
+- id: s4
   sida: "4"
   sammanhang: "Enhetschefens svar den 11 september 2026, inskrivna under Heterodox AB:s tre frågor av den 31 augusti. I e-posten är svaren markerade med gult."
   amnen: [provning-och-tillsyn, handlaggning]
@@ -19,4 +19,4 @@
     Nej.
     * Jag förstår att ni ännu inte kan säga vad eller när. Kan jag ändå räkna med att höra från er om NV-26-084512 innan ansökan i NV-26-022147 avgörs?
     Vi kan inte ge några besked i frågan om NV-26-084512 kommer att behandlas innan ansökan i NV-26-022147. I övrigt hänvisar vi till tidigare mailsvar till dig den 28 augusti, dvs hur och när vi kommer att hantera ärende NV-26-084512 kommer att kommuniceras med dig
-  relaterat: [u01]
+  relaterat: [s3]

@@ -1,7 +1,7 @@
 # Extracts from NPA, Instruktioner till dig som kund till Näringslivets Producentansvar, version 2.3, uppdaterad 2025-05-12 (18 s., med Gröna Punkten-instruktionerna som s. 13–18). Ingiven som bilaga Q i mål M 6211-26.
-# Sidorna 1–12 är bilder utan textlager; u01–u05 är maskinlästa och korrekturlästa mot sidbilden.
+# Sidorna 1–12 är bilder utan textlager; utdragen från s. 10–12 är maskinlästa och korrekturlästa mot sidbilden.
 
-- id: u01
+- id: s10
   sida: "10"
   sammanhang: "Avsnitt 3, Fakturering, första stycket."
   amnen: [arsavgift, avgift-per-kg]
@@ -9,7 +9,7 @@
     Alla företag betalar en årsavgift. Därtill kommer förpackningsavgifter baserade på redovisade kilo (kg). All fakturering sker i SEK. Lagstadgad mervärdesskatt tillkommer.
   anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
 
-- id: u02
+- id: s10b
   sida: "10"
   sammanhang: "Sista stycket i avsnitt 3.1, Fakturerings- och betalningsdatum."
   amnen: [minimiavgift, sma-producenter]
@@ -17,7 +17,7 @@
     Avgifter som understiger 500 SEK faktureras konsoliderat årsvis.
   anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
 
-- id: u03
+- id: s10c
   sida: "10"
   sammanhang: "Avsnitt 3.1.1 och 3.1.2."
   amnen: [ovriga-avgifter]
@@ -28,7 +28,7 @@
     För avgifter som inte erlagts i rätt tid har Näringslivets Producentansvar rätt att debitera dröjsmålsränta enligt gällande räntelag. Se vidare i allmänna villkor.
   anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
 
-- id: u04
+- id: s12
   sida: "12"
   sammanhang: "Inledningen till avsnitt 5.2, Gröna Punkten."
   amnen: [grona-punkten]
@@ -37,7 +37,7 @@
     Gröna Punkten är en internationell symbol som visar att förpackningsavgiften är betald i det land där förpackningen eller den förpackade varan säljs. I Sverige är det vi på Näringslivets Producentansvar som är licensgivare.
   anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
 
-- id: u05
+- id: s12b
   sida: "12"
   sammanhang: "Avsnitt 5.2.1, Regler för användning av Gröna Punkten, stycket om licensavgiften."
   amnen: [grona-punkten, arsavgift]
@@ -45,7 +45,7 @@
     För att få använda Gröna Punkten på dina förpackningar krävs att du som producent lyder under förpackningsförordningen, att du är ansluten till en godkänd producentansvarsorganisation samt betalar licensavgift för Gröna Punkten. Som ansluten kund till Näringslivets Producentansvar ingår licensavgiften för Gröna Punkten i årsavgiften som du betalar till oss. Du kan därmed använda symbolen utan ytterligare åtgärd.
   anmarkning: "Sidan är en bild utan textlager. Texten är maskinläst med teckenigenkänning och korrekturläst mot bilden."
 
-- id: u06
+- id: s15
   sida: "15"
   sammanhang: "Bilaga 5.2, Gröna Punkten-instruktionerna, § 3 Royalty. Den svenska kolumnen."
   amnen: [grona-punkten]

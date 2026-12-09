@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Diariekortets huvud, utskrivet den 5 oktober 2026. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
   amnen: [handlaggning]
@@ -19,7 +19,7 @@
     - ["Avslutat:", ""]
   anmarkning: "Fälten Avdelning, Enhet och Avslutat är tomma på diariekortet."
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
   amnen: [handlaggning]

@@ -2,35 +2,35 @@
 # Verbatim text, checked against the PDF's text layer. Paragraph breaks are not reproduced:
 # each extract is one run of text. sida is the page number printed in the document.
 
-- id: u01
+- id: s4
   sida: "4"
   sammanhang: "Avsnitt 1, Beskrivning av problemet och vad man vill uppnå: hur Naturvårdsverket återger avfallsdirektivets krav på likabehandling och differentiering."
   amnen: [likabehandling, sma-producenter, differentiering]
   text: |-
     Enligt principen om likabehandling ska produkters producenter behandlas lika oavsett ursprung eller storlek, utan att lägga en oproportionerlig regelbörda på producenter, inbegripet små och medelstora företag, av små mängder produkter (artikel 8a 1 d). De ekonomiska bidrag som en producent ska betala till en producentansvarsorganisation ska differentieras ”när så är möjligt” med avseende på, till exempel, förpackningarnas hållbarhet, reparerbarhet, återanvändbarhet och materialåtervinningsbarhet (artikel 8a.4 b).
 
-- id: u02
+- id: s5
   sida: "5"
   sammanhang: "Avsnitt 1: Naturvårdsverkets beskrivning av 5 kap. 6 och 30 §§ förordningen (2022:1274)."
   amnen: [avgift-per-kg, avgiftssattning]
   text: |-
     I den nya förpackningsförordningen finns bl.a. en bestämmelse (se 5 kap 6 §) som anger att vid beräkningen av den ersättning som en producentansvarsorganisation tar ut från en producent (den s.k. förpackningsavgiften), ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden. Naturvårdsverket får enligt ett bemyndigande i 5 kap. 30 § meddela föreskrifter om att en producentansvarsorganisation, när den bestämmer förpackningsavgiften, ska ta hänsyn till förpackningens återanvändbarhet (p 1), förpackningens materialåtervinningsbarhet (p 2), förpackningens innehåll av återvunnet material (p 3) eller omständigheter utöver de som anges i 1-3 och som innebär att en förpacknings miljöpåverkan under dess livscykel beaktas (p 4).
 
-- id: u03
+- id: s5b
   sida: "5"
   sammanhang: "Avsnitt 1: varför föreskrifterna inte får vara civilrättsliga, med hänvisning till regeringsformen och prop. 2020/21:198."
   amnen: [avgiftssattning, provning-och-tillsyn]
   text: |-
     Regeringsformen (RF) anger att föreskrifter som avser enskildas ekonomiska förhållanden inbördes ska meddelas genom lag (se 8 kap 2 § p.1 RF) samt att riksdagen inte kan bemyndiga regeringen att meddela sådana föreskrifter (se 8 kap. 3 § RF). De föreskrifter om differentierad ersättning som Naturvårdsverket har bemyndigande att ta fram får således inte vara civilrättsliga, d.v.s. avse enskildas ekonomiska förhållanden inbördes. Regeringen har särskilt uttalat sig om detta i proposition 2020/21:198 Producentansvar och straffansvar för nedskräpning (sid 40-41) och där anfört bl.a. att föreskrifterna istället bör vara näringsrättsliga genom att de reglerar producentansvarsorganisationens skyldigheter när det gäller hur ersättningen ska bestämmas. Föreskrifterna ska därmed inte kunna åberopas av en enskild gentemot en annan enskild och de ska inte kunna påverka t.ex. giltigheten av ett avtal mellan en producent och en producentansvarsorganisation. I stället bör det vara en tillsynsmyndighet som övervakar att bestämmelserna följs och som ingriper mot en producentansvarsorganisation som inte följer bestämmelserna.
 
-- id: u04
+- id: s6
   sida: "6"
   sammanhang: "Avsnitt 3, Avgränsningar."
   amnen: [avgiftssattning]
   text: |-
     Det finns grundläggande krav om kostnadstäckning och kostnadseffektivitet som följer av minimikraven i avfallsdirektivet artikel 8a 4a och artikel 8a 4c. Dessa krav innebär att avgifterna som en producentansvarsorganisation tar ut av en producent ska täcka kostnader för insamling, efterföljande transport och behandling av avfall. Avgifterna får dock inte överstiga de kostnader som krävs för att tillhandahålla avfallshantering på ett kostnadseffektivt sätt. Naturvårdsverkets föreskrifter om differentierad ersättning anger inte kriterier för hur avgifter ska bestämmas för att säkerställa kostnadstäckning och kostnadseffektivitet. Naturvårdsverket har i avsnitt 1 ovan, redogjort för att de aktuella föreskrifterna, med hänsyn till 8 kap. 2 § p.1 RF inte får vara civilrättsliga och t.ex. påverka giltigheten av ett avtal mellan en producent och en producentansvarsorganisation. Naturvårdsverket har även i ovan avsnitt redogjort för bemyndigandet i den nya förpackningsförordningen samt för den bestämmelse i 15 kap 15 § miljöbalken som bemyndigandet grundar sig på. Naturvårdsverket bedömer, att för att inte riskera att inkräkta på det civilrättsliga förhållandet mellan en producent och en producentansvarsorganisation samt för att hålla sig inom det angivna bemyndigandet, bör förslaget till föreskrifter endast ange kriterier för hur ersättningen ska bestämmas.
 
-- id: u05
+- id: s7
   sida: "7"
   sammanhang: "Avsnitt 4, Nuläge."
   amnen: [avgiftssattning]
@@ -38,28 +38,28 @@
     Producenter bidrar till insamlingssystemen genom att betala förpackningsavgift. Denna avgift sätts av insamlingssystemen själva. Hittills har det inte styrts i lagstiftning hur avgifterna ska fastställas.
   anmarkning: "Fotnotshänvisningen efter ”förpackningsavgift” är utelämnad. Fotnoten säger att Naturvårdsverket använder ordet förpackningsavgift för den ersättning en producentansvarsorganisation tar ut från en enskild producent."
 
-- id: u06
+- id: s8
   sida: "8"
   sammanhang: "Avsnitt 4.1 om insamlings- och retursystemens prislistor."
   amnen: [avgiftssattning]
   text: |-
     Alla insamlings- och retursystem utgår i sina prislistor från principen att förorenaren betalar och att varje materialström ska täcka sina egna kostnader. Skillnader i priserna kan således bero på till exempel att förpackningsavfallet samlas in på olika sätt eller om materialåtervinningen kostar olika mycket för de olika materialen.
 
-- id: u07
+- id: s34
   sida: "34"
   sammanhang: "Avsnitt 9.2.2, Konkurrenssituationen."
   amnen: [avgiftssattning, differentiering]
   text: |-
     Idag råder det fri konkurrens och fri prissättning mellan insamlingssystemen när det kommer till förpackningsavgifter. Hittills har det heller inte funnits bestämmelser om hur avgifterna ska fastställas. Naturvårdsverkets förslag till föreskrifter kommer att påverka producentansvarsorganisationerna såtillvida att de behöver beakta vissa aspekter när de sätter sina förpackningsavgifter. I de föreslagna föreskrifterna finns viss flexibilitet och producentansvarsorganisationerna har möjlighet att själva avgöra hur stor skillnad i ersättningsnivå det ska vara mellan förpackningar som enligt föreskrifterna ska medföra en högre ersättning och de förpackningar som inte har sådana egenskaper eller beståndsdelar som ska medföra en högre ersättning. Producentansvarsorganisationerna kan även välja om de vill lägga till ytterligare kriterier för att differentiera förpackningsavgiften.
 
-- id: u08
+- id: s35
   sida: "35"
   sammanhang: "Avsnitt 9.2.2, Konkurrenssituationen, Naturvårdsverkets bedömning."
   amnen: [avgiftssattning]
   text: |-
     Naturvårdsverkets bedömning är att skillnaden från dagens läge kommer bli liten eftersom det råder fri konkurrens redan och föreskrifterna ger stor flexibilitet. De föreslagna föreskrifterna innebär krav på differentiering utifrån materialåtervinningsbarhet vilket även liknar dagens differentiering som insamlingssystemen själva har infört. I övrigt råder fri konkurrensens och prissättningen är till största del fri både före och efter Naturvårdsverkets föreskrifter. Differentierad ersättning är en del av producentansvarsorganisationernas prissättning. Det är Naturvårdsverkets bedömning att andra delar av avfallsdirektivets minimikrav troligen kommer att påverka förutsättningarna för konkurrens mer, såsom de grundläggande krav som finns om kostnadstäckning och kostnadseffektivitet (se avsnitt 3).
 
-- id: u09
+- id: s36
   sida: "36"
   sammanhang: "Avsnitt 9.2.3, Behov av särskild hänsyn till små aktörer."
   amnen: [sma-producenter, likabehandling]

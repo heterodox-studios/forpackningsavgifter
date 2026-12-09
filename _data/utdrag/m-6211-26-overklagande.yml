@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Överklagandets huvud: det överklagade beslutet, motparter och delgivning."
   amnen: [handlaggning]
@@ -9,7 +9,7 @@
     Delgivning: Beslutet mottogs per e-post den 3 juli 2026. Överklagandet ges in inom tre veckor från delgivningen och är därmed rättidigt.
   anmarkning: "Huvudet anger också klagandena, Heterodox AB (559424-1092) och Johan Edmund von der Burg, med personnummer, adress och telefonnummer. De uppgifterna återges inte."
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Avsnitten ”Överklagandet i korthet” och ”Vad saken gäller”."
   amnen: [arsavgift, minimiavgift, provning-och-tillsyn]
@@ -19,7 +19,7 @@
     Vad saken gäller
     Hos båda producentansvarsorganisationerna (PRO) kombineras en volymoberoende del — NPA:s årsavgift, TMR:s minimidebitering — med ett pris per kilo. Vad kombinationen ger går inte att läsa ut ur någon enskild avgift: den sammanlagda kostnaden per kilo stiger ju mindre producenten är, utan nedre gräns, mellan producenter som får samma tjänst för samma material. Det var den effekten anmälan gällde; beslutet prövar delarna var för sig. Helheten är lätt att förbise, och vi hänvisar därför särskilt till bilaga C, som räknar om PRO:ernas egna taxor till vad de kostar vid olika volymer.
 
-- id: u03
+- id: s2
   sida: "2"
   sammanhang: "Förkortningarna och organisationernas namn."
   amnen: [handlaggning]
@@ -34,7 +34,7 @@
     I det överklagade beslutet och i anmälan benämns bolagen "Näringslivets Producentansvar AB" respektive "TMR Sverige AB". De registrerade firmorna framgår av bilagorna F och G; det är samma bolag som avses genomgående.
   anmarkning: "Stycket citerar namnen som beslutet och anmälan skrev dem. De registrerade namnen är Näringslivets Producentansvar i Sverige AB (559420-2391) och TMResponsibility AB (556685-2439)."
 
-- id: u04
+- id: s2-3
   sida: "2–3"
   sammanhang: "Avsnitt 1, ”Inledning och klagorätt”."
   amnen: [handlaggning, sma-producenter]
@@ -47,7 +47,7 @@
     Beslutets adressat. Beslutet är ställt till Edmund von der Burg, med fullföljdshänvisning till Mark- och miljödomstolen. Han gjorde anmälan för bolagets räkning och äger och företräder bolaget; våra intressen sammanfaller helt. Överklagandet ges därför in av oss båda.
     Prövningens föremål. Att inleda tillsyn är Naturvårdsverkets sak att bedöma, och en fullständig handläggning kan mycket väl sluta i samma beslut. Det godtar vi. Men den bedömningsfriheten befriar inte myndigheten från att utreda ärendet i den omfattning som dess beskaffenhet kräver (23 § förvaltningslagen) och att redovisa sina skäl (32 § samma lag). Överklagandet riktar sig mot att de kraven inte är uppfyllda — inte mot att myndigheten valde att inte ingripa.
 
-- id: u05
+- id: s3
   sida: "3"
   sammanhang: "Avsnitt 2, ”Yrkanden”."
   amnen: [handlaggning, provning-och-tillsyn]
@@ -57,7 +57,7 @@
     1.​ upphäver Naturvårdsverkets beslut den 3 juli 2026 i ärende NV-26-047294, och 2.​ återförvisar ärendet till Naturvårdsverket för fortsatt handläggning av anmälan i dess helhet.
     Ett upphävande med återförvisning ligger inom domstolens befogenhet. Domstolen behöver inte sätta ett eget avgörande i Naturvårdsverkets ställe.
 
-- id: u06
+- id: s3b
   sida: "3"
   sammanhang: "Avsnitt 3, ”Bakgrund och kronologi”."
   amnen: [handlaggning]
@@ -74,7 +74,7 @@
     Naturvårdsverket identifierade sju e-postmeddelanden mellan handläggare och jurist, men bedömde att de inte är allmänna handlingar (bilaga D). De ingår därför inte i akten. Akten innehåller i övrigt bara vår egen korrespondens och avslutsbeslutet (dagboksblad, bilaga E).
     Under handläggningen har förpackningsförordningen ändrats inför kommande EU-rätt (förordningen [2026:1462], i kraft den 12 augusti 2026). Ändringarna lämnar de bestämmelser som anmälan och detta överklagande vilar på — bl.a. 4 kap. 1 § och 5 kap. 5, 6 och 30 §§ — oförändrade i sak. Rättsläget är alltså detsamma före och efter den 12 augusti 2026.
 
-- id: u07
+- id: s4
   sida: "4"
   sammanhang: "Avsnitt 4, ”Grund I — utrednings- och motiveringsbrist”, med 4.1 och 4.2."
   amnen: [provning-och-tillsyn, handlaggning]
@@ -88,7 +88,7 @@
     Naturvårdsverket kan mycket väl ha resonerat utförligare internt, och sådan beredning behöver inte finnas i akten. Men de skäl beslutet vilar på ska framgå av beslutet självt (32 § förvaltningslagen). Korta skäl är inget fel i sig. Felet är att det som sägs inte berör det anmälan handlade om.
     Motiveringen ska göra det möjligt för den som berörs att förstå beslutet och avgöra om det bör godtas eller överklagas. Här går det inte. Vi bad därför att få se den juridiska bedömning som gjorts i ärendet, just för att förstå vad beslutet byggde på. Den begäran avslogs med hänvisning till att handlingarna inte är allmänna (ärende NV-26-078676, bilaga D). Det beslutet godtar vi och har inte överklagat. Men det understryker poängen: när den interna beredningen inte är tillgänglig finns de skäl beslutet vilar på bara på ett ställe där den enskilde kan ta del av dem — i beslutet självt. Först när skälen redovisas där kan vi ta ställning i sak.
 
-- id: u08
+- id: s4-5
   sida: "4–5"
   sammanhang: "Avsnitt 4.3, ”Beslutet bemöter inte anmälans framställning”."
   amnen: [provning-och-tillsyn, likabehandling, sma-producenter, arsavgift, minimiavgift]
@@ -106,7 +106,7 @@
     Sammantaget har anmälans bärande argument inte bemötts, och handläggningen når inte upp till vad ärendet krävde.
     Anslutningen är obligatorisk, valet står mellan två organisationer och någon annan väg till prövning än tillsynen finns i praktiken inte (avsnitt 1). Det är ytterligare ett skäl att inte ställa kraven på beredning och motivering lågt i ett ärende av det här slaget.
 
-- id: u09
+- id: s5-6
   sida: "5–6"
   sammanhang: "Avsnitt 5, ”Grund II — TMR:s minimiavgift (5 kap. 6 §)”."
   amnen: [minimiavgift, avgift-per-kg, likabehandling, sma-producenter]
@@ -123,7 +123,7 @@
     Vi begär inte att domstolen avgör den frågan. Den visar vad en tillsynsmyndighet rimligen bör klarlägga innan den slår fast att strukturen är förenlig med 5 kap. 5 och 6 §§. Något sådant klarläggande redovisar beslutet inte.
     Naturvårdsverket utredde aldrig vad en producent i minimibandet faktiskt betalar vid olika volymer, hur TMR:s minimiavgift har bestämts, eller var brytpunkten mot den volymberoende delen ligger. Beslutets bärande premiss är alltså obelagd för det fall som prövades. Det är en utredningsbrist, och skäl att upphäva beslutet och återförvisa ärendet.
 
-- id: u10
+- id: s7
   sida: "7"
   sammanhang: "Avsnitt 6, ”Grund III — NPA:s administrativa avgift (5 kap. 5 och 6 §§)”."
   amnen: [arsavgift, avgiftssattning, likabehandling]
@@ -137,7 +137,7 @@
     I en reglering som så noga anger vilken ersättning som får tas ut, och på vilka grunder den får differentieras (5 kap. 6 och 30 §§), krävs desto tydligare skäl för slutsatsen att ytterligare en avgiftstyp ändå är tillåten. Vi ställde just den frågan. Ett konstaterande utan angiven grund besvarar den inte, och gör det omöjligt att följa hur myndigheten kom fram till sin slutsats.
     Naturvårdsverket tog aldrig ställning till avgiftens rättsliga karaktär, till NPA:s kostnadsunderlag, till förhållandet till 5 kap. 4 § eller till PRO:ns interna kontroll enligt 5 kap. 12 §. Anmälans huvudfråga blev därmed oprövad. Det är en beredningsbrist, och skäl att återförvisa.
 
-- id: u11
+- id: s7-8
   sida: "7–8"
   sammanhang: "Avsnitt 6.1, om Naturvårdsverkets egen vägledning."
   amnen: [arsavgift, avgiftssattning, publicering]
@@ -152,7 +152,7 @@
     Samma sida återger även informationskravet i 5 kap. 11 § förpackningsförordningen: en producentansvarsorganisation ska på sin webbplats tillgängliggöra "hur den ersättning som tas ut från en producent ska beräknas, angett i kronor per såld förpackning som ingår i ett retursystem och per kilogram för övriga förpackningar". Naturvårdsverket tillägger att det behöver finnas en redovisning av vilka kostnader som ligger till grund för avgifterna, och att öppenheten ska låta producenterna "avgöra om de behandlas lika som andra producenter i detta avseende". Redovisningskravet anger alltså de enheter i vilka ersättningen ska kunna uttryckas — kronor per förpackning eller per kilogram. En fast årsavgift låter sig inte uttryckas i någon av dem. Ligger en sådan avgift ändå utanför denna ordning, faller den också utanför både beräkningskravet i 5 kap. 6 § och redovisningskravet i 5 kap. 11 § — en konsekvens som i vart fall hade krävt redovisade skäl.
     Beslutets antagande att "ingenting hindrar" en administrativ avgift förutsätter en restkategori som verket självt inte beskriver någonstans. Avvikelsen från den egna publicerade tolkningen sker utan förklaring. Det förstärker bristen i motiveringen.
 
-- id: u12
+- id: s8
   sida: "8"
   sammanhang: "Avsnitt 7, ”Förhållandet till PPWR (förordning (EU) 2025/40)”."
   amnen: [likabehandling, sma-producenter]
@@ -160,7 +160,7 @@
     7. Förhållandet till PPWR (förordning (EU) 2025/40)
     Anmälans yrkande 3, om avgiftsstrukturernas förenlighet med förordning (EU) 2025/40, åberopas inte som grund för överklagandet. Naturvårdsverket tog inte ställning till den delen, med hänvisning till att förordningen ännu inte var tillämplig. Frågan behöver inte prövas här: vid en återförvisning handläggs ärendet enligt den rätt som gäller då.
 
-- id: u13
+- id: s9-10
   sida: "9–10"
   sammanhang: "Avsnitt 8, ”Bilagor”."
   amnen: [handlaggning]

@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Meddelande från Mark- och miljödomstolen den 21 juli 2026, aktbilaga 23: parterna, vad målet gäller och att överklagandet har kommit in."
   amnen: [handlaggning]
@@ -7,7 +7,7 @@
     Målet gäller: avslut av tillsynsärende
     Mark- och miljödomstolen har tagit emot ditt överklagande. Den myndighet som meddelade det beslut som du har överklagat har lämnat över handlingarna i ärendet till domstolen.
 
-- id: u02
+- id: s1b
   sida: "1"
   sammanhang: "Samma meddelande: handläggningstid, kommunikation via e-post och ombud."
   amnen: [handlaggning]

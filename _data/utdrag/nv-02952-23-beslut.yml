@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Beslutets rubrik och rubriken ”BESLUT”."
   amnen: [provning-och-tillsyn]
@@ -8,7 +8,7 @@
     Naturvårdsverket godkänner TMResponsibility AB:s (med organisationsnummer 556685-2439) ansökan om godkännande av en producentansvarsorganisation enligt 5 kap. 20 § förordning (2022:1274) om producentansvar för förpackningar.
     Detta godkännande gäller fram till den 23 oktober 2033.
 
-- id: u05
+- id: s2-5
   sida: "2–5"
   sammanhang: "Under rubriken ”Aktuella bestämmelser”: beslutet återger bestämmelser i förordningen (2022:1274)."
   amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg]
@@ -56,7 +56,7 @@
     3. förpackningens innehåll av återvunnet material, eller
     4. omständigheter utöver de som anges i 1-3 och som innebär att en förpacknings miljöpåverkan under dess livscykel beaktas.
 
-- id: u08
+- id: s7
   sida: "7"
   sammanhang: "Under rubriken ”Finansiering av det kommunala insamlingssystemet och rapportering av uppgifter till Naturvårdsverket”."
   amnen: [provning-och-tillsyn]
@@ -65,7 +65,7 @@
     Det framgår av 9 och 10 kap. i förpackningsförordningen att kommunerna ska få ersättning för sin insamling och att producentansvarsorganisationerna ska finansiera detta. TMR har närmare redogjort för hur de avser att finansiera kommunernas insamling och för vilka system och rutiner för fakturering av förpackningsavgifter som de avser att tillämpa för att säkerställa finansieringen av det kommunala insamlingssystemet från den 1 januari 2024. Utifrån de inlämnade uppgifterna finner Naturvårdsverket att TMR får antas kunna uppfylla kravet i 5 kap. 2 § 3 på att kunna finansiera det kommunala insamlingssystemet enligt 9 kap. förpackningsförordningen.
     TMR har redogjort för på vilket sätt de avser att rapportera in uppgifter till Naturvårdsverket enligt 11 kap och vilka system de har till hjälp för en sådan rapportering. Naturvårdsverket anser att TMR, utifrån inlämnade uppgifter, får antas kunna uppfylla rapporteringskraven i förpackningsförordningen (5 kap. 2 § 4).
 
-- id: u09
+- id: s7-8
   sida: "7–8"
   sammanhang: "Under rubriken ”Intäkter och förpackningsavgifter”, hela avsnittet."
   amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg, differentiering]
@@ -76,7 +76,7 @@
     TMR har uppgett att TMR, i enlighet med 5 kap. 6 § förpackningsförordningen, kommer att beräkna förpackningsavgifter baserat på de kostnader TMR har för respektive förpackningsmaterial. Förpackningsavgifterna kommer att erläggas per kilo material som producenten satt på marknaden. Förpackningsavgifterna kommer att differentieras i enlighet med Naturvårdsverkets föreskrifter NFS 2022:11 om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet. TMR har förklarat hur TMR kommer att säkerställa att inte två producenter som har anlitat producentansvarsorganisationen kommer att betala full förpackningsavgift för samma förpackning.
     Naturvårdsverket bedömer sammanfattningsvis, utifrån TMR:s redovisade uppgifter, att bolaget får antas kunna uppfylla kraven i 5 kap. 6-7 §§ förpackningsförordningen.
 
-- id: u13
+- id: s11
   sida: "11"
   sammanhang: "Under rubriken ”Naturvårdsverkets föreskrift NFS 2022:11”."
   amnen: [provning-och-tillsyn, differentiering]
@@ -85,7 +85,7 @@
     I ansökan har TMR angett att förpackningsavgifterna ska differentieras med hänsyn till materialåtervinningsbarhet i enlighet med Naturvårdsverkets föreskrifter NFS 2022:11 vilka Naturvårdsverket har tagit fram med stöd av 5 kap. 30 § förpackningsförordningen.
     Naturvårdsverket gör utifrån ovan bedömningen att TMR får antas kunna uppfylla kraven i 5 kap. 30 § förpackningsförordningen.
 
-- id: u14
+- id: s11b
   sida: "11"
   sammanhang: "Under rubriken ”Slutsatser”."
   amnen: [provning-och-tillsyn]

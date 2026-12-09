@@ -1,4 +1,4 @@
-- id: u01
+- id: s7
   sida: "7"
   sammanhang: "Avsnitt 3.4 Producentansvar, underrubriken Tillsynsbehov enligt behovsutredningen."
   amnen: [provning-och-tillsyn, statliga-avgifter]
@@ -10,7 +10,7 @@
     Tillsynen riktar sig till verksamhetsutövare i form av producenter, insamlingssystem, producentansvarsorganisationer (PRO), marknadsdrivna system för materialåtervinning respektive återanvändning och system för återanvändning av förpackningar samt till verksamhetsutövare som säljer drycker i pantpliktiga plastflaskor eller metallburkar. Naturvårdsverkets tillsynsansvar gentemot producenter omfattar produktkrav, anmälningsplikt, rapporteringsplikt, insamlingsansvar och informationsansvar. Arbetet omfattar även administration, exempelvis i form av hantering av tillsynsavgifter och registervård.
     Tillsynsbehovet inom producentansvar bedöms vara omfattande beaktat en hög grad av regelavvikelse, att det sannolikt finns ett stort antal verksamheter som inte är registrerade samt att kunskapen om regelverken är låg. Slutsatsen är att det behövs en kontinuerlig kontroll och tydligt förstärkta tillsynsinsatser jämfört med tidigare år. Naturvårdsverket bedömer att det årliga tillsynsbehovet för att i nödvändig utsträckning kontrollera regelefterlevnad samt vidta de åtgärder som behövs för att åstadkomma rättelse inom producentansvaren sammanlagt motsvarar runt 53 årsarbetskrafter. Fördelningen av behoven är 28 årsarbetskrafter för händelsestyrd tillsyn och 25 årsarbetskrafter för egeninitierad tillsyn.
 
-- id: u02
+- id: s7b
   sida: "7"
   sammanhang: "Avsnitt 3.4, underrubriken Prioriteringar 2026: tillsynen av friåkare."
   amnen: [provning-och-tillsyn]
@@ -22,14 +22,14 @@
     Målsättningen är även att antalet anmälda producenter som inte har uppgett vilken producentansvarsorganisation de anlitar ska minska med 50 %. Tillsynen kommer bedrivas både genom informationsutskick och att starta tillsynsärenden mot potentiella producenter. Urval av tillsynsobjekt kommer ske utifrån inkommande tips, sammanställningar av underlag som redan finns tillgängligt hos Naturvårdsverket och genom samverkan med andra aktörer.
     Naturvårdsverket kommer att genomföra insatser för att öka antalet producenter inom samtliga producentansvar. Insatser för att se till att producenter anlitar en producentansvarsorganisation kommer att genomföras inom flera producentansvar.
 
-- id: u03
+- id: s8
   sida: "8"
   sammanhang: "Avsnitt 3.4, Prioriteringar 2026: tillsynen av producentansvarsorganisationerna."
   amnen: [provning-och-tillsyn]
   text: |-
     Naturvårdsverket kommer även att bedriva riktad tillsyn mot producentansvarsorganisationer med fokus på att kontrollera att de följer gällande bestämmelser och Naturvårdsverkets beslut för godkännande av organisationerna inklusive hantering av insamlat avfall i enlighet med avfallshierarkin. Målet är att Naturvårdsverket ska genomföra tillsyn av samtliga producentansvarsorganisationer under 2026.
 
-- id: u04
+- id: s8b
   sida: "8"
   sammanhang: "Avsnitt 3.4, slutet: resurserna för tillsyn inom producentansvaret och följderna av att de inte motsvarar behovet."
   amnen: [provning-och-tillsyn, statliga-avgifter]

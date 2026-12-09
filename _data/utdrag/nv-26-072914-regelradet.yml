@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Regelrådets ställningstagande och motivering, i början av yttrandet."
   amnen: [avgiftssattning]
@@ -8,7 +8,7 @@
     Motivering till Regelrådets ställningstagande
     Regelrådet saknar tillräcklig beskrivning av fem delaspekter i konsekvensutredningen som därmed anses bristfälliga. Det handlar om beskrivning av berörda företag, intäkts- och kostnadspåverkan, konkurrenspåverkan samt särskilda hänsyn till små och medelstora företag. Beskrivningen av storleken på det berörda företagen och påverkan på företagens kostnader ger en sammantagen bild men det är för otydligt beskrivet hur kostnadsförändringarna i praktiken kan förväntas påverka de skilda berörda företagen. Som helhet anses konsekvensutredningen inte uppfylla kraven.
 
-- id: u02
+- id: s6
   sida: "6"
   sammanhang: "Bedömningen av delaspekten Påverkan på företagens kostnader och intäkter."
   amnen: [avgiftssattning, avgiftsandringar]
@@ -19,7 +19,7 @@
     Regelrådet gör följande bedömning. Förslaget anges medföra en sammantaget ökad kostnad om cirka 7 miljoner kronor per år, eller 0,25 % kostnadsökning. Det framgår att spridningen är stor mellan rejält sänkta (40,6 miljoner kronor för ny ersättning för insamling av förpackningsavfall från gemensamma behållare från hushåll i en- och tvåbostadshus) och höjda kostnader (45,7 miljoner kronor för omlastning och överlämning) mellan de olika förslagen. Konsekvensutredningen innehåller en tydligare redovisning av kostnaderna som ligger till grund för ersättningarna jämfört med den föregående regleringen.2 Det hade dock varit behövligt med tydligare beskrivning av hur kostnadsförändringarna kan förväntas i praktiken fördelas mellan berörda företag. Regelrådet saknar relativisering av hur förslaget påverkar stora, mellanstora, respektive små företag och om påverkan kan bli proportionerligt större för vissa av dessa, vilket begränsar möjligheten att bedöma regleringens faktiska påverkan för företag av olika storlek. Vidare saknas beskrivning av förslagets eventuella effekter på företagens intäkter, vilket efterfrågas i förordningen (2024:183) om konsekvensutredningar.
     Regelrådet finner beskrivningen av påverkan på företagens kostnader och intäkter bristfällig.
 
-- id: u03
+- id: s7
   sida: "7"
   sammanhang: "Bedömningen av delaspekten Påverkan på konkurrens."
   amnen: [likabehandling, avgift-per-kg]
@@ -29,7 +29,7 @@
     Regelrådet gör följande bedömning. Det hade varit behövligt med ett resonemang kring hur företagen kan påverkas olika.
     Regelrådet finner beskrivningen av konkurrenspåverkan bristfällig.
 
-- id: u04
+- id: s7b
   sida: "7"
   sammanhang: "Bedömningen av delaspekten Särskilda hänsyn till små och medelstora företag."
   amnen: [sma-producenter]

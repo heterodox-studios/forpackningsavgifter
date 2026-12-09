@@ -8,7 +8,7 @@
 # Section 5.2.1 differs: 3.0 adds the PPWR rule on QR codes; the sentence on
 # the licence fee and the årsavgift is the same in both.
 
-- id: u01
+- id: s10
   sida: "10"
   sammanhang: "Avsnitt 3, Fakturering, första stycket."
   amnen: [arsavgift, avgift-per-kg]
@@ -16,14 +16,14 @@
     3. FAKTURERING
     Alla företag betalar en årsavgift. Därtill kommer förpackningsavgifter baserade på redovisade kilo (kg). All fakturering sker i SEK. Lagstadgad mervärdesskatt tillkommer.
 
-- id: u02
+- id: s11
   sida: "11"
   sammanhang: "Sista stycket i avsnitt 3.1, Fakturerings- och betalningsdatum."
   amnen: [minimiavgift, sma-producenter]
   text: |-
     Avgifter som understiger 500 SEK faktureras konsoliderat årsvis.
 
-- id: u03
+- id: s11b
   sida: "11"
   sammanhang: "Avsnitt 3.1.1 och 3.1.2."
   amnen: [ovriga-avgifter]
@@ -33,7 +33,7 @@
     3.1.2. Förseningsavgift vid sen betalning
     För avgifter som inte erlagts i rätt tid har NPA rätt att debitera dröjsmålsränta enligt gällande räntelag. Se vidare i Allmänna Villkor.
 
-- id: u04
+- id: s12
   sida: "12"
   sammanhang: "Inledningen till avsnitt 5.2, Gröna Punkten."
   amnen: [grona-punkten]
@@ -42,14 +42,14 @@
     Gröna Punkten är en internationell symbol som visar att förpackningsavgiften är betald i det land där förpackningen eller den förpackade varan säljs.
     I Sverige är det för närvarande vi på NPA som är licensgivare.
 
-- id: u05
+- id: s13
   sida: "13"
   sammanhang: "Avsnitt 5.2.1, Regler för användning av Gröna Punkten, stycket om licensavgiften."
   amnen: [grona-punkten, arsavgift]
   text: |-
     För att den nuvarande Gröna Punkten-symbolen ska få användas på dina förpackningar krävs att du som producent lyder under förpackningsförordningen, att du är ansluten till en godkänd producentansvarsorganisation samt betalar licensavgift för Gröna Punkten. Som ansluten kund till NPA ingår licensavgiften för Gröna Punkten i årsavgiften som du betalar till oss.
 
-- id: u06
+- id: s18
   sida: "18"
   sammanhang: "Bilaga 5.2, Gröna Punkten-instruktionerna, § 3 Royalty. Den svenska kolumnen."
   amnen: [grona-punkten]

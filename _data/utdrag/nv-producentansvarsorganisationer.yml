@@ -3,7 +3,7 @@
 # granskad 11 augusti 2026, checked against the page as crawled on 2026-12-07. A web page has no
 # page numbers; `sida` names the section.
 
-- id: u01
+- id: producentansvarsorganisationens-skyldigheter
   sida: "Avsnittet ”Producentansvarsorganisationens skyldigheter”"
   sammanhang: "Naturvårdsverkets sammanfattning av vad en producentansvarsorganisation ska enligt 5 kap. förordningen (2022:1274)."
   amnen: [likabehandling, avgiftssattning]
@@ -18,7 +18,7 @@
     rapportera vissa uppgifter till Naturvårdsverket kopplade till insamling och behandling
     endast använda sina intäkter för verksamhet som har samband med organisationens skyldigheter enligt förpackningsförordningen eller annan författning eller för att göra en utbetalning till de producenter som har anlitat organisationen.
 
-- id: u02
+- id: information-producentansvarsorganisationen-ska-gora-tillganglig
   sida: "Avsnittet ”Information som producentansvarsorganisationen ska göra tillgänglig”"
   sammanhang: "Vad en producentansvarsorganisation ska visa på sin webbplats enligt 5 kap. 11 §, och varför."
   amnen: [publicering, avgiftssattning, likabehandling]
@@ -31,14 +31,14 @@
     hur producentansvarsorganisationens verksamhet bidrar till att nå materialåtervinningsmålen och målet för minskad nedskräpning.
     Att offentliggöra ovan uppgifter bidrar till att skapa en transparens på marknaden. Producenterna ska till exempel kunna bilda sig en uppfattning om hur avgifterna som de betalar till producentansvarsorganisationen beräknas och på så vis avgöra om de behandlas lika som andra producenter i detta avseende. En redovisning av vilka kostnader som ligger till grund för avgifterna som producentansvarsorganisationen tar ut behöver finnas.
 
-- id: u03
+- id: rutiner-internkontroll
   sida: "Avsnittet ”Rutiner för internkontroll”"
   sammanhang: "Avsnittets första stycke, om internkontroll av hur förpackningsavgiften beräknas."
   amnen: [avgiftssattning]
   text: |-
     Enligt 5 kapitlet 12 § i den svenska förpackningsförordningen ska en producentansvarsorganisation ha rutiner för internkontroll för att säkerställa att beräkningen av förpackningsavgiften är i överensstämmelse med förordningens krav och Naturvårdsverkets föreskrifter om differentierad ersättning. Internkontrollen ska säkerställa kvaliteten på de uppgifter som ska samlas in och rapporteras till Naturvårdsverket.
 
-- id: u04
+- id: marknadsandelar-arsavgiften
   sida: "Avsnittet ”Marknadsandelar för årsavgiften”"
   sammanhang: "Under rubriken ”Marknadsandelar”. Sidan anger inte vilken period andelarna avser."
   amnen: [statliga-avgifter]
@@ -47,7 +47,7 @@
     NPA har en sammanvägd marknadsandel om 92,4 procent för förpackningar för privat bruk.
     TMR har en sammanvägd marknadsandel om 7,6 procent för förpackningar av privat bruk.
 
-- id: u05
+- id: producenternas-ersattning-forpackningsavgiften
   sida: "Avsnittet ”Producenternas ersättning - förpackningsavgiften”"
   sammanhang: "Under rubriken ”Avgifter, ersättning och ekonomisk säkerhet”: hur förpackningsavgiften ska beräknas."
   amnen: [avgiftssattning, avgift-per-kg]
@@ -55,14 +55,14 @@
     Kostnader som uppstår i samband med insamling och behandling av förpackningsavfall ska bäras av producenterna. Anslutna producenter betalar därför en ersättning, så kallad förpackningsavgift, till sin producentansvarsorganisation. När producentansvarsorganisationen ska beräkna förpackningsavgiften ska den ta hänsyn till den mängd förpackningar som en producent tillhandahåller på den svenska marknaden. Avgifterna som en producent betalar ska spegla principen om att förorenaren betalar.
     Det kan finnas flera producenter av samma förpackning. Enligt förpackningsförordningen ska en producentansvarsorganisation när den tar ut en förpackningsavgift från en producent och det finns en annan producent av samma förpackning, se till att inte båda producenterna betalar full förpackningsavgift för den förpackningen. Detta gäller endast under förutsättning att producenterna har anlitat samma producentansvarsorganisation. (se 5 kap 7§ i den svenska förpackningsförordningen).
 
-- id: u06
+- id: differentierad-forpackningsavgift
   sida: "Avsnittet ”Differentierad förpackningsavgift”"
   sammanhang: "Om differentieringen efter materialåtervinningsbarhet."
   amnen: [differentiering]
   text: |-
     När producentansvarsorganisationen bestämmer förpackningsavgiften ska den ta hänsyn till de föreskrifter som Naturvårdsverket meddelat med stöd av 5 kap. 30 § i den svenska förpackningsförordningen. Föreskrifterna innebär en differentiering av förpackningsavgiften utifrån förpackningens materialåtervinningsbarhet.
 
-- id: u07
+- id: faststallande-marknadsandelar
   sida: "Avsnittet ”Fastställande av marknadsandelar”"
   sammanhang: "Hur ersättningen till kommunerna fördelas mellan organisationerna."
   amnen: [statliga-avgifter]
@@ -71,14 +71,14 @@
     Avgörande för Naturvårdsverkets beslut om marknadsandelar är uppgifter som varje producentansvarsorganisation ska rapportera till Naturvårdsverket. Det gäller uppgifter om den mängd förpackningar som deras anslutna producenter har släppt ut på marknaden och hur stor andel av den mängden som utgör förpackningar som är avsedda för privat bruk. Uppgifterna ska lämnas kvartalsvis senast en vecka efter utgången av varje kalenderkvartal. Naturvårdsverket kommer att ta fram en e-tjänst för detta och publicera mer information om hur denna rapportering ska gå till.
     Naturvårdsverket tolkar förordningens bestämmelser som att marknadsandelarna ska beräknas och fördelas mellan producentansvarsorganisationerna angivet i procent. Den procentuella fördelningen ska sedan ligga till grund för hur den mängd förpackningsavfall som kommunerna samlar in fördelas mellan producentansvarsorganisationer.
 
-- id: u08
+- id: arsavgift-naturvardsverket
   sida: "Avsnittet ”Årsavgift till Naturvårdsverket”"
   sammanhang: "Den statliga årsavgift som organisationerna betalar."
   amnen: [statliga-avgifter]
   text: |-
     Av förpackningsförordningens 10 kapitel framgår att producentansvarsorganisationerna årligen ska betala en årsavgift på sammanlagt 2,5 miljoner kronor, fördelat mellan producentansvarsorganisationerna utifrån deras sammanvägda marknadsandelar under året. Årsavgiften ska ersätta Naturvårdsverket för den administration som Naturvårdsverket har i sin roll att hantera kommunernas ersättningar.  Naturvårdsverket beslutar efter utgången av varje kalenderår om de årsavgifter som producentansvarsorganisationerna ska betala. Av beslutet ska det framgå när betalning ska ske.
 
-- id: u09
+- id: arlig-tillsynsavgift
   sida: "Avsnittet ”Årlig tillsynsavgift”"
   sammanhang: "Tillsynsavgiften för en producentansvarsorganisation."
   amnen: [statliga-avgifter, provning-och-tillsyn]

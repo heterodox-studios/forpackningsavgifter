@@ -1,14 +1,14 @@
 # Extracts from förordning (EU) 2025/40 (PPWR), Swedish language version, in the
 # wording given by `lydelse` in sources.yml. Verbatim text.
 
-- id: u14
+- id: skal-1
   sida: "skäl 1"
   sammanhang: "Det första skälet i förordningens ingress."
   amnen: [avgiftssattning]
   text: |-
     Produkter behöver lämpliga förpackningar för att skyddas och kunna flyttas lätt från den plats där de tillverkas till den plats där de används eller förbrukas. Att förebygga hinder på den inre marknaden för förpackningar är avgörande för att den inre marknaden för produkter ska fungera. Splittrade regler och vaga krav skapar osäkerhet och extra kostnader för ekonomiska aktörer.
 
-- id: u02
+- id: artikel-3-15
   sida: "artikel 3.15"
   sammanhang: "Definitionen av producent i förordningens artikel om definitioner."
   amnen: [sma-producenter]
@@ -20,7 +20,7 @@
     d) tillverkaren, importören eller distributören är etablerad i en medlemsstat eller i ett tredjeland och för första gången på en annan medlemsstats territorium tillhandahåller produkter som är förpackade i andra förpackningar än de som avses i led c direkt till slutanvändare.
     e) tillverkaren, importören eller distributören är etablerad i en medlemsstat och packar upp förpackade produkter utan att vara slutanvändare, såvida inte en annan person är producent enligt definitionen i led a, b, c eller d.
 
-- id: u03
+- id: artikel-6-4-6-5
   sida: "artikel 6.4–6.5"
   sammanhang: "Artikel 6 om krav på återvinningsbara förpackningar: prestandaklasserna för återvinningsbarhet."
   amnen: [differentiering]
@@ -49,7 +49,7 @@
     Dessa genomförandeakter ska antas i enlighet med det granskningsförfarande som avses i artikel 65.3.
     De uppgifter som avses i första stycket i denna punkt ska göras tillgängliga och lättåtkomliga för allmänheten.
 
-- id: u04
+- id: artikel-6-8
   sida: "artikel 6.8"
   sammanhang: "Artikel 6 om krav på återvinningsbara förpackningar, punkt 8."
   amnen: [differentiering]
@@ -57,7 +57,7 @@
     8. I syfte att öka förpackningars materialåtervinningsbarhet ska, 18 månader från dagen för ikraftträdandet av de delegerade akter som antagits enligt punkt 4 i den här artikeln och de genomförandeakter som antagits enligt punkt 5 i den här artikeln, de ekonomiska bidrag som producenterna betalar för att fullgöra sina skyldigheter avseende utökat producentansvar enligt artikel 45 anpassas efter klasserna för materialåtervinningsbarhet, i enlighet med vad som närmare anges i de delegerade akter som antagits enligt punkt 4 i den här artikeln och de genomförandeakter som antagits enligt punkt 5 i den här artikeln.
     När det gäller ekonomiska bidrag som producenter betalar för att fullgöra sina skyldigheter avseende utökat producentansvar enligt artikel 45 i fråga om de förpackningar som avses i punkt 11 g i den här artikeln ska medlemsstaterna beakta den tekniska genomförbarheten och den ekonomiska bärkraften för materialåtervinning av dessa förpackningar.
 
-- id: u05
+- id: artikel-12-1
   sida: "artikel 12.1"
   sammanhang: "Artikel 12 om märkning av förpackningar, punkt 1."
   amnen: [grona-punkten]
@@ -67,7 +67,7 @@
     Utöver den harmoniserade märkning som avses i denna punkt får ekonomiska aktörer placera en QR-kod eller annan typ av standardiserad, öppen, digital databärare på förpackningen med information om sluthantering för varje enskild förpackningskomponent för att underlätta konsumenternas sortering.
     Förpackningar som omfattas av de retursystem som avses i artikel 50.1 ska vara märkta på ett tydligt och otvetydigt sätt. Utöver den nationella märkningen får förpackningen ha en harmoniserad färgmärkning som fastställs i den relevanta genomförandeakt som antas enligt punkt 6 i denna artikel. Medlemsstaterna får kräva att förpackningar som omfattas av retursystem har denna harmoniserade färgmärkning, förutsatt att det inte leder till snedvridningar på den inre marknaden eller handelshinder för produkter från andra medlemsstater.
 
-- id: u06
+- id: artikel-12-6-12-9
   sida: "artikel 12.6–12.9"
   sammanhang: "Artikel 12 om märkning av förpackningar, punkterna 6–9."
   amnen: [grona-punkten]
@@ -79,7 +79,7 @@
     8. Utan att det påverkar kraven på andra harmoniserade EU-märkningar får ekonomiska aktörer inte tillhandahålla eller visa etiketter, märkningar, symboler eller påskrifter som sannolikt kan vilseleda eller förvirra konsumenter eller andra slutanvändare med avseende på hållbarhetskraven för förpackningar, andra förpackningsegenskaper eller alternativ för hantering av förpackningsavfall för vilka harmoniserad märkning har fastställts i denna förordning. Kommissionen ska när så är lämpligt anta riktlinjer för att klargöra aspekter som sannolikt kan vilseleda eller förvirra konsumenter eller andra slutanvändare.
     9. Senast den 12 februari 2027 får förpackningar som ingår i ett system för utökat producentansvar identifieras inom hela territoriet för de medlemsstater där systemet är tillämpligt. Sådan identifiering får endast ske med hjälp av en motsvarande symbol i en QR-kod eller annan standardiserad, öppen, digital märkningsteknik för att visa att producenten uppfyller sina skyldigheter avseende utökat producentansvar. Denna symbol ska vara klar och entydig och får inte vilseleda konsumenter eller andra slutanvändare när det gäller förpackningens materialåtervinningsbarhet eller återanvändbarhet.
 
-- id: u07
+- id: artikel-44-7-44-8
   sida: "artikel 44.7–44.8"
   sammanhang: "Artikel 44 om producentregistret, punkterna om rapportering."
   amnen: [handlaggning, sma-producenter]
@@ -91,14 +91,14 @@
     a) uppfylla rapporteringsskyldigheterna enligt artikel 56.1 och 56.2 under det kalenderåret, och
     b) säkerställa att databasen enligt artikel 57 är fullständig och innehåller de uppgifter som avses i artikel 56.2 a.
 
-- id: u08
+- id: artikel-45-1
   sida: "artikel 45.1"
   sammanhang: "Artikel 45 om utökat producentansvar, punkt 1."
   amnen: [avgiftssattning]
   text: |-
     1. Producenter ska ha utökat producentansvar enligt de system som inrättats i enlighet med artiklarna 8 och 8a i direktiv 2008/98/EG och detta avsnitt för de förpackningar, inbegripet förpackningar för förpackade produkter, som de tillhandahåller för första gången på en medlemsstats territorium eller som de packar upp utan att vara slutanvändare.
 
-- id: u09
+- id: artikel-45-2
   sida: "artikel 45.2"
   sammanhang: "Artikel 45, punkt 2, om vilka kostnader producentens ekonomiska bidrag ska täcka."
   amnen: [avgiftssattning]
@@ -108,7 +108,7 @@
     b) Kostnader för genomförande av plockanalys av insamlat blandat kommunalt avfall enligt kommissionens genomförandeförordning (EU) 2023/595 och enligt de genomförandeakter som ska antas i enlighet med artikel 56.7 a i den här förordningen, om dessa genomförandeakter föreskriver en skyldighet att genomföra sådana undersökningar.
     De kostnader som ska täckas ska fastställas på ett öppet, proportionellt, icke-diskriminerande och effektivt sätt.
 
-- id: u11
+- id: artikel-45-4-45-7
   sida: "artikel 45.4–45.7"
   sammanhang: "Artikel 45, punkterna 4–7."
   amnen: [avgiftssattning]
@@ -121,14 +121,14 @@
     6. Vid mottagandet av den information som avses i punkt 4 och innan producenterna tillåts använda de tjänster som leverantören av onlineplattformen erbjuder ska leverantören av onlineplattformen göra sitt bästa för att bedöma om den mottagna informationen är fullständig och tillförlitlig.
     7. Producenter som erbjuder förpackningar eller förpackade produkter till konsumenter i unionen ska förse leverantörer av distributionstjänster med den information som avses i punkt 4 a och b i denna artikel, vid tidpunkten för ingåendet av ett avtal mellan leverantören av distributionstjänster och producenten om någon av de tjänster som avses i artikel 3.11 i förordning (EU) 2019/1020.
 
-- id: u01
+- id: artikel-46-5
   sida: "artikel 46.5"
   sammanhang: "Artikel 46 om producentansvarsorganisationer, punkt 5."
   amnen: [likabehandling, sma-producenter]
   text: |-
     Producentansvarsorganisationerna ska säkerställa likabehandling av producenter oavsett ursprung eller storlek, utan att lägga en oproportionell börda på producenter av små mängder förpackningar, inbegripet förpackningar till förpackade produkter, inbegripet små och medelstora företag.
 
-- id: u12
+- id: artikel-47-3
   sida: "artikel 47.3"
   sammanhang: "Artikel 47 om godkännande vid fullgörande av skyldigheter avseende utökat producentansvar, punkt 3."
   amnen: [provning-och-tillsyn]
@@ -140,7 +140,7 @@
     d) den nödvändiga sorterings- och materialåtervinningskapaciteten finns att tillgå för att säkerställa att insamlat förpackningsavfall därefter genomgår förberedande behandling och återvinning genom högkvalitativ materialcirkulation,
     e) kravet i punkt 6 i denna artikel är uppfyllt.
 
-- id: u13
+- id: artikel-47-5
   sida: "artikel 47.5"
   sammanhang: "Artikel 47 om godkännande vid fullgörande av skyldigheter avseende utökat producentansvar, punkt 5."
   amnen: [provning-och-tillsyn]

@@ -63,6 +63,9 @@ jobs:
       - name: Test the cross-references in extracts
         run: bundle exec ruby test/hanvisningar_test.rb
 
+      - name: Test the extract ids
+        run: bundle exec ruby test/slug_test.rb
+
       - name: SOURCES.md is in step with _data/sources.yml
         run: |
           bundle exec ruby scripts/gen_sources.rb

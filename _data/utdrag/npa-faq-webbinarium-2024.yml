@@ -2,14 +2,14 @@
 # 2024 (11 s.). The questions were asked by participants, who are not named;
 # the answers are NPA's.
 
-- id: u01
+- id: s4
   sida: "4"
   sammanhang: "NPA:s svar på en deltagares fråga om överenskommelser med dagligvaruhandeln om prisjusteringar."
   amnen: [likabehandling, avgiftsandringar]
   text: |-
     Vi kan bara prata utifrån NPA:s verksamhet, där transparens och rättvisa är grundprinciperna för arbetet med våra förpackningsavgifter. Hos oss är avgiftsnivåerna samma för alla och justeras i normala fall årligen, vid årets början. Vi har som princip att informera om förändringar så tidigt som möjligt, senast tre månader innan de träder i kraft.
 
-- id: u02
+- id: s10
   sida: "10"
   sammanhang: "En deltagares fråga om samma avgift för alla, med NPA:s svar."
   amnen: [sma-producenter, arsavgift, minimiavgift, likabehandling]
@@ -17,7 +17,7 @@
     Är det rimligt att ha samma avgift för alla, eftersom kostnaden slår olika beroende på storleken på företaget? Som en liten producent betalar man i praktiken mer än en storproducent, eftersom kostnaden tar upp större del av omsättningen. Kommer detta att ändras?
     Enligt förordningen är man producent oavsett hur stor eller liten förpackningsmängd man sätter på marknaden. Som ansluten till Näringslivets producentansvar betalar alla producenter samma årsavgift på 2500 kronor. Sedan tillkommer en kostnad beroende på hur mycket förpackningar man sätter på marknaden. Förpackningsavgifterna är desamma för alla för att varje förpackning ska kunna bära sin egen kostnad. I dagsläget är den minsta förpackningsavgiften vi fakturerar för 500 kronor för ett år.
 
-- id: u03
+- id: s10b
   sida: "10"
   sammanhang: "En deltagares fråga om avgiften för en liten mängd pappersförpackningar, med NPA:s svar."
   amnen: [sma-producenter, arsavgift, minimiavgift]

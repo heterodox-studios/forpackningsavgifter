@@ -1,6 +1,6 @@
 // Hover previews, as on Wikipedia. Pointing at (or tabbing to) a link to an
 // extract, a source page or a fee name shows a short preview beside it:
-//   /referens/<id>/#uNN   the document, where the extract sits, and its start
+//   /referens/<id>/#<extract>   the document, where the extract sits, and its start
 //   /referens/<id>/       the document's title, publisher and date
 //   a.avgiftsnamn, /referens/avgifterna/#x   what the fee is
 // The page behind a link is fetched once and cached. Without JavaScript, or

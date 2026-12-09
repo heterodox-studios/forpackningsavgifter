@@ -1,4 +1,4 @@
-- id: u01
+- id: s1
   sida: "1"
   sammanhang: "Bilaga M till Heterodox AB:s komplettering i mål M 6211-26 den 10 september 2026: rubriken och inledningen före avsnitt 1."
   amnen: [arsavgift, minimiavgift, sma-producenter]
@@ -11,7 +11,7 @@
     Bilagans syfte. Anmälan gjorde gällande att en avgiftsstrukturs förenlighet med 5 kap. 5 och 6 §§ förordningen (2022:1274) ska bedömas efter dess faktiska effekt vid olika volymer, och inte efter dess form. Bilagan visar vilken effekt det är fråga om. Den anförs inte för att domstolen själv ska pröva avgifternas laglighet — det yrkar vi inte — utan för att visa att frågan krävde utredning enligt 23 § förvaltningslagen. Den utredningen gjordes inte, och effekten berörs inte i det överklagade beslutets skäl.
     Materialet redovisas i avsnitt 2, kartongen i avsnitt 3, avgiftsstrukturerna i avsnitt 4, effekten över den tid en anslutning varar i avsnitt 5 och underlaget i avsnitt 6.
 
-- id: u02
+- id: s2
   sida: "2"
   sammanhang: "Bilaga M, avsnittet ”1. Effekten vid verkliga utleveransvolymer”."
   amnen: [arsavgift, minimiavgift, sma-producenter, avgift-per-kg]
@@ -26,14 +26,14 @@
     - ["Fem kartonger per vardag", "1 300", "204,8 kg", "18,88", "2,97", "19,54", "3,08"]
     - ["Tio kartonger per vardag", "2 600", "409,5 kg", "12,78", "2,01", "9,77", "1,54"]
 
-- id: u03
+- id: s2b
   sida: "2"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, minimiavgift, sma-producenter, avgift-per-kg]
   text: |-
     Kolumnerna "kr/kartong" visar hur stor del av producentens sammanlagda årliga betalning till organisationen som belastar varje enskild försändelse.
 
-- id: u04
+- id: s3
   sida: "3"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, minimiavgift, sma-producenter, avgift-per-kg]
@@ -47,7 +47,7 @@
     Producentansvaret omfattar även verksamheter med mycket små årsmängder — t.ex. en tillverkare vars enda förpackning är etiketter på de egna produkterna (4 § förpackningsförordningen) — där den fasta delen får ännu större genomslag.
   anmarkning: "Figuren i handlingen återges inte här. Värdena den bygger på står i tabellen i avsnitt 1."
 
-- id: u05
+- id: s3b
   sida: "3"
   sammanhang: "Bilaga M, avsnittet ”2. Materialet”."
   amnen: [avgift-per-kg]
@@ -59,7 +59,7 @@
     - ["NPA", "Art. 3110 Pappersförpackningar, förenlig med materialåtervinning", "6,67 kr/kg"]
     - ["TMR", "Papper A (privat bruk)", "6,38 kr/kg"]
 
-- id: u06
+- id: s3-4
   sida: "3–4"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [avgift-per-kg]
@@ -69,7 +69,7 @@
     Mönstret i avsnitt 1 är materialoberoende, eftersom varken NPA:s fasta årsavgift, NPA:s lägsta debitering eller TMR:s minimidebitering varierar med materialslag. Hur stort genomslaget blir beror däremot på hur många kilo producenten redovisar, och den mängden följer av vilken förpackning verksamheten kräver — ett kilo papper motsvarar inte ett kilo plast i användning. En producent som förpackar i lättare material redovisar färre kilo för samma antal försändelser och träffas därför hårdare av den fasta delen, inte lindrigare. Materialslaget är valt därför att det är vad vi avser att sätta på marknaden.
     I figurerna och i texten benämns detta materialslag kort pappersförpackningar. Därmed avses genomgående kategorin i tabellen ovan, inte pappersförpackningar i allmänhet; papper som är svårare att återvinna hör till en dyrare kategori och omfattas inte av beräkningarna.
 
-- id: u07
+- id: s4
   sida: "4"
   sammanhang: "Bilaga M, avsnittet ”3. Kartongen i räkneexemplet”."
   amnen: [sma-producenter]
@@ -79,14 +79,14 @@
     Kartongens mått ligger inom det format PostNord anger för tjänsten Home Small, som är bolagets minsta paketklass för leverans till mottagare: högst 34 × 24 × 7 cm innan tillägg för skrymmande försändelse utgår. Kartongen är alltså vald efter en storleksklass som en utomstående aktör har definierat, inte efter vad som passar redovisningen. Någon uppgift om vilken kartongstorlek som faktiskt är vanligast publiceras inte.
     Räkneexemplet förutsätter också att transportkartongen är den enda förpackning producenten tillhandahåller. Båda förenklingarna påverkar var på kurvorna en viss utleveranstakt hamnar — en tyngre kartong eller ytterligare förpackningar ger fler kilo, och därmed också om takten ligger över eller under TMR:s brytpunkt — men inte mönstret som sådant, eftersom den fasta avgiften och minimidebiteringarna är oberoende av vikt.
 
-- id: u08
+- id: s5
   sida: "5"
   sammanhang: "Bilaga M, avsnittet ”4. Avgiftsstrukturerna i sin helhet”."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
   text: |-
     4. Avgiftsstrukturerna i sin helhet
 
-- id: u09
+- id: s5b
   sida: "5"
   sammanhang: "Bilaga M, avsnittet ”4.1 Beräkningsformler”."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
@@ -98,7 +98,7 @@
     - ["NPA", "2 500 + max(500; 6,67 × m)", "(2 500 + max(500; 6,67 × m)) ⁄ m"]
     - ["TMR", "max(4 000; 6,38 × m)", "max(6,38; 4 000 ⁄ m)"]
 
-- id: u10
+- id: s5c
   sida: "5"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
@@ -107,7 +107,7 @@
     Obs 2: TMR:s minimidebitering gäller per kvartal (1 000 kr), inte per år. Formlerna ovan förutsätter att volymen är jämnt fördelad över året och underskattar därför effekten för varje producent som redovisar ojämnt — ett kvartal med låg försäljning kostar ändå 1 000 kr. Samtliga belopp i bilagan är i den meningen försiktigt räknade.
     Inom TMR:s minimiband saknar mängden betydelse för avgiften. En producent som fördubblar mängden förpackningsmaterial per försändelse — genom en tyngre kartong, ytterligare innerförpackning eller mer fyllnadsmaterial — betalar samma 4 000 kr per år så länge den sammanlagda mängden håller sig under brytpunkten. Detsamma gäller den som halverar mängden. Motsvarande gäller hos NPA inom bandet 0–75 kg, med den skillnaden att bandet där är smalare.
 
-- id: u11
+- id: s6
   sida: "6"
   sammanhang: "Bilaga M, avsnittet ”4.2 Kurvor”."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
@@ -116,7 +116,7 @@
     Figur 2. Total kostnad per år (kr) mot redovisad mängd (kg/år), 0–1 000 kg.
   anmarkning: "Figuren i handlingen återges inte här. Kurvorna följer formlerna i avsnitt 4.1; räkneexempel står i tabellen i avsnitt 4.3."
 
-- id: u12
+- id: s6-7
   sida: "6–7"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
@@ -127,7 +127,7 @@
     I figur 3 närmar sig NPA:s kurva kilopriset 6,67 kr/kg men når det aldrig, eftersom årsavgiften alltid tillkommer; TMR:s kurva sammanfaller med 6,38 kr/kg från brytpunkten och uppåt. Det rödmarkerade fältet längst till vänster visar det intervall där kurvorna lämnar diagrammets skala; värdena där framgår av tabellen i avsnitt 4.3.
   anmarkning: "Figuren i handlingen återges inte här. Kurvorna följer formlerna i avsnitt 4.1; räkneexempel står i tabellen i avsnitt 4.3."
 
-- id: u13
+- id: s7
   sida: "7"
   sammanhang: "Bilaga M, avsnittet ”4.3 Räkneexempel över hela volymspannet”."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
@@ -146,7 +146,7 @@
     - ["5 000 kg", "35 850", "7,17", "31 900", "6,38"]
     - ["10 000 kg", "69 200", "6,92", "63 800", "6,38"]
 
-- id: u14
+- id: s7-8
   sida: "7–8"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
@@ -156,7 +156,7 @@
     Vid noll kilo växer kostnaden per kilo utan gräns och kan inte anges som ett tal.
     Bilagan avser strukturernas form, inte nivån på avgifterna. Vilken av organisationerna som är billigast skiftar med volymen; gemensamt för båda är att priset per kilo stiger ju mindre producenten är.
 
-- id: u15
+- id: s8
   sida: "8"
   sammanhang: "Bilaga M, avsnittet ”4.4 Hur stor del av kostnaden som inte följer mängden”."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
@@ -175,14 +175,14 @@
     - ["5 000 kg", "2 500 kr", "7,0 %", "0 kr", "0 %"]
     - ["10 000 kg", "2 500 kr", "3,6 %", "0 kr", "0 %"]
 
-- id: u16
+- id: s8b
   sida: "8"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
   text: |-
     Kolumnerna volymoberoende del anger hur många kronor av årskostnaden som inte ändras om den redovisade mängden ändras. Upp till brytpunkten är det hela beloppet, eftersom den lägsta debiteringen respektive minsta debiteringen då är bindande. Figur 4 visar samma förhållande över hela mängdintervallet.
 
-- id: u17
+- id: s9-10
   sida: "9–10"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [arsavgift, minimiavgift, avgift-per-kg, sma-producenter]
@@ -196,7 +196,7 @@
     Ingen av de redovisade kurvorna har den formen, och avvikelsen är störst vid de minsta volymerna. Vad avvikelsen innebär rättsligt är inte vår sak att avgöra — 5 kap. 6 § kräver att beräkningen "ta[r] hänsyn till" mängden, och vad det kravet närmare innebär för en avgift som består av en fast och en rörlig del är just en av de frågor anmälan ställde. Att det är den frågan som ska ställas, och att den inte har ställts, är vad det överklagade beslutet lämnar obesvarat.
   anmarkning: "Figuren i handlingen återges inte här. Värden för samma mängder står i tabellen i avsnitt 4.4."
 
-- id: u18
+- id: s10
   sida: "10"
   sammanhang: "Bilaga M, avsnittet ”5. Effekten över tid — hur många avgifter en anslutning medför”."
   amnen: [avtalstid, arsavgift, minimiavgift, sma-producenter]
@@ -204,7 +204,7 @@
     5. Effekten över tid — hur många avgifter en anslutning medför
     De volymoberoende delarna debiteras per kalenderår respektive per kvartal. Hur mycket de kostar beror därför inte bara på taxan utan på hur många perioder anslutningen omfattar, och det avgörs av avtalstiden.
 
-- id: u19
+- id: s10b
   sida: "10"
   sammanhang: "Bilaga M, avsnittet ”5.1 NPA — avtalstiden bestäms av undertecknandedagen”."
   amnen: [avtalstid, arsavgift, minimiavgift, sma-producenter]
@@ -217,7 +217,7 @@
     - ["31 december 2026", "31 december 2027", "2", "6 000 kr", "12 månader"]
     - ["1 januari 2027", "31 december 2028", "2", "6 000 kr", "24 månader"]
 
-- id: u20
+- id: s10-11
   sida: "10–11"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [avtalstid, arsavgift, minimiavgift, sma-producenter]
@@ -226,7 +226,7 @@
     Beloppen förutsätter uppsägning i rätt tid. Sker den inte sex månader före avtalstidens utgång löper avtalet vidare tills vidare med sex månaders ömsesidig uppsägningstid. Sker uppsägningen efter den 30 juni tillkommer ytterligare en årsavgift. De belopp som anges här är alltså den lägsta möjliga kostnaden, inte den normala.
     Beräkningen ovan följer avtalspaketet. NPA har på fråga lämnat två besked som avviker från det: att ett avtal som tecknas i dag gäller "tillsvidare eller tills ni säger upp avtalet", och att det kan sägas upp med omedelbar verkan om producentansvaret upphör (bilaga X). Följs de beskeden i stället kan anslutningen omfatta ett enda kalenderår. Vidare har NPA uppgett att licensavgiften för Gröna Punkten kan väljas bort, varvid årsavgiften blir 2 000 kr. Beloppet beror då på hur många kalenderår anslutningen omfattar: 5 000 kr för två kalenderår, och 2 500 kr endast om producenten upphör att ha producentansvar och säger upp avtalet före årsskiftet. Det sista villkoret följer av att årsavgiften inte proportioneras — löper avtalet in i nästa kalenderår tillkommer en årsavgift till — vilket ingen handling säger något om. Det är vår läsning och redovisas som sådan. Vilken lydelse som gäller framgår inte av handlingarna; de tre lydelserna ställs mot varandra i bilaga Y. Beräkningarna i denna bilaga utgår genomgående från avtalspaketet, som är det en producent undertecknar.
 
-- id: u21
+- id: s11
   sida: "11"
   sammanhang: "Bilaga M, avsnittet ”5.2 TMR — sju kalendermånader, minst tre kvartal”."
   amnen: [avtalstid, arsavgift, minimiavgift, sma-producenter]
@@ -235,7 +235,7 @@
     Avtalet har ingen bindningstid. Enligt § 7.1 upphör det vid utgången av den sjätte kalendermånaden efter den månad då uppsägning sker. Även en uppsägning samma månad som anslutningen ger därför en anslutning om sju kalendermånader, och sju på varandra följande kalendermånader berör alltid minst tre kvartal. En anslutning som inleds i mars och sägs upp samma månad upphör den 30 september och berör kvartalen ett, två och tre.
     Den kortaste möjliga anslutningen hos TMR kostar alltså 3 000 kr, oavsett vilken månad den inleds. Ingen bestämmelse om proportionering för del av kvartal finns i TMR:s handlingar.
 
-- id: u22
+- id: s11b
   sida: "11"
   sammanhang: "Bilaga M, avsnittet ”5.3 Ett exempel”."
   amnen: [avtalstid, arsavgift, minimiavgift, sma-producenter]
@@ -250,14 +250,14 @@
     - ["NPA, enligt beskeden på fråga (bilaga X)", "5 000 kr, eller 2 500 kr vid uppsägning före årsskiftet"]
     - ["TMR", "3 000 kr"]
 
-- id: u23
+- id: s12
   sida: "12"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [avtalstid, arsavgift, minimiavgift, sma-producenter]
   text: |-
     En ny producent möter alltså en betydande kostnad oavsett volym, och kan dessutom vara skyldig att betala avgifter långt efter att försäljningen har upphört. Om den kostnaden tar hänsyn till den mängd förpackningar producenten tillhandahåller, och om en anslutning på dessa villkor kan anses vara en möjlighet i den mening 5 kap. 5 § avser, är frågor för Naturvårdsverket att bedöma.
 
-- id: u24
+- id: s12b
   sida: "12"
   sammanhang: "Bilaga M, avsnittet ”5.4 Samma exempel med siffror”."
   amnen: [avtalstid, arsavgift, minimiavgift, sma-producenter]
@@ -271,7 +271,7 @@
     - ["NPA, enligt beskeden på fråga, vid uppsägning före årsskiftet", "6,67", "105 kr", "2 500 kr (avsnitt 5.1)", "24 ggr"]
     - ["TMR", "6,38", "100 kr", "3 000 kr (avsnitt 5.2)", "30 ggr"]
 
-- id: u25
+- id: s12c
   sida: "12"
   sammanhang: "Samma avsnitt, fortsättning."
   amnen: [avtalstid, arsavgift, minimiavgift, sma-producenter]
@@ -284,7 +284,7 @@
     - ["NPA, enligt beskeden på fråga", "6,67", "1,05 kr", "5 000 kr, lägst 2 500 kr (avsnitt 5.1)"]
     - ["TMR", "6,38", "1,00 kr", "3 000 kr (avsnitt 5.2)"]
 
-- id: u26
+- id: s13
   sida: "13"
   sammanhang: "Bilaga M, avsnittet ”6. Underlag och avgränsningar”."
   amnen: [avgift-per-kg]
@@ -293,7 +293,7 @@
     Samtliga avgiftsbelopp är hämtade ur NPA:s och TMR:s egna prislistor, gällande fr.o.m. den 1 januari 2026, och räknas här om till kostnad vid olika volymer. Utöver dessa används en enda extern uppgift: vikten och listpriset för den wellpappkartong som tjänar som räkneexempel (avsnitt 3), hämtade den 19 juli 2026. Beräkningarna är utförda av oss.
     Kartongen och dess pris är med för att exemplet ska gå att känna igen från en verklig verksamhet. Iakttagelsen hänger inte på dem, utan på kurvornas form och på hur stor skillnaden i kostnad per kilo är mellan volymerna. Ett annat val av kartong flyttar punkterna längs kurvorna utan att ändra dem, och senare avgiftsjusteringar ändrar inte att kurvorna har denna form.
 
-- id: u27
+- id: s13b
   sida: "13"
   sammanhang: "Bilaga M, avsnittet ”Källor”."
   amnen: [arsavgift, minimiavgift, sma-producenter]

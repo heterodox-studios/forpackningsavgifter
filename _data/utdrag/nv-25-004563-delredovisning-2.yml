@@ -1,4 +1,4 @@
-- id: u01
+- id: s15
   sida: "15"
   sammanhang: "Förslaget till förordning med kompletterande bestämmelser till EU-förordningen om förpackningar, 5 kap. Producentens skyldigheter."
   amnen: [avgiftssattning, avgift-per-kg]
@@ -6,7 +6,7 @@
     11 § Den som anlitar en producentansvarsorganisation ska betala en avgift till producentansvarsorganisationen för förpackningar för engångsbruk (förpackningsavgift). Förpackningsavgiften ska avse producentansvarsorganisationens kostnader för att fullgöra producentens skyldigheter avseende utökat producentansvar enligt EU-förordningen om förpackningar och denna förordning.
     12 § Förpackningsavgiften bestäms av den anlitade producentansvarsorganisationen. Vid beräkningen av förpackningsavgiften ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden.
 
-- id: u02
+- id: s17
   sida: "17"
   sammanhang: "Förslaget till förordning, 6 kap. Producentansvarsorganisationer för förpackningar, under rubriken Information som producentansvarsorganisationen ska göra tillgänglig."
   amnen: [publicering, avgift-per-kg]
@@ -18,7 +18,7 @@
     4. på vilka grunder producentansvarsorganisationen väljer att anlita aktörer för att hantera avfall, och
     5. hur producentansvarsorganisationens verksamhet bidrar till att nå materialåtervinningsmålen och målet för minskad nedskräpning i 15 kap. denna förordning.
 
-- id: u03
+- id: s17b
   sida: "17"
   sammanhang: "Förslaget till förordning, 6 kap., under rubriken Rutiner för intern kontroll."
   amnen: [avgiftssattning, provning-och-tillsyn]
@@ -26,7 +26,7 @@
     9 § En producentansvarsorganisation ska ha rutiner för intern kontroll för att säkerställa
     1. att den ersättning som tas ut av producenterna uppfyller de krav som anges i 5 kap. 12 § och de föreskrifter som har meddelats med stöd av 26 §,
 
-- id: u04
+- id: s20
   sida: "20"
   sammanhang: "Förslaget till förordning, 6 kap., under rubriken Bemyndigande om att meddela föreskrifter om förpackningsavgift."
   amnen: [differentiering, avgiftssattning]
@@ -37,28 +37,28 @@
     3. förpackningens innehåll av återvunnet material, eller
     4. omständigheter utöver de som anges i 1–3 och som innebär att en förpacknings miljöpåverkan under dess livscykel beaktas.
 
-- id: u05
+- id: s32
   sida: "32"
   sammanhang: "Förslaget till förordning, 13 kap. Producentavgifter och årsavgifter, under rubriken Årsavgiftens storlek. Årsavgiften betalas av producentansvarsorganisationerna och finansierar Naturvårdsverkets verksamhet enligt förordningen."
   amnen: [statliga-avgifter]
   text: |-
     3 § Årsavgift ska tas ut med sammanlagt 2,5 miljoner kronor, fördelat mellan producentansvarsorganisationerna utifrån deras sammanvägda marknadsandelar under året enligt 11 kap. 5 § andra stycket 1.
 
-- id: u06
+- id: s38
   sida: "38"
   sammanhang: "Förslaget till förordning, 16 kap. Återanvändning och påfyllning."
   amnen: [avgiftssattning]
   text: |-
     3 § En producentansvarsorganisation ska avsätta minst två procent av de årligen betalda förpackningsavgifterna enligt 5 kap. 11 § för att finansiera avfallsminskningsåtgärder och avfallsförebyggande åtgärder.
 
-- id: u07
+- id: s120
   sida: "120"
   sammanhang: "Avsnitt 4.5.5 Producentens ansvar, ur rutan Naturvårdsverkets förslag."
   amnen: [avgiftssattning]
   text: |-
     Vidare införs en bestämmelse som innebär att producent av engångsförpackningar ska erlägga avgift (förpackningsavgift) till den producentansvarsorganisation som producenten anlitat. Det är producentansvarsorganisationen som bestämmer avgiftens storlek utifrån de kostnader som uppstår för producentansvarsorganisationen till följd av producentens utökade producentansvar i enlighet med EU-förordningen om förpackningar och förslaget till förordning med kompletterande bestämmelser till EU-förordningen om förpackningar. Det tydliggörs att skyldigheten att erlägga förpackningsavgift till producentansvarsorganisation enbart gäller förpackningar för engångsbruk. Ytterligare en ny bestämmelse införs som innebär att en producent av återanvändbara förpackningar ska betala en avgift till systemet för återanvändning där producentens återanvändbara förpackningar ingår.
 
-- id: u08
+- id: s122
   sida: "122"
   sammanhang: "Avsnitt 4.5.5, skälen, under rubriken Reglering av betalning av förpackningsavgifter."
   amnen: [avgiftssattning]
@@ -66,7 +66,7 @@
     Den befintliga svenska förpackningsförordningen innehåller inte bestämmelser som reglerar producentens skyldighet att betala avgift till den producentansvarsorganisation som producenten är ansluten till eller till det marknadsdrivna system för återanvändning för de förpackningar som producenten tillhandahåller som är återanvändbara och där systemet samlar in och återvinner avfallet. Visserligen regleras i 5 kap. 6 § förpackningsförordningen vad en producentansvarsorganisation ska ta hänsyn till vid beräkningen av förpackningsavgiften men producenternas skyldighet att betala regleras inte i förpackningsförordningen. Naturvårdsverket har uppmärksammats på att avsaknaden av en sådan reglering kan försvåra möjligheten för producentansvarsorganisationer att kräva ersättning från enskilda producenter.18 Detta gäller särskilt i situationer där producenter ifrågasätter sitt producentansvar för en viss förpackning.
     En reglering av producentens skyldighet att betala förpackningsavgift för återanvändbara förpackningar till systemet där dessa förpackningar ingår och roterar och vilket ansvarar för att samla in och se till att avfallet hanteras, skulle kunna underlätta för systemet att finansiera dess skyldigheter och förtydligar även att producentansvar gäller för såväl engångs- som återanvändbara förpackningar.
 
-- id: u09
+- id: s123
   sida: "123"
   sammanhang: "Avsnitt 4.5.5, skälen, fortsättning. Punktlistan räknar upp de kostnader avgiften ska täcka."
   amnen: [avgiftssattning, ovriga-avgifter]
@@ -78,14 +78,14 @@
     •     finansiera den information till hushåll och verksamheter som organisationen dels ersätter kommuner för, dels själv tillhandahåller gentemot verksamheter som inte är samlokaliserade.
     Naturvårdsverket bedömer att producentansvarsorganisationens administrativa kostnader utgör en del av den avgift som producenten ska betala. För återanvändbara förpackningar föreslår Naturvårdsverket att producenten som tillhandahåller förpackningen för första gången på den svenska marknaden ska betala förpackningsavgift till det system där förpackningen ingår. Detta eftersom det är systemet som enligt krav i bilaga VI i EU-förordningen om förpackningar ska säkerställa genomförandet av skyldigheter avseende utökat producentansvar för återanvändbara förpackningar som används i systemet och som blir avfall.
 
-- id: u10
+- id: s133
   sida: "133"
   sammanhang: "Avsnitt 4.6.3 Bemyndigande om att meddela föreskrifter om förpackningsavgift, rutan Naturvårdsverkets förslag."
   amnen: [differentiering]
   text: |-
     Naturvårdsverkets förslag: Det bemyndigande om att meddela föreskrifter om förpackningsavgift som finns i den befintliga svenska förpackningsförordningen flyttas till förslaget till förordning med kompletterande bestämmelser till EU-förordningen om förpackningar. Bestämmelsen kan komma att behöva ändras senare beroende på utformningen av EU-kommissionens delegerade akter enligt artikel 6.4 i EU-förordningen om förpackningar.
 
-- id: u11
+- id: s133b
   sida: "133"
   sammanhang: "Avsnitt 4.6.3, skälen för förslaget."
   amnen: [differentiering, avgiftssattning]

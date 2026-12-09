@@ -17,30 +17,30 @@ class HanvisningarTest < Minitest::Test
     { "id" => "nfs-2022-11", "upphov" => "lagstiftare", "kind" => "föreskrift", "title" => "Naturvårdsverkets föreskrifter (NFS 2022:11) om förpackningsavgifter" },
     { "id" => "nv-beslut", "upphov" => "myndighet", "title" => "Beslut" },
   ].freeze
-  LAG = [{ "id" => "u01", "sida" => "5 kap. 5 §", "text" => "x" }, { "id" => "u02", "sida" => "5 kap. 6 §", "text" => "y" },
-         { "id" => "u03", "sida" => "4 kap. 1 §", "text" => "z" }].freeze
-  ART = [{ "id" => "u01", "sida" => "artikel 8a.1", "text" => "x" }].freeze
+  LAG = [{ "id" => "5-kap-5", "sida" => "5 kap. 5 §", "text" => "x" }, { "id" => "5-kap-6", "sida" => "5 kap. 6 §", "text" => "y" },
+         { "id" => "4-kap-1", "sida" => "4 kap. 1 §", "text" => "z" }].freeze
+  ART = [{ "id" => "artikel-8a-1", "sida" => "artikel 8a.1", "text" => "x" }].freeze
 
   def links(text, sid: "nv-beslut", arenden: [])
-    ut = { "forordning-2022-1274" => LAG, "avfallsdirektivet-2008-98" => ART, "nfs-2022-11" => [{ "id" => "u01", "sida" => "4 §", "text" => "x" }] }
-    ut[sid] = (ut[sid] || []) + [{ "id" => "u99", "text" => text }]
+    ut = { "forordning-2022-1274" => LAG, "avfallsdirektivet-2008-98" => ART, "nfs-2022-11" => [{ "id" => "paragraf-4", "sida" => "4 §", "text" => "x" }] }
+    ut[sid] = (ut[sid] || []) + [{ "id" => "s1", "text" => text }]
     l, m = Hanvisningar.resolve(SOURCES, ut, arenden)
-    [(l[sid] || {})["u99"] || [], m]
+    [(l[sid] || {})["s1"] || [], m]
   end
 
   def test_paragraph_with_act_after_it_links_to_its_extract
     l, = links("enligt 5 kap. 6 § förordningen (2022:1274) ska")
-    assert_equal [["5 kap. 6 § (2022:1274)", "/referens/forordning-2022-1274/#u02"]], l.map { |x| [x["label"], x["url"]] }
+    assert_equal [["5 kap. 6 § (2022:1274)", "/referens/forordning-2022-1274/#5-kap-6"]], l.map { |x| [x["label"], x["url"]] }
   end
 
   def test_act_by_name
     l, = links("i enlighet med 5 kap. 6 § förpackningsförordningen.")
-    assert_equal "/referens/forordning-2022-1274/#u02", l.first["url"]
+    assert_equal "/referens/forordning-2022-1274/#5-kap-6", l.first["url"]
   end
 
   def test_list_of_paragraphs_links_each
     l, = links("förenliga med 5 kap. 5 och 6 §§ förordningen (2022:1274).")
-    assert_equal %w[#u01 #u02], l.map { |x| x["url"][/#u\d+/] }
+    assert_equal %w[#5-kap-5 #5-kap-6], l.map { |x| x["url"][/#.+/] }
   end
 
   def test_paragraph_without_named_act_outside_an_act_is_not_linked
@@ -50,7 +50,7 @@ class HanvisningarTest < Minitest::Test
 
   def test_paragraph_inside_an_act_refers_to_the_same_act
     l, = links("enligt 4 kap. 1 § ska", sid: "forordning-2022-1274")
-    assert_equal [["4 kap. 1 §", "/referens/forordning-2022-1274/#u03"]], l.map { |x| [x["label"], x["url"]] }
+    assert_equal [["4 kap. 1 §", "/referens/forordning-2022-1274/#4-kap-1"]], l.map { |x| [x["label"], x["url"]] }
   end
 
   def test_paragraph_of_act_without_extract_links_to_the_act
@@ -65,12 +65,12 @@ class HanvisningarTest < Minitest::Test
 
   def test_eu_article_and_label
     l, = links("minimikraven i artikel 8a.1 i direktiv 2008/98/EG.")
-    assert_equal ["artikel 8a.1 direktiv 2008/98/EG", "/referens/avfallsdirektivet-2008-98/#u01"], [l.first["label"], l.first["url"]]
+    assert_equal ["artikel 8a.1 direktiv 2008/98/EG", "/referens/avfallsdirektivet-2008-98/#artikel-8a-1"], [l.first["label"], l.first["url"]]
   end
 
   def test_nfs_and_whole_document_dropped_when_extract_linked
     l, = links("föreskrifterna NFS 2022:11, se 4 § NFS 2022:11.")
-    assert_equal ["/referens/nfs-2022-11/#u01"], l.map { |x| x["url"] }
+    assert_equal ["/referens/nfs-2022-11/#paragraf-4"], l.map { |x| x["url"] }
   end
 
   def test_matter_by_diarienummer
@@ -91,6 +91,6 @@ class HanvisningarTest < Minitest::Test
 
   def test_no_link_to_itself
     l, = links("enligt 5 kap. 5 §", sid: "forordning-2022-1274")
-    assert_equal ["/referens/forordning-2022-1274/#u01"], l.map { |x| x["url"] }
+    assert_equal ["/referens/forordning-2022-1274/#5-kap-5"], l.map { |x| x["url"] }
   end
 end

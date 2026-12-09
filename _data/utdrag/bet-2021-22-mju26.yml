@@ -1,14 +1,14 @@
 # Extracts from bet. 2021/22:MJU26 Ordning och reda på avfallet, from the PDF published by the Riksdag.
 # Verbatim; line-break hyphens rejoined, running heads and page numbers dropped. `sida` is the printed page.
 
-- id: u01
+- id: s28
   sida: "28"
   sammanhang: "Utskottets redogörelse för propositionens förslag om producentansvarsorganisationernas intäkter."
   amnen: [avgiftssattning]
   text: |-
     Regeringen framhåller vidare att de förpackningsavgifter som producenterna betalar till en producentansvarsorganisation belastar de konsumenter som köper förpackningarna. Regeringen anser att det är rimligt att förpackningsavgifterna sätts på en sådan nivå att de motsvarar de kostnader för bl.a. insamling och behandling som förväntas uppstå.
 
-- id: u02
+- id: s32
   sida: "32"
   sammanhang: "Utskottets redogörelse för propositionens bedömning av förpackningsavgifterna efter det nya systemets införande."
   amnen: [arsavgift, avgiftssattning]
