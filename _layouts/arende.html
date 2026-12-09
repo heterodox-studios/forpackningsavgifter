@@ -4,7 +4,10 @@ layout: default
 {%- assign m = page.arende -%}
 {%- assign typnamn = "begaran:Begäran,handling:Handling,beslut:Beslut,lagstiftning:Lagstiftning" | split: "," -%}
 <article class="page arende">
-  <p class="meta"><a href="{{ '/referens/' | relative_url }}#arenden">Referens · efter ärende</a></p>
+  <nav class="brodsmulor" aria-label="Du är här"><ol>
+    <li><a href="{{ '/referens/' | relative_url }}">Referens</a></li>
+    <li><a href="{{ '/referens/' | relative_url }}#arenden">Efter ärende</a></li>
+  </ol></nav>
   <h1>{{ m }}</h1>
   {%- assign ab = site.data.arenden | where: "namn", m | first %}
   {%- if ab %}<p class="ingress">{% include ai.html %}{{ ab.beskrivning }}</p>{% endif %}

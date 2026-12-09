@@ -7,11 +7,18 @@ layout: default
 {%- assign delar = site.data.sources | where: "del_av", k.id | sort: "nr" -%}
 {%- assign upphov = "lagstiftare:Författning,myndighet:Myndighet,domstol:Domstol,foretag:Företag eller organisation,blandad:Myndighet och företag,eu:Europeiska unionen,egen:Heterodox AB" | split: "," -%}
 <article class="page kalla">
-  <p class="meta"><a href="{{ '/referens/' | relative_url }}">Referens</a></p>
+  <nav class="brodsmulor" aria-label="Du är här"><ol>
+    <li><a href="{{ '/referens/' | relative_url }}">Referens</a></li>
+    {%- if f.filed %}{% assign bslug = f.matter | slugify: 'latin' %}<li><a href="{{ '/arenden/' | append: bslug | append: '/' | relative_url }}">{{ f.matter }}</a></li>{% endif %}
+    {%- if k.del_av %}<li><a href="{{ '/referens/' | append: f.id | append: '/' | relative_url }}">Tråden</a></li>{% endif %}
+  </ol></nav>
   <h1>{{ k.title }}</h1>
   <dl class="kalla-meta">
     <dt>Utgivare</dt><dd>{{ k.publisher }}</dd>
     <dt>Typ</dt><dd>{{ k.kind }}{% for p in upphov %}{% assign kv = p | split: ":" %}{% if kv[0] == k.upphov %} · {{ kv[1] }}{% endif %}{% endfor %}</dd>
+    {%- assign alla_kopior = site.data.dokument | where: "source_id", f.id -%}
+    {%- if delar.size > 0 %}{% assign form = "E-posttråd, sparad som en PDF-fil" %}{% elsif k.del_av %}{% assign form = "Meddelande i en e-posttråd, sparad som en PDF-fil" %}{% elsif alla_kopior.size > 0 %}{% assign form = "PDF-fil" %}{% elsif k.kind == "webbsida" or k.kind == "nyhet" %}{% assign form = "Webbsida" %}{% elsif k.url contains ".pdf" %}{% assign form = "PDF-fil" %}{% else %}{% assign form = nil %}{% endif %}
+    {%- if form %}<dt>Form</dt><dd>{{ form }}</dd>{% endif %}
     {%- if k.fran %}<dt>Från</dt><dd>{{ k.fran }}</dd>{% endif %}
     {%- if k.till %}<dt>Till</dt><dd>{{ k.till }}</dd>{% endif %}
     {%- if k.date %}<dt>{% if k.lydelse %}Utfärdad{% else %}Datum{% endif %}</dt><dd>{{ k.date | date: "%Y-%m-%d" }}{% if k.tid %} kl. {{ k.tid }}{% endif %}</dd>{% elsif k.datering %}<dt>Datum</dt><dd>{{ k.datering }}</dd>{% endif %}
@@ -51,6 +58,7 @@ layout: default
   <nav class="trad-nav muted">{% if i > 0 %}<a href="{{ '/referens/' | append: syskon[prev].id | append: '/' | relative_url }}">← Föregående meddelande</a>{% endif %}{% if next < syskon.size %}{% if i > 0 %} · {% endif %}<a href="{{ '/referens/' | append: syskon[next].id | append: '/' | relative_url }}">Nästa meddelande →</a>{% endif %}</nav>
   {%- endif %}
   {%- if page.utdrag.size > 0 %}
+  <p class="fast-titel" aria-hidden="true">{{ k.title }}</p>
   {%- if k.omfattning == "hel" %}
   <h2>Handlingen</h2>
   <p class="muted">Handlingen återges i sin helhet, ordagrant och i avsnitt. Hälsningsfraser, underskrifter, kontaktuppgifter och personuppgifter om enskilda är utelämnade. Raden under varje rubrik säger var i handlingen avsnittet står. Ärendenummer är länkade till ärendets sida här på webbplatsen; länkarna finns inte i handlingen.</p>

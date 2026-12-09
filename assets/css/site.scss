@@ -85,9 +85,10 @@ h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
 .skip:focus { left: 1rem; top: 0.5rem; background: var(--paper); padding: 0.25rem 0.5rem; }
 
 // Header and navigation
-.site-header { border-bottom: 3px solid var(--raspberry); margin-bottom: 1rem; }
+.site-header { background: var(--lavender-bg); border-bottom: 4px solid var(--raspberry); margin-bottom: 1.5rem; }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; padding-top: 0.75rem; padding-bottom: 0.5rem; }
-.site-title { font-weight: 700; color: var(--ink); text-decoration: none; margin-right: auto; }
+.site-title { font-weight: 800; font-size: 1.35rem; letter-spacing: -0.01em; color: var(--raspberry); text-decoration: none; margin-right: auto; }
+.site-title:hover { color: var(--violet); }
 .site-header ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.1rem 0.9rem; }
 .site-header nav a { text-decoration: none; }
 .site-header nav a[aria-current="page"] { color: var(--ink); border-bottom: 2px solid var(--violet); }
@@ -104,8 +105,6 @@ table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95r
 th, td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
-// Lists of records
-.rattelser { padding-left: 1.2rem; }
 
 abbr[title] { text-decoration: underline dotted; text-underline-offset: 0.2em; cursor: help; }
 a abbr[title] { text-decoration: none; }
@@ -147,7 +146,15 @@ details.hash summary::-webkit-details-marker { display: none; }
 details.hash summary code { text-decoration: underline dotted; }
 details.hash[open] summary { display: none; }
 details.hash .hash-hel { font-size: 0.8rem; word-break: break-all; }
-.utdrag { border-top: 1px solid var(--rule); padding-top: 0.5rem; margin-top: 1.25rem; scroll-margin-top: 1rem; }
+.utdrag { border-top: 1px solid var(--rule); padding-top: 0.5rem; margin-top: 1.25rem; scroll-margin-top: 3.25rem; }
+
+// Source pages: the document's title stays pinned while the extracts scroll
+// past, so a reader halfway down a long page knows which document they are in.
+.fast-titel { position: sticky; top: 0; z-index: 2; margin: 1.5rem -1rem 0; padding: 0.5rem 1rem; background: var(--paper); border-bottom: 1px solid var(--rule); font-weight: 700; font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+// Breadcrumbs
+.brodsmulor ol { list-style: none; margin: 0 0 0.5rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem; font-size: 0.95rem; color: var(--muted); }
+.brodsmulor li + li::before { content: "›"; margin-right: 0.25rem; }
 .utdrag:target { background: var(--lavender-bg); outline: 0.5rem solid var(--lavender-bg); }
 .utdrag h3 { font-size: 1rem; margin: 0.5rem 0 0.25rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
 .ankare { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
