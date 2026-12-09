@@ -40,16 +40,9 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 <div class="tabell"><table>
 <thead><tr><th>Namn här</th><th>Vad det är</th><th>Betalas till</th></tr></thead>
 <tbody>
-<tr><td><a href="#per-kilo">Kilopris</a></td><td>Priset per kilo för en kategori i prislistan. Det beror på material, på om förpackningen är förenlig med materialåtervinning och på om den är för privat bruk.</td><td>—</td></tr>
-<tr><td><a href="#per-kilo">Kiloavgift</a></td><td>Kilo × kilopris för varje kategori, summerat över alla kategorier producenten redovisar.</td><td>NPA eller TMR</td></tr>
-<tr><td><a href="#arsavgift">Fast avgift</a></td><td>Ett belopp per producent som inte beror på mängden: NPA:s årsavgift, som innehåller licensavgiften för Gröna Punkten.</td><td>NPA eller TMR</td></tr>
-<tr><td><a href="#lagsta">Lägsta debitering</a></td><td>Det minsta belopp som faktureras för en period, oavsett mängd.</td><td>NPA eller TMR</td></tr>
-<tr><td><a href="#lagsta">Utfyllnad</a></td><td>Skillnaden mellan den lägsta debiteringen och kiloavgiften, när kiloavgiften är lägre.</td><td>NPA eller TMR</td></tr>
-<tr><td><a href="#forsening">Förseningsavgift</a></td><td>Avgift vid sen redovisning eller betalning.</td><td>NPA eller TMR</td></tr>
-<tr><td><a href="#totalavgift">Totalavgift</a></td><td>Allt en producent betalar till NPA eller TMR under ett år. Det som förordningen kallar förpackningsavgift.</td><td>NPA eller TMR</td></tr>
-<tr><td><a href="#tillsyn-producent">Tillsynsavgift</a></td><td>Naturvårdsverkets avgift för tillsyn, för producenter och för organisationer.</td><td>Naturvårdsverket</td></tr>
-<tr><td><a href="#nedskrapning">Nedskräpningsavgift</a></td><td>Avgift för vissa engångsprodukter av plast, med en produktavgift och en årsavgift.</td><td>Naturvårdsverket</td></tr>
-<tr><td><a href="#organisationernas-avgifter">Producentavgift</a> och <a href="#organisationernas-avgifter">statlig årsavgift</a></td><td>Avgifter som organisationerna betalar för kommunernas och Naturvårdsverkets verksamhet.</td><td>Naturvårdsverket</td></tr>
+{%- for n in site.data.avgiftsnamn %}
+<tr><td><a href="#{{ n.avsnitt }}">{{ n.namn }}</a></td><td>{{ n.kort }}</td><td>{{ n.till }}</td></tr>
+{%- endfor %}
 </tbody></table></div>
 <p>Orden minimiavgift och <a href="#grundavgift">grundavgift</a> används inte här, eftersom källorna använder dem för olika saker. Ordet årsavgift ensamt används inte heller: hos NPA är det en fast avgift, i förordningen (2022:1274) en statlig avgift som organisationerna betalar.</p>
 </section>

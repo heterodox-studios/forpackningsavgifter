@@ -1,0 +1,68 @@
+# The site's names for the fees, rendered as the table on /avgifterna/#ord.
+# _plugins/avgiftsnamn.rb links the first mention of each name on a page to
+# its section, and the hover preview shows `kort`. Quotations and verbatim
+# extracts are left alone.
+#
+# Fields
+#   namn       the name, as it heads the table row
+#   avsnitt    the section id on /avgifterna/
+#   kort       one neutral sentence: what the fee is
+#   till       who it is paid to
+#   former     the inflected forms matched in text (lower case; the first
+#              letter may also be upper case)
+
+- namn: Kilopris
+  avsnitt: per-kilo
+  kort: "Priset per kilo för en kategori i prislistan. Det beror på material, på om förpackningen är förenlig med materialåtervinning och på om den är för privat bruk."
+  till: "—"
+  former: [kilopris, kilopriset, kilopriser, kilopriserna]
+- namn: Kiloavgift
+  avsnitt: per-kilo
+  kort: "Kilo × kilopris för varje kategori, summerat över alla kategorier producenten redovisar."
+  till: NPA eller TMR
+  former: [kiloavgift, kiloavgiften, kiloavgifter, kiloavgifterna]
+- namn: Fast avgift
+  avsnitt: arsavgift
+  kort: "Ett belopp per producent som inte beror på mängden: NPA:s årsavgift, som innehåller licensavgiften för Gröna Punkten."
+  till: NPA eller TMR
+  former: [fast avgift, fasta avgiften, fasta avgifter, fasta avgifterna]
+- namn: Lägsta debitering
+  avsnitt: lagsta
+  kort: "Det minsta belopp som faktureras för en period, oavsett mängd."
+  till: NPA eller TMR
+  former: [lägsta debitering, lägsta debiteringen, lägsta debiteringar, lägsta debiteringarna]
+- namn: Utfyllnad
+  avsnitt: lagsta
+  kort: "Skillnaden mellan den lägsta debiteringen och kiloavgiften, när kiloavgiften är lägre."
+  till: NPA eller TMR
+  former: [utfyllnad, utfyllnaden]
+- namn: Förseningsavgift
+  avsnitt: forsening
+  kort: "Avgift vid sen redovisning eller betalning."
+  till: NPA eller TMR
+  former: [förseningsavgift, förseningsavgiften, förseningsavgifter]
+- namn: Totalavgift
+  avsnitt: totalavgift
+  kort: "Allt en producent betalar till NPA eller TMR under ett år. Det som förordningen kallar förpackningsavgift."
+  till: NPA eller TMR
+  former: [totalavgift, totalavgiften, totalavgifter]
+- namn: Tillsynsavgift
+  avsnitt: tillsyn-producent
+  kort: "Naturvårdsverkets avgift för tillsyn, för producenter och för organisationer."
+  till: Naturvårdsverket
+  former: [tillsynsavgift, tillsynsavgiften, tillsynsavgifter, tillsynsavgifterna]
+- namn: Nedskräpningsavgift
+  avsnitt: nedskrapning
+  kort: "Avgift för vissa engångsprodukter av plast, med en produktavgift och en årsavgift."
+  till: Naturvårdsverket
+  former: [nedskräpningsavgift, nedskräpningsavgiften, nedskräpningsavgifter, nedskräpningsavgifterna]
+- namn: Producentavgift
+  avsnitt: organisationernas-avgifter
+  kort: "Avgift som organisationerna betalar för kommunernas verksamhet, fördelad efter marknadsandelar."
+  till: Naturvårdsverket
+  former: [producentavgift, producentavgiften, producentavgifter, producentavgifterna]
+- namn: Statlig årsavgift
+  avsnitt: organisationernas-avgifter
+  kort: "Avgift som organisationerna betalar för Naturvårdsverkets verksamhet, sammanlagt 2,5 miljoner kronor om året."
+  till: Naturvårdsverket
+  former: [statlig årsavgift, statliga årsavgiften, statliga årsavgifter, statliga årsavgifterna]

@@ -72,6 +72,10 @@ The calculator reads `_data/tariffer/<org>-<period>.yml`, one file per organisat
 
 `_data/statliga_avgifter.yml` holds the statutory fee paid to Naturvårdsverket, shown as its own line. The engine is `assets/js/kalkylator.js`; its tests run with `node --test test/` against invented schedules in `test/fixtures/`.
 
+## Fee names and hover previews
+
+`_data/avgiftsnamn.yml` holds the site's name for each fee (kiloavgift, kilopris, fast avgift, lägsta debitering, utfyllnad and the rest), the section on /avgifterna/ that explains it, and a one-line description. The table on /avgifterna/#ord is generated from it. `_plugins/avgiftsnamn.rb` links the first mention of each name on every other page to its section, carrying the description in `data-kort`; it leaves alone links, headings, verbatim extracts and text in ”quotation marks”. `assets/js/forhandsvisning.js` shows a preview on hover or keyboard focus for those links and for links to source pages and extracts, fetching the target page once. It does nothing on touch screens or without JavaScript, where the links work as ordinary links.
+
 ## Search index
 
 `index/` is a flat, greppable copy of `_data/`: one JSON object per line for each

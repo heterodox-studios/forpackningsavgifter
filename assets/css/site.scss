@@ -253,3 +253,13 @@ details.grupp[open] summary { margin-bottom: 0.3rem; }
 .avsnitt-lank { margin-left: 0.35rem; color: var(--muted); text-decoration: none; font-weight: 400; opacity: 0.55; }
 .avsnitt-lank:hover, .avsnitt-lank:focus { opacity: 1; color: var(--raspberry); }
 .formel { background: var(--lavender-bg); border-left: 4px solid var(--violet); padding: 0.5rem 0.75rem; font-weight: 600; }
+
+// Hover previews (assets/js/forhandsvisning.js) and the fee-name links they serve.
+a.avgiftsnamn { text-decoration-style: dotted; }
+.forhandsvisning { position: absolute; z-index: 20; box-sizing: border-box; padding: 0.75rem 0.9rem; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-top: 3px solid var(--violet); border-radius: 0.4rem; box-shadow: 0 6px 24px rgba(31, 26, 46, 0.18); font-size: 0.9rem; line-height: 1.45; }
+.forhandsvisning p { margin: 0 0 0.4rem; }
+.forhandsvisning p:last-child, .forhandsvisning blockquote:last-child { margin-bottom: 0; }
+.forhandsvisning .fv-titel { font-weight: 700; }
+.forhandsvisning .fv-meta { color: var(--muted); font-size: 0.85rem; }
+.forhandsvisning .fv-sammanhang { font-style: italic; }
+.forhandsvisning .fv-citat { margin: 0.4rem 0 0; padding: 0.4rem 0.6rem; border-left: 3px solid var(--raspberry); background: var(--pink-bg); }
