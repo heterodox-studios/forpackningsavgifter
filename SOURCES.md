@@ -2639,7 +2639,7 @@ it can be had.
 - **Date** 2026-12-07
 - **SHA-256** `f127ff0bf7f362147697078698846e3b5dee20eecf909cd4f8440511f43a4d7b`
 - **Terms** Allmänna handlingar. Två svar på Heterodox AB:s e-post den 4 december 2026, som citeras först i utskriften och finns som egen handling.
-- **Status** 
+- **Status** filed in NV-26-113396
 
 ## E-postväxling med TMR om anslutningsvillkoren och minsta debiteringen, 31 augusti–18 november 2026
 
@@ -2648,7 +2648,7 @@ it can be had.
 - **Date** 2026-11-18
 - **SHA-256** `c8481eab73c7888786ba9fec265fef3dce732c1786596f383e635b10e648a360`
 - **Terms** E-postväxling med TMR:s kundtjänst. TMR:s svar citeras, sprids inte vidare.
-- **Status** 
+- **Status** not published here: Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma.
 
 ## TMR:s svar om minsta debiteringen, 19 november 2026
 
@@ -2657,7 +2657,7 @@ it can be had.
 - **Date** 2026-11-19
 - **SHA-256** `971454603827cff6af93e4da7ed3ecabcdc844d76c83eb550afbabe5b1105881`
 - **Terms** Svar från TMR. Citeras, sprids inte vidare.
-- **Status** 
+- **Status** not published here: Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma.
 
 ## Följdfrågor till TMR om minsta debiteringen och TMR:s svar, 24 november 2026
 
@@ -2666,7 +2666,7 @@ it can be had.
 - **Date** 2026-11-24
 - **SHA-256** `df64535c12939b28d5579f9852b8ec7fe0a4779bb591326407a8e809b7f6a8df`
 - **Terms** E-postväxling med TMR. TMR:s svar citeras, sprids inte vidare.
-- **Status** 
+- **Status** not published here: Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma.
 
 ## Begäran om återkallelse av TMR:s svar den 24 november 2026
 
@@ -2675,5 +2675,23 @@ it can be had.
 - **Date** 2026-11-24
 - **SHA-256** `4033ea475686b7eb9c83fdeb9647ebaffe6921e6d24552a0fe3cbb6b485f8e2f`
 - **Terms** Meddelande från TMR. Citeras, sprids inte vidare.
-- **Status** 
+- **Status** not published here: Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma.
+
+## Uppförandekod (NPA, i avtalspaketet för anslutning, september 2026)
+
+- **id** `npa-uppforandekod`
+- **Publisher** NPA
+- **Date** 2026-09-03
+- **SHA-256** `f2272b38d1cfee9b8e9a99325ad9c0d8decae2c21aec0d9c6b418c5c414e613a`
+- **Terms** © NPA. Del av det avtalspaket som NPA skickade via Scrive den 3 september 2026 efter Heterodox AB:s ansökan om anslutning (nr 260903-14457). Arkiveras, sprids inte vidare.
+- **Status** not published here: Uppförandekoden publiceras inte på den här webbplatsen. Den ingår i det avtalspaket som NPA skickar vid ansökan om anslutning, och Heterodox AB visar utskriften på begäran. Kontrollsumman ovan visar om en kopia är densamma.
+
+## Bekräftelse på mottagen ansökan om anslutning till NPA, 3 september 2026
+
+- **id** `npa-ansokan-bekraftelse-2026-09-03`
+- **Publisher** NPA
+- **Date** 2026-09-03
+- **SHA-256** `a6d6a77610b7ff077c04b5eca376cf388880e5a9144841fe087847b2b2e500e6`
+- **Terms** E-post från NPA. Citeras, sprids inte vidare.
+- **Status** not published here: Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma.
 

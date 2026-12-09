@@ -1264,6 +1264,12 @@
   source_id: npa-anslutningsavtal
   redacted: false
   privat: true
+- key: npa-ansokan-bekraftelse-2026-09-03/npa-ansokan-bekraftelse-2026-09-03.pdf
+  sha256: a6d6a77610b7ff077c04b5eca376cf388880e5a9144841fe087847b2b2e500e6
+  bytes: 273672
+  source_id: npa-ansokan-bekraftelse-2026-09-03
+  redacted: false
+  privat: true
 - key: npa-arsredovisning-2025/npa-arsredovisning-2025.pdf
   sha256: 4267f22e0b4c9dd7c5f5afc6356062dae6bea03a57cb874e16b2dae0d7911f3f
   bytes: 735753
@@ -1328,6 +1334,12 @@
   sha256: 2ef2eca6bdd0dd7edb87c702f183a437c200819dfa10c4ec146a9d7755d4f0cd
   bytes: 796482
   source_id: npa-scrive-2026-09-07
+  redacted: false
+  privat: true
+- key: npa-uppforandekod/npa-uppforandekod.pdf
+  sha256: f2272b38d1cfee9b8e9a99325ad9c0d8decae2c21aec0d9c6b418c5c414e613a
+  bytes: 4625568
+  source_id: npa-uppforandekod
   redacted: false
   privat: true
 - key: nv-02916-23-ansokan/nv-02916-23-ansokan.pdf
