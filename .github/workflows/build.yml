@@ -37,26 +37,26 @@ jobs:
       # classic GitHub Pages build: that build cannot run this step, and this
       # step is what keeps unfiled material off the site.
       - name: Publishability check
-        run: ruby scripts/check_publishable.rb
+        run: bundle exec ruby scripts/check_publishable.rb
 
       - name: Search index is up to date
-        run: ruby scripts/gen_index.rb --check
+        run: bundle exec ruby scripts/gen_index.rb --check
 
       - name: Tests for the publishability check
-        run: ruby test/check_publishable_test.rb
+        run: bundle exec ruby test/check_publishable_test.rb
 
       - name: Tests for the document store scripts
-        run: ruby test/store_test.rb
+        run: bundle exec ruby test/store_test.rb
 
       - name: Tests for the link checker (local server only)
-        run: ruby test/check_links_test.rb
+        run: bundle exec ruby test/check_links_test.rb
 
       - name: Tests for the case-number links
-        run: ruby test/arendelankar_test.rb
+        run: bundle exec ruby test/arendelankar_test.rb
 
       - name: SOURCES.md is in step with _data/sources.yml
         run: |
-          ruby scripts/gen_sources.rb
+          bundle exec ruby scripts/gen_sources.rb
           git diff --exit-code -- SOURCES.md \
             || { echo "SOURCES.md is stale. Run: ruby scripts/gen_sources.rb"; exit 1; }
 

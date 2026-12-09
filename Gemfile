@@ -14,3 +14,7 @@ gem "webrick", "~> 1.8"          # not in the Ruby 3 standard library; `jekyll s
 gem "csv", "~> 3.3"              # gemified out of the standard library in Ruby 3.4
 gem "base64", "~> 0.2"
 gem "bigdecimal", "~> 3.1"       # gemified out of the standard library in Ruby 3.4
+
+group :test do
+  gem "minitest", "~> 6.0"       # a bundled gem since Ruby 3.4, so Bundler needs it named for the tests
+end
