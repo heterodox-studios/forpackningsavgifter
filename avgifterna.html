@@ -39,12 +39,12 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 <div class="tabell"><table>
 <thead><tr><th>Namn här</th><th>Vad det är</th><th>Betalas till</th></tr></thead>
 <tbody>
-<tr><td><a href="#per-kilo">Kiloavgift</a></td><td>Avgiften per kilo förpackningar, efter material och återvinningsbarhet.</td><td>Organisationen</td></tr>
-<tr><td><a href="#arsavgift">Fast avgift</a></td><td>Ett belopp per producent som inte beror på mängden: NPA:s årsavgift, som innehåller licensavgiften för Gröna Punkten.</td><td>Organisationen</td></tr>
-<tr><td><a href="#lagsta">Lägsta debitering</a></td><td>Det minsta belopp som faktureras för en period, oavsett mängd.</td><td>Organisationen</td></tr>
-<tr><td><a href="#lagsta">Utfyllnad</a></td><td>Skillnaden mellan den lägsta debiteringen och kiloavgiften, när kiloavgiften är lägre.</td><td>Organisationen</td></tr>
-<tr><td><a href="#forsening">Förseningsavgift</a></td><td>Avgift vid sen redovisning eller betalning.</td><td>Organisationen</td></tr>
-<tr><td>Totalavgift</td><td>Allt en producent betalar till organisationen under ett år. Det som förordningen kallar förpackningsavgift.</td><td>Organisationen</td></tr>
+<tr><td><a href="#per-kilo">Kiloavgift</a></td><td>Avgiften per kilo förpackningar, efter material och återvinningsbarhet.</td><td>NPA eller TMR</td></tr>
+<tr><td><a href="#arsavgift">Fast avgift</a></td><td>Ett belopp per producent som inte beror på mängden: NPA:s årsavgift, som innehåller licensavgiften för Gröna Punkten.</td><td>NPA eller TMR</td></tr>
+<tr><td><a href="#lagsta">Lägsta debitering</a></td><td>Det minsta belopp som faktureras för en period, oavsett mängd.</td><td>NPA eller TMR</td></tr>
+<tr><td><a href="#lagsta">Utfyllnad</a></td><td>Skillnaden mellan den lägsta debiteringen och kiloavgiften, när kiloavgiften är lägre.</td><td>NPA eller TMR</td></tr>
+<tr><td><a href="#forsening">Förseningsavgift</a></td><td>Avgift vid sen redovisning eller betalning.</td><td>NPA eller TMR</td></tr>
+<tr><td>Totalavgift</td><td>Allt en producent betalar till NPA eller TMR under ett år. Det som förordningen kallar förpackningsavgift.</td><td>NPA eller TMR</td></tr>
 <tr><td><a href="#tillsyn-producent">Tillsynsavgift</a></td><td>Naturvårdsverkets avgift för tillsyn, för producenter och för organisationer.</td><td>Naturvårdsverket</td></tr>
 <tr><td><a href="#nedskrapning">Nedskräpningsavgift</a></td><td>Avgift för vissa engångsprodukter av plast, med en produktavgift och en årsavgift.</td><td>Naturvårdsverket</td></tr>
 <tr><td><a href="#organisationernas-avgifter">Producentavgift</a> och <a href="#organisationernas-avgifter">statlig årsavgift</a></td><td>Avgifter som organisationerna betalar för kommunernas och Naturvårdsverkets verksamhet.</td><td>Naturvårdsverket</td></tr>
@@ -115,7 +115,7 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 </section>
 
 <h2 id="andra">Andra avgifter</h2>
-<p>Avgifter som en producent kan betala till staten, och avgifter som staten tar ut från organisationerna. De betalas inte till organisationen, men har liknande namn eller påverkar totalavgiften.</p>
+<p>Avgifter som en producent kan betala till staten, och avgifter som staten tar ut från NPA och TMR. De betalas inte till NPA eller TMR, men har liknande namn eller påverkar totalavgiften.</p>
 
 <section class="avgift" id="tillsyn-producent">
 <h3>Naturvårdsverkets tillsynsavgift för producenter</h3>
@@ -148,7 +148,7 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 
 <section class="avgift" id="tillsyn-pro">
 <h3>Naturvårdsverkets tillsynsavgift för producentansvarsorganisationer</h3>
-<p class="vem">Tas ut av: Naturvårdsverket, från organisationen. Följer mängden: nej, ett fast belopp per organisation.</p>
+<p class="vem">Tas ut av: Naturvårdsverket, från NPA och TMR. Följer mängden: nej, ett fast belopp per organisation.</p>
 {% include spar-lank.html avgift="tillsyn-pro" %}
 <p>En producentansvarsorganisation för förpackningar betalar 270 000 kronor per kalenderår till Naturvårdsverket för verkets tillsyn. {% include ref.html id="forordning-1998-940" u="u02" t="7 kap. 8 q § förordningen (1998:940)" %}</p>
 </section>
