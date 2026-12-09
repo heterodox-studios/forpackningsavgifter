@@ -1,0 +1,23 @@
+# Extracts from förordningen (2024:183) om konsekvensutredningar, in the wording given by `lydelse` in sources.yml.
+# Verbatim text; line breaks inside a paragraph are not part of the source.
+
+- id: paragraf-2
+  sida: "2 §"
+  sammanhang: "När en konsekvensutredning ska redovisas till regeringen."
+  amnen: [handlaggning]
+  text: |-
+    Kommittéer, särskilda utredare och förvaltningsmyndigheter ska redovisa en konsekvensutredning när de lämnar in förslag till regeringen eller Regeringskansliet om att regeringen ska föreslå nya eller ändrade lagar eller besluta om förordningar. Kommittéer och särskilda utredare ska även för andra förslag som lämnas i ett betänkande redovisa en konsekvensutredning.
+    En myndighet får ge in förslag till regeringen eller Regeringskansliet om nya eller ändrade lagar eller förordningar utan att redovisa en konsekvensutredning, om myndigheten bedömer att det saknas skäl att ta fram en sådan utredning. En sådan bedömning ska dokumenteras och skälen för bedömningen anges. Förordning (2025:1239).
+
+- id: paragraf-7
+  sida: "7 §"
+  sammanhang: "Vad analysen i en konsekvensutredning ska bestå av, bland annat kostnader och intäkter för företag."
+  amnen: [handlaggning]
+  text: |-
+    Konsekvensutredningen ska innehålla en analys av det förslag som lämnas eller det beslut som avses att fattas. Analysen ska bestå av
+    1. en beskrivning och beräkning av förslagets eller beslutets kostnader och intäkter för staten, kommuner, regioner, företag och andra enskilda,
+    2. en beskrivning och, om möjligt, en beräkning av andra relevanta konsekvenser än sådana som anges i 1,
+    3. en redogörelse för vilka åtgärder som har vidtagits för att förslaget eller beslutet inte ska medföra mer långtgående kostnader eller begränsningar än vad som bedöms vara nödvändigt för att uppnå dess syfte,
+    4. en bedömning av om särskild hänsyn behöver tas när det gäller tidpunkten för ikraftträdande och om det finns behov av speciella informationsinsatser, och
+    5. en beskrivning av hur och när konsekvenserna av förslaget eller beslutet kan utvärderas.
+    Vid framtagandet av analysen bör hänsyn tas till den vägledning som Statskontoret ansvarar för enligt 15 §. Om någon del av analysen inte kan göras ska detta motiveras. Förordning (2025:1239).

@@ -329,6 +329,37 @@
   public: true
   filed: false
 
+- id: avfallsforordningen-2020-614
+  utan_utdrag: true
+  title: "Avfallsförordning (2020:614)"
+  publisher: "Klimat- och näringslivsdepartementet"
+  upphov: lagstiftare
+  kind: förordning
+  omfattning: urval
+  date: 2020-06-25
+  lydelse: "t.o.m. SFS 2026:1447"
+  url: "https://rkrattsbaser.gov.se/sfst?bet=2020:614"
+  retrieved: 2026-12-09
+  wayback: "https://web.archive.org/web/20261209141638/https://rkrattsbaser.gov.se/sfst?bet=2020:614"
+  terms: "Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
+- id: forordning-2024-183
+  title: "Förordning (2024:183) om konsekvensutredningar"
+  publisher: "Finansdepartementet"
+  upphov: lagstiftare
+  kind: förordning
+  omfattning: urval
+  date: 2024-03-27
+  lydelse: "t.o.m. SFS 2025:1239"
+  url: "https://rkrattsbaser.gov.se/sfst?bet=2024:183"
+  retrieved: 2026-12-09
+  wayback: "https://web.archive.org/web/20261209141614/https://rkrattsbaser.gov.se/sfst?bet=2024:183"
+  terms: "Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
 - id: miljotillsynsforordningen-2011-13
   title: "Miljötillsynsförordning (2011:13)"
   publisher: "Klimat- och näringslivsdepartementet"

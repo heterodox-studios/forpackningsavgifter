@@ -216,6 +216,28 @@ it can be had.
 - **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 
+## Avfallsförordning (2020:614)
+
+- **id** `avfallsforordningen-2020-614`
+- **Publisher** Klimat- och näringslivsdepartementet
+- **Date** 2020-06-25
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=2020:614>
+- **Retrieved** 2026-12-09
+- **Archived** <https://web.archive.org/web/20261209141638/https://rkrattsbaser.gov.se/sfst?bet=2020:614>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
+## Förordning (2024:183) om konsekvensutredningar
+
+- **id** `forordning-2024-183`
+- **Publisher** Finansdepartementet
+- **Date** 2024-03-27
+- **URL** <https://rkrattsbaser.gov.se/sfst?bet=2024:183>
+- **Retrieved** 2026-12-09
+- **Archived** <https://web.archive.org/web/20261209141614/https://rkrattsbaser.gov.se/sfst?bet=2024:183>
+- **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
+- **Status** public
+
 ## Miljötillsynsförordning (2011:13)
 
 - **id** `miljotillsynsforordningen-2011-13`
