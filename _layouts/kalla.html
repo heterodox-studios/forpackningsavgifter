@@ -32,8 +32,9 @@ layout: default
     {%- for d in publika_kopior -%}
       <dt>Ladda ned</dt><dd><a href="{{ site.store_url | append: d.key }}{% if k.del_av %}#page={{ forsta_sida }}{% endif %}">{{ d.key | split: "/" | last }}</a>{% if k.del_av %} <span class="muted">(hela tråden; öppnas på s. {{ forsta_sida }})</span>{% endif %}{% if d.redacted %} (<a href="{{ "/om/" | relative_url }}#urval">personuppgifter maskerade av Heterodox AB, i magenta</a>){% endif %}</dd>
     {%- endfor -%}
+    {%- comment -%} The private archive keeps every document as received. A hosted copy is made from it (metadata removed, personal data masked where needed), so the two files differ. {%- endcomment -%}
     {%- for d in kopior -%}
-      {%- if d.privat -%}<dt>Original</dt><dd><a href="{{ "/om/" | relative_url }}#urval">Arkiverat hos Heterodox AB</a>.{% if d.sha256 != f.sha256 %} SHA-256 {% include hash.html h=d.sha256 %}{% endif %}</dd>{%- endif -%}
+      {%- if d.privat -%}<dt>Originalfil</dt><dd>{% if publika_kopior.size > 0 %}{% assign maskerad = publika_kopior | where: "redacted", true | size %}Heterodox AB förvarar filen som den kom in. Kopian att ladda ned är gjord ur den, med filens metadata borttagen{% if maskerad > 0 %} och personuppgifter maskerade{% endif %}.{% else %}Publiceras inte här. Heterodox AB förvarar en kopia.{% endif %} <a href="{{ "/om/" | relative_url }}#urval">Om arkivet</a>{% if d.sha256 != f.sha256 %} · SHA-256 {% include hash.html h=d.sha256 %}{% endif %}</dd>{%- endif -%}
     {%- endfor -%}
     {%- if f.hela_handlingen %}<dt>Hela handlingen</dt><dd>{{ f.hela_handlingen }}</dd>{% endif %}
     <dt>Återges</dt><dd>{% if k.utlamnande == "inte-utlamnad" %}handlingen är inte utlämnad{% elsif delar.size > 0 %}meddelande för meddelande, se nedan{% elsif page.utdrag.size == 0 %}inga avsnitt ur handlingen återges här{% elsif k.omfattning == "hel" %}i sin helhet{% else %}i urval{% endif %} · <a href="{{ "/om/" | relative_url }}#urval">så väljs det</a></dd>

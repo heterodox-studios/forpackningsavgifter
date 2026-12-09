@@ -139,7 +139,7 @@
   spar: [tillsyn]
   typ: begaran
   sv: >-
-    Begäran om tillsyn av producentansvarsorganisationernas avgiftsstrukturer lämnas in till Naturvårdsverket.
+    Heterodox AB lämnar in en begäran om tillsyn av producentansvarsorganisationernas avgiftsstrukturer till Naturvårdsverket.
   sources: [nv-26-047294-begaran]
 
 
@@ -175,7 +175,7 @@
   spar: [tillsyn]
   typ: handling
   sv: >-
-    På en fråga om läget svarar handläggaren att ärendet ligger för bedömning hos jurist.
+    På en fråga från Heterodox AB om läget svarar handläggaren vid Naturvårdsverket att ärendet ligger för bedömning hos jurist.
   sources: [nv-26-047294-epost-handlaggare-02, nv-26-047294-epost-handlaggare-03]
 
 
@@ -209,7 +209,7 @@
   spar: [utlamnande]
   typ: begaran
   sv: >-
-    Begäran om dagboksblad och lista över juristhandlingar, samma dag som beslutet delgavs.
+    Heterodox AB begär dagboksblad och en lista över juristhandlingar, samma dag som beslutet delgavs.
   sources: [nv-26-078676-begaran, nv-26-078676-autosvar]
 
 
@@ -227,7 +227,7 @@
   spar: [utlamnande]
   typ: begaran
   sv: >-
-    Förtydligad begäran om samma handlingar.
+    Heterodox AB förtydligar sin begäran om samma handlingar.
   sources: [nv-26-078676-forfragan-02, nv-26-078676-oversandande]
 
 
@@ -236,7 +236,7 @@
   spar: [utlamnande]
   typ: beslut
   sv: >-
-    Begäran avslås. Sju mejl mellan handläggare och jurist anses inte vara allmänna handlingar.
+    Naturvårdsverket avslår begäran. Verket anser att sju mejl mellan handläggare och jurist inte är allmänna handlingar.
   sources: [nv-26-078676-beslut, nv-26-078676-foljebrev]
 
 
@@ -245,7 +245,7 @@
   spar: [tillsyn]
   typ: begaran
   sv: >-
-    Överklagande av beslutet ges in, på processuella grunder: upphävande och återförvisning.
+    Heterodox AB överklagar beslutet, på processuella grunder: upphävande och återförvisning.
   sources: [m-6211-26-overklagande, m-6211-26-avgifternas-effekt-2026-07]
 
 
@@ -254,7 +254,7 @@
   spar: [utlamnande, tillsyn, npa]
   typ: begaran
   sv: >-
-    Begäran om utlämnande av NPA:s godkännandeakt.
+    Heterodox AB begär ut NPA:s godkännandeakt.
   sources: [nv-26-080836-begaran]
 
 
@@ -263,7 +263,7 @@
   spar: [utlamnande, tillsyn, tmr]
   typ: begaran
   sv: >-
-    Begäran om utlämnande av TMR:s godkännandeakt.
+    Heterodox AB begär ut TMR:s godkännandeakt.
   sources: [nv-26-080838-begaran]
 
 
@@ -272,7 +272,7 @@
   spar: [utlamnande, tillsyn]
   typ: begaran
   sv: >-
-    Diariesökning efter övriga ansökningar om godkännande.
+    Heterodox AB ber Naturvårdsverkets registrator om en diariesökning efter övriga ansökningar om godkännande.
   sources: [nv-26-080840-begaran]
 
 
@@ -290,7 +290,7 @@
   spar: [utlamnande, tillsyn, npa]
   typ: handling
   sv: >-
-    Akterna lämnas ut.
+    Naturvårdsverket lämnar ut akterna.
   sources: [nv-02916-23-ansokan, nv-02916-23-komplettering-2023-06-12, nv-02916-23-komplettering-2023-10-09, nv-02916-23-beslut, nv-02916-23-diariekort, nv-26-080836-epost-01]
 
 
@@ -317,7 +317,7 @@
   spar: [utlamnande, tillsyn, piw]
   typ: begaran
   sv: >-
-    Diariesökningen visar en tredje ansökan: Plaståtervinning i Wermland AB. Ansökan begärs ut.
+    Heterodox AB begär ut handlingar i Plaståtervinning i Wermland AB:s ansökan om godkännande. Ansökan blev känd genom Naturvårdsverkets svar på diariesökningen den 22 juli.
   sources: [nv-26-022147-begaran]
 
 
@@ -371,7 +371,7 @@
   spar: [bedomning, npa, arsavgift]
   typ: begaran
   sv: >-
-    Begäran om vad avgiftskomponenterna faktiskt består av.
+    Heterodox AB frågar vad avgiftskomponenterna faktiskt består av.
   sources: [nv-26-080836-epost-06]
 
 
@@ -398,7 +398,7 @@
   spar: [tillsyn, arsavgift, lagsta]
   typ: begaran
   sv: >-
-    Upplysning om det rättsliga läget kring volymoberoende avgiftskomponenter ges in i den pågående prövningen av PiW:s ansökan, med kvantitativ bilaga.
+    Heterodox AB ger in en upplysning om det rättsliga läget kring volymoberoende avgiftskomponenter i den pågående prövningen av PiW:s ansökan, med kvantitativ bilaga.
   sources: [nv-26-084512-upplysning, nv-26-084512-bilaga, nv-26-084512-epost-inlamnande-01]
 
 
@@ -416,7 +416,7 @@
   spar: [tillsyn]
   typ: handling
   sv: >-
-    Skrivelsen har registrerats som ett eget ärende i stället för att läggas i ansökningsakten.
+    Naturvårdsverket har registrerat skrivelsen som ett eget ärende i stället för att lägga den i ansökningsakten.
   sources: [nv-26-084512-diariekort-2026-08-17, nv-26-084512-epost-inlamnande-03]
 
 
@@ -452,7 +452,7 @@
   spar: [tillsyn]
   typ: begaran
   sv: >-
-    Svar till handläggaren om skrivelsens placering, med tre frågor och en synpunkt enligt 23 § och 26 § förvaltningslagen.
+    Heterodox AB svarar handläggaren vid Naturvårdsverket om skrivelsens placering, med tre frågor och en synpunkt enligt 23 § och 26 § förvaltningslagen.
   sources: [nv-26-084512-epost-03]
 
 
@@ -469,7 +469,7 @@
   spar: [npa]
   typ: begaran
   sv: >-
-    Ansökan om anslutning görs hos NPA, som bekräftar den och skriver att handläggningen kan ta upp till 14 arbetsdagar. Avtalspaketet kommer samma eftermiddag, osignerat.
+    Heterodox AB ansöker om anslutning hos NPA, som bekräftar ansökan och skriver att handläggningen kan ta upp till 14 arbetsdagar. Avtalspaketet kommer samma eftermiddag, osignerat.
   sources: [npa-ansokan-bekraftelse-2026-09-03, npa-anslutningsavtal, npa-allmanna-villkor]
 
 
@@ -478,7 +478,7 @@
   spar: [tillsyn]
   typ: handling
   sv: >-
-    Enhetschefen bekräftar att skrivelsen kommit fram och utlovar återkoppling. Ingen av de tre frågorna besvaras.
+    Enhetschefen vid Naturvårdsverket bekräftar att skrivelsen kommit fram och utlovar återkoppling. Ingen av de tre frågorna besvaras.
   sources: [nv-26-084512-epost-04]
 
 
@@ -487,7 +487,7 @@
   spar: [npa, grona-punkten]
   typ: begaran
   sv: >-
-    Frågor till NPA före undertecknande: proportionering, avtalstid, och om Gröna Punkten kan väljas bort.
+    Heterodox AB ställer frågor till NPA före undertecknande: proportionering, avtalstid, och om Gröna Punkten kan väljas bort.
   sources: [npa-producentservice-2026-09-03]
 
 
@@ -513,7 +513,7 @@
   spar: [tillsyn]
   typ: begaran
   sv: >-
-    Komplettering i målet ges in, med bilagorna M–Y.
+    Heterodox AB ger in en komplettering i målet, med bilagorna M–Y.
   sources: [npa-forpackningsavgifter-20251124-01, npa-anslutningsavtal, npa-allmanna-villkor, tmr-avtalsmall, npa-forpackningsavgifter-20260608-01, npa-producentservice-2026-09, m-6211-26-komplettering, m-6211-26-bilaga-m, m-6211-26-bilaga-y]
 
 
@@ -522,7 +522,7 @@
   spar: [tillsyn, lagsta]
   typ: begaran
   sv: >-
-    Rättelsenotis skickas in: bilagans siffror ligger lågt, eftersom den lägsta debiteringen om 500 kr inte var känd när den skrevs.
+    Heterodox AB skickar in en rättelsenotis: bilagans siffror ligger lågt, eftersom den lägsta debiteringen om 500 kr inte var känd när den skrevs.
   sources: [nv-26-084512-epost-rattelse-08]
 
 
@@ -531,7 +531,7 @@
   spar: [tillsyn]
   typ: handling
   sv: >-
-    Enhetschefen svarar på frågorna: skrivelsen ingår inte i underlaget för prövningen, och ingen hänvisning till den finns i NV-26-022147. Verket står fast vid sin bedömning av utredningsansvaret. Samma dag bekräftar handläggaren rättelsenotisen.
+    Enhetschefen vid Naturvårdsverket svarar på frågorna: skrivelsen ingår inte i underlaget för prövningen, och ingen hänvisning till den finns i NV-26-022147. Verket står fast vid sin bedömning av utredningsansvaret. Samma dag bekräftar handläggaren rättelsenotisen.
   sources: [nv-26-084512-epost-05, nv-26-084512-epost-rattelse-09]
 
 
@@ -549,7 +549,7 @@
   spar: [tillsyn]
   typ: begaran
   sv: >-
-    Skrivelse till domstolen om producentfrågan och sakfrågan, på eget initiativ efter telefonsamtalet, med bilaga Z. Inga nya yrkanden.
+    Heterodox AB ger in en skrivelse till domstolen om producentfrågan och sakfrågan, på eget initiativ efter telefonsamtalet, med bilaga Z. Inga nya yrkanden.
   sources: [m-6211-26-skrivelse-2026-09-15, m-6211-26-bilaga-z]
 
 
@@ -592,7 +592,7 @@
   spar: [tillsyn, utlamnande]
   typ: begaran
   sv: >-
-    Påminnelse om begäran om beslut. Enhetschefen svarar samma dag att verket inte kan säga när ett eventuellt beslut kommer, eller om det kommer före eller efter beslutet om ansökan. Diariekortet begärs ut och lämnas ut samma dag.
+    Heterodox AB påminner om begäran om beslut. Enhetschefen vid Naturvårdsverket svarar samma dag att verket inte kan säga när ett eventuellt beslut kommer, eller om det kommer före eller efter beslutet om ansökan. Diariekortet begärs ut och lämnas ut samma dag.
   sources: [nv-26-084512-epost-07, nv-26-084512-epost-08, nv-26-084512-begaran-diariekort, nv-26-084512-diariekort-2026-10-05]
 
 
@@ -619,7 +619,7 @@
   spar: [utlamnande]
   typ: handling
   sv: >-
-    Registrator uppger att handling 0008 i ärendet har makulerats på grund av dubbelregistrering och därför inte kan lämnas ut.
+    Registrator vid Naturvårdsverket uppger att handling 0008 i ärendet har makulerats på grund av dubbelregistrering och därför inte kan lämnas ut.
   sources: [nv-26-084512-registrator-2026-10-06]
 
 
@@ -673,7 +673,7 @@
   spar: [tillsyn]
   typ: handling
   sv: >-
-    På en fråga om målets status svarar domstolen att målet är under beredning.
+    På en fråga från Heterodox AB om målets status svarar domstolen att målet är under beredning.
   sources: [m-6211-26-status-2026-11-18-01, m-6211-26-status-2026-11-18-02, m-6211-26-dagboksblad-2026-11-18]
 
 
@@ -761,7 +761,7 @@
   spar: [utlamnande]
   typ: begaran
   sv: >-
-    Följdfrågor om hur rapporterna kommer in till Naturvårdsverket och hur uppgifterna lagras, med begäran om befintlig dokumentation. Den 4 december bekräftar Naturvårdsverket att en begäran har kommit in under ett nytt ärendenummer, NV-26-116359.
+    Heterodox AB ställer följdfrågor om hur rapporterna kommer in till Naturvårdsverket och hur uppgifterna lagras, med begäran om befintlig dokumentation. Den 4 december bekräftar Naturvårdsverket att en begäran har kommit in under ett nytt ärendenummer, NV-26-116359.
   sources: [nv-26-114281-fragor, nv-26-116359-bekraftelse]
 
 
@@ -779,7 +779,7 @@
   spar: [bedomning, utlamnande, tillsyn]
   typ: begaran
   sv: >-
-    Två nya begäranden till Naturvårdsverket: handlingarna från tillsynen av NPA och TMR 2025 och de handlingar som nämns i svaret i NV-26-113396, och diariekort eller diarieutdrag för skrivelser, analyser och vägledningar om organisationernas avgifter från 2023 och framåt.
+    Heterodox AB ger in två nya begäranden till Naturvårdsverket: handlingarna från tillsynen av NPA och TMR 2025 och de handlingar som nämns i svaret i NV-26-113396, och diariekort eller diarieutdrag för skrivelser, analyser och vägledningar om organisationernas avgifter från 2023 och framåt.
   sources: [nv-2026-12-04-begaran-tillsyn, nv-2026-12-04-begaran-skrivelser]
 
 
