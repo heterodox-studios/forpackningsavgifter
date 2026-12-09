@@ -7,7 +7,11 @@
 #
 #   sources:  { s: url, t: title, p: publisher, d: date, a: ärende }
 #   extracts: { s: url with #uNN, t: source title, p: publisher, d: date,
-#               a: ärende, st: place in the source, c: sammanhang, x: text }
+#               a: ärende, st: place in the source, c: sammanhang,
+#               x: text, one line per paragraph as on the source page,
+#               n: anmärkning, am: [[ämne id, name]], tb: true if the extract
+#               has a table (not searched; the result links to it),
+#               l: "en" for English-language sources }
 
 require "json"
 
@@ -28,12 +32,19 @@ module Forpackningsavgifter
           "d" => date.(s), "a" => matter.(s) }.compact
       end
 
+      amne = (site.data["amnen"] || []).to_h { |a| [a["id"].to_s, a["namn"]] }
+
       extracts = utdrag.sort.flat_map do |sid, list|
         s = by_id[sid] or next []
         Array(list).map do |u|
           { "s" => "/referens/#{sid}/##{u['id']}", "t" => s["title"], "p" => s["publisher"],
             "d" => date.(s), "a" => matter.(s), "st" => u["sida"],
-            "c" => u["sammanhang"].to_s.strip, "x" => u["text"].to_s.strip }.compact
+            "c" => u["sammanhang"].to_s.strip, "x" => u["text"].to_s.strip,
+            "n" => u["anmarkning"]&.to_s&.strip,
+            "am" => Array(u["amnen"]).map { |a| [a.to_s, amne[a.to_s] || a.to_s] },
+            "tb" => (true if u["tabell"]),
+            # Same rule as the blockquote's lang in _layouts/kalla.html.
+            "l" => ("en" if sid.include?("pro-europe")) }.compact
         end
       end
 

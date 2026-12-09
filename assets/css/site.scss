@@ -237,11 +237,7 @@ details.grupp[open] summary { margin-bottom: 0.3rem; }
 .sok-hjalp { font-size: 0.9rem; }
 .sok-antal { font-weight: 700; }
 .sok-kallor { padding-left: 1.2rem; }
-.sok-utdrag { list-style: none; padding: 0; }
-.sok-utdrag li { border-top: 1px solid var(--rule); padding: 0.6rem 0; }
-.sok-utdrag p { margin: 0.15rem 0; }
-.sok-titel { font-weight: 700; }
-.sok-meta { font-size: 0.9rem; }
-.sok-sammanhang { font-style: italic; }
-.sok-utdrag blockquote { margin: 0.3rem 0 0; padding-left: 0.75rem; border-left: 3px solid var(--rule); }
-#sok-resultat mark { background: var(--pink-bg); color: inherit; padding: 0; }
+// Results reuse the extract layout from the source pages (.utdrag, .citat).
+.sok-kalla { font-weight: 700; margin: 0.25rem 0 0; }
+.sok-kalla .muted { font-weight: 400; font-size: 0.9rem; }
+#sok-resultat mark { background: var(--lavender-bg); color: inherit; padding: 0; box-shadow: 0 1px 0 var(--violet); }

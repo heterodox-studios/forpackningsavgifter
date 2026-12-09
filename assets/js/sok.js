@@ -38,18 +38,18 @@
 
   function prep(r, kind) {
     r.kind = kind;
-    // Line breaks inside a paragraph are not part of the source; a phrase
-    // must match across them.
-    if (r.x) r.x = r.x.replace(/\s+/g, " ");
-    if (r.c) r.c = r.c.replace(/\s+/g, " ");
+    // One paragraph per line, as on the source page. Searching runs across
+    // paragraph breaks, so a phrase split by a line break still matches.
+    r.paras = (r.x || "").split("\n").map(function (p) { return p.trim(); })
+      .filter(Boolean);
     r.f = {
-      t: fold(r.t), p: fold(r.p), a: fold(r.a),
-      st: fold(r.st), c: fold(r.c), x: fold(r.x)
+      t: fold(r.t), p: fold(r.p), a: fold(r.a), st: fold(r.st),
+      c: fold(r.c), n: fold(r.n), x: fold(r.paras.join(" "))
     };
     return r;
   }
 
-  var VIKT = { t: 4, p: 2, a: 3, st: 2, c: 3, x: 1 };
+  var VIKT = { t: 4, p: 2, a: 3, st: 2, c: 3, n: 1, x: 1 };
 
   function count(hay, w) {
     var n = 0, i = hay.indexOf(w);
@@ -103,25 +103,71 @@
     el.appendChild(document.createTextNode(text.slice(pos)));
   }
 
-  // About 240 characters of the text around the first match.
-  function snippet(text, ts) {
-    text = (text || "").replace(/\s+/g, " ");
+  function has(text, ts) {
+    var f = fold(text);
+    return ts.some(function (w) { return f.indexOf(w) !== -1; });
+  }
+
+  // About 400 characters of a long paragraph around its first match, cut at
+  // spaces so it neither starts nor ends mid-word.
+  function trim(text, ts) {
+    var N = 400;
+    if (text.length <= N) return text;
     var f = fold(text), first = -1;
     ts.forEach(function (w) {
       var i = f.indexOf(w);
       if (i !== -1 && (first === -1 || i < first)) first = i;
     });
-    if (text.length <= 240) return text;
-    // Cut at spaces, so the snippet neither starts nor ends mid-word.
-    var start = Math.max(0, (first === -1 ? 0 : first) - 80);
+    var start = Math.max(0, (first === -1 ? 0 : first) - 120);
     if (start > 0) start = text.lastIndexOf(" ", start) + 1;
-    var end = start + 240;
+    var end = start + N;
     if (end < text.length) { var sp = text.lastIndexOf(" ", end); if (sp > start) end = sp; }
-    var s = text.slice(start, end);
-    return (start > 0 ? "… " : "") + s + (end < text.length ? " …" : "");
+    return (start > 0 ? "… " : "") + text.slice(start, end) + (end < text.length ? " …" : "");
   }
 
-  function el(tag, cls, text) {
+  // Text with [maskerat] drawn as on the source pages (.nv-mask in
+  // _layouts/kalla.html), and the search terms marked.
+  function textMasked(el, text, ts) {
+    text.split("[maskerat]").forEach(function (part, i) {
+      if (i > 0) {
+        var m = document.createElement("span");
+        m.className = "nv-mask";
+        m.appendChild(elm("span", "sr", "["));
+        m.appendChild(document.createTextNode("maskerat"));
+        m.appendChild(elm("span", "sr", "]"));
+        el.appendChild(m);
+      }
+      mark(el, part, ts);
+    });
+  }
+
+  // The quoted text: the paragraphs that contain a match (at most three),
+  // or the first paragraph if the match was only in the title or context.
+  // An ellipsis paragraph stands for each run of paragraphs left out.
+  function citat(r, ts) {
+    var bq = elm("blockquote", "citat");
+    bq.lang = r.l || "sv";
+    var idx = [];
+    r.paras.forEach(function (p, i) { if (idx.length < 3 && has(p, ts)) idx.push(i); });
+    if (!idx.length && r.paras.length) idx = [0];
+    var prev = -1;
+    idx.forEach(function (i) {
+      if (i > prev + 1) bq.appendChild(elm("p", "muted", "…"));
+      textMasked(bq.appendChild(elm("p")), trim(r.paras[i], ts), ts);
+      prev = i;
+    });
+    if (prev < r.paras.length - 1) bq.appendChild(elm("p", "muted", "…"));
+    if (r.tb) bq.appendChild(elm("p", "muted", "Utdraget innehåller en tabell, som visas på källans sida."));
+    return bq;
+  }
+
+  // Where an extract sits, as _includes/sida.html writes it: bare page
+  // numbers and ranges get "s.", anything else is shown as written.
+  function sida(st) {
+    return /^[0-9\u2013-]+$/.test(st) ? "s. " + st : st;
+  }
+
+  function elm(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
     if (text) e.textContent = text;
@@ -141,47 +187,74 @@
     var k = search(data.kallor, ts);
     var u = search(data.utdrag, ts);
 
-    out.appendChild(el("p", "sok-antal",
+    out.appendChild(elm("p", "sok-antal",
       u.length + " utdrag och " +
       k.length + (k.length === 1 ? " källa" : " källor") + " matchar."));
 
     if (k.length) {
-      out.appendChild(el("h2", null, "Källor (" + k.length + ")"));
-      var ul = el("ul", "sok-kallor");
+      out.appendChild(elm("h2", null, "Källor (" + k.length + ")"));
+      var ul = elm("ul", "sok-kallor");
       k.slice(0, 10).forEach(function (h) {
-        var li = el("li"), a = el("a");
+        var li = elm("li"), a = elm("a");
         a.href = h.r.s;
         mark(a, h.r.t, ts);
         li.appendChild(a);
-        li.appendChild(el("span", "muted", " · " + meta(h.r)));
+        li.appendChild(elm("span", "muted", " · " + meta(h.r)));
         ul.appendChild(li);
       });
       out.appendChild(ul);
-      if (k.length > 10) out.appendChild(el("p", "muted", "Visar de tio första källorna. Lägg till ett ord för att smalna av."));
+      if (k.length > 10) out.appendChild(elm("p", "muted", "Visar de tio första källorna. Lägg till ett ord för att smalna av."));
     }
 
     if (u.length) {
-      out.appendChild(el("h2", null, "Utdrag (" + u.length + ")"));
-      var ol = el("ol", "sok-utdrag");
+      out.appendChild(elm("h2", null, "Utdrag (" + u.length + ")"));
+      // Each result is laid out as the extract is on its source page
+      // (_layouts/kalla.html), with the source named above it.
+      var list = elm("div", "sok-utdrag");
       u.slice(0, shown).forEach(function (h) {
-        var r = h.r, li = el("li"), a = el("a");
-        a.href = r.s;
-        mark(a, r.t + (r.st ? ", " + r.st : ""), ts);
-        li.appendChild(el("p", "sok-titel")).appendChild(a);
-        li.appendChild(el("p", "muted sok-meta", meta(r)));
+        var r = h.r, sec = elm("section", "utdrag sok-traff");
+        var src = sec.appendChild(elm("p", "sok-kalla"));
+        var a = src.appendChild(elm("a"));
+        a.href = r.s.split("#")[0];
+        mark(a, r.t, ts);
+        src.appendChild(elm("span", "muted", " · " + meta(r)));
+
+        var h3 = sec.appendChild(elm("h3"));
+        var id = h3.appendChild(elm("a", "ankare", r.s.split("#")[1]));
+        id.href = r.s;
+        if (r.st) {
+          h3.appendChild(document.createTextNode(" · "));
+          mark(h3, sida(r.st), ts);
+        }
         if (r.c) {
-          // The context line is written by Claude: label it as the source
-          // pages do, with the mark from _includes/ai.html.
-          var c = li.appendChild(el("p", "sok-sammanhang"));
+          // Written by Claude: marked as on the source pages, with the
+          // mark from _includes/ai.html.
+          var c = sec.appendChild(elm("p", "sammanhang"));
           if (ai) c.appendChild(ai.content.cloneNode(true));
           mark(c, r.c, ts);
         }
-        mark(li.appendChild(el("blockquote")), snippet(r.x, ts), ts);
-        ol.appendChild(li);
+        sec.appendChild(citat(r, ts));
+        if (r.n) {
+          var n = sec.appendChild(elm("p", "anmarkning"));
+          if (ai) n.appendChild(ai.content.cloneNode(true));
+          n.appendChild(elm("span", "etikett", "Anmärkning:"));
+          n.appendChild(document.createTextNode(" "));
+          textMasked(n, r.n, ts);
+        }
+        if (r.am && r.am.length) {
+          var am = sec.appendChild(elm("p", "amnen", "Ämnen:"));
+          r.am.forEach(function (x, i) {
+            am.appendChild(document.createTextNode(" "));
+            var l = am.appendChild(elm("a", null, x[1]));
+            l.href = "/referens/#amne-" + x[0];
+            if (i < r.am.length - 1) am.appendChild(document.createTextNode(","));
+          });
+        }
+        list.appendChild(sec);
       });
-      out.appendChild(ol);
+      out.appendChild(list);
       if (u.length > shown) {
-        var b = el("button", "sok-fler", "Visa fler (" + (u.length - shown) + " till)");
+        var b = elm("button", "sok-fler", "Visa fler (" + (u.length - shown) + " till)");
         b.type = "button";
         b.addEventListener("click", function () { shown += VISA; render(); });
         out.appendChild(b);
