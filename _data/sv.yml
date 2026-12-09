@@ -14,6 +14,9 @@ nav:
   - title: Avgifterna
     url: /avgifterna/
     beskrivning: "Vilka avgifter en producent kan betala, och vem som tar ut dem."
+  - title: Exempel
+    url: /exempel/
+    beskrivning: "Vad en liten, en medelstor och en stor producent betalar hos NPA och TMR under ett år."
   - title: Kalkylator
     url: /kalkylator/
     beskrivning: "Räkna fram avgifterna hos NPA och TMR för era mängder."

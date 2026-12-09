@@ -68,26 +68,8 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 <p>Delarna räknas så här:</p>
 <p class="formel">Kiloavgift = kilo i kategori 1 × kilopris för kategori 1<br>+ kilo i kategori 2 × kilopris för kategori 2<br>+ … för varje kategori producenten redovisar</p>
 <p class="formel">Utfyllnad = lägsta debitering − kiloavgift, för varje period där kiloavgiften är lägre än den lägsta debiteringen; annars 0</p>
-<p>Fast avgift finns hos NPA (årsavgiften), inte hos TMR. Lägsta debitering och utfyllnad räknas per kvartal hos TMR och per år hos NPA, enligt NPA:s prislista 20251124-01. Förseningsavgift tillkommer bara när en redovisning eller betalning är sen och är 0 i exemplen.</p>
-<h4>Två exempel med 2026 års avgifter</h4>
-<p>{% include ai.html %}Exemplen är räknade här ur prislistorna. De gäller pappersförpackningar för privat bruk som är förenliga med materialåtervinning: kilopriset är 6,38 kronor hos TMR (Papper A) och 6,67 kronor hos NPA (art.nr 3110) {% include ref.html id=tmr u="u04" t="TMR, privat bruk" %} {% include ref.html id=npa_w u="u02" t="NPA, prislista 20260608-01" %}. Antagandet är att producenten redovisar samma mängd varje kvartal.</p>
-<div class="tabell"><table>
-<thead><tr><th>10 kilo per år</th><th class="num">TMR</th><th class="num">NPA</th></tr></thead>
-<tbody>
-<tr><td>Kiloavgift</td><td class="num">63,80</td><td class="num">66,70</td></tr>
-<tr><td>Fast avgift</td><td class="num">0,00</td><td class="num">2 500,00</td></tr>
-<tr><td>Utfyllnad</td><td class="num">3 936,20</td><td class="num">433,30</td></tr>
-<tr><td><strong>Totalavgift</strong></td><td class="num"><strong>4 000,00</strong></td><td class="num"><strong>3 000,00</strong></td></tr>
-</tbody></table></div>
-<p>Hos TMR är kiloavgiften 2,5 kilo × 6,38 kronor = 15,95 kronor per kvartal. Den lägsta debiteringen är 1 000 kronor per kvartal {% include ref.html id=tmr u="u02" t="TMR, prislista" %}. Utfyllnaden blir 984,05 kronor per kvartal och 3 936,20 kronor för året. Hos NPA är den lägsta debiteringen 500 kronor per år enligt prislistan 20251124-01 {% include ref.html id=npa_p u="u05" t="NPA, prislista 20251124-01" %}. Utfyllnaden blir 500 − 66,70 = 433,30 kronor. Om den lägsta debiteringen inte gäller, som prislistan 20260608-01 ger utrymme för, blir NPA:s totalavgift 2 566,70 kronor.</p>
-<div class="tabell"><table>
-<thead><tr><th>10 000 kilo per år</th><th class="num">TMR</th><th class="num">NPA</th></tr></thead>
-<tbody>
-<tr><td>Kiloavgift</td><td class="num">63 800,00</td><td class="num">66 700,00</td></tr>
-<tr><td>Fast avgift</td><td class="num">0,00</td><td class="num">2 500,00</td></tr>
-<tr><td>Utfyllnad</td><td class="num">0,00</td><td class="num">0,00</td></tr>
-<tr><td><strong>Totalavgift</strong></td><td class="num"><strong>63 800,00</strong></td><td class="num"><strong>69 200,00</strong></td></tr>
-</tbody></table></div>
+<p>Fast avgift finns hos NPA (årsavgiften), inte hos TMR. Lägsta debitering och utfyllnad räknas per kvartal hos TMR och per år hos NPA, enligt NPA:s prislista 20251124-01. Förseningsavgift tillkommer bara när en redovisning eller betalning är sen.</p>
+<p>Räkneexempel för en liten, en medelstor och en stor producent finns på sidan <a href="{{ '/exempel/' | relative_url }}">Exempel</a>.</p>
 </section>
 
 <section class="avgift" id="per-kilo">
