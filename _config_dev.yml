@@ -1,6 +1,6 @@
 # Development overrides, layered on _config.yml by the dev server:
 #   bundle exec jekyll serve --config _config.yml,_config_dev.yml
 # The public document store is served locally from
-# ~/github/forpackningsavgifter/filer on port 4001, so copy links work in
+# ~/github/forpackningsavgifter/files-public on port 4001, so copy links work in
 # development exactly as they will against the bucket.
 store_url: "http://127.0.0.1:4001/"

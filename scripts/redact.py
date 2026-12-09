@@ -52,8 +52,8 @@ import sys
 import pymupdf
 import yaml
 
-PUBLIC = os.path.expanduser("~/github/forpackningsavgifter/filer")
-PRIVATE = os.path.expanduser("~/github/forpackningsavgifter/arkiv-privat")
+PUBLIC = os.path.expanduser("~/github/forpackningsavgifter/files-public")
+PRIVATE = os.path.expanduser("~/github/forpackningsavgifter/files-not-public")
 
 # Addresses shown in full. Functional addresses of authorities and courts are
 # not personal data. Individual addresses at KEEP_DOMAINS are shown because the
