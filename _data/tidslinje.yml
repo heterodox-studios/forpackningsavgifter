@@ -576,6 +576,15 @@
   sources: [tmr-kund-2026-08-31, tmr-avtalsmall]
 
 
+- date: 2026-08-31
+  matter: "Anslutning till NPA och TMR"
+  spar: [npa]
+  typ: begaran
+  sv: >-
+    Heterodox AB ber NPA om anslutningsavtalet och de allmänna villkoren. NPA svarar den 2 september att avtalet med bilagor skickas efter en ansökan om anslutning.
+  sources: [npa-producentservice-2026-09-01, npa-producentservice-2026-09-02]
+
+
 - date: 2026-09-03
   matter: "Anslutning till NPA och TMR"
   spar: [npa]
