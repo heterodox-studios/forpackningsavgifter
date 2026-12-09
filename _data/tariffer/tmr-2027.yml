@@ -1,37 +1,39 @@
-# TMR 2027. Generated from the table extracts of tmr-prislista-2026-08
-# and cross-checked against an independent transcription. Schema: README, "Tariff files".
+# TMR 2027. From the table extracts of tmr-prislista-2026-12, TMR's list of
+# 5 December 2026, whose 2027 column repeats the 2026 rates; it replaced the
+# August 2026 list (tmr-prislista-2026-08), whose higher 2027 rates this file
+# carried until 9 December 2026. Schema: README, "Tariff files".
 org: tmr
 namn: TMR 2027
 giltig_fran: '2027-01-01'
 per_kg:
   privat:
-    papper_forenlig: 8.48
-    papper_begransat_ej: 12.01
-    plast_forenlig: 15.45
-    plast_begransat: 21.4
-    plast_ej: 24.4
-    aluminium: 13.28
-    stal: 24.56
-    glas: 2.81
+    papper_forenlig: 6.38
+    papper_begransat_ej: 9.41
+    plast_forenlig: 12.95
+    plast_begransat: 17.42
+    plast_ej: 18.93
+    aluminium: 12.13
+    stal: 20.66
+    glas: 2.76
     tra_engangs: 14.5
     textil: 14.5
     keramik: 14.5
-    ovrigt: 24.4
+    ovrigt: 14.5
   ej_privat:
-    papper_forenlig: 0.04
-    papper_begransat_ej: 0.2
-    plast_forenlig: 1.15
+    papper_forenlig: 0.01
+    papper_begransat_ej: 0.05
+    plast_forenlig: 0.1
     plast_ateranvandning: 0.05
-    plast_begransat_ej: 20.0
-    aluminium: 0.1
-    stal: 0.1
+    plast_begransat_ej: 10.55
+    aluminium: 0.01
+    stal: 0.01
     glas: 6.7
     tra_engangs: 2.5
     tra_ateranvandning: 0.05
     textil: 0.23
     keramik: 0.23
     ovrigt: 0.23
-source_id: tmr-prislista-2026-08
+source_id: tmr-prislista-2026-12
 utdrag:
 - s1d
 - s2
@@ -39,10 +41,10 @@ fasta_avgifter: []
 minimiavgift:
   kr: 1000
   period: kvartal
-  utdrag: tmr-prislista-2026-08#s1b
+  utdrag: tmr-prislista-2026-12#s1b
 adminavgifter:
 - namn: Dröjsmålsränta och förseningsavgift vid sen betalning
-  utdrag: tmr-prislista-2026-08#s1c
+  utdrag: tmr-prislista-2026-12#s1c
 bindning:
   regel: tillsvidare
   uppsagningstid_manader: 6

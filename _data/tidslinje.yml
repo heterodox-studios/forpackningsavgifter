@@ -17,6 +17,8 @@
 #   sv       one or two neutral sentences describing the event
 #   sources  optional list of source ids from _data/sources.yml
 
+
+
 - date: 2021-07-22
   matter: "Förarbeten till 2022:1274"
   spar: [forarbeten]
@@ -96,6 +98,15 @@
   sv: >-
     NPA håller ett webbinarium om avgifter. Frågorna och svaren publiceras därefter i ett dokument.
   sources: [npa-faq-webbinarium-2024]
+
+
+- date: 2025-12-15
+  matter: "—"
+  spar: [tmr, per-kilo]
+  typ: handling
+  sv: >-
+    En ny version av TMR:s prislista för 2026 skapas. Den anger lägre kiloavgifter från den 1 januari 2026 än versionen från augusti 2025, till exempel 12,95 i stället för 13,63 kronor per kilo för Plast A och 20,66 i stället för 24,80 för stålplåt, för privat bruk. När den publicerades framgår inte; den låg på TMR:s webbplats i februari 2026.
+  sources: [tmr-prislista-2026-01, tmr-prislista-2026-01-aug2025]
 
 
 - date: 2026-01-23
@@ -187,6 +198,7 @@
     NPA aviserar höjda kilopriser från den 1 januari 2027, med ökade kostnader för insamling och återvinning när den fastighetsnära insamlingen byggs ut.
   sources: [npa-nyhet-hojda-avgifter-2027]
 
+
 - date: 2026-06-19
   matter: "NV-26-072914"
   spar: [lagstiftning, per-kilo]
@@ -194,6 +206,7 @@
   sv: >-
     Naturvårdsverket remitterar ett förslag till reviderade föreskrifter om ersättning till kommuner för insamling av förpackningsavfall. Enligt konsekvensutredningen ökar producentkollektivets kostnader med cirka 7,1 miljoner kronor per år, som fördelas via förpackningsavgiften.
   sources: [nv-26-072914-missiv, nv-26-072914-konsekvensutredning]
+
 
 - date: 2026-07-03
   matter: "NV-26-047294"
@@ -464,6 +477,7 @@
     Heterodox AB ber TMR om kundavtalet och de allmänna villkoren, som inte finns på tmr.se. TMR skickar avtalsmallen och prislistan den 2 september.
   sources: [tmr-kund-2026-08-31, tmr-avtalsmall]
 
+
 - date: 2026-09-03
   matter: "Anslutning till NPA och TMR"
   spar: [npa]
@@ -507,6 +521,7 @@
   sv: >-
     Heterodox AB frågar TMR om kostnaden för att vara ansluten, som Heterodox AB uppfattar som minst 4 000 kronor om året, kan sänkas. TMR svarar den 10 september att alla kunder måste ha samma priser enligt lagstiftningen.
   sources: [tmr-kund-2026-08-31]
+
 
 - date: 2026-09-10
   matter: "M 6211-26"
@@ -570,6 +585,7 @@
     Regelrådet bedömer att konsekvensutredningen till förslaget inte uppfyller kraven i förordningen (2024:183) om konsekvensutredningar, bland annat i beskrivningen av berörda företag, kostnadspåverkan och konkurrenspåverkan.
   sources: [nv-26-072914-regelradet]
 
+
 - date: 2026-09-28
   matter: "NV-26-072914"
   spar: [lagstiftning, npa]
@@ -577,6 +593,7 @@
   sv: >-
     NPA lämnar remissvar på förslaget och yrkar avslag på att ersättningen för fastighetsnära insamling inte längre ska differentieras per förpackningsmaterial från 2029.
   sources: [nv-26-072914-remissvar-npa]
+
 
 - date: 2026-10-05
   matter: "NV-26-047294"
@@ -685,6 +702,7 @@
     Heterodox AB ber TMR ta bort den lägsta debiteringen om 1 000 kronor per kvartal och ställer fyra frågor. TMR svarar den 19 november med en text av vd: varje ansluten producent medför fasta kostnader, den lägsta debiteringen täcker dem och gäller lika för alla, och TMR bedömer den förenlig med kraven på likabehandling och proportionalitet.
   sources: [tmr-kund-2026-08-31, tmr-svar-2026-11-19]
 
+
 - date: 2026-11-19
   matter: "NV-26-113396"
   spar: [bedomning, utlamnande]
@@ -719,6 +737,7 @@
   sv: >-
     Heterodox AB ber TMR om bedömningen av likabehandling och proportionalitet och om remissvaret med förslaget om undantag under 1 000 kg. TMR svarar samma förmiddag att producenten kan välja mellan årsavgiften hos NPA och TMR:s lägsta debitering. Under svaret följer ett vidarebefordrat meddelande från TMR:s vd. Två minuter senare begär TMR att svaret återkallas.
   sources: [tmr-fragor-2026-11-24, tmr-aterkallelse-2026-11-24]
+
 
 - date: 2026-11-26
   matter: "Förarbeten till 2022:1274"
@@ -800,6 +819,7 @@
     NPA meddelar att kilopriserna tills vidare ligger kvar på 2026 års nivå i stället för att höjas i januari 2027, eftersom utbyggnaden av den fastighetsnära insamlingen går långsammare än väntat och volymerna har ökat.
   sources: [npa-nyhet-avgifter-2027-oforandrade]
 
+
 - date: 2026-12-04
   matter: "NV-26-113396"
   spar: [bedomning]
@@ -807,6 +827,16 @@
   sv: >-
     Handläggaren vid Regeringskansliet svarar samma dag att synpunkterna eller en kort promemoria gärna tas emot. Den 7 december ber handläggaren vid Naturvårdsverket att få en kopia när underlaget skickas.
   sources: [nv-26-113396-svar-avgiftsmodeller]
+
+
+- date: 2026-12-05
+  matter: "—"
+  spar: [tmr, per-kilo]
+  typ: handling
+  sv: >-
+    En ny version av TMR:s prislista skapas. Den anger samma kiloavgifter från den 1 januari 2027 som för 2026; i versionen från augusti 2026 var avgifterna från 2027 högre, till exempel 15,45 i stället för 12,95 kronor per kilo för Plast A för privat bruk. När den publicerades framgår inte; den 7 december 2026 låg den på båda adresserna till TMR:s prislistor.
+  sources: [tmr-prislista-2026-12, tmr-prislista-2026-08]
+
 
 - date: 2026-12-07
   matter: "M 6211-26"
