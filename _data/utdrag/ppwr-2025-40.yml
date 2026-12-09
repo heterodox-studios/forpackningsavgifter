@@ -1,12 +1,12 @@
 # Extracts from förordning (EU) 2025/40 (PPWR), Swedish language version, in the
 # wording given by `lydelse` in sources.yml. Verbatim text.
 
-- id: u01
-  sida: "artikel 46.5"
-  sammanhang: "Artikel 46 om producentansvarsorganisationer, punkt 5."
-  amnen: [likabehandling, sma-producenter]
+- id: u14
+  sida: "skäl 1"
+  sammanhang: "Det första skälet i förordningens ingress."
+  amnen: [avgiftssattning]
   text: |-
-    Producentansvarsorganisationerna ska säkerställa likabehandling av producenter oavsett ursprung eller storlek, utan att lägga en oproportionell börda på producenter av små mängder förpackningar, inbegripet förpackningar till förpackade produkter, inbegripet små och medelstora företag.
+    Produkter behöver lämpliga förpackningar för att skyddas och kunna flyttas lätt från den plats där de tillverkas till den plats där de används eller förbrukas. Att förebygga hinder på den inre marknaden för förpackningar är avgörande för att den inre marknaden för produkter ska fungera. Splittrade regler och vaga krav skapar osäkerhet och extra kostnader för ekonomiska aktörer.
 
 - id: u02
   sida: "artikel 3.15"
@@ -121,6 +121,13 @@
     6. Vid mottagandet av den information som avses i punkt 4 och innan producenterna tillåts använda de tjänster som leverantören av onlineplattformen erbjuder ska leverantören av onlineplattformen göra sitt bästa för att bedöma om den mottagna informationen är fullständig och tillförlitlig.
     7. Producenter som erbjuder förpackningar eller förpackade produkter till konsumenter i unionen ska förse leverantörer av distributionstjänster med den information som avses i punkt 4 a och b i denna artikel, vid tidpunkten för ingåendet av ett avtal mellan leverantören av distributionstjänster och producenten om någon av de tjänster som avses i artikel 3.11 i förordning (EU) 2019/1020.
 
+- id: u01
+  sida: "artikel 46.5"
+  sammanhang: "Artikel 46 om producentansvarsorganisationer, punkt 5."
+  amnen: [likabehandling, sma-producenter]
+  text: |-
+    Producentansvarsorganisationerna ska säkerställa likabehandling av producenter oavsett ursprung eller storlek, utan att lägga en oproportionell börda på producenter av små mängder förpackningar, inbegripet förpackningar till förpackade produkter, inbegripet små och medelstora företag.
+
 - id: u12
   sida: "artikel 47.3"
   sammanhang: "Artikel 47 om godkännande vid fullgörande av skyldigheter avseende utökat producentansvar, punkt 3."
@@ -139,10 +146,3 @@
   amnen: [provning-och-tillsyn]
   text: |-
     5. Den behöriga myndigheten får besluta att återkalla godkännandet, särskilt om producenten eller producentansvarsorganisationen inte längre uppfyller kraven på organisering av behandlingen av förpackningsavfall eller underlåter att fullgöra andra skyldigheter avseende utökat producentansvar enligt de system som inrättats i enlighet med artiklarna 8 och 8a i direktiv 2008/98/EG eller i detta avsnitt, till exempel skyldigheter att rapportera till den behöriga myndigheten eller skyldigheter att underrätta den om ändringar i villkoren för godkännandet eller om producenten helt har upphört med verksamheten.
-
-- id: u14
-  sida: "skäl 1"
-  sammanhang: "Det första skälet i förordningens ingress."
-  amnen: [avgiftssattning]
-  text: |-
-    Produkter behöver lämpliga förpackningar för att skyddas och kunna flyttas lätt från den plats där de tillverkas till den plats där de används eller förbrukas. Att förebygga hinder på den inre marknaden för förpackningar är avgörande för att den inre marknaden för produkter ska fungera. Splittrade regler och vaga krav skapar osäkerhet och extra kostnader för ekonomiska aktörer.

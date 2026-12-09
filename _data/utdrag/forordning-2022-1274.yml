@@ -1,6 +1,81 @@
 # Extracts from förordning (2022:1274), in the wording given by `lydelse` in sources.yml.
 # Verbatim text; line breaks inside a paragraph are not part of the source.
 
+- id: u10
+  sida: "1 kap. 1 §"
+  sammanhang: "Bestämmelsen om förordningens innehåll och syfte."
+  amnen: [avgiftssattning]
+  text: |-
+    Denna förordning innehåller bestämmelser om utformning av förpackningar och om ett system för utökat producentansvar för avfallshantering av förpackningar.
+    Förordningen syftar till att
+    1. minska mängden förpackningar och förpackningsavfall genom att förpackningar
+    a) framställs på ett sådant sätt att deras volym och vikt begränsas till den nivå som krävs för att upprätthålla en god säkerhets- och hygiennivå,
+    b) endast används när det är nödvändigt, och
+    c) återanvänds,
+    2. begränsa skadligheten för miljön av material och ämnen i förpackningar,
+    3. producenterna ska ta ett operativt eller finansiellt ansvar för att samla in och behandla förpackningsavfall,
+    4. förpackningsavfall ska tas om hand på ett hälso- och miljömässigt godtagbart sätt,
+    5. nå materialåtervinningsmålen i 2 kap., och
+    6. minska nedskräpningen.
+
+- id: u11
+  sida: "1 kap. 6 § (lydelse före den 12 augusti 2026)"
+  sammanhang: "Definitionen av producent, i den lydelse som gällde till den 12 augusti 2026."
+  amnen: [sma-producenter]
+  text: |-
+    Med producent avses i denna förordning den som yrkesmässigt
+    1. fyller eller på annat sätt använder en förpackning som inte är en serviceförpackning i syfte att skydda, presentera eller underlätta hanteringen av en vara,
+    2. för in en förpackad vara till Sverige,
+    3. tillverkar en förpackning i Sverige,
+    4. för in en förpackning till Sverige, eller
+    5. från ett annat land än Sverige säljer en förpackning eller en förpackad vara till en slutlig användare i Sverige.
+
+- id: u12
+  sida: "1 kap. 6 §"
+  sammanhang: "Definitionen av producent och andra begrepp, i lydelsen från den 12 augusti 2026, som hänvisar till förordning (EU) 2025/40."
+  amnen: [sma-producenter]
+  text: |-
+    Med förpackning, producent, system för återanvändning och systemansvarig avses i denna förordning detsamma som i förordning 2025/40. Förordning (2026:1462).
+
+- id: u13
+  sida: "4 kap. 1 §"
+  sammanhang: "Bestämmelsen om producentens skyldighet att anlita en producentansvarsorganisation."
+  amnen: [sma-producenter, provning-och-tillsyn]
+  text: |-
+    Den som avser att som producent tillhandahålla en förpackning på den svenska marknaden ska före tillhandahållandet anlita eller tillhandahålla en producentansvarsorganisation som åtar sig att ta hand om producentens förpackning när den blir avfall.
+    Den producentansvarsorganisation som anlitas eller tillhandahålls ska vara godkänd av Naturvårdsverket i enlighet med 5 kap.
+    Skyldigheten att anlita eller tillhandahålla en producentansvarsorganisation gäller även om producentens förpackning lämnas till ett marknadsdrivet system för materialåtervinning när den blir avfall. Förordning (2026:1462).
+
+- id: u17
+  sida: "4 kap. 5 §"
+  sammanhang: "Bestämmelsen om producentens anmälan till Naturvårdsverket."
+  amnen: [handlaggning, sma-producenter]
+  text: |-
+    Den som avser att i egenskap av producent tillhandahålla en förpackning på den svenska marknaden ska före tillhandahållandet anmäla det till Naturvårdsverket. Anmälan ska innehålla
+    1. producentens namn, kontaktuppgifter och person- eller organisationsnummer, eller om sådant inte finns, skatteregistreringsnummer,
+    2. uppgift om vilken producentansvarsorganisation som producenten har anlitat för producentens förpackning eller om Naturvårdsverket beslutat om dispens enligt 2 eller 4 §, och
+    3. uppgift om på vilken grund producenten är producent enligt 1 kap. 6 §.
+    Producenten ska snarast underrätta Naturvårdsverket om ändringar i fråga om de uppgifter som har lämnats.
+
+- id: u20
+  sida: "5 kap. 1 §"
+  sammanhang: "Bestämmelsen om en producentansvarsorganisations syfte."
+  amnen: [avgiftssattning]
+  text: |-
+    En producentansvarsorganisation för förpackningar ska ha som syfte att förebygga och hantera förpackningsavfall.
+
+- id: u21
+  sida: "5 kap. 2 §"
+  sammanhang: "Bestämmelsen om en producentansvarsorganisations ansvarsområde."
+  amnen: [avgiftssattning]
+  text: |-
+    En producentansvarsorganisation ska ha ett ansvarsområde som omfattar förpackningsavfall av alla material.
+    En producentansvarsorganisation ansvarar för att
+    1. materialåtervinna eller på annat sätt behandla förpackningsavfall från den insamling som sker enligt 6 kap.,
+    2. samla in, behandla och tillgängliggöra information om verksamheters förpackningsavfall enligt 7 kap.,
+    3. finansiera det kommunala insamlingssystemet enligt 9 kap., och
+    4. rapportera uppgifter enligt 11 kap. till Naturvårdsverket.
+
 - id: u01
   sida: "5 kap. 4 §"
   sammanhang: "Bestämmelsen om hur en producentansvarsorganisation får använda sina intäkter."
@@ -91,96 +166,6 @@
 
     Ett godkännande får förenas med de villkor som behövs och ska begränsas till att avse viss tid, dock längst till tio år.
 
-- id: u09
-  sida: "5 kap. 30 §"
-  sammanhang: "Bemyndigandet för Naturvårdsverket att meddela föreskrifter om förpackningsavgift."
-  amnen: [differentiering, avgiftssattning]
-  text: |-
-    Naturvårdsverket får meddela föreskrifter om att en producentansvarsorganisation, när den bestämmer förpackningsavgiften, ska ta hänsyn till
-
-    1. förpackningens återanvändbarhet,
-
-    2. förpackningens materialåtervinningsbarhet,
-
-    3. förpackningens innehåll av återvunnet material, eller
-
-    4. omständigheter utöver de som anges i 1-3 och som innebär att en förpacknings miljöpåverkan under dess livscykel beaktas.
-
-- id: u10
-  sida: "1 kap. 1 §"
-  sammanhang: "Bestämmelsen om förordningens innehåll och syfte."
-  amnen: [avgiftssattning]
-  text: |-
-    Denna förordning innehåller bestämmelser om utformning av förpackningar och om ett system för utökat producentansvar för avfallshantering av förpackningar.
-    Förordningen syftar till att
-    1. minska mängden förpackningar och förpackningsavfall genom att förpackningar
-    a) framställs på ett sådant sätt att deras volym och vikt begränsas till den nivå som krävs för att upprätthålla en god säkerhets- och hygiennivå,
-    b) endast används när det är nödvändigt, och
-    c) återanvänds,
-    2. begränsa skadligheten för miljön av material och ämnen i förpackningar,
-    3. producenterna ska ta ett operativt eller finansiellt ansvar för att samla in och behandla förpackningsavfall,
-    4. förpackningsavfall ska tas om hand på ett hälso- och miljömässigt godtagbart sätt,
-    5. nå materialåtervinningsmålen i 2 kap., och
-    6. minska nedskräpningen.
-
-- id: u11
-  sida: "1 kap. 6 § (lydelse före den 12 augusti 2026)"
-  sammanhang: "Definitionen av producent, i den lydelse som gällde till den 12 augusti 2026."
-  amnen: [sma-producenter]
-  text: |-
-    Med producent avses i denna förordning den som yrkesmässigt
-    1. fyller eller på annat sätt använder en förpackning som inte är en serviceförpackning i syfte att skydda, presentera eller underlätta hanteringen av en vara,
-    2. för in en förpackad vara till Sverige,
-    3. tillverkar en förpackning i Sverige,
-    4. för in en förpackning till Sverige, eller
-    5. från ett annat land än Sverige säljer en förpackning eller en förpackad vara till en slutlig användare i Sverige.
-
-- id: u12
-  sida: "1 kap. 6 §"
-  sammanhang: "Definitionen av producent och andra begrepp, i lydelsen från den 12 augusti 2026, som hänvisar till förordning (EU) 2025/40."
-  amnen: [sma-producenter]
-  text: |-
-    Med förpackning, producent, system för återanvändning och systemansvarig avses i denna förordning detsamma som i förordning 2025/40. Förordning (2026:1462).
-
-- id: u13
-  sida: "4 kap. 1 §"
-  sammanhang: "Bestämmelsen om producentens skyldighet att anlita en producentansvarsorganisation."
-  amnen: [sma-producenter, provning-och-tillsyn]
-  text: |-
-    Den som avser att som producent tillhandahålla en förpackning på den svenska marknaden ska före tillhandahållandet anlita eller tillhandahålla en producentansvarsorganisation som åtar sig att ta hand om producentens förpackning när den blir avfall.
-    Den producentansvarsorganisation som anlitas eller tillhandahålls ska vara godkänd av Naturvårdsverket i enlighet med 5 kap.
-    Skyldigheten att anlita eller tillhandahålla en producentansvarsorganisation gäller även om producentens förpackning lämnas till ett marknadsdrivet system för materialåtervinning när den blir avfall. Förordning (2026:1462).
-
-- id: u17
-  sida: "4 kap. 5 §"
-  sammanhang: "Bestämmelsen om producentens anmälan till Naturvårdsverket."
-  amnen: [handlaggning, sma-producenter]
-  text: |-
-    Den som avser att i egenskap av producent tillhandahålla en förpackning på den svenska marknaden ska före tillhandahållandet anmäla det till Naturvårdsverket. Anmälan ska innehålla
-    1. producentens namn, kontaktuppgifter och person- eller organisationsnummer, eller om sådant inte finns, skatteregistreringsnummer,
-    2. uppgift om vilken producentansvarsorganisation som producenten har anlitat för producentens förpackning eller om Naturvårdsverket beslutat om dispens enligt 2 eller 4 §, och
-    3. uppgift om på vilken grund producenten är producent enligt 1 kap. 6 §.
-    Producenten ska snarast underrätta Naturvårdsverket om ändringar i fråga om de uppgifter som har lämnats.
-
-- id: u20
-  sida: "5 kap. 1 §"
-  sammanhang: "Bestämmelsen om en producentansvarsorganisations syfte."
-  amnen: [avgiftssattning]
-  text: |-
-    En producentansvarsorganisation för förpackningar ska ha som syfte att förebygga och hantera förpackningsavfall.
-
-- id: u21
-  sida: "5 kap. 2 §"
-  sammanhang: "Bestämmelsen om en producentansvarsorganisations ansvarsområde."
-  amnen: [avgiftssattning]
-  text: |-
-    En producentansvarsorganisation ska ha ett ansvarsområde som omfattar förpackningsavfall av alla material.
-    En producentansvarsorganisation ansvarar för att
-    1. materialåtervinna eller på annat sätt behandla förpackningsavfall från den insamling som sker enligt 6 kap.,
-    2. samla in, behandla och tillgängliggöra information om verksamheters förpackningsavfall enligt 7 kap.,
-    3. finansiera det kommunala insamlingssystemet enligt 9 kap., och
-    4. rapportera uppgifter enligt 11 kap. till Naturvårdsverket.
-
 - id: u25
   sida: "5 kap. 23 §"
   sammanhang: "Bestämmelsen om vad Naturvårdsverket ska informera om på sin webbplats."
@@ -206,6 +191,21 @@
   amnen: [provning-och-tillsyn]
   text: |-
     Naturvårdsverket får, på eget initiativ, återkalla ett beslut om att godkänna en producentansvarsorganisation, om organisationen inte uppfyller kraven i denna förordning och bristerna är av väsentlig betydelse.
+
+- id: u09
+  sida: "5 kap. 30 §"
+  sammanhang: "Bemyndigandet för Naturvårdsverket att meddela föreskrifter om förpackningsavgift."
+  amnen: [differentiering, avgiftssattning]
+  text: |-
+    Naturvårdsverket får meddela föreskrifter om att en producentansvarsorganisation, när den bestämmer förpackningsavgiften, ska ta hänsyn till
+
+    1. förpackningens återanvändbarhet,
+
+    2. förpackningens materialåtervinningsbarhet,
+
+    3. förpackningens innehåll av återvunnet material, eller
+
+    4. omständigheter utöver de som anges i 1-3 och som innebär att en förpacknings miljöpåverkan under dess livscykel beaktas.
 
 - id: u29
   sida: "8 kap. 2 §"
