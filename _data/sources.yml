@@ -1153,6 +1153,7 @@
   utlamnande_kalla: nv-26-080836-epost-01
 
 - id: nv-02916-23-komplettering-2023-10-09
+  utan_utdrag: true
   hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02916-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Komplettering av ansökan, NPA, 9 oktober 2023"
   publisher: "NPA"
@@ -1441,6 +1442,7 @@
   utlamnande_kalla: nv-26-080838-epost-01
 
 - id: nv-02952-23-komplettering-2023-06-12
+  utan_utdrag: true
   hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-02952-23. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Komplettering av ansökan, TMR, 12 juni 2023 (sekretessgranskad)"
   publisher: "TMR"
@@ -3204,6 +3206,7 @@
   matter: "M 6211-26"
   filed_on: 2026-07-21
 - id: nv-26-080803-sammanstallning
+  utan_utdrag: true
   hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-080803. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "Sammanställning över inlämningen till mark- och miljödomstolen, NV-26-080803"
   publisher: "Sveriges Domstolar"
@@ -4028,6 +4031,7 @@
   filed_on: 2026-11-27
 
 - id: m2022-01447-protokollsutdrag
+  utan_utdrag: true
   title: "Protokollsutdrag, regeringssammanträde 2022-06-30: förordningarna om producentansvar för förpackningar"
   publisher: "Regeringen"
   upphov: lagstiftare
@@ -4042,6 +4046,7 @@
   filed_on: 2026-11-27
 
 - id: m2021-02118-233-epost
+  utan_utdrag: true
   hela_handlingen: "Allmän handling i Regeringskansliets ärende M2021/02118, aktbilaga 233. Hela handlingen kan begäras ut från Regeringskansliet."
   title: "E-post från Svenskt Producentansvar till Miljödepartementet 2022-03-25, Förpackningsinsamling"
   publisher: "Svenskt Producentansvar"
@@ -4087,6 +4092,7 @@
   filed_on: 2026-11-27
 
 - id: m2021-02118-234-epost
+  utan_utdrag: true
   hela_handlingen: "Allmän handling i Regeringskansliets ärende M2021/02118, aktbilaga 234. Hela handlingen kan begäras ut från Regeringskansliet."
   title: "E-post från Svenskt Producentansvar till Miljödepartementet 2022-03-10, Remissammanställning"
   publisher: "Svenskt Producentansvar"
@@ -4168,6 +4174,7 @@
   filed_on: 2026-11-27
 
 - id: m2022-00664-protokollsutdrag-elutrustning
+  utan_utdrag: true
   title: "Protokollsutdrag, regeringssammanträde 2022-06-30: förordningar om elutrustning m.fl. (M2022/01446)"
   publisher: "Regeringen"
   upphov: lagstiftare
@@ -4196,6 +4203,7 @@
   filed_on: 2026-11-27
 
 - id: sfs-2022-1275-utfardad
+  utan_utdrag: true
   title: "SFS 2022:1275 som utfärdad 2022-06-30"
   publisher: "Regeringen"
   upphov: lagstiftare
@@ -4736,6 +4744,7 @@
   tillganglighet: "Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma."
 
 - id: npa-uppforandekod
+  utan_utdrag: true
   title: "Uppförandekod (NPA, i avtalspaketet för anslutning, september 2026)"
   publisher: "NPA"
   upphov: foretag

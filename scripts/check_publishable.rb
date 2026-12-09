@@ -274,6 +274,12 @@ if (list = data_file("sources.yml"))
     unless s.key?("del_av") || s["utlamnande"] == "inte-utlamnad" || hosted.include?(id) || s["url"] || s["on_request"]
       err "_data/sources.yml: '#{id}' cannot be downloaded here and is not online; add hela_handlingen saying where the whole document can be had." if s["hela_handlingen"].to_s.strip.empty?
     end
+    # `utan_utdrag: true` says the document was read and has nothing on the
+    # topics, and the page says so; it cannot stand beside extracts.
+    if s.key?("utan_utdrag")
+      err "_data/sources.yml: '#{id}' has utan_utdrag: #{s['utan_utdrag'].inspect}; the only value is true." unless s["utan_utdrag"] == true
+      err "_data/sources.yml: '#{id}' has utan_utdrag but also extracts in _data/utdrag/#{id}.yml." if File.exist?(File.join(ROOT, "_data", "utdrag", "#{id}.yml"))
+    end
     # A public source must be reachable and archived: fee pages are revised
     # quietly, and an unarchived citation rots. The archive is a Wayback
     # capture or, where none can be made, a copy in a document store, which

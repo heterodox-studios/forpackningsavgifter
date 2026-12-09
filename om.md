@@ -67,7 +67,7 @@ Finns det något i en handling som borde ha maskerats? Skriv till edmund@heterod
 
 Claude, en AI-modell från Anthropic, arkiverar källorna, tar fram utdragen och kontrollerar att varje rad stämmer mot originalet, maskerar personuppgifter och bygger webbplatsen. Claude skriver också de beskrivande texterna, som raderna om var ett utdrag står, ordlistan och tidslinjen. Ståndpunkter, slutsatser och analys skrivs av Edmund von der Burg. Instruktionerna som arbetet följer finns i källkoden, i filen `CLAUDE.md`. Utdragen är ordagranna, och ni kan jämföra dem med källan genom länkarna på varje källsida.
 
-Text som Claude har skrivit är märkt med EU:s symbol för AI-innehåll, {% include ai.html %}, i början av texten: sammanfattningarna av ärendena, tidslinjen, raderna om var ett utdrag står, anmärkningarna och ordlistans förklaringar. Citat ur handlingarna är aldrig märkta, eftersom de återger källan ordagrant.
+Text som Claude har skrivit är märkt med EU:s symbol för AI-innehåll, {% include ai.html %}, i början av texten: sammanfattningarna av ärendena, tidslinjen, raderna om var ett utdrag står, anmärkningarna, ordlistans förklaringar och beskedet att en genomläst handling inte innehåller något att återge. Citat ur handlingarna är aldrig märkta, eftersom de återger källan ordagrant.
 
 ## Fel och rättelser
 

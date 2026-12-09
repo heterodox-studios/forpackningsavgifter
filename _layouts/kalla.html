@@ -131,6 +131,15 @@ layout: default
   </section>
   {%- endfor %}
   </div>
+  {%- elsif delar.size == 0 and k.utlamnande != "inte-utlamnad" %}
+  {%- comment -%} No extracts. `utan_utdrag` in sources.yml records that the document was read and has nothing on the topics; without it, none has been made yet. {%- endcomment -%}
+  <h2>Utdrag</h2>
+  {%- if k.utan_utdrag %}
+  {%- comment -%} The reading and the judgement are Claude's, so the text carries the AI mark, as a sammanhang line does. {%- endcomment -%}
+  <p class="muted">{% include ai.html %}Handlingen har lästs igenom. Den innehåller inget om de ämnen som <a href="{{ "/om/" | relative_url }}#urval">utdragen väljs efter</a>, så inget ur den återges här.</p>
+  {%- else %}
+  <p class="muted">Inga utdrag ur handlingen har gjorts ännu.</p>
+  {%- endif %}
   {%- endif %}
 </article>
 <script src="{{ '/assets/js/referens.js' | relative_url }}" defer></script>

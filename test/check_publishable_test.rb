@@ -137,6 +137,26 @@ class CheckPublishableTest < Minitest::Test
       "_data/utdrag/s1.yml" => extracts, "_data/utdrag-retired.yml" => retired }
   end
 
+  def test_utan_utdrag_cannot_stand_beside_extracts
+    files = reference(extract("s1"))
+    files["_data/sources.yml"] = SOURCE.sub("- id: s1\n", "- id: s1\n  utan_utdrag: true\n")
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/'s1' has utan_utdrag but also extracts/, out)
+  end
+
+  def test_utan_utdrag_takes_only_true
+    files = reference(extract("s1"))
+    files.delete("_data/utdrag/s1.yml")
+    files["_data/sources.yml"] = SOURCE.sub("- id: s1\n", "- id: s1\n  utan_utdrag: ja\n")
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/'s1' has utan_utdrag: "ja"; the only value is true/, out)
+    files["_data/sources.yml"] = SOURCE.sub("- id: s1\n", "- id: s1\n  utan_utdrag: true\n")
+    ok, out = run_check(files)
+    assert ok, out
+  end
+
   def test_valid_extracts_pass
     ok, out = run_check(reference(extract("s1") + extract("s2", "avgift", "  relaterat: [s1]\n")))
     assert ok, out
