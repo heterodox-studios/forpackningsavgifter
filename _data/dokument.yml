@@ -1030,6 +1030,12 @@
   source_id: kn2025-02333-remissvar-konkurrensverket
   redacted: false
   privat: true
+- key: kn2025-02333-remissvar-npa/kn2025-02333-remissvar-npa.pdf
+  sha256: 07c7b7a3910fd2ddbdd3f34a8815d61de4bda4d9558a0883f7729dd1f12665c7
+  bytes: 987084
+  source_id: kn2025-02333-remissvar-npa
+  redacted: false
+  privat: true
 - key: kn2025-02333-remissvar-regelradet/kn2025-02333-remissvar-regelradet.pdf
   sha256: 7fe86b02f725a43513a94b0b6e5ae846ffdd702fb47f36717b4f811a5242219c
   bytes: 205871
@@ -1052,6 +1058,12 @@
   sha256: 6ef73a88f2523086bb27c02e47e39dc0a22ae123c7aa582e692680e76e547a27
   bytes: 456509
   source_id: kn2025-02333-remissvar-svensk-dagligvaruhandel
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-tmr/kn2025-02333-remissvar-tmr.pdf
+  sha256: b879a2c03900be0c5becad9785be4cf2b22ac83597b97b829696115139e7a2fd
+  bytes: 177849
+  source_id: kn2025-02333-remissvar-tmr
   redacted: false
   privat: true
 - key: m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf

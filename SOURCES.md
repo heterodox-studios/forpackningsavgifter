@@ -472,6 +472,30 @@ it can be had.
 - **Terms** © Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets ärende NV-25-004563. Remitterad av Klimat- och näringslivsdepartementet den 15 december 2025 i ärende KN2025/02333; filen är den som remissidan på regeringen.se länkar till. I utdragen är avstavningar vid radbrytning borttagna.
 - **Status** public
 
+## Remissvar från Näringslivets Producentansvar om Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall
+
+- **id** `kn2025-02333-remissvar-npa`
+- **Publisher** NPA
+- **Date** 2026-03-31
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/naringslivets-producentansvar-i-sverige-ab.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `07c7b7a3910fd2ddbdd3f34a8815d61de4bda4d9558a0883f7729dd1f12665c7`
+- **Archived** <https://web.archive.org/web/20261204144739/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/naringslivets-producentansvar-i-sverige-ab.pdf>
+- **Terms** © NPA. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se och på npa.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Yttrande från TMResponsibility AB över Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall
+
+- **id** `kn2025-02333-remissvar-tmr`
+- **Publisher** TMR
+- **Date** 2026-04-02
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/tailor-made-rsponsibilitytmr-ab.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `b879a2c03900be0c5becad9785be4cf2b22ac83597b97b829696115139e7a2fd`
+- **Archived** <https://web.archive.org/web/20260508075657/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/tailor-made-rsponsibilitytmr-ab.pdf>
+- **Terms** © TMR. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se och på tmr.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
 ## Yttrande över Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Konkurrensverket, Dnr 968/2025)
 
 - **id** `kn2025-02333-remissvar-konkurrensverket`

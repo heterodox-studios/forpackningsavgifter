@@ -16,6 +16,9 @@
 #               paragraph, which mends breaks that wrap or a page break caused.
 #   join:       phrases; a paragraph starting with one is joined to the one
 #               before it (a break before a capital that join_lower cannot see).
+# A bullet set in the Symbol font comes out of pdftotext as U+F0B7, a
+# private-use character that shows as a box; it is read as "•". verify.rb
+# maps it the same way on both sides.
 # $pages holds each paragraph's first page and $pages_end its last.
 # A list item that wrap-joining pulls into the paragraph before it (a Word
 # list exports as "-" plus a zero-width space) starts a new line in it, so
@@ -25,6 +28,7 @@ def wrap_len = (ENV["WRAP"] || 95).to_i
 def paras(text, start = nil, stop = nil, breaks = [], drop: [], join_lower: false, join: [])
   drop = drop.map { |d| Regexp.new(d) }
   pg = 1
+  text = text.tr("\uF0B7", "\u2022")
   lines = text.lines.flat_map { |l| parts = l.split("\f", -1); parts.each_with_index.map { |p, k| pg += 1 if k > 0; [p.rstrip, pg] } }
   if start
     i = lines.index { |l, _| l =~ start } or abort "start not found: #{start}"
