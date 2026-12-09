@@ -166,7 +166,7 @@
   spar: [npa, per-kilo]
   typ: beslut
   sv: >-
-    NPA beslutar förpackningsavgifterna i version 20260608-01, gällande från den 1 januari 2027. Prislistan publiceras på npa.se den 16 juni 2026.
+    NPA beslutar prislistan i version 20260608-01, med kiloavgifter från den 1 januari 2027. Prislistan publiceras på npa.se den 16 juni 2026.
   sources: [npa-forpackningsavgifter-20260608-01]
 
 
@@ -184,7 +184,7 @@
   spar: [npa, per-kilo]
   typ: handling
   sv: >-
-    NPA aviserar höjda förpackningsavgifter från den 1 januari 2027, med ökade kostnader för insamling och återvinning när den fastighetsnära insamlingen byggs ut.
+    NPA aviserar höjda kiloavgifter från den 1 januari 2027, med ökade kostnader för insamling och återvinning när den fastighetsnära insamlingen byggs ut.
   sources: [npa-nyhet-hojda-avgifter-2027]
 
 - date: 2026-06-19
@@ -788,7 +788,7 @@
   spar: [bedomning, npa, tmr, arsavgift, grona-punkten, lagsta]
   typ: handling
   sv: >-
-    Heterodox AB skriver till de två handläggarna, vid Naturvårdsverket och Regeringskansliet, vars e-postväxling om avgiftsmodeller för mikroföretag lämnades ut i ärendet. Brevet redovisar Heterodox AB:s syn på fasta avgifter och minsta debiteringar och kompletterar NPA:s och TMR:s svar den 29 augusti med uppgifter om årsavgift, Gröna Punkten-licens och lägsta avgift.
+    Heterodox AB skriver till de två handläggarna, vid Naturvårdsverket och Regeringskansliet, vars e-postväxling om avgiftsmodeller för mikroföretag lämnades ut i ärendet. Brevet redovisar Heterodox AB:s syn på fasta avgifter och lägsta debiteringar och kompletterar NPA:s och TMR:s svar den 29 augusti med uppgifter om NPA:s årsavgift, Gröna Punkten-licens och lägsta debitering.
   sources: [nv-26-113396-brev-avgiftsmodeller]
 
 
@@ -797,7 +797,7 @@
   spar: [npa, per-kilo]
   typ: handling
   sv: >-
-    NPA meddelar att förpackningsavgifterna tills vidare ligger kvar på 2026 års nivå i stället för att höjas i januari 2027, eftersom utbyggnaden av den fastighetsnära insamlingen går långsammare än väntat och volymerna har ökat.
+    NPA meddelar att kiloavgifterna tills vidare ligger kvar på 2026 års nivå i stället för att höjas i januari 2027, eftersom utbyggnaden av den fastighetsnära insamlingen går långsammare än väntat och volymerna har ökat.
   sources: [npa-nyhet-avgifter-2027-oforandrade]
 
 - date: 2026-12-04

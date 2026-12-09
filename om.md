@@ -27,7 +27,7 @@ Offentliga källor, och handlingar som har skickats till eller kommit från en m
 
 Webbplatsen handlar om en enda fråga: hur avgifterna till producentansvarsorganisationerna för förpackningar är uppbyggda, och vad de innebär för små producenter. Det mesta i handlingarna handlar om annat, som insamling, återvinning, ekonomisk säkerhet och organisation. Därför återges bara de delar som rör något av följande:
 
-- avgiften per kilo, årsavgiften, den lägsta avgiften, Gröna Punkten och övriga avgifter
+- kiloavgiften, NPA:s årsavgift och statliga årsavgifter, lägsta debitering och utfyllnad, Gröna Punkten och övriga avgifter (namnen förklaras på sidan [Avgifterna](/avgifterna/#ord))
 - hur avgifterna bestäms, ändras, differentieras och publiceras
 - likabehandling och proportionalitet mellan producenter
 - små producenter

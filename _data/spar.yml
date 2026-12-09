@@ -45,13 +45,13 @@
   beskrivning: "Händelser som gäller Plaståtervinning i Wermland AB:s (556539-5695) ansökan om godkännande hos Naturvårdsverket."
 - id: per-kilo
   grupp: avgift
-  namn: "Avgift per kilo"
-  beskrivning: "Händelser som gäller förpackningsavgiften per kilo."
+  namn: "Kiloavgift"
+  beskrivning: "Händelser som gäller kiloavgiften."
   avgift: per-kilo
 - id: arsavgift
   grupp: avgift
-  namn: "Årsavgift"
-  beskrivning: "Händelser som gäller årsavgiften."
+  namn: "NPA:s årsavgift"
+  beskrivning: "Händelser som gäller NPA:s årsavgift."
   avgift: arsavgift
 - id: grona-punkten
   grupp: avgift
@@ -60,6 +60,6 @@
   avgift: grona-punkten
 - id: lagsta
   grupp: avgift
-  namn: "Lägsta avgift"
-  beskrivning: "Händelser som gäller den lägsta förpackningsavgiften och den lägsta debiteringen."
+  namn: "Lägsta debitering och utfyllnad"
+  beskrivning: "Händelser som gäller den lägsta debiteringen och utfyllnaden upp till den."
   avgift: lagsta

@@ -114,9 +114,9 @@
   // ------------------------------------------------------------ result
 
   function rader(r) {
-    var ut = [{ namn: "Förpackningsavgift per kilo", kort: "Per kilo", ore: r.perKiloOre }];
+    var ut = [{ namn: "Kiloavgift", kort: "Kiloavgift", ore: r.perKiloOre }];
     r.fasta.forEach(function (f) { ut.push({ namn: f.namn, kort: f.id === "arsavgift" ? "Årsavgift" : "Licens", ore: f.ore }); });
-    if (r.minimiOre > 0) ut.push({ namn: "Tillägg upp till lägsta avgift", kort: "Lägsta avgift", ore: r.minimiOre });
+    if (r.minimiOre > 0) ut.push({ namn: "Utfyllnad upp till lägsta debitering", kort: "Utfyllnad", ore: r.minimiOre });
     return ut;
   }
 
@@ -139,7 +139,7 @@
     h += "<p class=\"muted\">Priser: " + esc(t.namn) + ", gäller " + giltig + ". Källa: " + kalla(t.source_id) + ".</p>";
     h += "<div class=\"org-rad\">" + tabell(ut, r.totalOre) + paj(ut) + "</div>";
     if (r.perKilo.length) {
-      h += "<details><summary>Avgift per kilo, material för material</summary><table><thead><tr><th>Material</th>" +
+      h += "<details><summary>Kiloavgift, material för material</summary><table><thead><tr><th>Material</th>" +
         "<th class=\"num\">kg</th><th class=\"num\">kr/kg</th><th class=\"num\">Belopp</th></tr></thead><tbody>" +
         r.perKilo.map(function (p) {
           var kat = data.kategorier[p.bruk].filter(function (k) { return k.id === p.kategori; })[0];

@@ -2,11 +2,11 @@
 # these ids under `amnen`; /referens/ lists extracts by topic.
 
 - id: avgift-per-kg
-  namn: "Avgift per kilo"
+  namn: "Kiloavgift"
 - id: arsavgift
-  namn: "Årsavgift"
+  namn: "NPA:s årsavgift och statliga årsavgifter"
 - id: minimiavgift
-  namn: "Lägsta avgift"
+  namn: "Lägsta debitering och utfyllnad"
 - id: grona-punkten
   namn: "Gröna Punkten"
 - id: ovriga-avgifter
