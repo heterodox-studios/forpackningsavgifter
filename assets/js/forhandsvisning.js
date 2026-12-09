@@ -31,6 +31,15 @@
     if (content) e.textContent = content;
     return e;
   }
+  // The EU AI-content mark, from the template in the layout. Text that Claude
+  // wrote (context lines, fee descriptions) carries it in the preview as it
+  // does on the page.
+  function ai(p) {
+    var t = document.getElementById("ai-merke-mall");
+    if (t && t.content.firstElementChild) p.insertBefore(t.content.firstElementChild.cloneNode(true), p.firstChild);
+    return p;
+  }
+
   function meta(doc, label) {
     var dts = doc.querySelectorAll(".kalla-meta dt");
     for (var i = 0; i < dts.length; i++) {
@@ -69,7 +78,7 @@
         var h3 = text(u.querySelector("h3")).replace(/Kopiera länk/, "").trim();
         frag.appendChild(el("p", "fv-meta", h3));
         var sam = text(u.querySelector(".sammanhang"));
-        if (sam) frag.appendChild(el("p", "fv-sammanhang", sam));
+        if (sam) frag.appendChild(ai(el("p", "fv-sammanhang", " " + sam)));
         var cit = text(u.querySelector(".citat"));
         if (cit) frag.appendChild(el("blockquote", "fv-citat", cut(cit, 320)));
       } else {
@@ -84,7 +93,7 @@
     var frag = document.createDocumentFragment();
     frag.appendChild(el("p", "fv-titel", name));
     if (vem) frag.appendChild(el("p", "fv-meta", vem));
-    frag.appendChild(el("p", null, kort));
+    frag.appendChild(ai(el("p", null, " " + kort)));
     frag.appendChild(el("p", "fv-meta", "Avgifterna förklaras på sidan Avgifterna."));
     return frag;
   }
