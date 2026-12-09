@@ -14,6 +14,7 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
   <li><a href="#ord">Namnen på avgifterna</a></li>
   <li><a href="#till-organisationen">Avgifterna till producentansvarsorganisationen</a>
     <ol>
+      <li><a href="#totalavgift">Totalavgift</a></li>
       <li><a href="#per-kilo">Kiloavgift</a></li>
       <li><a href="#arsavgift">Fast avgift: NPA:s årsavgift</a></li>
       <li><a href="#grona-punkten">Fast avgift: licens för Gröna Punkten</a></li>
@@ -33,7 +34,7 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 </nav>
 
 <section class="avgift" id="ord">
-<h2>Namnen på avgifterna</h2>
+<h2>Namnen på avgifterna <a class="avsnitt-lank" href="#ord" aria-label="Länk till avsnittet">#</a></h2>
 <p>Ordet förpackningsavgift används på flera sätt. I förordningen (2022:1274) är det allt som en producentansvarsorganisation tar ut från en producent, och organisationen ska då ta hänsyn till den mängd förpackningar som producenten tillhandahåller. {% include ref.html id=f22 u="u03" t="5 kap. 6 § förordningen (2022:1274)" %} I prislistorna är det avgiften per kilo. {% include ref.html id=npa_p u="u04" t="NPA, prislista 20251124-01" %} {% include ref.html id=tmr u="u01" t="TMR, prislista" %} NPA har också skrivit om en ”minsta förpackningsavgift”, som är ett lägsta belopp. {% include ref.html id="npa-faq-webbinarium-2024" u="u03" t="NPA, frågor och svar 2024" %}</p>
 <p>Webbplatsen använder därför egna namn, ett för varje avgift. Ordet förpackningsavgift står bara i citat och när förordningen återges.</p>
 <div class="tabell"><table>
@@ -44,7 +45,7 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 <tr><td><a href="#lagsta">Lägsta debitering</a></td><td>Det minsta belopp som faktureras för en period, oavsett mängd.</td><td>NPA eller TMR</td></tr>
 <tr><td><a href="#lagsta">Utfyllnad</a></td><td>Skillnaden mellan den lägsta debiteringen och kiloavgiften, när kiloavgiften är lägre.</td><td>NPA eller TMR</td></tr>
 <tr><td><a href="#forsening">Förseningsavgift</a></td><td>Avgift vid sen redovisning eller betalning.</td><td>NPA eller TMR</td></tr>
-<tr><td>Totalavgift</td><td>Allt en producent betalar till NPA eller TMR under ett år. Det som förordningen kallar förpackningsavgift.</td><td>NPA eller TMR</td></tr>
+<tr><td><a href="#totalavgift">Totalavgift</a></td><td>Allt en producent betalar till NPA eller TMR under ett år. Det som förordningen kallar förpackningsavgift.</td><td>NPA eller TMR</td></tr>
 <tr><td><a href="#tillsyn-producent">Tillsynsavgift</a></td><td>Naturvårdsverkets avgift för tillsyn, för producenter och för organisationer.</td><td>Naturvårdsverket</td></tr>
 <tr><td><a href="#nedskrapning">Nedskräpningsavgift</a></td><td>Avgift för vissa engångsprodukter av plast, med en produktavgift och en årsavgift.</td><td>Naturvårdsverket</td></tr>
 <tr><td><a href="#organisationernas-avgifter">Producentavgift</a> och <a href="#organisationernas-avgifter">statlig årsavgift</a></td><td>Avgifter som organisationerna betalar för kommunernas och Naturvårdsverkets verksamhet.</td><td>Naturvårdsverket</td></tr>
@@ -52,11 +53,41 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 <p>Orden minimiavgift och <a href="#grundavgift">grundavgift</a> används inte här, eftersom källorna använder dem för olika saker. Ordet årsavgift ensamt används inte heller: hos NPA är det en fast avgift, i förordningen (2022:1274) en statlig avgift som organisationerna betalar.</p>
 </section>
 
-<h2 id="till-organisationen">Avgifterna till producentansvarsorganisationen <span class="fokus i-fokus">I fokus</span></h2>
+<h2 id="till-organisationen">Avgifterna till producentansvarsorganisationen <span class="fokus i-fokus">I fokus</span> <a class="avsnitt-lank" href="#till-organisationen" aria-label="Länk till avsnittet">#</a></h2>
 <p>Varje producent ska anlita en producentansvarsorganisation. {% include ref.html id=f22 u="u13" t="4 kap. 1 § förordningen (2022:1274)" %} Det här är vad organisationerna tar ut. Raden under varje rubrik säger vem som tar ut avgiften och om den följer mängden förpackningar.</p>
 
+<section class="avgift" id="totalavgift">
+<h3>Totalavgift <a class="avsnitt-lank" href="#totalavgift" aria-label="Länk till avsnittet">#</a></h3>
+<p class="vem">Det en producent betalar till NPA eller TMR under ett år. Förordningen kallar det förpackningsavgift.</p>
+<p>Totalavgiften är summan av de avgifter som beskrivs nedan:</p>
+<p class="formel">Totalavgift = kiloavgift + fast avgift + utfyllnad + förseningsavgift</p>
+<p>Delarna räknas så här:</p>
+<p class="formel">Kiloavgift = summan av kilo × avgift per kilo, för varje kategori i prislistan</p>
+<p class="formel">Utfyllnad = lägsta debitering − kiloavgift, för varje period där kiloavgiften är lägre än den lägsta debiteringen; annars 0</p>
+<p>Fast avgift finns hos NPA (årsavgiften), inte hos TMR. Lägsta debitering och utfyllnad räknas per kvartal hos TMR och per år hos NPA, enligt NPA:s prislista 20251124-01. Förseningsavgift tillkommer bara när en redovisning eller betalning är sen och är 0 i exemplen.</p>
+<h4>Två exempel med 2026 års avgifter</h4>
+<p>{% include ai.html %}Exemplen är räknade här ur prislistorna. De gäller pappersförpackningar för privat bruk som är förenliga med materialåtervinning: 6,38 kronor per kilo hos TMR (Papper A) och 6,67 kronor per kilo hos NPA (art.nr 3110). {% include ref.html id=tmr u="u04" t="TMR, privat bruk" %} {% include ref.html id=npa_w u="u02" t="NPA, prislista 20260608-01" %} Antagandet är att producenten redovisar samma mängd varje kvartal.</p>
+<div class="tabell"><table>
+<thead><tr><th>10 kilo per år</th><th class="num">TMR</th><th class="num">NPA</th></tr></thead>
+<tbody>
+<tr><td>Kiloavgift</td><td class="num">63,80</td><td class="num">66,70</td></tr>
+<tr><td>Fast avgift</td><td class="num">0,00</td><td class="num">2 500,00</td></tr>
+<tr><td>Utfyllnad</td><td class="num">3 936,20</td><td class="num">433,30</td></tr>
+<tr><td><strong>Totalavgift</strong></td><td class="num"><strong>4 000,00</strong></td><td class="num"><strong>3 000,00</strong></td></tr>
+</tbody></table></div>
+<p>Hos TMR är kiloavgiften 2,5 × 6,38 = 15,95 kronor per kvartal. Den lägsta debiteringen är 1 000 kronor per kvartal. {% include ref.html id=tmr u="u02" t="TMR, prislista" %} Utfyllnaden blir 984,05 kronor per kvartal och 3 936,20 kronor för året. Hos NPA är den lägsta debiteringen 500 kronor per år enligt prislistan 20251124-01. {% include ref.html id=npa_p u="u05" t="NPA, prislista 20251124-01" %} Utfyllnaden blir 500 − 66,70 = 433,30 kronor. Om den lägsta debiteringen inte gäller, som prislistan 20260608-01 ger utrymme för, blir NPA:s totalavgift 2 566,70 kronor.</p>
+<div class="tabell"><table>
+<thead><tr><th>10 000 kilo per år</th><th class="num">TMR</th><th class="num">NPA</th></tr></thead>
+<tbody>
+<tr><td>Kiloavgift</td><td class="num">63 800,00</td><td class="num">66 700,00</td></tr>
+<tr><td>Fast avgift</td><td class="num">0,00</td><td class="num">2 500,00</td></tr>
+<tr><td>Utfyllnad</td><td class="num">0,00</td><td class="num">0,00</td></tr>
+<tr><td><strong>Totalavgift</strong></td><td class="num"><strong>63 800,00</strong></td><td class="num"><strong>69 200,00</strong></td></tr>
+</tbody></table></div>
+</section>
+
 <section class="avgift" id="per-kilo">
-<h3>Kiloavgift</h3>
+<h3>Kiloavgift <a class="avsnitt-lank" href="#per-kilo" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: NPA och TMR. Följer mängden: ja.</p>
 {% include spar-lank.html avgift="per-kilo" %}
 <p>Kiloavgiften beror på material och på om förpackningen är förenlig med materialåtervinning. {% include ref.html id=npa_w u="u02" t="NPA, prislista 20260608-01" %} {% include ref.html id=tmr u="u01" t="TMR, prislista" %}</p>
@@ -68,7 +99,7 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 </section>
 
 <section class="avgift" id="arsavgift">
-<h3>Fast avgift: NPA:s årsavgift</h3>
+<h3>Fast avgift: NPA:s årsavgift <a class="avsnitt-lank" href="#arsavgift" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: NPA. Följer mängden: nej, samma belopp för alla anslutna producenter.</p>
 {% include spar-lank.html avgift="arsavgift" %}
 <p>Alla producenter som är anslutna till NPA betalar en årsavgift på 2 500 kronor. {% include ref.html id="npa-avgiftssidan" u="u02" t="NPA:s avgiftssida" %} {% include ref.html id=npa_p u="u04" t="NPA, prislista 20251124-01" %}</p>
@@ -79,7 +110,7 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 </section>
 
 <section class="avgift" id="grona-punkten">
-<h3>Fast avgift: licens för Gröna Punkten</h3>
+<h3>Fast avgift: licens för Gröna Punkten <a class="avsnitt-lank" href="#grona-punkten" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: NPA, som del av årsavgiften. Följer mängden: nej.</p>
 {% include spar-lank.html avgift="grona-punkten" %}
 <p>Gröna Punkten är ett varumärke. PRO Europe beskriver det som en finansieringssymbol för producentansvar, inte en miljömärkning. {% include ref.html id="pro-europe-green-dot" u="u01" t="PRO Europe" %}</p>
@@ -94,7 +125,7 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 </section>
 
 <section class="avgift" id="lagsta">
-<h3>Lägsta debitering och utfyllnad</h3>
+<h3>Lägsta debitering och utfyllnad <a class="avsnitt-lank" href="#lagsta" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: TMR, och NPA enligt prislistan för 2026. Följer mängden: nej. Den gäller när kiloavgiften är lägre än gränsen.</p>
 {% include spar-lank.html avgift="lagsta" %}
 <p>Hos TMR är den minsta debiteringen 1 000 kronor per kvartal. {% include ref.html id=tmr u="u02" t="TMR, prislista" %}</p>
@@ -105,7 +136,7 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 </section>
 
 <section class="avgift" id="forsening">
-<h3>Förseningsavgift och dröjsmålsränta</h3>
+<h3>Förseningsavgift och dröjsmålsränta <a class="avsnitt-lank" href="#forsening" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: NPA och TMR, när en redovisning eller betalning kommer in för sent. Följer mängden: delvis. Hos NPA beräknas den på kiloavgiften, med ett lägsta belopp.</p>
 {% include spar-lank.html avgift="forsening" %}
 <p>Hos NPA är det lägsta beloppet vid sen redovisning 60 kronor per redovisningsperiod. {% include ref.html id="npa-instruktioner-3-0" u="u03" t="NPA, Instruktioner 3.0" %}</p>
@@ -114,32 +145,32 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 <p>Vid sen betalning förbehåller sig TMR rätten att ta ut dröjsmålsränta och förseningsavgift enligt tillämplig lag. {% include ref.html id=tmr u="u03" t="TMR, prislista" %}</p>
 </section>
 
-<h2 id="andra">Andra avgifter</h2>
+<h2 id="andra">Andra avgifter <a class="avsnitt-lank" href="#andra" aria-label="Länk till avsnittet">#</a></h2>
 <p>Avgifter som en producent kan betala till staten, och avgifter som staten tar ut från NPA och TMR. De betalas inte till NPA eller TMR, men har liknande namn eller påverkar totalavgiften.</p>
 
 <section class="avgift" id="tillsyn-producent">
-<h3>Naturvårdsverkets tillsynsavgift för producenter</h3>
+<h3>Naturvårdsverkets tillsynsavgift för producenter <a class="avsnitt-lank" href="#tillsyn-producent" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: Naturvårdsverket, direkt från producenten. Följer mängden: nej, ett fast belopp över en gräns.</p>
 {% include spar-lank.html avgift="tillsyn-producent" %}
 <p>En producent som tillhandahåller mer än 1 000 kilo förpackningar per år betalar 1 250 kronor per kalenderår till Naturvårdsverket. En producent som betalar nedskräpningsavgifter betalar tillsynsavgiften oavsett mängd. {% include ref.html id="forordning-1998-940" u="u03" t="7 kap. 8 s § förordningen (1998:940)" %}</p>
 </section>
 
 <section class="avgift" id="nedskrapning">
-<h3>Nedskräpningsavgifter</h3>
+<h3>Nedskräpningsavgifter <a class="avsnitt-lank" href="#nedskrapning" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: Naturvårdsverket, direkt från producenten. Följer mängden: produktavgiften följer antalet produkter; årsavgiften är fast.</p>
 <p>Producenter av vissa produkter betalar nedskräpningsavgifter till Naturvårdsverket, bland annat för engångsplastlock till muggar, flexibla omslag, matlådor och muggar som är engångsplastprodukter, små dryckesbehållare och tunna plastbärkassar. {% include ref.html id="forordning-2021-1002" u="u01" t="8 § förordningen (2021:1002)" %}</p>
 <p>Avgifterna tas ut som en rörlig produktavgift och en fast årsavgift. {% include ref.html id="forordning-2021-1002" u="u02" t="9 §" %} Produktavgiften bestäms per produkt, utifrån kommunernas kostnader och skräpmätningar. {% include ref.html id="forordning-2021-1002" u="u04" t="12 §" %} Årsavgiften täcker bland annat Naturvårdsverkets handläggning. {% include ref.html id="forordning-2021-1002" u="u03" t="11 §" %}</p>
 </section>
 
 <section class="avgift" id="sanktion">
-<h3>Miljösanktionsavgift</h3>
+<h3>Miljösanktionsavgift <a class="avsnitt-lank" href="#sanktion" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: staten. Följer mängden: nej.</p>
 {% include spar-lank.html avgift="sanktion" %}
 <p>Den som inte anlitar eller själv tillhandahåller en producentansvarsorganisation ska betala en miljösanktionsavgift på 30 000 kronor. {% include ref.html id="forordning-2012-259" u="u01" t="11 kap. 20 a § förordningen (2012:259)" %}</p>
 </section>
 
 <section class="avgift" id="organisationernas-avgifter">
-<h3>Producentavgift och statlig årsavgift</h3>
+<h3>Producentavgift och statlig årsavgift <a class="avsnitt-lank" href="#organisationernas-avgifter" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: Naturvårdsverket, från organisationerna. Producenten betalar dem inte direkt. Fördelas efter organisationernas marknadsandelar.</p>
 <p>En producentansvarsorganisation betalar avgifter som finansierar kommunernas och Naturvårdsverkets verksamhet enligt förordningen (2022:1274). Förordningen kallar avgiften för kommunernas verksamhet producentavgift och avgiften för Naturvårdsverkets verksamhet årsavgift; här kallas den senare statlig årsavgift. {% include ref.html id=f22 u="u31" t="10 kap. 1 §" %}</p>
 <p>Producentavgiften bestäms av ersättningen till kommunerna och fördelas mellan organisationerna efter marknadsandelar. {% include ref.html id=f22 u="u32" t="10 kap. 2 §" %} Den statliga årsavgiften är sammanlagt 2,5 miljoner kronor och fördelas efter organisationernas sammanvägda marknadsandelar. {% include ref.html id=f22 u="u33" t="10 kap. 3 §" %}</p>
@@ -147,14 +178,14 @@ ingress: "Vad en producent kan betala för sina förpackningar, till vem och nä
 </section>
 
 <section class="avgift" id="tillsyn-pro">
-<h3>Naturvårdsverkets tillsynsavgift för producentansvarsorganisationer</h3>
+<h3>Naturvårdsverkets tillsynsavgift för producentansvarsorganisationer <a class="avsnitt-lank" href="#tillsyn-pro" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Tas ut av: Naturvårdsverket, från NPA och TMR. Följer mängden: nej, ett fast belopp per organisation.</p>
 {% include spar-lank.html avgift="tillsyn-pro" %}
 <p>En producentansvarsorganisation för förpackningar betalar 270 000 kronor per kalenderår till Naturvårdsverket för verkets tillsyn. {% include ref.html id="forordning-1998-940" u="u02" t="7 kap. 8 q § förordningen (1998:940)" %}</p>
 </section>
 
 <section class="avgift" id="grundavgift">
-<h3>Ordet grundavgift</h3>
+<h3>Ordet grundavgift <a class="avsnitt-lank" href="#grundavgift" aria-label="Länk till avsnittet">#</a></h3>
 <p class="vem">Ordet används i källorna med mer än en betydelse. Ingen av prislistorna på sidan använder det.</p>
 <p>I promemorian M2021/02118 beskrivs kommissionens utkast till vägledning om minimikraven för utökat producentansvar. Där kallas en del av avgiften ”base fee”, på svenska grundavgift. Promemorians tolkning är att grundavgiften omfattar organisationens kostnader utom kostnaderna för behandling av avfallet, och att organisationen själv bestämmer hur den beräknas. Den tolkningen säger inte om avgiften tas ut per kilo eller per producent. {% include ref.html id="m2021-02118-promemoria-publicerad" u="u33" t="Promemoria M2021/02118, s. 169" %}</p>
 <p>I system med differentierade avgifter används ”base fee” också för grundsatsen per vikt för varje material, innan avgiften justeras uppåt eller nedåt efter hur förpackningen är utformad. I Storbritannien beräknas grundavgiften genom att kostnaderna delas med den totala mängden förpackningar, och den anges i pund per ton. {% include ref.html id="packuk-base-fees-2025" u="u02" t="PackUK, 2025 base fees" %} Från 2026 är grundavgiften den avgift per ton som gäller för förpackningar i mellanklassen; den är högre i den sämsta klassen och lägre i den bästa. {% include ref.html id="packuk-modulation-statement" u="u01" t="PackUK, modulation statement" %} Registreringsavgifter till myndigheterna ingår inte i grundavgiften utan tas ut separat. {% include ref.html id="packuk-base-fees-2025" u="u01" t="PackUK, 2025 base fees" %}</p>

@@ -248,3 +248,8 @@ details.grupp[open] summary { margin-bottom: 0.3rem; }
 .sok-kalla { font-weight: 700; margin: 0.25rem 0 0; }
 .sok-kalla .muted { font-weight: 400; font-size: 0.9rem; }
 #sok-resultat mark { background: var(--lavender-bg); color: inherit; padding: 0; box-shadow: 0 1px 0 var(--violet); }
+
+// /avgifterna/: a link to each section, and the formulas for the totalavgift.
+.avsnitt-lank { margin-left: 0.35rem; color: var(--muted); text-decoration: none; font-weight: 400; opacity: 0.55; }
+.avsnitt-lank:hover, .avsnitt-lank:focus { opacity: 1; color: var(--raspberry); }
+.formel { background: var(--lavender-bg); border-left: 4px solid var(--violet); padding: 0.5rem 0.75rem; font-weight: 600; }
