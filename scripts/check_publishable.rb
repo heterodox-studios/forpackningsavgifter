@@ -130,6 +130,19 @@ end
   end
 end
 
+# ------------------------------------------------------ reference placement
+#
+# Protects: the house style for source references. A reference belongs to
+# the sentence it supports, so it sits before the full stop:
+# "… per kvartal [TMR, prislista]." not "… per kvartal. [TMR, prislista]".
+(content_files(%w[.md .html])).each do |path|
+  File.foreach(path, encoding: "UTF-8").with_index(1) do |line, n|
+    if line.match?(/[.!?]\s*\{%-?\s*include ref\.html/)
+      err "#{rel(path)}:#{n}: source reference after the full stop; put it before."
+    end
+  end
+end
+
 # ------------------------------------------------- commented-out data entries
 #
 # Protects: entries parked in a comment. A YAML comment is invisible on the
