@@ -134,7 +134,9 @@ layout: default
   {%- elsif delar.size == 0 and k.utlamnande != "inte-utlamnad" %}
   {%- comment -%} No extracts. `utan_utdrag` in sources.yml records that the document was read and has nothing on the topics; without it, none has been made yet. {%- endcomment -%}
   <h2>Utdrag</h2>
-  {%- if k.utan_utdrag %}
+  {%- if k.utdrag_i %}{% assign annan = site.data.sources | where: "id", k.utdrag_i | first %}
+  <p class="muted">{% include ai.html %}Den del av handlingen som rör <a href="{{ "/om/" | relative_url }}#urval">ämnena</a> återges med utdrag som en egen handling: <a href="{{ '/referens/' | append: annan.id | append: '/' | relative_url }}">{{ annan.title }}</a>. Resten av handlingen har lästs igenom och innehåller inget om ämnena.</p>
+  {%- elsif k.utan_utdrag %}
   {%- comment -%} The reading and the judgement are Claude's, so the text carries the AI mark, as a sammanhang line does. {%- endcomment -%}
   <p class="muted">{% include ai.html %}Handlingen har lästs igenom. Den innehåller inget om de ämnen som <a href="{{ "/om/" | relative_url }}#urval">utdragen väljs efter</a>, så inget ur den återges här.</p>
   {%- else %}

@@ -145,6 +145,15 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/'s1' has utan_utdrag but also extracts/, out)
   end
 
+  def test_utdrag_i_must_point_at_extracts
+    files = reference(extract("s1"))
+    files.delete("_data/utdrag/s1.yml")
+    files["_data/sources.yml"] = SOURCE.sub("- id: s1\n", "- id: s1\n  utdrag_i: s9\n")
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/'s1' has utdrag_i 's9', which has no extracts/, out)
+  end
+
   def test_utan_utdrag_takes_only_true
     files = reference(extract("s1"))
     files.delete("_data/utdrag/s1.yml")

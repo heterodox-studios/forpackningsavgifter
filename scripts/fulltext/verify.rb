@@ -14,8 +14,11 @@
 # A reader holding the original can re-run this against our extracts: a spec
 # needs only `source` and `file`.
 require "yaml"
-# A Symbol-font bullet (U+F0B7) is read as "•", as paras.rb reads it.
-norm = ->(s) { s.tr("\uF0B7", "•").gsub(/[ \t\r\n\f]+/, " ").gsub(/- (?=\S)/) { "-" } }
+# A Symbol-font bullet (U+F0B7) is read as "•", as paras.rb reads it, and a
+# typographic ligature (U+FB00–FB04: ﬀ ﬁ ﬂ ﬃ ﬄ, as a browser's print to PDF
+# sets them) as its letters: the text is the same, only the glyph differs.
+LIGATURER = { "\uFB00" => "ff", "\uFB01" => "fi", "\uFB02" => "fl", "\uFB03" => "ffi", "\uFB04" => "ffl" }.freeze
+norm = ->(s) { s.tr("\uF0B7", "•").gsub(/[\uFB00-\uFB04]/, LIGATURER).gsub(/[ \t\r\n\f]+/, " ").gsub(/- (?=\S)/) { "-" } }
 bad = 0
 ARGV.each do |spec|
   sp = YAML.load_file(spec)

@@ -2747,6 +2747,7 @@
   utlamnande_kalla: nv-26-022147-epost-2026-07-01
 
 - id: piw-inskick-2026-03-24
+  utdrag_i: piw-ansokan-2026-03-24
   hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-26-022147. Hela handlingen kan begäras ut från Naturvårdsverket."
   title: "PiW:s inskick av ansökan med bilagor 1–5"
   publisher: "Plaståtervinning i Wermland AB"
@@ -4252,6 +4253,7 @@
   filed_on: 2026-11-27
 
 - id: roland-berger-2019
+  utan_utdrag: true
   hela_handlingen: "Allmän handling hos Regeringskansliet, KN2026/01881-1. Hela handlingen kan begäras ut från Regeringskansliet."
   title: "Beräkning av kostnader och miljönytta med fastighetsnära insamling (Roland Berger, april 2019)"
   publisher: "Roland Berger"

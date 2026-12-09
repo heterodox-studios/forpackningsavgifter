@@ -29,6 +29,8 @@ def paras(text, start = nil, stop = nil, breaks = [], drop: [], join_lower: fals
   drop = drop.map { |d| Regexp.new(d) }
   pg = 1
   text = text.tr("\uF0B7", "\u2022")
+  # A typographic ligature (ﬀ ﬁ ﬂ ﬃ ﬄ) is read as its letters, as verify.rb reads it.
+  text = text.gsub(/[\uFB00-\uFB04]/, "\uFB00" => "ff", "\uFB01" => "fi", "\uFB02" => "fl", "\uFB03" => "ffi", "\uFB04" => "ffl")
   lines = text.lines.flat_map { |l| parts = l.split("\f", -1); parts.each_with_index.map { |p, k| pg += 1 if k > 0; [p.rstrip, pg] } }
   if start
     i = lines.index { |l, _| l =~ start } or abort "start not found: #{start}"

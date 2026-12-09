@@ -280,6 +280,14 @@ if (list = data_file("sources.yml"))
       err "_data/sources.yml: '#{id}' has utan_utdrag: #{s['utan_utdrag'].inspect}; the only value is true." unless s["utan_utdrag"] == true
       err "_data/sources.yml: '#{id}' has utan_utdrag but also extracts in _data/utdrag/#{id}.yml." if File.exist?(File.join(ROOT, "_data", "utdrag", "#{id}.yml"))
     end
+    # `utdrag_i: <source-id>` says the part on the topics is extracted as a
+    # source of its own (an application inside the e-mail that sent it).
+    if s.key?("utdrag_i")
+      other = s["utdrag_i"].to_s
+      err "_data/sources.yml: '#{id}' has utdrag_i '#{other}', which has no extracts." unless File.exist?(File.join(ROOT, "_data", "utdrag", "#{other}.yml"))
+      err "_data/sources.yml: '#{id}' has utdrag_i but also extracts of its own." if File.exist?(File.join(ROOT, "_data", "utdrag", "#{id}.yml"))
+      err "_data/sources.yml: '#{id}' has both utdrag_i and utan_utdrag; use one." if s.key?("utan_utdrag")
+    end
     # A public source must be reachable and archived: fee pages are revised
     # quietly, and an unarchived citation rots. The archive is a Wayback
     # capture or, where none can be made, a copy in a document store, which
