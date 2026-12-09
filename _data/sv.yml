@@ -2,8 +2,6 @@
 # exists, so a section appears in the menu the day its page is committed.
 
 nav:
-  - title: Start
-    url: /
   - title: Referens
     url: /referens/
     beskrivning: "Källor med ordagranna utdrag, sorterade efter ärende och ämne."
@@ -22,11 +20,6 @@ nav:
   - title: Ordlista
     url: /ordlista/
     beskrivning: "Förkortningar och begrepp, med fullständiga namn."
-  - title: Om
-    url: /om/
-    beskrivning: "Vem som står bakom webbplatsen och hur den görs."
-  - title: Rättelser
-    url: /rattelser/
 
 skip_link: "Till innehållet"
 nav_label: "Huvudmeny"

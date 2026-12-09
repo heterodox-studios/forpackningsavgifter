@@ -71,4 +71,4 @@ Text som Claude har skrivit är märkt med EU:s symbol för AI-innehåll, {% inc
 
 ## Fel och rättelser
 
-Har ni hittat ett fel? Använd länken *Rapportera ett fel* längst ned på varje sida. Den öppnar ett formulär på GitHub där sidans adress redan är ifylld. Rättade fel redovisas på sidan [Rättelser](/rattelser/).
+Har ni hittat ett fel? Använd länken *Rapportera ett fel* längst ned på varje sida. Den öppnar ett formulär på GitHub där sidans adress redan är ifylld. Alla ändringar av webbplatsen, också rättelser, syns i [versionshistoriken på GitHub](https://github.com/heterodox-studios/forpackningsavgifter/commits/main), med datum och vad som ändrades.

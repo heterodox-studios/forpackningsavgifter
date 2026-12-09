@@ -640,17 +640,6 @@ if Dir.exist?(File.join(ROOT, ".git"))
   end
 end
 
-# -------------------------------------------------------------- corrections
-#
-# Protects: the corrections log as a record of resolved errors.
-if (rattelser = data_file("rattelser.yml"))
-  rattelser.each_with_index do |c, i|
-    %w[date where was now why].each do |f|
-      err "_data/rattelser.yml: entry #{i + 1} is missing #{f}." if c[f].to_s.strip.empty?
-    end
-  end
-end
-
 # ---------------------------------------------------------- ärende summaries
 #
 # Protects: the summary under each ärende heading. Every ärende that has a page

@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Tack för att ni hör av er. Beskriv vad som är fel och ange gärna en källa för det rätta. Rättade fel redovisas på sidan Rättelser.
+        Tack för att ni hör av er. Beskriv vad som är fel och ange gärna en källa för det rätta. Rättelser syns i webbplatsens versionshistorik på GitHub.
   - type: input
     id: sida
     attributes:

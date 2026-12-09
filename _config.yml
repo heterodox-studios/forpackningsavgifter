@@ -9,7 +9,7 @@ baseurl: ""
 
 # Where the source of every page lives, for the footer links. The repository
 # is created on GitHub under this name.
-repository: "heterodox-studios/forpackningsavgifter-site"
+repository: "heterodox-studios/forpackningsavgifter"
 repository_branch: main
 
 # Public document store (see README, "Document store").
