@@ -2,7 +2,7 @@
 // extract, a source page or a fee name shows a short preview beside it:
 //   /referens/<id>/#uNN   the document, where the extract sits, and its start
 //   /referens/<id>/       the document's title, publisher and date
-//   a.avgiftsnamn, /avgifterna/#x   what the fee is
+//   a.avgiftsnamn, /referens/avgifterna/#x   what the fee is
 // The page behind a link is fetched once and cached. Without JavaScript, or
 // on a touch screen, the links work as ordinary links.
 (function () {
@@ -53,7 +53,7 @@
     if (url.origin !== location.origin) return null;
     var path = url.pathname, hash = url.hash.slice(1);
 
-    if (a.classList.contains("avgiftsnamn") || path === "/avgifterna/") {
+    if (a.classList.contains("avgiftsnamn") || path === "/referens/avgifterna/") {
       if (a.dataset.kort) return Promise.resolve(fee(a.dataset.namn || text(a), a.dataset.kort));
       if (!hash) return null;
       return page(path).then(function (doc) {

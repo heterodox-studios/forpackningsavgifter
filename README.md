@@ -74,7 +74,7 @@ The calculator reads `_data/tariffer/<org>-<period>.yml`, one file per organisat
 
 ## Fee names and hover previews
 
-`_data/avgiftsnamn.yml` holds the site's name for each fee (kiloavgift, kilopris, fast avgift, lägsta debitering, utfyllnad and the rest), the section on /avgifterna/ that explains it, and a one-line description. The table on /avgifterna/#ord is generated from it. `_plugins/avgiftsnamn.rb` links the first mention of each name on every other page to its section, carrying the description in `data-kort`; it leaves alone links, headings, verbatim extracts and text in ”quotation marks”. `assets/js/forhandsvisning.js` shows a preview on hover or keyboard focus for those links and for links to source pages and extracts, fetching the target page once. It does nothing on touch screens or without JavaScript, where the links work as ordinary links.
+`_data/avgiftsnamn.yml` holds the site's name for each fee (kiloavgift, kilopris, fast avgift, lägsta debitering, utfyllnad and the rest), the section on /referens/avgifterna/ that explains it, and a one-line description. The table on /referens/avgifterna/#ord is generated from it. `_plugins/avgiftsnamn.rb` links the first mention of each name on every other page to its section, carrying the description in `data-kort`; it leaves alone links, headings, verbatim extracts and text in ”quotation marks”. `assets/js/forhandsvisning.js` shows a preview on hover or keyboard focus for those links and for links to source pages and extracts, fetching the target page once. It does nothing on touch screens or without JavaScript, where the links work as ordinary links.
 
 ## Search index
 
@@ -97,4 +97,4 @@ bundle exec jekyll serve
 
 ## The reference section is neutral
 
-Everything under `/referens/` (the sources and extracts, the timelines, the matter pages and the list of requests) reproduces documents and records events without taking a position; the rest of the site may argue. Every page there carries the banner in `_includes/referens-banner.html`. `scripts/check_publishable.rb` ("neutrality of /referens/") refuses evaluative wording in the text Claude writes for the section, outside quotation marks. The timelines, matter pages and requests moved there on 9 December 2026; `_plugins/omdirigeringar.rb` keeps a forwarding page at each old address.
+Everything under `/referens/` (the sources and extracts, the timelines, the matter pages, the list of requests, Avgifterna and the glossary) reproduces documents and records events without taking a position; the rest of the site may argue. Every page there carries the banner in `_includes/referens-banner.html`. `scripts/check_publishable.rb` ("neutrality of /referens/") refuses evaluative wording in the text Claude writes for the section, outside quotation marks. The timelines, matter pages and requests moved there on 9 December 2026; `_plugins/omdirigeringar.rb` keeps a forwarding page at each old address.

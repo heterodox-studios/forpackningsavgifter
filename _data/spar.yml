@@ -8,7 +8,7 @@
 #   grupp        amne, organisation or avgift
 #   namn         the button and page title
 #   beskrivning  the track page's ingress
-#   avgift       avgift tracks only: the section id on /avgifterna/, which
+#   avgift       avgift tracks only: the section id on /referens/avgifterna/, which
 #                links to the track and is linked back from it
 
 - id: forarbeten

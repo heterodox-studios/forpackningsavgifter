@@ -4,7 +4,7 @@
 #
 # After each HTML page is rendered, every glossary term (_data/ordlista.yml)
 # in the body text inside <main> is wrapped in <abbr title="full name">, and
-# the first on the page is also linked to /ordlista/#<term>. Nothing is
+# the first on the page is also linked to /referens/ordlista/#<term>. Nothing is
 # tagged inside code, pre, links, headings, buttons or an existing abbr, nor
 # inside an identifier such as NV-26-047294.
 #
@@ -52,7 +52,7 @@ module Ordlista
       allowed = site.data.fetch("versaler", [])
       re = term_regex(site)
       base = site.config["baseurl"].to_s
-      on_glossary = doc.url == "/ordlista/"
+      on_glossary = doc.url == "/referens/ordlista/"
       linked = {}
       where = doc.url
 
@@ -109,7 +109,7 @@ module Ordlista
             abbr
           else
             linked[tok] = true
-            %(<a class="term" href="#{base}/ordlista/##{tok.downcase}">#{abbr}</a>)
+            %(<a class="term" href="#{base}/referens/ordlista/##{tok.downcase}">#{abbr}</a>)
           end
         end
       end.join

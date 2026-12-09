@@ -396,7 +396,7 @@ end
 TYPER = %w[begaran handling beslut lagstiftning].freeze
 spar_ids = (data_file("spar.yml") || []).map { |t| t["id"] }
 # Protects: the grouped filter. Each track sits in one of three rows, and a fee
-# track names the /avgifterna/ section it links to and from.
+# track names the /referens/avgifterna/ section it links to and from.
 SPAR_GRUPPER = %w[amne organisation avgift].freeze
 (data_file("spar.yml") || []).each do |t|
   label = "_data/spar.yml: track '#{t['id']}'"
@@ -698,12 +698,18 @@ end
 (data_file("tidslinje.yml") || []).each { |e| neutral!("_data/tidslinje.yml #{e['date']}", e["sv"]) }
 (data_file("arenden.yml") || []).each { |a| neutral!("_data/arenden.yml #{a['namn']}", a["beskrivning"]) }
 (data_file("spar.yml") || []).each { |t| neutral!("_data/spar.yml #{t['id']}", t["beskrivning"]) }
+(data_file("avgiftsnamn.yml") || []).each { |n| neutral!("_data/avgiftsnamn.yml #{n['namn']}", n["kort"]) }
 (Dir.glob(File.join(ROOT, "referens", "**", "*.{html,md}")) +
  %w[_layouts/kalla.html _layouts/arende.html _layouts/tidslinje.html _includes/tidslinje.html _includes/referens-banner.html].map { |f| File.join(ROOT, f) })
   .select { |f| File.exist?(f) }.each do |path|
   text = File.read(path, encoding: "UTF-8").gsub(/\{%-?\s*comment\s*-?%\}.*?\{%-?\s*endcomment\s*-?%\}/m, " ")
                                          .gsub(/\{[%{].*?[%}]\}/m, " ").gsub(/<[^>]+>/, " ")
   neutral!(rel(path), text)
+  # The section links out only to pages about the site itself, never to
+  # the pages that may argue.
+  File.read(path, encoding: "UTF-8").scan(%r{/(exempel|kalkylator)/}).uniq.each do |(m)|
+    err "#{rel(path)}: links to /#{m}/; the reference section does not link to pages that may argue."
+  end
 end
 
 # -------------------------------------------------------------------- report

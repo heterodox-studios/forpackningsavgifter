@@ -540,6 +540,12 @@ end
     assert_match(/'tyvärr' takes a position/, out)
   end
 
+  def test_reference_page_linking_to_examples_fails
+    ok, out = run_check("referens/x.html" => "---\ntitle: R\n---\n<p><a href=\"/exempel/\">Exempel</a></p>\n")
+    refute ok
+    assert_match(/links to \/exempel\//, out)
+  end
+
   # ------------------------------------------------------- ärende summaries
 
   def test_matter_with_summary_passes

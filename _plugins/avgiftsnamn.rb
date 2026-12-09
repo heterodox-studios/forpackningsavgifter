@@ -4,10 +4,10 @@
 #
 # After each HTML page is rendered, the first mention of each fee name in
 # _data/avgiftsnamn.yml in the body text inside <main> is linked to its
-# section on /avgifterna/, with the name's one-line description in
+# section on /referens/avgifterna/, with the name's one-line description in
 # data-kort for the hover preview. Nothing is linked inside links,
 # headings, code, buttons, verbatim extracts (blockquote.citat) or text in
-# ”quotation marks”, and nothing on /avgifterna/ itself, which defines them.
+# ”quotation marks”, and nothing on /referens/avgifterna/ itself, which defines them.
 #
 # Runs before the glossary pass (plugins load in name order), which leaves
 # text inside links alone.
@@ -26,7 +26,7 @@ module Avgiftsnamn
 
     def process(doc)
       return unless doc.output_ext == ".html" && doc.output&.include?("<main")
-      return if doc.url == "/avgifterna/"
+      return if doc.url == "/referens/avgifterna/"
 
       site = doc.site
       names = site.data.fetch("avgiftsnamn", [])
@@ -71,7 +71,7 @@ module Avgiftsnamn
 
             linked[n["namn"]] = true
             kort = n["kort"].to_s.gsub("&", "&amp;").gsub('"', "&quot;")
-            %(<a class="avgiftsnamn" href="#{base}/avgifterna/##{n['avsnitt']}" data-namn="#{n['namn']}" data-kort="#{kort}">#{tok}</a>)
+            %(<a class="avgiftsnamn" href="#{base}/referens/avgifterna/##{n['avsnitt']}" data-namn="#{n['namn']}" data-kort="#{kort}">#{tok}</a>)
           end
         end.join
       end.join

@@ -1,4 +1,4 @@
-# The glossary, rendered at /ordlista/. Every occurrence of a term in a page's
+# The glossary, rendered at /referens/ordlista/. Every occurrence of a term in a page's
 # body text is tagged as an abbreviation by _plugins/ordlista.rb, the first on
 # each page linked here. An uppercase abbreviation of 2-6 letters in body text
 # that is neither listed here nor in _data/versaler.yml fails the build.

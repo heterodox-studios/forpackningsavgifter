@@ -40,7 +40,7 @@ module Forpackningsavgifter
     safe true
     priority :lowest
 
-    FLYTTADE = %w[/referens/tidslinje/ /referens/arenden/ /referens/begaranden/].freeze
+    FLYTTADE = %w[/referens/tidslinje/ /referens/arenden/ /referens/begaranden/ /referens/avgifterna/ /referens/ordlista/].freeze
 
     def generate(site)
       nya = site.pages.map(&:url).select { |u| FLYTTADE.any? { |p| u.start_with?(p) } }

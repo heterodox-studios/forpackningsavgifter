@@ -1,11 +1,11 @@
-# The site's names for the fees, rendered as the table on /avgifterna/#ord.
+# The site's names for the fees, rendered as the table on /referens/avgifterna/#ord.
 # _plugins/avgiftsnamn.rb links the first mention of each name on a page to
 # its section, and the hover preview shows `kort`. Quotations and verbatim
 # extracts are left alone.
 #
 # Fields
 #   namn       the name, as it heads the table row
-#   avsnitt    the section id on /avgifterna/
+#   avsnitt    the section id on /referens/avgifterna/
 #   kort       one neutral sentence: what the fee is
 #   till       who it is paid to
 #   former     the inflected forms matched in text (lower case; the first

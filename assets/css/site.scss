@@ -193,9 +193,6 @@ a.term { color: inherit; text-decoration: none; }
 a.term abbr[title] { text-decoration: underline dotted var(--violet); }
 
 // Fee explainer
-.fokus { display: inline-block; vertical-align: middle; font-size: 0.75rem; font-weight: 600; padding: 0.1rem 0.5rem; border-radius: 999px; border: 1px solid var(--muted); color: var(--muted); margin-left: 0.4rem; }
-.fokus.i-fokus { border-color: var(--raspberry); background: var(--pink-bg); color: var(--raspberry); }
-p > .fokus:first-child, p .fokus { margin-left: 0; }
 .avgift { border-top: 1px solid var(--rule); margin-top: 1.5rem; scroll-margin-top: 1rem; }
 .vem { color: var(--muted); font-size: 0.95rem; }
 .ref { font-size: 0.85rem; white-space: nowrap; }
@@ -257,7 +254,7 @@ details.grupp[open] summary { margin-bottom: 0.3rem; }
 .sok-traff .citat { margin-top: 0.3rem; }
 #sok-resultat mark { background: var(--lavender-bg); color: inherit; padding: 0; box-shadow: 0 1px 0 var(--violet); }
 
-// /avgifterna/: a link to each section, and the formulas for the totalavgift.
+// /referens/avgifterna/: a link to each section, and the formulas for the totalavgift.
 .avsnitt-lank { margin-left: 0.35rem; color: var(--muted); text-decoration: none; font-weight: 400; opacity: 0.55; }
 .avsnitt-lank:hover, .avsnitt-lank:focus { opacity: 1; color: var(--raspberry); }
 .formel { background: var(--lavender-bg); border-left: 4px solid var(--violet); padding: 0.5rem 0.75rem; font-weight: 600; }
