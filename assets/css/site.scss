@@ -276,3 +276,7 @@ a.avgiftsnamn { text-decoration-style: dotted; }
 // The banner on every page under /referens/ (_includes/referens-banner.html).
 .referens-banner { margin: 1rem 0 0; padding: 0.5rem 0.75rem; border-left: 4px solid var(--muted); background: var(--lavender-bg); font-size: 0.9rem; }
 .referens-banner p { margin: 0; }
+
+// Under an extract: the documents its text cites that are on the site (_plugins/hanvisningar.rb).
+.hanvisningar { font-size: 0.9rem; color: var(--muted); margin-top: 0.2rem; }
+.hanvisningar a { white-space: nowrap; }

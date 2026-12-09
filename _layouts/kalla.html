@@ -110,6 +110,10 @@ layout: default
     <p class="anmarkning">{% include ai.html %}<span class="etikett">Anmärkning:</span> {{ u.anmarkning | escape | replace: "[maskerat]", '<span class="nv-mask"><span class="sr">[</span>maskerat<span class="sr">]</span></span>' }}</p>
     {%- endif %}
     <p class="amnen">Ämnen:{% for a in u.amnen %}{% assign am = site.data.amnen | where: "id", a | first %} <a href="{{ '/referens/' | relative_url }}#amne-{{ a }}">{{ am.namn }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}{% if u.relaterat %} · Hör ihop med{% for r in u.relaterat %} <a href="#{{ r }}">{{ r }}</a>{% endfor %}{% endif %}</p>
+    {%- assign hv = site.data.hanvisningar[k.id][u.id] %}
+    {%- if hv %}
+    <p class="hanvisningar" title="Dokument som utdraget hänvisar till och som finns på webbplatsen">Hänvisar till:{% for h in hv %} <a href="{{ h.url }}">{{ h.label }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}</p>
+    {%- endif %}
   </section>
   {%- endfor %}
   {%- endif %}

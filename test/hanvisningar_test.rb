@@ -1,0 +1,96 @@
+# frozen_string_literal: true
+#
+# Tests for _plugins/hanvisningar.rb: which references in an extract's text
+# are resolved to documents on the site, and which are left alone.
+#
+# Run: ruby test/hanvisningar_test.rb
+
+require "minitest/autorun"
+require_relative "../_plugins/hanvisningar"
+
+class HanvisningarTest < Minitest::Test
+  SOURCES = [
+    { "id" => "forordning-2022-1274", "upphov" => "lagstiftare", "title" => "Förordning (2022:1274) om producentansvar för förpackningar" },
+    { "id" => "miljobalken-1998-808", "upphov" => "lagstiftare", "title" => "Miljöbalk (1998:808)" },
+    { "id" => "forvaltningslagen-2017-900", "upphov" => "lagstiftare", "title" => "Förvaltningslag (2017:900)" },
+    { "id" => "avfallsdirektivet-2008-98", "upphov" => "eu", "title" => "Europaparlamentets och rådets direktiv 2008/98/EG om avfall" },
+    { "id" => "nfs-2022-11", "upphov" => "lagstiftare", "kind" => "föreskrift", "title" => "Naturvårdsverkets föreskrifter (NFS 2022:11) om förpackningsavgifter" },
+    { "id" => "nv-beslut", "upphov" => "myndighet", "title" => "Beslut" },
+  ].freeze
+  LAG = [{ "id" => "u01", "sida" => "5 kap. 5 §", "text" => "x" }, { "id" => "u02", "sida" => "5 kap. 6 §", "text" => "y" },
+         { "id" => "u03", "sida" => "4 kap. 1 §", "text" => "z" }].freeze
+  ART = [{ "id" => "u01", "sida" => "artikel 8a.1", "text" => "x" }].freeze
+
+  def links(text, sid: "nv-beslut", arenden: [])
+    ut = { "forordning-2022-1274" => LAG, "avfallsdirektivet-2008-98" => ART, "nfs-2022-11" => [{ "id" => "u01", "sida" => "4 §", "text" => "x" }] }
+    ut[sid] = (ut[sid] || []) + [{ "id" => "u99", "text" => text }]
+    l, m = Hanvisningar.resolve(SOURCES, ut, arenden)
+    [(l[sid] || {})["u99"] || [], m]
+  end
+
+  def test_paragraph_with_act_after_it_links_to_its_extract
+    l, = links("enligt 5 kap. 6 § förordningen (2022:1274) ska")
+    assert_equal [["5 kap. 6 § (2022:1274)", "/referens/forordning-2022-1274/#u02"]], l.map { |x| [x["label"], x["url"]] }
+  end
+
+  def test_act_by_name
+    l, = links("i enlighet med 5 kap. 6 § förpackningsförordningen.")
+    assert_equal "/referens/forordning-2022-1274/#u02", l.first["url"]
+  end
+
+  def test_list_of_paragraphs_links_each
+    l, = links("förenliga med 5 kap. 5 och 6 §§ förordningen (2022:1274).")
+    assert_equal %w[#u01 #u02], l.map { |x| x["url"][/#u\d+/] }
+  end
+
+  def test_paragraph_without_named_act_outside_an_act_is_not_linked
+    l, = links("se 5 kap. 6 § ovan.")
+    assert_empty l
+  end
+
+  def test_paragraph_inside_an_act_refers_to_the_same_act
+    l, = links("enligt 4 kap. 1 § ska", sid: "forordning-2022-1274")
+    assert_equal [["4 kap. 1 §", "/referens/forordning-2022-1274/#u03"]], l.map { |x| [x["label"], x["url"]] }
+  end
+
+  def test_paragraph_of_act_without_extract_links_to_the_act
+    l, = links("Det får överklagas (16 kap. 12 § miljöbalken).")
+    assert_equal "/referens/miljobalken-1998-808/", l.first["url"]
+  end
+
+  def test_act_without_chapters
+    l, = links("enligt 23 § förvaltningslagen.")
+    assert_equal "/referens/forvaltningslagen-2017-900/", l.first["url"]
+  end
+
+  def test_eu_article_and_label
+    l, = links("minimikraven i artikel 8a.1 i direktiv 2008/98/EG.")
+    assert_equal ["artikel 8a.1 direktiv 2008/98/EG", "/referens/avfallsdirektivet-2008-98/#u01"], [l.first["label"], l.first["url"]]
+  end
+
+  def test_nfs_and_whole_document_dropped_when_extract_linked
+    l, = links("föreskrifterna NFS 2022:11, se 4 § NFS 2022:11.")
+    assert_equal ["/referens/nfs-2022-11/#u01"], l.map { |x| x["url"] }
+  end
+
+  def test_matter_by_diarienummer
+    l, = links("i ärende NV-26-047294 beslutade", arenden: [{ "namn" => "NV-26-047294" }])
+    assert_equal "/referens/arenden/nv-26-047294/", l.first["url"]
+  end
+
+  def test_amendment_note_is_not_a_citation
+    l, m = links("ska betala avgift. Förordning (2022:1302).", sid: "forordning-2022-1274")
+    assert_empty l
+    refute m.key?("2022:1302")
+  end
+
+  def test_uncited_document_goes_to_the_missing_list
+    _, m = links("enligt offentlighets- och sekretesslagen (2009:400)")
+    assert_includes m.keys, "2009:400"
+  end
+
+  def test_no_link_to_itself
+    l, = links("enligt 5 kap. 5 §", sid: "forordning-2022-1274")
+    assert_equal ["/referens/forordning-2022-1274/#u01"], l.map { |x| x["url"] }
+  end
+end

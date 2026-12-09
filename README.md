@@ -98,3 +98,7 @@ bundle exec jekyll serve
 ## The reference section is neutral
 
 Everything under `/referens/` (the sources and extracts, the timelines, the matter pages, the list of requests, Avgifterna and the glossary) reproduces documents and records events without taking a position; the rest of the site may argue. Every page there carries the banner in `_includes/referens-banner.html`. `scripts/check_publishable.rb` ("neutrality of /referens/") refuses evaluative wording in the text Claude writes for the section, outside quotation marks. The timelines, matter pages and requests moved there on 9 December 2026; `_plugins/omdirigeringar.rb` keeps a forwarding page at each old address.
+
+## Cross-references in extracts
+
+`_plugins/hanvisningar.rb` reads each extract's quoted text for citations of other documents: a paragraph of an act ("5 kap. 6 § förordningen (2022:1274)"), an article of an EU act, a föreskrift, proposition or betänkande by number, or an ärende by diarienummer. Where the cited document is on the site, a line "Hänvisar till:" under the extract links to it, and to the cited paragraph's own extract where there is one. A paragraph is linked only when the act is named right after it, or when the extract is from that act. The quoted text is never changed. References inside a document ("kapitel 3.2", "bilaga P") are not resolved. `ruby scripts/hanvisningar.rb` lists what is cited but not on the site, most cited first; `--links` also prints every resolved link. Tests: `test/hanvisningar_test.rb`.
