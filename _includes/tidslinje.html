@@ -6,12 +6,12 @@
 {%- assign typnamn = "begaran:Begäran,handling:Handling,beslut:Beslut,lagstiftning:Lagstiftning" | split: "," -%}
 {%- assign grupper = "amne:Ämne,organisation:Organisation,avgift:Avgift" | split: "," -%}
 <nav class="filter" aria-label="Filtrera tidslinjen">
-  <p class="filter-rad"><a href="{{ '/tidslinje/' | relative_url }}" data-spar=""{% unless include.spar %} aria-current="page"{% endunless %}>Alla</a></p>
+  <p class="filter-rad"><a href="{{ '/referens/tidslinje/' | relative_url }}" data-spar=""{% unless include.spar %} aria-current="page"{% endunless %}>Alla</a></p>
   {%- for g in grupper %}{% assign kv = g | split: ":" %}
   <p class="filter-rad"><span class="muted">{{ kv[1] }}:</span>
   {%- assign spar_i = site.data.spar | where: "grupp", kv[0] -%}
   {%- for t in spar_i %}
-  <a href="{{ '/tidslinje/' | append: t.id | append: '/' | relative_url }}" data-spar="{{ t.id }}"{% if include.spar == t.id %} aria-current="page"{% endif %}>{{ t.namn }}</a>
+  <a href="{{ '/referens/tidslinje/' | append: t.id | append: '/' | relative_url }}" data-spar="{{ t.id }}"{% if include.spar == t.id %} aria-current="page"{% endif %}>{{ t.namn }}</a>
   {%- endfor %}</p>
   {%- endfor %}
 </nav>
@@ -23,7 +23,7 @@
   {%- assign typ = e.typ -%}
   {%- for pair in typnamn -%}{%- assign kv = pair | split: ":" -%}{%- if kv[0] == e.typ -%}{%- assign typ = kv[1] -%}{%- endif -%}{%- endfor %}
   <li data-spar="{{ e.spar | join: ' ' }}">
-    <p class="meta"><time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time> · <span class="typ typ-{{ e.typ }}">{{ typ }}</span>{% if e.matter != "—" %}{% assign mslug = e.matter | slugify: 'latin' %}{% assign ab = site.data.arenden | where: "namn", e.matter | first %} · <a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}"{% if ab %} title="{{ ab.beskrivning | escape }}"{% endif %}>{{ e.matter }}</a>{% endif %}</p>
+    <p class="meta"><time datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: '%Y-%m-%d' }}</time> · <span class="typ typ-{{ e.typ }}">{{ typ }}</span>{% if e.matter != "—" %}{% assign mslug = e.matter | slugify: 'latin' %}{% assign ab = site.data.arenden | where: "namn", e.matter | first %} · <a href="{{ '/referens/arenden/' | append: mslug | append: '/' | relative_url }}"{% if ab %} title="{{ ab.beskrivning | escape }}"{% endif %}>{{ e.matter }}</a>{% endif %}</p>
     <p>{% include ai.html %}{{ e.sv }}</p>
     {% include kallor.html ids=e.sources %}
   </li>

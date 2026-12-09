@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 #
-# Generates one static page per timeline track at /tidslinje/<spar>/, so the
+# Generates one static page per timeline track at /referens/tidslinje/<spar>/, so the
 # filtered views work without JavaScript. The pages are built from
 # _data/tidslinje.yml and _data/spar.yml, and their footer links to the data.
 
@@ -9,7 +9,7 @@ module Forpackningsavgifter
     def initialize(site, spar)
       @site = site
       @base = site.source
-      @dir  = File.join("tidslinje", spar["id"])
+      @dir  = File.join("referens", "tidslinje", spar["id"])
       @name = "index.html"
       process(@name)
       read_yaml(File.join(site.source, "_layouts"), "tidslinje.html")

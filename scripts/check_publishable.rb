@@ -350,7 +350,7 @@ end
 # something that cannot answer it. A request is a source with kind begäran, or
 # one of our own with begar: true. An answer points at the requests it deals
 # with: besvarar (answered; closes it), delsvar (part answered, or a holding
-# reply) or kvitterar (acknowledged). /begaranden/ is built from these links.
+# reply) or kvitterar (acknowledged). /referens/begaranden/ is built from these links.
 ANSWER_FIELDS = %w[besvarar delsvar kvitterar].freeze
 if (reqlist = data_file("sources.yml"))
   split = reqlist.filter_map { |s| s["del_av"]&.to_s }.uniq
@@ -670,6 +670,40 @@ if summaries
   end
   (matters - named).each { |m| err "_data/arenden.yml: ärende '#{m}' has no summary." }
   named.tally.each { |n, c| err "_data/arenden.yml: '#{n}' is listed #{c} times." if c > 1 }
+end
+
+# ------------------------------------------------- neutrality of /referens/
+#
+# Protects: the line between the reference section and the rest of the site.
+# Everything under /referens/ reproduces documents and records events without
+# taking a position; other pages may argue. The text Claude writes for the
+# section (extract context and notes, the timeline, the ärende and track
+# summaries, and the fixed text of its pages and layouts) may not use
+# evaluative wording in its own voice. Words inside quotation marks are the
+# documents' own and are not checked. A hit is rewritten, or the wording is
+# quoted from the document; the word list is not to be shortened to let one
+# through.
+NEUTRALT = /\b(?:orimlig\w*|oproportionerlig\w*|olaglig\w*|otillåt\w*|felaktig\w*|strider|diskriminer\w*|orättvis\w*|godtyck\w*|missvisande|vilseled\w*|undv(?:iker|ek)|vägra\w*|märklig\w*|anmärkningsvärd\w*|uppenbar\w*|tyvärr|bör|borde|hävdar|påstår|medger|erkänner|tillstår|misslyckade\w*|hemlighåll\w*|drabbar|gynnar|missgynnar|överpris\w*)\b/i
+def utan_citat(text) = text.to_s.gsub(/”[^”]*”|“[^”“]*”|"[^"]*"|»[^«]*«/, " ")
+def neutral!(where, text)
+  utan_citat(text).scan(NEUTRALT).uniq.each do |w|
+    err "#{where}: '#{w}' takes a position; the reference section is neutral. Rewrite it, or quote the document."
+  end
+end
+Dir.glob(File.join(ROOT, "_data", "utdrag", "*.yml")).sort.each do |path|
+  (load_yaml(path) || []).each do |u|
+    %w[sammanhang anmarkning].each { |k| neutral!("#{rel(path)} #{u['id']} #{k}", u[k]) if u[k] }
+  end
+end
+(data_file("tidslinje.yml") || []).each { |e| neutral!("_data/tidslinje.yml #{e['date']}", e["sv"]) }
+(data_file("arenden.yml") || []).each { |a| neutral!("_data/arenden.yml #{a['namn']}", a["beskrivning"]) }
+(data_file("spar.yml") || []).each { |t| neutral!("_data/spar.yml #{t['id']}", t["beskrivning"]) }
+(Dir.glob(File.join(ROOT, "referens", "**", "*.{html,md}")) +
+ %w[_layouts/kalla.html _layouts/arende.html _layouts/tidslinje.html _includes/tidslinje.html _includes/referens-banner.html].map { |f| File.join(ROOT, f) })
+  .select { |f| File.exist?(f) }.each do |path|
+  text = File.read(path, encoding: "UTF-8").gsub(/\{%-?\s*comment\s*-?%\}.*?\{%-?\s*endcomment\s*-?%\}/m, " ")
+                                         .gsub(/\{[%{].*?[%}]\}/m, " ").gsub(/<[^>]+>/, " ")
+  neutral!(rel(path), text)
 end
 
 # -------------------------------------------------------------------- report

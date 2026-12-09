@@ -9,7 +9,7 @@ layout: default
 <article class="page kalla">
   <nav class="brodsmulor" aria-label="Du är här"><ol>
     <li><a href="{{ '/referens/' | relative_url }}">Referens</a></li>
-    {%- if f.filed %}{% assign bslug = f.matter | slugify: 'latin' %}<li><a href="{{ '/arenden/' | append: bslug | append: '/' | relative_url }}">{{ f.matter }}</a></li>{% endif %}
+    {%- if f.filed %}{% assign bslug = f.matter | slugify: 'latin' %}<li><a href="{{ '/referens/arenden/' | append: bslug | append: '/' | relative_url }}">{{ f.matter }}</a></li>{% endif %}
     {%- if k.del_av %}<li><a href="{{ '/referens/' | append: f.id | append: '/' | relative_url }}">Tråden</a></li>{% endif %}
   </ol></nav>
   <h1>{{ k.title }}</h1>
@@ -24,7 +24,7 @@ layout: default
     {%- if k.date %}<dt>{% if k.lydelse %}Utfärdad{% else %}Datum{% endif %}</dt><dd>{{ k.date | date: "%Y-%m-%d" }}{% if k.tid %} kl. {{ k.tid }}{% endif %}</dd>{% elsif k.datering %}<dt>Datum</dt><dd>{{ k.datering }}</dd>{% endif %}
     {%- if k.lydelse %}<dt>Lydelse</dt><dd>{{ k.lydelse }}. Utdragen återger texten i den lydelsen.</dd>{% endif %}
     {%- if k.del_av %}<dt>Del av</dt><dd><a href="{{ '/referens/' | append: f.id | append: '/' | relative_url }}">{{ f.title }}</a>, s. {{ k.sidor }}</dd>{% endif %}
-    {%- if f.filed %}{% assign mslug = f.matter | slugify: 'latin' %}{% assign ab = site.data.arenden | where: "namn", f.matter | first %}<dt>Ingiven i</dt><dd><a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}"{% if ab %} title="{{ ab.beskrivning | escape }}"{% endif %}>{{ f.matter }}</a>{% if f.bilaga %}, bilaga {{ f.bilaga }}{% endif %}, {{ f.filed_on | date: "%Y-%m-%d" }}</dd>{% endif %}
+    {%- if f.filed %}{% assign mslug = f.matter | slugify: 'latin' %}{% assign ab = site.data.arenden | where: "namn", f.matter | first %}<dt>Ingiven i</dt><dd><a href="{{ '/referens/arenden/' | append: mslug | append: '/' | relative_url }}"{% if ab %} title="{{ ab.beskrivning | escape }}"{% endif %}>{{ f.matter }}</a>{% if f.bilaga %}, bilaga {{ f.bilaga }}{% endif %}, {{ f.filed_on | date: "%Y-%m-%d" }}</dd>{% endif %}
     {%- if k.url %}<dt>Original</dt><dd><a href="{{ k.url }}">{{ k.url | split: "/" | slice: 2 | first }}</a>{% if k.retrieved %} <span class="muted">(hämtad {{ k.retrieved | date: "%Y-%m-%d" }})</span>{% endif %}</dd>{% endif %}
     {%- if k.wayback %}<dt>Arkiverad</dt><dd><a href="{{ k.wayback }}">Internet Archive</a></dd>{% endif %}
     {%- assign kopior = site.data.dokument | where: "source_id", f.id -%}

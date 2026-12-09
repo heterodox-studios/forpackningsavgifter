@@ -1,5 +1,5 @@
 # Timeline tracks. Each timeline entry belongs to at least one; each track
-# gets a static page at /tidslinje/<id>/ and a filter button on /tidslinje/,
+# gets a static page at /referens/tidslinje/<id>/ and a filter button on /referens/tidslinje/,
 # in the row for its group. The check refuses a track id that is not listed
 # here, and a grupp that is not one of the three below.
 #

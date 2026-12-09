@@ -516,6 +516,30 @@ end
     refute ok
     assert_match(/not released but has extracts/, out)
   end
+  # ------------------------------------------------- neutrality of /referens/
+
+  def test_neutral_timeline_passes
+    ok, out = run_check("_data/tidslinje.yml" => "- date: 2026-01-01\n  matter: \"—\"\n  typ: handling\n  sv: \"Naturvårdsverket fattar beslut.\"\n  sources: []\n")
+    refute_match(/takes a position/, out)
+  end
+
+  def test_evaluative_word_in_timeline_fails
+    ok, out = run_check("_data/tidslinje.yml" => "- date: 2026-01-01\n  matter: \"—\"\n  typ: handling\n  sv: \"Avgiften är orimlig.\"\n  sources: []\n")
+    refute ok
+    assert_match(/'orimlig' takes a position/, out)
+  end
+
+  def test_quoted_word_in_extract_context_passes
+    ok, out = run_check("_data/utdrag/x.yml" => "- id: u01\n  sammanhang: \"Under rubriken ”Avgiften bör vara rimlig”.\"\n  text: T.\n")
+    refute_match(/takes a position/, out)
+  end
+
+  def test_evaluative_word_on_reference_page_fails
+    ok, out = run_check("referens/index.html" => "---\ntitle: R\n---\n<p>Handlingen är tyvärr ofullständig.</p>\n")
+    refute ok
+    assert_match(/'tyvärr' takes a position/, out)
+  end
+
   # ------------------------------------------------------- ärende summaries
 
   def test_matter_with_summary_passes
@@ -536,7 +560,7 @@ end
     assert_match(/'M 2-26' is not an ärende/, out)
   end
 
-  # Answers point at requests with besvarar, delsvar or kvitterar; /begaranden/ is built from them.
+  # Answers point at requests with besvarar, delsvar or kvitterar; /referens/begaranden/ is built from them.
   def answer(field, target, extra = "")
     "\n- id: a1\n  title: A\n  publisher: P\n  terms: Fri\n  upphov: myndighet\n  omfattning: urval\n" \
       "  #{field}: [#{target}]\n  date: 2026-01-02\n  filed: true\n  matter: M 1-26\n  filed_on: 2026-01-02\n" \

@@ -26,7 +26,7 @@ Full-text extracts are built and checked with the scripts in `scripts/fulltext/`
 
 ### Requests
 
-`/begaranden/` lists every request we have sent to an authority or a court and what came back, built by `_plugins/begaranden.rb` from `_data/sources.yml`. A request is a source with `kind: begäran`, or one of our own (`upphov: egen`) with `begar: true` — a follow-up question in an e-mail thread, say, marked on the message rather than the thread. An answer names the requests it deals with: `besvarar` (answered, including a refusal; closes the request), `delsvar` (part answered, or a holding reply) or `kvitterar` (acknowledged). A request with no `besvarar` pointing at it is shown as open, with the days counted to the build date. The check refuses an answer that is our own, names something that is not a request, is a thread split into messages, or was received before the request was sent. When a request goes out, add it with its date; when an answer is filed, add the field in the same change. The page says plainly that it can lag behind what has been sent and received.
+`/referens/begaranden/` lists every request we have sent to an authority or a court and what came back, built by `_plugins/begaranden.rb` from `_data/sources.yml`. A request is a source with `kind: begäran`, or one of our own (`upphov: egen`) with `begar: true` — a follow-up question in an e-mail thread, say, marked on the message rather than the thread. An answer names the requests it deals with: `besvarar` (answered, including a refusal; closes the request), `delsvar` (part answered, or a holding reply) or `kvitterar` (acknowledged). A request with no `besvarar` pointing at it is shown as open, with the days counted to the build date. The check refuses an answer that is our own, names something that is not a request, is a thread split into messages, or was received before the request was sent. When a request goes out, add it with its date; when an answer is filed, add the field in the same change. The page says plainly that it can lag behind what has been sent and received.
 
 ### Document stores
 
@@ -94,3 +94,7 @@ git config core.hooksPath .githooks
 bundle install
 bundle exec jekyll serve
 ```
+
+## The reference section is neutral
+
+Everything under `/referens/` (the sources and extracts, the timelines, the matter pages and the list of requests) reproduces documents and records events without taking a position; the rest of the site may argue. Every page there carries the banner in `_includes/referens-banner.html`. `scripts/check_publishable.rb` ("neutrality of /referens/") refuses evaluative wording in the text Claude writes for the section, outside quotation marks. The timelines, matter pages and requests moved there on 9 December 2026; `_plugins/omdirigeringar.rb` keeps a forwarding page at each old address.

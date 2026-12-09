@@ -36,7 +36,7 @@
 #   besvarar   on an answer: the requests it answers, which closes them
 #   delsvar    on an answer: the requests it answers in part, or puts off
 #   kvitterar  on an answer: the requests it acknowledges
-#              These three build /begaranden/; a request is open until some
+#              These three build /referens/begaranden/; a request is open until some
 #              source names it in besvarar.
 #
 # A source that is neither public nor filed cannot be listed.

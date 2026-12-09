@@ -23,7 +23,7 @@ source_path: _data/sources.yml
 <details class="grupp" id="arende-{{ mslug }}">
 <summary><span class="grupp-namn">{{ m }}</span> <span class="muted">· {{ i_arendet.size }} {% if i_arendet.size == 1 %}handling{% else %}handlingar{% endif %}</span></summary>
 {%- assign ab = site.data.arenden | where: "namn", m | first %}{% if ab %}<p>{% include ai.html %}{{ ab.beskrivning }}</p>{% endif %}
-<p class="muted"><a href="{{ '/arenden/' | append: mslug | append: '/' | relative_url }}">Ärendets sida, med tidslinjen</a></p>
+<p class="muted"><a href="{{ '/referens/arenden/' | append: mslug | append: '/' | relative_url }}">Ärendets sida, med tidslinjen</a></p>
 <ul class="lista-kallor">
   {%- for s in i_arendet %}
   {%- assign n = site.data.utdrag[s.id] | size %}{% assign nd = site.data.sources | where: "del_av", s.id | size %}

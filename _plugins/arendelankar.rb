@@ -4,7 +4,7 @@
 #
 # After each HTML page is rendered, every occurrence in the body text inside
 # <main> of a matter name that is itself a case number (NV-26-047294,
-# M 6211-26, KN2025/02333 …) becomes a link to /arenden/<slug>/. Only matters
+# M 6211-26, KN2025/02333 …) becomes a link to /referens/arenden/<slug>/. Only matters
 # that have a page are linked, so a number the site has no page for stays
 # plain text. Verbatim extracts are included: the words are unchanged and
 # only a link is added, which the note above the extracts says. Nothing is
@@ -47,7 +47,7 @@ module Arendelankar
 
         part.gsub(re) do |m|
           slug = m.downcase.gsub(/[^a-z0-9]+/, "-").gsub(/\A-|-\z/, "")
-          %(<a class="arendelank" href="#{base}/arenden/#{slug}/">#{m}</a>)
+          %(<a class="arendelank" href="#{base}/referens/arenden/#{slug}/">#{m}</a>)
         end
       end.join
     end

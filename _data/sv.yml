@@ -6,10 +6,10 @@ nav:
     url: /referens/
     beskrivning: "Källor med ordagranna utdrag, sorterade efter ärende och ämne."
   - title: Tidslinjer
-    url: /tidslinje/
+    url: /referens/tidslinje/
     beskrivning: "Händelserna i datumordning, med ett filter per spår."
   - title: Begäranden
-    url: /begaranden/
+    url: /referens/begaranden/
     beskrivning: "Begäranden och frågor till myndigheter och domstolar, och vilka som ännu inte har besvarats."
   - title: Avgifterna
     url: /avgifterna/

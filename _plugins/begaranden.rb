@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 #
-# Builds site.data["begaranden"] for /begaranden/: every request we have sent
+# Builds site.data["begaranden"] for /referens/begaranden/: every request we have sent
 # (a source with kind begäran, or one of ours with begar: true) and what has
 # come back, from the besvarar / delsvar / kvitterar fields on the answers. A
 # request is open until a source names it in besvarar. Days are counted to the

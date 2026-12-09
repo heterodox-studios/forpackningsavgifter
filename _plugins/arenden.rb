@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 #
-# Generates one page per matter at /arenden/<slug>/: every document filed in
+# Generates one page per matter at /referens/arenden/<slug>/: every document filed in
 # it, in the order filed, and its timeline entries, oldest first. A matter is
 # any name used as `matter` by a filed source or a timeline entry ("—" means
 # none). The slug is Jekyll's latin slugify of the name, the same filter the
@@ -11,7 +11,7 @@ module Forpackningsavgifter
     def initialize(site, name)
       @site = site
       @base = site.source
-      @dir  = File.join("arenden", Jekyll::Utils.slugify(name, mode: "latin"))
+      @dir  = File.join("referens", "arenden", Jekyll::Utils.slugify(name, mode: "latin"))
       @name = "index.html"
       process(@name)
       read_yaml(File.join(site.source, "_layouts"), "arende.html")

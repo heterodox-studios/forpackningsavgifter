@@ -1,4 +1,4 @@
-# The chronological record, rendered at /tidslinje/.
+# The chronological record, rendered at /referens/tidslinje/.
 #
 # An entry is an event: something sent, received, decided or enacted. It exists
 # whether or not any page is written about it. Event dates live here and in a
@@ -103,7 +103,7 @@
   spar: [tillsyn, bedomning, tmr]
   typ: handling
   sv: >-
-    Naturvårdsverket redovisar sitt tillsynsbesök hos TMR. Beräkningen av förpackningsavgifter och likabehandlingen av producenter hör till det som granskats. En av de två brister som noteras är att TMR:s webbplats saknade information om hur avgiften beräknas.
+    Naturvårdsverket redovisar sitt tillsynsbesök hos TMR. Beräkningen av förpackningsavgifter och likabehandlingen av producenter hör till det som Naturvårdsverket har granskat. En av de två brister som Naturvårdsverket noterar är att TMR:s webbplats saknade information om hur avgiften beräknas.
   sources: [nv-25-052925-tillsynsrapport]
 
 
@@ -699,7 +699,7 @@
   spar: [lagstiftning, per-kilo]
   typ: begaran
   sv: >-
-    Heterodox AB ger in en skrivelse till Klimat- och näringslivsdepartementet i ärende KN2025/02333, med kopia till Naturvårdsverket: förpackningsavgiften bör beräknas enbart efter mängd.
+    Heterodox AB ger in en skrivelse till Klimat- och näringslivsdepartementet i ärende KN2025/02333, med kopia till Naturvårdsverket, med rubriken ”KN2025/02333 – Förpackningsavgiften bör beräknas enbart efter mängd”.
   sources: [kn-skrivelse-2026-11-24]
 
 

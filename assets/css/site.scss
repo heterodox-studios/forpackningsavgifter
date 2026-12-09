@@ -271,3 +271,7 @@ a.avgiftsnamn { text-decoration-style: dotted; }
 .forhandsvisning .fv-meta { color: var(--muted); font-size: 0.85rem; }
 .forhandsvisning .fv-sammanhang { font-style: italic; }
 .forhandsvisning .fv-citat { margin: 0.4rem 0 0; padding: 0.4rem 0.6rem; border-left: 3px solid var(--raspberry); background: var(--pink-bg); }
+
+// The banner on every page under /referens/ (_includes/referens-banner.html).
+.referens-banner { margin: 1rem 0 0; padding: 0.5rem 0.75rem; border-left: 4px solid var(--muted); background: var(--lavender-bg); font-size: 0.9rem; }
+.referens-banner p { margin: 0; }
