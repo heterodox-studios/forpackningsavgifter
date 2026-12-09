@@ -13,7 +13,7 @@ repository: "heterodox-studios/forpackningsavgifter-site"
 repository_branch: main
 
 # Public document store (see README, "Document store").
-store_url: "https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/"
+store_url: "https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/"
 
 timezone: Europe/Stockholm
 permalink: pretty

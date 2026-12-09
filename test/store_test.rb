@@ -57,7 +57,7 @@ class StoreTest < Minitest::Test
         assert_equal 3, pub_e["bytes"]
         assert_equal true, pub_e["redacted"]
         assert_equal "b" * 64, pub_e["original_sha256"]
-        assert_match(%r{\Ahttps://forpackningsavgifter-filer\.s3\.eu-north-1\.amazonaws\.com/#{SID}/kopia\.txt\z}, pub_e["url"])
+        assert_match(%r{\Ahttps://forpackningsavgifter-files-public\.s3\.eu-north-1\.amazonaws\.com/#{SID}/kopia\.txt\z}, pub_e["url"])
         assert_equal true, priv_e["privat"]
         refute priv_e.key?("url")
       end

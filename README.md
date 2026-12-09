@@ -34,8 +34,8 @@ Two folders outside the repository, each laid out exactly as its bucket: `<sourc
 
 | Folder | Bucket | Holds |
 |---|---|---|
-| `~/github/forpackningsavgifter/files-public/` | public (`forpackningsavgifter-filer`, eu-north-1), served at `store_url`: the bucket's own HTTPS address, with no custom domain. The name has no dots, since a dotted name breaks Amazon's HTTPS certificate | redacted copies of documents that may be hosted |
-| `~/github/forpackningsavgifter/files-not-public/` | private: public access blocked, versioning, Object Lock | company-authored documents and unredacted originals |
+| `~/github/forpackningsavgifter/files-public/` | public (`forpackningsavgifter-files-public`, eu-north-1), served at `store_url`: the bucket's own HTTPS address, with no custom domain. The name has no dots, since a dotted name breaks Amazon's HTTPS certificate | redacted copies of documents that may be hosted |
+| `~/github/forpackningsavgifter/files-not-public/` | private (`forpackningsavgifter-files-not-public`, eu-north-1): public access blocked, versioning, Object Lock | company-authored documents and unredacted originals |
 
 The map is `scripts/store.conf`. Putting a file in the public folder is the decision to publish it.
 
