@@ -1,0 +1,30 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Artikeln och priset överst på produktsidan."
+  amnen: [ovriga-avgifter]
+  text: |-
+    Artikelnummer: 790043
+    Wellåda slits
+    320x225x60 mm, brun/brun
+    7,49 kr/ st
+  anmarkning: "Sidan anger ingen förpackningsavgift. Orden NPA, TMR, avgift och producentansvar förekommer inte på någon av utskriftens sex sidor."
+
+- id: u02
+  sida: "5"
+  sammanhang: "Tabellen ”Specifikation” på produktsidan, hela tabellen."
+  amnen: [ovriga-avgifter]
+  text: |-
+    Specifikation
+    Bredd (mm) 225
+    Längd (mm) 320
+    Höjd (mm) 60
+    Nettovikt (kg) 0,1575
+    Färg Brun/Brun
+    Standardformat A4
+    Tjocklek Enkelwell
+    Tjocklek (mm) 3
+    Fefco-kod 0201
+    Material Well
+    Återvunnet material (%) 70
+    Återvunnet material Ja
+  anmarkning: "Tabellens kolumner återges här som en rad per egenskap. Tabellen har ingen rad för förpackningsavgift; på hämtboxens produktsida har den det."

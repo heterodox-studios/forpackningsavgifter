@@ -3391,6 +3391,34 @@
   sidor: "2"
   nr: 4
 
+- id: pacson-hamtbox-2026-09-14
+  title: "Hämtbox 170x170x80 mm, brun/vit, art. 1078031 (produktsida på pacson.se, 14 september 2026)"
+  publisher: "PacsOn Öst AB"
+  upphov: foretag
+  kind: webbsida
+  omfattning: urval
+  date: 2026-09-14
+  url: "https://pacson.se/sortiment/servering-catering/formar-folie/hamtbox-170x170x80mm-brun-vit-125st-fp"
+  retrieved: 2026-09-14
+  sha256: "da54d49dcfb4bd9c422c33d85ddc22ee3221eb3d3625f1a10b3ec8a1fa9bb954"
+  terms: "© PacsOn. Citeras, sprids inte vidare. Utskrift av sidan den 14 september 2026 kl. 10.52; kontrollsumman avser utskriften. Internet Archive har ingen fångst av sidan från det datumet, så utskriften är arkiverad hos Heterodox AB."
+  public: true
+  filed: false
+
+- id: pacson-wellada-2026-09-14
+  title: "Wellåda slits 320x225x60 mm, brun/brun, art. 790043 (produktsida på pacson.se, 14 september 2026)"
+  publisher: "PacsOn Öst AB"
+  upphov: foretag
+  kind: webbsida
+  omfattning: urval
+  date: 2026-09-14
+  url: "https://pacson.se/sortiment/emballage-och-forpackningar/wellador-kartonger/wellada-slits-320x225x60mm-brun"
+  retrieved: 2026-09-14
+  sha256: "9583fc7a6d18e568bd3aac135a202217481764e2f8ddf29a948e8d1747639379"
+  terms: "© PacsOn. Citeras, sprids inte vidare. Utskrift av sidan den 14 september 2026 kl. 10.53; kontrollsumman avser utskriften. Internet Archive har ingen fångst av sidan, så utskriften är arkiverad hos Heterodox AB."
+  public: true
+  filed: false
+
 - id: nv-26-080803-begaran-2026-10-05
   title: "Begäran om diariekort och förteckning över ärenden med samband med M 6211-26 eller NV-26-047294"
   publisher: "Heterodox AB"

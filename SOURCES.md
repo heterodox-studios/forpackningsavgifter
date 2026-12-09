@@ -52,6 +52,17 @@ it can be had.
 - **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
 - **Status** public
 
+## Aktuella förpackningsavgifter (avgiftssidan på npa.se, december 2023)
+
+- **id** `npa-avgiftssidan-2023-12`
+- **Publisher** NPA
+- **URL** <https://web.archive.org/web/20231204185437/https://npa.se/producentansvaret/forpackningsavgifter>
+- **Retrieved** 2026-07-22
+- **SHA-256** `ee3559b5539f6b8f21659b93691b94bd18f11036a4dafda9467dcb27b1babba8`
+- **Archived** <https://web.archive.org/web/20231204185437/https://npa.se/producentansvaret/forpackningsavgifter>
+- **Terms** © NPA. Citeras, sprids inte vidare. Utskrift den 22 juli 2026 av den arkiverade sidan, ingiven som bilaga U i mål M 6211-26; kontrollsumman avser utskriften. Den nuvarande sidan på samma adress återges separat.
+- **Status** public · filed in M 6211-26
+
 ## PRISLISTA – avgifter fr.o.m. 2026-01-01 och 2027-01-01
 
 - **id** `tmr-prislista-2026-08`
@@ -60,7 +71,51 @@ it can be had.
 - **Retrieved** 2026-12-04
 - **SHA-256** `42d51f9a6b4e4b300ab54e7c862219ea6279f6a4a64fc2bdbb469c9d709ddd93`
 - **Archived** <https://web.archive.org/web/20261204131350/https://tmr.se/wp-content/uploads/2026/08/TMR_PRISLISTA_SE.pdf>
-- **Terms** © TMR. Citeras och arkiveras, sprids inte vidare.
+- **Terms** © TMR. Citeras och arkiveras, sprids inte vidare. Den 7 december 2026 visade adressen en senare version, som återges separat.
+- **Status** public
+
+## Fördjupat stöd till företag med producentansvar
+
+- **id** `nv-fordjupat-stod`
+- **Publisher** Naturvårdsverket
+- **URL** <https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/stod-till-foretag-med-producentansvar/fordjupat-stod-till-forpackningsproducenter/>
+- **Retrieved** 2026-07-16
+- **SHA-256** `503b4ed000db10fefe0b242db46b5c0757fe42acfa4e7187ef4692bf4b21e775`
+- **Archived** <https://web.archive.org/web/20250910081309/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/stod-till-foretag-med-producentansvar/fordjupat-stod-till-forpackningsproducenter/>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras. Utskrift den 16 juli 2026, ingiven som bilaga H i mål M 6211-26. Sidan svarar inte längre på sin adress (december 2026); den arkiverade versionen från september 2025 har samma granskningsdatum.
+- **Status** public · filed in M 6211-26
+
+## PRISLISTA – avgifter fr.o.m. 2026-01-01
+
+- **id** `tmr-prislista-2026-01`
+- **Publisher** TMR
+- **URL** <https://tmr.se/wp-content/uploads/2025/12/PRISLISTA_20260101_SE.pdf>
+- **Retrieved** 2026-07-16
+- **SHA-256** `0f274bf5929b7a3ce4a49a70e785768f35e3baf55366c58cbf0cf2e01f1a3d24`
+- **Archived** <https://web.archive.org/web/20260209055231/https://tmr.se/wp-content/uploads/2025/12/PRISLISTA_20260101_SE.pdf>
+- **Terms** © TMR. Citeras och arkiveras, sprids inte vidare. Ingiven som bilaga i mål M 6211-26 (aktbilaga 17). Den arkiverade versionen från februari 2026 är identisk med den ingivna. Den 7 december 2026 visade adressen en senare prislista.
+- **Status** public · filed in M 6211-26
+
+## PRISLISTA – avgifter fr.o.m. 2026-01-01 (version skapad 20 augusti 2025)
+
+- **id** `tmr-prislista-2026-01-aug2025`
+- **Publisher** TMR
+- **URL** <https://tmr.se/wp-content/uploads/2025/08/PRISLISTA_20260101_SE-2.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `b44290e624e805a0f6590f570b1de4873ac8225abff647c9265424acf4a0d463`
+- **Archived** <https://web.archive.org/web/20251216061534/https://tmr.se/wp-content/uploads/2025/08/PRISLISTA_20260101_SE-2.pdf>
+- **Terms** © TMR. Citeras och arkiveras, sprids inte vidare. En tidigare version av prislistan för 2026: pdf-filen skapades den 20 augusti 2025 och arkiverades av Wayback Machine den 16 december 2025. Den 7 december 2026 gav adressen inget svar (404); filen är hämtad från Wayback Machine. Versionen som ingavs i mål M 6211-26 skapades den 15 december 2025 och har andra avgifter för 2026.
+- **Status** public
+
+## PRISLISTA – avgifter fr.o.m. 2026-01-01 och 2027-01-01 (version skapad 5 december 2026)
+
+- **id** `tmr-prislista-2026-12`
+- **Publisher** TMR
+- **URL** <https://tmr.se/wp-content/uploads/2026/08/TMR_PRISLISTA_SE.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `dafbbfd1f53f162ad4bfb092ca152e8daa275c5bf1610ad5be0a11a5424898fc`
+- **Archived** <https://web.archive.org/web/20261207182139/https://tmr.se/wp-content/uploads/2026/08/TMR_PRISLISTA_SE.pdf>
+- **Terms** © TMR. Citeras och arkiveras, sprids inte vidare. Samma fil låg den 7 december 2026 också på adressen till prislistan gällande 2026-01-01. Filen anger att den skapades den 5 december 2026; när den publicerades framgår inte.
 - **Status** public
 
 ## Producentansvarsorganisationer för förpackningar
@@ -242,6 +297,18 @@ it can be had.
 - **Terms** © NPA. Citeras, sprids inte vidare.
 - **Status** filed in M 6211-26
 
+## Instruktioner, version 2.3, uppdaterad 2025-05-12
+
+- **id** `npa-instruktioner-2-3`
+- **Publisher** NPA
+- **Date** 2025-05-12
+- **URL** <https://admin.npa.se/wp-content/uploads/2025/05/Instruktioner_NPA-ver2.3.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `17057757c7087e5eab5744e5becf0526637ceea612c1314a01415b715f88afdd`
+- **Archived** <https://web.archive.org/web/20250621131212/https://admin.npa.se/wp-content/uploads/2025/05/Instruktioner_NPA-ver2.3.pdf>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare. Gröna Punkten-instruktionerna ingår som s. 13–18. Ingiven som bilaga Q i mål M 6211-26, i det exemplar som följde med anslutningsavtalet via Scrive: samma text, annan kontrollsumma (7f56b88d69660402d84464216e237589ef2313b1cba219871080f3b0453344f2).
+- **Status** public · filed in M 6211-26
+
 ## Instruktioner, version 3.0, uppdaterad 2026-08-12
 
 - **id** `npa-instruktioner-3-0`
@@ -253,6 +320,14 @@ it can be had.
 - **Archived** <https://web.archive.org/web/20261204181622/https://admin.npa.se/wp-content/uploads/2026/08/Instruktioner_NPA-ver-3.0.pdf>
 - **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
 - **Status** public
+
+## Bilaga 2 till avtalsmallen: PRISLISTA – avgifter fr.o.m. 2027-01-01
+
+- **id** `tmr-avtalsmall-bilaga-2`
+- **Publisher** TMR
+- **SHA-256** `150c22f9dedddc79b2169e08e14b2838cd77254c094426445eefae164d1870b5`
+- **Terms** © TMR. Citeras, sprids inte vidare.
+- **Status** filed in M 6211-26
 
 ## Anslutningsavtal med bilaga 1 (ifyllt, inte undertecknat)
 
@@ -375,6 +450,138 @@ it can be had.
 - **SHA-256** `b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd`
 - **Terms** Skrivelse till Regeringskansliet, allmän handling.
 - **Status** filed in KN2025/02333
+
+## Förslag till komplettering av EU-förordningen om förpackningar i svensk rätt (delredovisning av ett regeringsuppdrag)
+
+- **id** `nv-25-004563-delredovisning-2`
+- **Publisher** Naturvårdsverket
+- **Date** 2025-11-20
+- **URL** <https://www.naturvardsverket.se/4acf6f/globalassets/om-oss/pagaende-regeringsuppdrag/delredovisning-2-ru-eus-forpackningsforordning-i-svensk-ratt.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `7931b835f20151d34f059de4741cb32c859338747d8ffbe789ab20a1f681ef33`
+- **Archived** <https://web.archive.org/web/20261207210716/https://www.naturvardsverket.se/4acf6f/globalassets/om-oss/pagaende-regeringsuppdrag/delredovisning-2-ru-eus-forpackningsforordning-i-svensk-ratt.pdf>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets ärende NV-25-004563. Remitterad av Klimat- och näringslivsdepartementet den 15 december 2025 i ärende KN2025/02333; filen är den som remissidan på regeringen.se länkar till. I utdragen är avstavningar vid radbrytning borttagna.
+- **Status** public
+
+## Yttrande över Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Konkurrensverket, Dnr 968/2025)
+
+- **id** `kn2025-02333-remissvar-konkurrensverket`
+- **Publisher** Konkurrensverket
+- **Date** 2026-03-30
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/konkurrensverket.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `d42d393c423403a6f9b3ec40533e5932cd1f707486f07a6833d76a7d4cb06969`
+- **Archived** <https://web.archive.org/web/20261207211416/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/konkurrensverket.pdf>
+- **Terms** Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras. I utdragen är avstavningar vid radbrytning borttagna.
+- **Status** public
+
+## Yttrande över förslag om förpackningar och förpackningsavfall (Regelrådet)
+
+- **id** `kn2025-02333-remissvar-regelradet`
+- **Publisher** Regelrådet
+- **Date** 2026-03-25
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/regelradet.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `7fe86b02f725a43513a94b0b6e5ae846ffdd702fb47f36717b4f811a5242219c`
+- **Archived** <https://web.archive.org/web/20261207211423/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/regelradet.pdf>
+- **Terms** Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Regelrådet granskar kvaliteten på konsekvensutredningen, inte förslaget i sak. Citeras och arkiveras. I utdragen är avstavningar vid radbrytning borttagna.
+- **Status** public
+
+## Remissvar, Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Returpack Svenska AB)
+
+- **id** `kn2025-02333-remissvar-returpack`
+- **Publisher** Returpack Svenska AB
+- **Date** 2026-04-02
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/returpack-ab.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `bdd365f37db1b35af57c80625f0979babd3f80e00d55db1fb2a2a2fd7d6f3716`
+- **Archived** <https://web.archive.org/web/20261207211429/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/returpack-ab.pdf>
+- **Terms** © Returpack Svenska AB. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare. I utdragen är avstavningar vid radbrytning borttagna.
+- **Status** public
+
+## Yttrande avseende Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Skogsindustrierna, R:SI2025-98)
+
+- **id** `kn2025-02333-remissvar-skogsindustrierna`
+- **Publisher** Skogsindustrierna
+- **Date** 2026-04-01
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/skogsindustrierna.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `53b97a6b379db6b92464a5938527d947401983b91ab0507c26f35c6ca065b97f`
+- **Archived** <https://web.archive.org/web/20261207211657/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/skogsindustrierna.pdf>
+- **Terms** © Skogsindustrierna. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare. I utdragen är avstavningar vid radbrytning borttagna.
+- **Status** public
+
+## Remissvar över Naturvårdsverkets andra delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Svensk Dagligvaruhandel)
+
+- **id** `kn2025-02333-remissvar-svensk-dagligvaruhandel`
+- **Publisher** Svensk Dagligvaruhandel
+- **Date** 2026-04-01
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/svensk-dagligvaruhandel.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `6ef73a88f2523086bb27c02e47e39dc0a22ae123c7aa582e692680e76e547a27`
+- **Archived** <https://web.archive.org/web/20261207211702/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/svensk-dagligvaruhandel.pdf>
+- **Terms** © Svensk Dagligvaruhandel. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare. I utdragen är avstavningar vid radbrytning borttagna.
+- **Status** public
+
+## Yttrande IKEA Sverige: Remiss av Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall
+
+- **id** `kn2025-02333-remissvar-ikea`
+- **Publisher** IKEA Svenska Försäljnings AB
+- **Date** 2026-04-01
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/ikea-sverige-ab.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `8d778e63728036e4410733ab30ff26c2352fc4d497e3930b3102cd4bdf461828`
+- **Archived** <https://web.archive.org/web/20261207211755/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/ikea-sverige-ab.pdf>
+- **Terms** © IKEA Svenska Försäljnings AB. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare. I utdragen är avstavningar vid radbrytning borttagna.
+- **Status** public
+
+## Naturvårdsverkets förslag till reviderade föreskrifter om ersättning till kommuner för insamling av förpackningsavfall som omfattas av producentansvar (remiss)
+
+- **id** `nv-26-072914-missiv`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-06-19
+- **URL** <https://admin.npa.se/wp-content/uploads/2026/10/Missiv.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `135a91203150458ccaa2acc67b4b645e626b1f753d4aa0deda37b5ecc6fc35ba`
+- **Archived** <https://web.archive.org/web/20261207201109/https://admin.npa.se/wp-content/uploads/2026/10/Missiv.pdf>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets remissida och handlingar är borttagna från verkets webbplats; filen är den kopia som NPA har publicerat på npa.se.
+- **Status** public
+
+## Konsekvensutredning gällande Naturvårdsverkets förslag till reviderade föreskrifter om ersättning till kommuner för insamling av förpackningsavfall som omfattas av producentansvar (bilaga 3 till remissen)
+
+- **id** `nv-26-072914-konsekvensutredning`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-06-19
+- **URL** <https://admin.npa.se/wp-content/uploads/2026/10/Bilaga-3-Konsekvensutredning.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `cbd064ea1fa18ad2b404e5f33226b61b25bd4fc98218472369a8aa22c5e51c24`
+- **Archived** <https://web.archive.org/web/20261207201344/https://admin.npa.se/wp-content/uploads/2026/10/Bilaga-3-Konsekvensutredning.pdf>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras. Konsekvensutredningen är odaterad; datumet är remissens. Naturvårdsverkets remissida och handlingar är borttagna från verkets webbplats; filen är den kopia som NPA har publicerat på npa.se.
+- **Status** public
+
+## Yttrande över förslag till reviderad föreskrift om ersättning till kommuner för insamling av förpackningsavfall som omfattas av producentansvar (Regelrådet)
+
+- **id** `nv-26-072914-regelradet`
+- **Publisher** Regelrådet
+- **Date** 2026-09-22
+- **URL** <https://www.regelradet.se/download/18.5eda85e1a0addaa0a928832/1790684593084/RR%202026-167.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `7db8b21be6915a923045c4e933b2376ed36e01979e8e4077db4351f84cc23ece`
+- **Archived** <https://web.archive.org/web/20261207201220/https://www.regelradet.se/download/18.5eda85e1a0addaa0a928832/1790684593084/RR%202026-167.pdf>
+- **Terms** Regelrådets yttrande i Naturvårdsverkets ärende NV-26-072914, publicerat på regelradet.se. Regelrådet granskar kvaliteten på konsekvensutredningen, inte förslaget i sak. Citeras och arkiveras.
+- **Status** public
+
+## Remissvar från Näringslivets Producentansvar om ersättning till kommuner för insamling av förpackningsavfall som omfattas av producentansvar
+
+- **id** `nv-26-072914-remissvar-npa`
+- **Publisher** NPA
+- **Date** 2026-09-28
+- **URL** <https://admin.npa.se/wp-content/uploads/2026/10/NPA-remissvar-ersattning-till-kommuner-for-insamling-NV-26-072914.pdf>
+- **Retrieved** 2026-12-07
+- **SHA-256** `8db69d137036e0474281248a54ab9af494db2ff734ce053479f78b7673ba8246`
+- **Archived** <https://web.archive.org/web/20261207201202/https://admin.npa.se/wp-content/uploads/2026/10/NPA-remissvar-ersattning-till-kommuner-for-insamling-NV-26-072914.pdf>
+- **Terms** © NPA. Remissvar i Naturvårdsverkets ärende NV-26-072914, publicerat på npa.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
 
 ## Begäran om tillsyn av producentansvarsorganisationers avgiftsstrukturer enligt SFS 2022:1274
 
@@ -969,6 +1176,15 @@ it can be had.
 - **Date** 2026-12-04
 - **SHA-256** `b1bdc2a6a093b6adffc94413227bbadfca4cda7b7db63f5a0cb63e4b54fa74db`
 - **Terms** E-post till Naturvårdsverket.
+- **Status** filed in NV-26-113396
+
+## Avgiftsmodeller för små producenter – synpunkter och några uppgifter
+
+- **id** `nv-26-113396-brev-avgiftsmodeller`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-04
+- **SHA-256** `f768de479232157ad0c4fc214b3ed0c682c98aac5cc5ebb409cf62a0460b2adf`
+- **Terms** E-post till två handläggare, en vid Naturvårdsverket och en vid Regeringskansliet, vars e-postväxling lämnades ut i NV-26-113396.
 - **Status** filed in NV-26-113396
 
 ## Upplysning i ärende NV-26-022147
@@ -1691,6 +1907,28 @@ it can be had.
 - **Terms** Svar från ett företag. Citeras, sprids inte vidare.
 - **Status** 
 
+## Hämtbox 170x170x80 mm, brun/vit, art. 1078031 (produktsida på pacson.se, 14 september 2026)
+
+- **id** `pacson-hamtbox-2026-09-14`
+- **Publisher** PacsOn Öst AB
+- **Date** 2026-09-14
+- **URL** <https://pacson.se/sortiment/servering-catering/formar-folie/hamtbox-170x170x80mm-brun-vit-125st-fp>
+- **Retrieved** 2026-09-14
+- **SHA-256** `da54d49dcfb4bd9c422c33d85ddc22ee3221eb3d3625f1a10b3ec8a1fa9bb954`
+- **Terms** © PacsOn. Citeras, sprids inte vidare. Utskrift av sidan den 14 september 2026 kl. 10.52; kontrollsumman avser utskriften. Internet Archive har ingen fångst av sidan från det datumet, så utskriften är arkiverad hos Heterodox AB.
+- **Status** public
+
+## Wellåda slits 320x225x60 mm, brun/brun, art. 790043 (produktsida på pacson.se, 14 september 2026)
+
+- **id** `pacson-wellada-2026-09-14`
+- **Publisher** PacsOn Öst AB
+- **Date** 2026-09-14
+- **URL** <https://pacson.se/sortiment/emballage-och-forpackningar/wellador-kartonger/wellada-slits-320x225x60mm-brun>
+- **Retrieved** 2026-09-14
+- **SHA-256** `9583fc7a6d18e568bd3aac135a202217481764e2f8ddf29a948e8d1747639379`
+- **Terms** © PacsOn. Citeras, sprids inte vidare. Utskrift av sidan den 14 september 2026 kl. 10.53; kontrollsumman avser utskriften. Internet Archive har ingen fångst av sidan, så utskriften är arkiverad hos Heterodox AB.
+- **Status** public
+
 ## Begäran om diariekort och förteckning över ärenden med samband med M 6211-26 eller NV-26-047294
 
 - **id** `nv-26-080803-begaran-2026-10-05`
@@ -2183,5 +2421,108 @@ it can be had.
 - **Retrieved** 2026-12-07
 - **Archived** <https://web.archive.org/web/20261207135712/https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-modulated-disposal-fees/packuk-extended-producer-responsibility-epr-for-packaging-producer-disposal-fees-modulation-statement>
 - **Terms** © Crown copyright. Open Government Licence v3.0.
+- **Status** public
+
+## Begäran om tjänsteanteckningarna, handling 0004 i NV-26-080803 och två diariekort
+
+- **id** `nv-26-080803-begaran-2026-12-07`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-07
+- **SHA-256** `ed9016bca7bc8adbf1bede661d10f1edd090560e3c87235b02f857540c9efb11`
+- **Terms** E-post till Naturvårdsverket.
+- **Status** filed in M 6211-26
+
+## Förpackningsavgifterna för 2027 ligger tills vidare kvar på 2026 års nivå (nyhet på npa.se)
+
+- **id** `npa-nyhet-avgifter-2027-oforandrade`
+- **Publisher** NPA
+- **Date** 2026-12-04
+- **URL** <https://npa.se/om-oss/nyheter/aktuellt/forpackningsavgifterna-for-2027-ligger-tills-vidare-kvar-pa-2026-ars-niva>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207193807/https://npa.se/om-oss/nyheter/aktuellt/forpackningsavgifterna-for-2027-ligger-tills-vidare-kvar-pa-2026-ars-niva>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Höjda förpackningsavgifter från 1 januari 2027 (nyhet på npa.se)
+
+- **id** `npa-nyhet-hojda-avgifter-2027`
+- **Publisher** NPA
+- **Date** 2026-06-16
+- **URL** <https://npa.se/om-oss/nyheter/aktuellt/hojda-forpackningsavgifter-fran-1-januari-2027>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207193834/https://npa.se/om-oss/nyheter/aktuellt/hojda-forpackningsavgifter-fran-1-januari-2027>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare. Enligt sidans metadata ändrades nyheten senast den 26 augusti 2026; utdragen återger den lydelse som låg ute den 7 december 2026.
+- **Status** public
+
+## NPA sänker förpackningsavgifterna för 2026 (nyhet på npa.se)
+
+- **id** `npa-nyhet-sanker-avgifter-2026`
+- **Publisher** NPA
+- **Date** 2025-12-12
+- **URL** <https://npa.se/om-oss/nyheter/aktuellt/npa-sanker-forpackningsavgifterna-for-2026>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207193900/https://npa.se/om-oss/nyheter/aktuellt/npa-sanker-forpackningsavgifterna-for-2026>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare. Enligt sidans metadata ändrades nyheten senast den 20 april 2026; utdragen återger den lydelse som låg ute den 7 december 2026.
+- **Status** public
+
+## Varför blir det dyrare? (artikel på npa.se, ur NPA Magasin)
+
+- **id** `npa-nyhet-varfor-dyrare`
+- **Publisher** NPA
+- **Date** 2024-07-04
+- **URL** <https://npa.se/om-oss/nyheter/aktuellt/varfor-blir-det-dyrare>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207193927/https://npa.se/om-oss/nyheter/aktuellt/varfor-blir-det-dyrare>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Producenter anslutna till Näringslivets Producentansvar (sida på npa.se)
+
+- **id** `npa-anslutna-producenter`
+- **Publisher** NPA
+- **URL** <https://npa.se/producentansvaret/anslutna-producenter>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207194027/https://npa.se/producentansvaret/anslutna-producenter>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Märk dina förpackningar (sida på npa.se)
+
+- **id** `npa-mark-dina-forpackningar`
+- **Publisher** NPA
+- **URL** <https://npa.se/vart-erbjudande/mark-dina-forpackningar>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207194056/https://npa.se/vart-erbjudande/mark-dina-forpackningar>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Producentansvar för förpackningar (sida på tmr.se)
+
+- **id** `tmr-producentansvar`
+- **Publisher** TMR
+- **URL** <https://tmr.se/producentansvar/>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207194126/https://tmr.se/producentansvar/>
+- **Terms** © TMR. Citeras och arkiveras, sprids inte vidare. Den engelska sidan, tmr.se/en/producer-responsibility/, säger detsamma: ”the minimum charge is 1000 SEK per quarter”.
+- **Status** public
+
+## Förpackningsproducent – det här gäller för dig
+
+- **id** `nv-ppwr-forpackningsproducent`
+- **Publisher** Naturvårdsverket
+- **URL** <https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/eu-forordningen-om-forpackningar-ppwr/forpackningsproducent/>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207213822/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/eu-forordningen-om-forpackningar-ppwr/forpackningsproducent/>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras. Sidan angav att den var granskad den 13 augusti 2026.
+- **Status** public
+
+## Mikroföretag – det här gäller för dig
+
+- **id** `nv-ppwr-mikroforetag`
+- **Publisher** Naturvårdsverket
+- **URL** <https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/eu-forordningen-om-forpackningar-ppwr/mikroforetag>
+- **Retrieved** 2026-12-07
+- **Archived** <https://web.archive.org/web/20261207194158/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/eu-forordningen-om-forpackningar-ppwr/mikroforetag>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras. Sidan angav att den var granskad den 7 december 2026.
 - **Status** public
 

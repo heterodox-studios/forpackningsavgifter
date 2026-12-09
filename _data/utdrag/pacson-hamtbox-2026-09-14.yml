@@ -1,0 +1,26 @@
+- id: u01
+  sida: "1"
+  sammanhang: "Artikeln och priset överst på produktsidan, med förpackningsavgiften angiven bredvid priset."
+  amnen: [avgift-per-kg, ovriga-avgifter]
+  text: |-
+    Artikelnummer: 1078031
+    Hämtbox
+    170x170x80 mm, brun/vit - (125 st/fp)
+    549,00 kr/ fp
+    NPA-avgift tillkommer 27,68 kr / fp
+
+- id: u02
+  sida: "1"
+  sammanhang: "Tabellen ”Specifikation” på produktsidan, där förpackningsavgiften har en egen rad."
+  amnen: [avgift-per-kg, ovriga-avgifter]
+  text: |-
+    Specifikation
+    Bredd (mm) 170
+    Längd (mm) 170
+    Höjd (mm) 80
+    Nettovikt (kg) 4,15
+    Färg Brun/vit
+    Material Kartong
+    Innehåll 125 st/fp
+    NPA-avgift tillkommer 27,68 kr / fp
+  anmarkning: "Tabellens kolumner återges här som en rad per egenskap. 27,68 kronor delat med nettovikten 4,15 kilo är 6,67 kronor per kilo."
