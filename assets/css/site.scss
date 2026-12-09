@@ -280,3 +280,17 @@ a.avgiftsnamn { text-decoration-style: dotted; }
 // Under an extract: the documents its text cites that are on the site (_plugins/hanvisningar.rb).
 .hanvisningar { font-size: 0.9rem; color: var(--muted); margin-top: 0.2rem; }
 .hanvisningar a { white-space: nowrap; }
+
+// Source pages: the extract list in the right margin (_layouts/kalla.html).
+// It runs alongside the extracts and stays in view while they scroll past.
+.utdragslista { display: none; }
+@media (min-width: 76rem) {
+  .utdrag-del { position: relative; }
+  .utdragslista { display: block; position: absolute; top: 0; bottom: 0; left: 100%; margin-left: 2rem; width: 15rem; }
+  .utdragslista ol { position: sticky; top: 3.5rem; max-height: calc(100vh - 5rem); overflow-y: auto; list-style: none; margin: 0; padding: 0 0 0 0.75rem; border-left: 1px solid var(--rule); font-size: 0.85rem; line-height: 1.35; }
+  .utdragslista li { margin: 0 0 0.3rem; }
+  .utdragslista a { text-decoration: none; color: var(--muted); display: block; }
+  .utdragslista a:hover, .utdragslista a:focus { color: var(--raspberry); }
+  .utdragslista a[aria-current] { color: var(--ink); font-weight: 600; }
+  .utdragslista .ankare { font-variant-numeric: tabular-nums; margin-right: 0.25rem; }
+}

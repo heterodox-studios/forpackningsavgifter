@@ -67,6 +67,20 @@ layout: default
   <h2>Utdrag</h2>
   <p class="muted">Utdrag ur handlingen, valda efter de ämnen som <a href="{{ "/om/" | relative_url }}#urval">beskrivs under Om</a>. Delar som inte rör avgifterna eller små producenter återges inte. Utdragen är ordagranna. Raden under varje rubrik säger var i källan stycket står. Ärendenummer är länkade till ärendets sida här på webbplatsen; länkarna finns inte i källan.</p>
   {%- endif %}
+  {%- comment -%}
+  The extract list in the right margin, on screens wide enough to have one
+  (assets/css/site.scss, .utdragslista; the current extract is marked by
+  assets/js/referens.js). Hidden on narrow screens, where it would only
+  push the extracts down. Only on pages with enough extracts to need it.
+  {%- endcomment -%}
+  <div class="utdrag-del">
+  {%- if page.utdrag.size >= 4 %}
+  <nav class="utdragslista" aria-label="Utdragen på sidan"><ol>
+  {%- for u in page.utdrag %}
+    <li><a href="#{{ u.id }}" title="{{ u.sammanhang | escape }}"><span class="ankare">{{ u.id }}</span> {% include sida.html sida=u.sida %}</a></li>
+  {%- endfor %}
+  </ol></nav>
+  {%- endif %}
   {%- for u in page.utdrag %}
   <section class="utdrag" id="{{ u.id }}">
     <h3><a class="ankare" href="#{{ u.id }}">{{ u.id }}</a> · {% include sida.html sida=u.sida %} <button type="button" class="kopiera" data-id="{{ u.id }}" hidden>Kopiera länk</button></h3>
@@ -116,6 +130,7 @@ layout: default
     {%- endif %}
   </section>
   {%- endfor %}
+  </div>
   {%- endif %}
 </article>
 <script src="{{ '/assets/js/referens.js' | relative_url }}" defer></script>

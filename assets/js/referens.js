@@ -46,3 +46,31 @@
   open();
   window.addEventListener("hashchange", open);
 })();
+
+// The extract list in the margin: marks the extract nearest the top of the
+// screen. The list works as plain links without this.
+(function () {
+  "use strict";
+  var links = document.querySelectorAll(".utdragslista a");
+  if (!links.length || !("IntersectionObserver" in window)) return;
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+  var visible = {};
+  function mark() {
+    var first = null;
+    document.querySelectorAll("section.utdrag").forEach(function (s) {
+      if (!first && visible[s.id]) first = s.id;
+    });
+    links.forEach(function (a) { a.removeAttribute("aria-current"); });
+    if (first && byId[first]) {
+      byId[first].setAttribute("aria-current", "true");
+      var ol = byId[first].closest("ol"), li = byId[first].parentNode;
+      if (ol && (li.offsetTop < ol.scrollTop || li.offsetTop > ol.scrollTop + ol.clientHeight - 20)) ol.scrollTop = li.offsetTop - 40;
+    }
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+    mark();
+  }, { rootMargin: "-56px 0px -55% 0px" });
+  document.querySelectorAll("section.utdrag").forEach(function (s) { io.observe(s); });
+})();
