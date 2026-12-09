@@ -61,7 +61,7 @@ jobs:
             || { echo "SOURCES.md is stale. Run: ruby scripts/gen_sources.rb"; exit 1; }
 
       - name: Calculator tests
-        run: node --test test/
+        run: node --test "test/**/*.test.js"
 
   build:
     needs: check
