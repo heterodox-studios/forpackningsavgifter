@@ -69,6 +69,10 @@ Claude, en AI-modell från Anthropic, arkiverar källorna, tar fram utdragen och
 
 Text som Claude har skrivit är märkt med EU:s symbol för AI-innehåll, {% include ai.html %}, i början av texten: sammanfattningarna av ärendena, tidslinjen, raderna om var ett utdrag står, anmärkningarna, ordlistans förklaringar och beskedet att en genomläst handling inte innehåller något att återge. Citat ur handlingarna är aldrig märkta, eftersom de återger källan ordagrant.
 
+## Kakor och besöksstatistik {#kakor}
+
+Webbplatsen fungerar utan kakor. Om ni tillåter det räknas besöken med Google Analytics, genom Google Tag Manager. Då sätts kakor från Google, och uppgifter om besöket, som vilka sidor som visas och ungefär varifrån, skickas till Google. Ingenting av det laddas förrän ni har valt *Tillåt*, och ingenting laddas om ni avböjer. Valet sparas i er webbläsare. Ni kan ändra det när som helst genom länken *Kakor* längst ned på varje sida.
+
 ## Fel och rättelser
 
 Har ni hittat ett fel? Använd länken *Rapportera ett fel* längst ned på varje sida. Den öppnar ett formulär på GitHub där sidans adress redan är ifylld. Alla ändringar av webbplatsen, också rättelser, syns i [versionshistoriken på GitHub](https://github.com/heterodox-studios/forpackningsavgifter/commits/main), med datum och vad som ändrades.

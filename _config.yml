@@ -15,6 +15,10 @@ repository_branch: main
 # Public document store (see README, "Document store").
 store_url: "https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/"
 
+# Google Tag Manager container. Loaded only after consent and only in the
+# production build (_includes/samtycke.html).
+google_tag_manager: "GTM-M9PRG4BR"
+
 timezone: Europe/Stockholm
 permalink: pretty
 markdown: kramdown

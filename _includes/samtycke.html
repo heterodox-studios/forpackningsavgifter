@@ -1,0 +1,14 @@
+{%- comment -%}
+  Consent banner for visitor statistics. Google Tag Manager is not loaded
+  until the visitor chooses "Tillåt", and only in the production build, so
+  a local preview shows the banner but contacts no one. Without JavaScript
+  nothing is shown and nothing is loaded. Logic: assets/js/samtycke.js;
+  explained on /om/#kakor.
+{%- endcomment -%}
+<div class="samtycke" id="samtycke" role="region" aria-label="Kakor och besöksstatistik" hidden>
+  <div class="wrap">
+    <p>Får vi räkna besöken med Google Analytics? Det sätter kakor och skickar uppgifter om besöket till Google. Webbplatsen fungerar likadant om ni avböjer. <a href="{{ '/om/#kakor' | relative_url }}">Mer om kakorna</a></p>
+    <p class="samtycke-val"><button type="button" data-val="ja">Tillåt</button> <button type="button" data-val="nej">Avböj</button></p>
+  </div>
+</div>
+<script src="{{ '/assets/js/samtycke.js' | relative_url }}" data-gtm="{% if jekyll.environment == 'production' %}{{ site.google_tag_manager }}{% endif %}" defer></script>

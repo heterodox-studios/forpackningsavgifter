@@ -292,3 +292,10 @@ a.avgiftsnamn { text-decoration-style: dotted; }
   .utdragslista a:hover, .utdragslista a:focus { color: var(--raspberry); }
   .utdragslista a[aria-current] { color: var(--ink); font-weight: 600; }
 }
+
+// Consent banner (_includes/samtycke.html): fixed at the bottom, above the
+// content, in the site's own colours.
+.samtycke { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--paper); border-top: 2px solid var(--violet); box-shadow: 0 -0.25rem 1rem rgba(0, 0, 0, 0.12); padding: 0.75rem 0; font-size: 0.95rem; }
+.samtycke p { margin: 0 0 0.5rem; }
+.samtycke-val { display: flex; gap: 0.6rem; margin: 0; }
+.samtycke button { font: inherit; padding: 0.3rem 1rem; border: 1px solid var(--violet); border-radius: 0.3rem; background: var(--lavender-bg); color: var(--ink); cursor: pointer; }
