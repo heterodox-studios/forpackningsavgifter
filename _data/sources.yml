@@ -2073,6 +2073,8 @@
   filed: false
 
 - id: m2021-02118-promemoria
+  utlamnande: hel
+  utlamnande_kalla: nv-26-113396-svar
   title: "En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (M2021/02118)"
   publisher: "Regeringskansliet, Miljödepartementet"
   upphov: lagstiftare
@@ -2857,6 +2859,7 @@
   filed_on: 2026-10-05
 
 - id: nv-26-022147-diariekort-2026-10-05
+  utlamnande: hel
   title: "Diariekort NV-26-022147, 5 oktober 2026"
   publisher: "Naturvårdsverket"
   upphov: myndighet
@@ -3108,6 +3111,8 @@
   filed_on: 2026-11-02
 
 - id: nv-26-022147-diariekort-2026-11-02
+  utlamnande: hel
+  utlamnande_kalla: nv-26-109787-svar
   title: "Diariekort NV-26-022147, 2 november 2026"
   publisher: "Naturvårdsverket"
   upphov: myndighet
