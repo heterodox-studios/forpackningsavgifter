@@ -451,6 +451,15 @@ it can be had.
 - **Terms** Skrivelse till Regeringskansliet, allmän handling.
 - **Status** filed in KN2025/02333
 
+## Följebrev till skrivelsen om förpackningsavgiften
+
+- **id** `kn-skrivelse-2026-11-24-foljebrev`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-24
+- **SHA-256** `8ceb42716348a5dd11052d429f37892e23f614e7ef609bedf74e3940ea0345e7`
+- **Terms** E-post till Regeringskansliet.
+- **Status** filed in KN2025/02333
+
 ## Förslag till komplettering av EU-förordningen om förpackningar i svensk rätt (delredovisning av ett regeringsuppdrag)
 
 - **id** `nv-25-004563-delredovisning-2`

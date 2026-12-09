@@ -85,6 +85,13 @@
   redacted: false
   original_sha256: b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd
   url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/kn-skrivelse-2026-11-24/kn-skrivelse-2026-11-24.pdf
+- key: kn-skrivelse-2026-11-24-foljebrev/kn-skrivelse-2026-11-24-foljebrev.pdf
+  sha256: 2090ee9a55f99ec682ee8ab6f7e802398217a16f01ad5b30d2e91e0bef0b01ff
+  bytes: 74964
+  source_id: kn-skrivelse-2026-11-24-foljebrev
+  redacted: false
+  original_sha256: 8ceb42716348a5dd11052d429f37892e23f614e7ef609bedf74e3940ea0345e7
+  url: https://forpackningsavgifter-filer.s3.eu-north-1.amazonaws.com/kn-skrivelse-2026-11-24-foljebrev/kn-skrivelse-2026-11-24-foljebrev.pdf
 - key: kn2025-02333-remissvar-konkurrensverket/kn2025-02333-remissvar-konkurrensverket.pdf
   sha256: c3c62e75b82ed27d7e9667be2776a1aafbb060873ef069e9c377ad520a50b6b5
   bytes: 8074378
@@ -954,6 +961,12 @@
   sha256: b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd
   bytes: 246268
   source_id: kn-skrivelse-2026-11-24
+  redacted: false
+  privat: true
+- key: kn-skrivelse-2026-11-24-foljebrev/kn-skrivelse-2026-11-24-foljebrev.pdf
+  sha256: 8ceb42716348a5dd11052d429f37892e23f614e7ef609bedf74e3940ea0345e7
+  bytes: 76187
+  source_id: kn-skrivelse-2026-11-24-foljebrev
   redacted: false
   privat: true
 - key: kn2025-02333-remissvar-ikea/kn2025-02333-remissvar-ikea.pdf

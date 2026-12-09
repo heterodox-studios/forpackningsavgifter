@@ -200,7 +200,10 @@ def redact(entry):
     priv = os.path.join(PRIVATE, sid, f"{sid}.pdf")
     pub = os.path.join(PUBLIC, sid, f"{sid}.pdf")
     os.makedirs(os.path.dirname(priv), exist_ok=True)
-    shutil.copyfile(original, priv)
+    # The original may already be the archive copy: once a document has left
+    # the author's working folders, the archive is where the original lives.
+    if not (os.path.exists(priv) and os.path.samefile(original, priv)):
+        shutil.copyfile(original, priv)
     if entry.get("public", True) is False:
         print(f"{sid}: archived privately only")
         return
