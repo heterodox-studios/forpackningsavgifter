@@ -1,6 +1,45 @@
+- id: u02
+  sida: "4"
+  sammanhang: "Svar på fråga 2.1, ”Användning av intäkter (4 §)”, hela svaret."
+  amnen: [avgiftssattning, avgiftsandringar]
+  text: |-
+    PiW kommer att säkerställa att intäkter som erhålls inom producentansvarsorganisationens verksamhet används för att fullgöra organisationens uppgifter enligt förpackningsförordningen och i enlighet med 5 kap. 4 §. Intäkterna (förpackningsavgifter samt eventuella övriga intäkter kopplade till producentansvaret) avses täcka kostnader för (i) finansiering av kommunernas insamlingssystem, (ii) insamling, transport, sortering och behandling/materialåtervinning i de flöden som organisationen ansvarar för, (iii) information och vägledning till producenter och verksamheter, (iv) rapportering och datakvalitet, samt (v) nödvändig administration, intern kontroll och uppföljning.
+    PiW kommer att ha en tydlig intern styrning för ekonomin, inklusive budget, uppföljning och avstämning av faktiska kostnader mot intäkter. Eventuella överskott i producentansvarsverksamheten kommer att hanteras  ansvarsfullt t.ex. genom återföring via justerade avgifter kommande period eller avsättning till reserv för att hantera kostnadsvariationer. Eventuella underskott hanteras genom justering av avgiftsnivåer och/eller nyttjande av reserv, i syfte att upprätthålla fullgörandet av skyldigheterna.
+    PiW kommer att kunna redovisa hur intäkter har använts genom intern redovisningsstruktur med separata konton/kostnadsställen för producentansvarsverksamheten samt genom årlig sammanställning som kan granskas.
+  anmarkning: "Svaret är längre än rutan i formuläret, där bara de första raderna syns. Texten är fältets hela innehåll."
+
+- id: u03
+  sida: "5"
+  sammanhang: "Svar på fråga 2.2, ”Likabehandling av producenter (5 §)”, hela svaret."
+  amnen: [likabehandling, avgiftssattning, publicering, avgiftsandringar]
+  text: |-
+    PiW kommer att säkerställa likabehandling av producenter i enlighet med 5 kap. 5 § genom öppna, objektiva och icke-diskriminerande villkor för anslutning och deltagande i producentansvarsorganisationen. Samma kriterier och processer kommer att gälla för samtliga producenter i jämförbara situationer, inklusive anslutningsprocess, rapporteringskrav, avgiftsmodell, fakturering och tillgång till information och support.
+    PiW kommer att tillämpa en transparent avgiftsmodell där avgifter baseras på objektiva parametrar kopplade till producentens förpackningsmängder och relevanta materialfraktioner, samt där eventuella differentieringar motiveras av sakliga skäl (t.ex. materialslag eller andra parametrar enligt gällande regelverk). Villkor och avgifter kommer att publiceras och kommuniceras på ett enhetligt sätt, och förändringar kommer att beslutas i en ordnad process med dokumentation och förvarning.
+    PiW kommer att ha rutiner för att hantera klagomål och tvister samt för att dokumentera avvikelser och beslut, så att likabehandling kan följas upp och vid behov kontrolleras i efterhand.
+  anmarkning: "Svaret är längre än rutan i formuläret, där bara de första raderna syns. Texten är fältets hela innehåll."
+
 - id: u01
   sida: "5"
   sammanhang: "Svar på fråga 2.3, ”Förpackningsavgifter (6-7 §§)”, första stycket."
   amnen: [avgift-per-kg]
   text: |-
     PiW kommer att beräkna och ta ut förpackningsavgifter i enlighet med 5 kap. 6–7 §§ förpackningsförordningen. Avgiften baseras på de mängder förpackningar (kg) som producenten tillhandahåller på den svenska marknaden, uppdelat per materialslag (papper/kartong, plast, metall, glas, trä samt övrigt förpackningsmaterial).
+
+- id: u04
+  sida: "5"
+  sammanhang: "Svar på fråga 2.3, ”Förpackningsavgifter (6-7 §§)”, resten av svaret."
+  amnen: [avgift-per-kg, differentiering]
+  text: |-
+    Producenter rapporterar mängder kvartalsvis via PiW:s medlemsportal. PiW fakturerar förpackningsavgifter kvartalsvis i efterskott baserat på erhållen redovisning (i linje med praxis hos TMR).
+    PiW kommer att ta hänsyn till förpackningens materialåtervinningsbarhet vid beräkning av förpackningsavgiften i enlighet med Naturvårdsverkets föreskrifter (NFS 2022:11).
+    För att uppfylla 5 kap. 7 § kommer PiW att ha rutiner i portal och fakturering för att identifiera fall där det finns annan producent för samma förpackning och säkerställa att inte båda producenterna debiteras full förpackningsavgift för samma förpackning när båda anlitar PiW. Detta hanteras genom obligatorisk deklaration i portal (om annan producent finns), angivande av motpart och ansvarsfördelning samt intern kontroll/stickprov och avvikelsehantering.
+  anmarkning: "Svaret är längre än rutan i formuläret, där bara de första raderna syns. Texten är fältets hela innehåll."
+  relaterat: [u01]
+
+- id: u05
+  sida: "10"
+  sammanhang: "Svar på frågan om ekonomiska förutsättningar, första stycket."
+  amnen: [avgiftssattning]
+  text: |-
+    PiW har ekonomiska förutsättningar att bedriva verksamheten som producentansvarsorganisation genom en finansieringsmodell baserad på förpackningsavgifter från anslutna producenter samt genom löpande budgetering och likviditetsplanering. Avgiftsuttag sker kvartalsvis i efterskott baserat på producenternas rapporterade mängder via PiW:s medlemsportal, och avgiftsnivåerna fastställs så att de täcker organisationens kostnader för att fullgöra uppgifterna enligt förpackningsförordningen, inklusive finansiering av kommunernas insamlingssystem samt kostnader för insamling/transport, sortering, behandling/materialåtervinning, information, rapportering och administration.
+  anmarkning: "Svaret är längre än rutan i formuläret, där bara de första raderna syns. Texten är fältets hela innehåll."
