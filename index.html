@@ -9,7 +9,7 @@ layout: default
 
 <ul class="cards">
   <li><a class="card" href="{{ '/kalkylator/' | relative_url }}"><strong>Vad kostar det?</strong><span>Räkna fram årsavgiften hos båda PRO:erna, vad den blir per kilo, och vad avtalet kostar fram till dess att det kan sägas upp.</span></a></li>
-  <li><a class="card card-analys" href="{{ '/analys/dyrt-att-vara-liten/' | relative_url }}"><strong>Dyrt att vara liten</strong><span>{{ site.pages | where: "url", "/analys/dyrt-att-vara-liten/" | map: "ingress" | first }}</span><em>Analys som tar ställning.</em></a></li>
+  <li><a class="card card-analys" href="{{ '/analys/dyrt-att-vara-liten/' | relative_url }}"><strong>Dyrt att vara liten</strong><span>Varför de fasta avgifterna inte går ihop med lagen, och hur de kan tas bort utan att PRO:erna får in en krona mindre.</span><em>Analys som tar ställning, i tio delar. Läs analysen →</em></a></li>
 </ul>
 
 <h2 id="vad-det-kostar">Vad det kostar</h2>
@@ -22,6 +22,16 @@ layout: default
 <tr><td class="num">100 000</td><td class="num">669 500 kr</td><td class="num">6,70 kr</td><td class="num">638 000 kr</td><td class="num">6,38 kr</td></tr>
 </tbody></table></div>
 <p class="muted">Papper för privat bruk, förenligt med materialåtervinning, med 2026 års prislistor: kilopris 6,67 kronor hos NPA och 6,38 kronor hos TMR. Utan moms. Uträkningen och källorna finns i analysen, under <a href="{{ '/analys/dyrt-att-vara-liten/kostnad/' | relative_url }}#formlerna">Formlerna</a>.</p>
+
+<div class="ikorthet">
+<p><strong>Skillnaden är de fasta avgifterna.</strong> NPA tar ut en årsavgift på 2 500 kronor och en lägsta debitering, TMR en lägsta debitering på 1 000 kronor per kvartal. De beloppen beror inte på mängden, så de väger tyngst för den som sätter ut minst. Analysen <a href="{{ '/analys/dyrt-att-vara-liten/' | relative_url }}">Dyrt att vara liten</a> visar varför det inte går ihop med förordningen och EU-rätten, och att avgifterna kan tas bort om kilopriset höjs med omkring 0,55 procent hos NPA och 0,04 procent hos TMR.</p>
+<ul class="lankrad">
+  <li><a href="{{ '/analys/dyrt-att-vara-liten/lagen/' | relative_url }}">Vad lagen säger</a></li>
+  <li><a href="{{ '/analys/dyrt-att-vara-liten/losningen/' | relative_url }}">Lösningen</a></li>
+  <li><a href="{{ '/analys/dyrt-att-vara-liten/framat/' | relative_url }}#vad-vi-ber-om">Vad vi ber om</a></li>
+</ul>
+<p><a href="{{ '/analys/dyrt-att-vara-liten/' | relative_url }}">Läs analysen →</a></p>
+</div>
 
 <h2 id="referens">Underlaget</h2>
 <p>Allt bygger på {{ site.data.sources | size }} källor: lagar, beslut, prislistor, avtal, remissvar och korrespondens med myndigheter och PRO:erna, med ordagranna utdrag och arkiverade kopior. Referensdelen återger dem utan att ta ställning.</p>
