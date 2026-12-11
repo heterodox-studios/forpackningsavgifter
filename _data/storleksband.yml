@@ -1,0 +1,13 @@
+# Registered packaging producers by amount placed on the market in 2021, as
+# Naturvårdsverket gave them in its konsekvensutredning for NFS 2022:11,
+# pp. 30–31. NV's counts are rounded ("cirka", "drygt"). hi: null is open.
+kalla: nv-konsekvensutredning-nfs-2022-11
+utdrag: s31
+ar: 2021
+band:
+  - { lo: 0, hi: 100, antal: 500 }
+  - { lo: 100, hi: 1000, antal: 1470 }
+  - { lo: 1000, hi: 10000, antal: 2500 }
+  - { lo: 10000, hi: 50000, antal: 1800 }
+  - { lo: 50000, hi: 500000, antal: 1300 }
+  - { lo: 500000, hi: null, antal: 350 }

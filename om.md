@@ -5,11 +5,15 @@ permalink: /om/
 
 ## Vad webbplatsen är
 
-Webbplatsen är en referens om de avgifter som producenter betalar till producentansvarsorganisationer för förpackningar. Den samlar ordagranna utdrag ur källor, med sidhänvisning, länk till originalet och en arkiverad kopia. Tidslinjerna visar när handlingar skickades, kom in och beslutades.
+Webbplatsen handlar om de avgifter som producenter betalar till producentansvarsorganisationer för förpackningar, och om vad de innebär för små producenter. Den har tre delar:
+
+- **[Vad kostar det?](/kalkylator/)** räknar fram vad en producent betalar hos NPA och TMR, ur PRO:ernas egna prislistor och avtal, och vad det skulle bli om allt togs ut per kilo. Det senare är så vi menar att lagen kräver att avgiften tas ut, och sidan säger det och länkar till analysen.
+- **[Analysen](/analys/dyrt-att-vara-liten/)** tar ställning. Den argumenterar för att de fasta avgifterna inte går ihop med lagen och föreslår hur de kan tas bort. Varje analyssida är märkt som analys.
+- **[Referensdelen](/referens/)** samlar ordagranna utdrag ur källor, med sidhänvisning, länk till originalet och en arkiverad kopia, och tidslinjer över när handlingar skickades, kom in och beslutades. Den återger källorna utan att ta ställning, och både kalkylatorn och analysen bygger på den.
 
 ## Vad webbplatsen inte är
 
-Webbplatsen är inte en myndighet och ger inte juridisk rådgivning. Den företräder ingen producentansvarsorganisation. Utdragen återger källorna och tolkar dem inte. Publiceras analys senare märks den som analys och hålls skild från referensdelen.
+Webbplatsen är inte en myndighet och ger inte juridisk rådgivning. Den företräder ingen producentansvarsorganisation. Referensdelen återger källorna och tolkar dem inte. Analysen hålls skild från referensdelen: den har egna sidor under /analys/, och ingenting i referensdelen hänvisar till den som stöd.
 
 ## Vem som står bakom
 
@@ -65,9 +69,9 @@ Finns det något i en handling som borde ha maskerats? Skriv till edmund@heterod
 
 ## Hur webbplatsen görs {#ai}
 
-Claude, en AI-modell från Anthropic, arkiverar källorna, tar fram utdragen och kontrollerar att varje rad stämmer mot originalet, maskerar personuppgifter och bygger webbplatsen. Claude skriver också de beskrivande texterna, som raderna om var ett utdrag står, ordlistan och tidslinjen. Ståndpunkter, slutsatser och analys skrivs av Edmund von der Burg. Instruktionerna som arbetet följer finns i källkoden, i filen `CLAUDE.md`. Utdragen är ordagranna, och ni kan jämföra dem med källan genom länkarna på varje källsida.
+Claude, en AI-modell från Anthropic, arkiverar källorna, tar fram utdragen och kontrollerar att varje rad stämmer mot originalet, maskerar personuppgifter och bygger webbplatsen. Claude skriver också de beskrivande texterna, som raderna om var ett utdrag står, ordlistan och tidslinjen. Ståndpunkterna och slutsatserna är Edmund von der Burgs. Analyssidorna bygger på hans underlag och skrivs på svenska av Claude, och han granskar och antar dem. Instruktionerna som arbetet följer finns i källkoden, i filen `CLAUDE.md`. Utdragen är ordagranna, och ni kan jämföra dem med källan genom länkarna på varje källsida.
 
-Text som Claude har skrivit är märkt med EU:s symbol för AI-innehåll, {% include ai.html %}, i början av texten: sammanfattningarna av ärendena, tidslinjen, raderna om var ett utdrag står, anmärkningarna, ordlistans förklaringar och beskedet att en genomläst handling inte innehåller något att återge. Citat ur handlingarna är aldrig märkta, eftersom de återger källan ordagrant.
+Text som Claude har skrivit är märkt med EU:s symbol för AI-innehåll, {% include ai.html %}, i början av texten: sammanfattningarna av ärendena, tidslinjen, raderna om var ett utdrag står, anmärkningarna, ordlistans förklaringar och beskedet att en genomläst handling inte innehåller något att återge. På analyssidorna står märket i slutet och gäller hela sidan. Citat ur handlingarna är aldrig märkta, eftersom de återger källan ordagrant.
 
 ## Kakor och besöksstatistik {#kakor}
 

@@ -77,6 +77,15 @@ test("per-kilo only: rates raised, no fixed fees or minimum", () => {
   assert.equal(r.totalOre, 10100);
 });
 
+test("per-kilo only: a chosen optional fee is still charged, apart from the rate", () => {
+  const v = { privat: { papper: 10 } };
+  const med = K.arskostnad(alfa26, v, { val: { licens: true }, endastPerKilo: true, paslag: 0.01 });
+  const utan = K.arskostnad(alfa26, v, { val: { licens: false }, endastPerKilo: true, paslag: 0.01 });
+  assert.equal(med.totalOre - utan.totalOre, 50000);
+  assert.equal(utan.totalOre, 10100);
+  assert.equal(med.minimiOre, 0);
+});
+
 test("binding end date", () => {
   assert.equal(K.bindning(alfa26, "2026-12-04").bundenTill, "2027-12-31");
   assert.equal(K.bindning(alfa26, "2026-01-01").bundenTill, "2027-12-31");
@@ -94,6 +103,10 @@ test("lifetime cost across a year boundary uses the selected prices every year",
   assert.equal(l.ar[0].perKiloOre, 28000);
   assert.equal(l.ar[0].minimiOre, 22000);
   assert.equal(l.ar[0].fastaOre, 250000);
+  // The row says how much of the year's volume it covers.
+  assert.equal(l.ar[0].dagar, 28);
+  assert.equal(l.ar[0].kg, 28);
+  assert.equal(l.ar[1].kg, 365);
   // 2027: a full year at the 2026 prices, not Alfa 2027's.
   assert.equal(l.ar[1].perKiloOre, 365000);
   assert.equal(l.totalOre, 28000 + 22000 + 250000 + 365000 + 250000);
@@ -104,6 +117,10 @@ test("lifetime cost with a quarterly minimum counts each quarter touched", () =>
   assert.equal(l.till, "2027-06-30");
   assert.equal(l.ar[0].minimiOre, 100000); // Q4 2026
   assert.equal(l.ar[1].minimiOre, 200000); // Q1 and Q2 2027
+  // Each year lists the quarters the minimum applied to.
+  assert.deepEqual(l.ar[0].kvartal.map((q) => [q.kvartal, q.fran, q.till]), [[4, "2026-12-04", "2026-12-31"]]);
+  assert.deepEqual(l.ar[1].kvartal.map((q) => q.kvartal), [1, 2]);
+  assert.equal(l.ar[1].kvartal[0].minimiOre, 100000);
   assert.equal(l.totalOre, 300000);
 });
 
@@ -118,4 +135,11 @@ test("Swedish formats, kronor and kilograms", () => {
   assert.equal(K.kr(5), "0,05" + NB + "kr");
   assert.equal(K.kr(100000000), "1" + NB + "000" + NB + "000,00" + NB + "kr");
   assert.equal(K.kg(1250), "1" + NB + "250" + NB + "kg");
+});
+
+test("a category the price list has no rate for is named, not priced", () => {
+  const t = { org: "x", namn: "X 2024", per_kg: { privat: { papper: 1 }, ej_privat: {} },
+    saknas: { ej_privat: ["plast_ateranvandning"] }, fasta_avgifter: [] };
+  assert.throws(() => K.arskostnad(t, { ej_privat: { plast_ateranvandning: 5 } }), /X 2024 har inget pris/);
+  assert.equal(K.arskostnad(t, { privat: { papper: 10 } }).totalOre, 1000);
 });

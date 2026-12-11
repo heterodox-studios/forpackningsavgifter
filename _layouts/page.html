@@ -2,8 +2,9 @@
 layout: default
 ---
 <article class="page{% if page.kind == 'analys' %} analys{% endif %}">
-  {% if page.kind == "analys" %}{% include analys-banner.html %}{% endif %}
+  {% if page.kind == 'analys' %}{% include analys-brodsmulor.html %}{% endif %}
   <h1>{{ page.title }}</h1>
   {% if page.ingress %}<p class="ingress">{{ page.ingress }}</p>{% endif %}
   {{ content }}
 </article>
+{% if page.kind == "analys" %}<script src="{{ '/assets/js/rubriklankar.js' | relative_url }}" defer></script>{% endif %}

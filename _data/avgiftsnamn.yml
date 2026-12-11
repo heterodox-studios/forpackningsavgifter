@@ -41,6 +41,11 @@
   kort: "Skillnaden mellan den lägsta debiteringen och kiloavgiften, när kiloavgiften är lägre."
   till: NPA eller TMR
   former: [utfyllnad, utfyllnaden]
+- namn: Golv
+  avsnitt: lagsta
+  kort: "Det minsta en producent betalar, oavsett mängd: hos TMR den lägsta debiteringen, hos NPA årsavgiften och den lägsta debiteringen tillsammans."
+  till: NPA eller TMR
+  former: [golv, golvet, golven]
 - namn: Förseningsavgift
   avsnitt: forsening
   kort: "Avgift vid sen redovisning eller betalning."
@@ -63,11 +68,11 @@
   former: [nedskräpningsavgift, nedskräpningsavgiften, nedskräpningsavgifter, nedskräpningsavgifterna]
 - namn: Producentavgift
   avsnitt: organisationernas-avgifter
-  kort: "Avgift som organisationerna betalar för kommunernas verksamhet, fördelad efter marknadsandelar."
+  kort: "Avgift som PRO:erna betalar för kommunernas verksamhet, fördelad efter marknadsandelar."
   till: Naturvårdsverket
   former: [producentavgift, producentavgiften, producentavgifter, producentavgifterna]
 - namn: Statlig årsavgift
   avsnitt: organisationernas-avgifter
-  kort: "Avgift som organisationerna betalar för Naturvårdsverkets verksamhet, sammanlagt 2,5 miljoner kronor om året."
+  kort: "Avgift som PRO:erna betalar för Naturvårdsverkets verksamhet, sammanlagt 2,5 miljoner kronor om året."
   till: Naturvårdsverket
   former: [statlig årsavgift, statliga årsavgiften, statliga årsavgifter, statliga årsavgifterna]

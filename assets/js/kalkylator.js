@@ -61,6 +61,10 @@
         if (kg <= 0) return;
         var kr = tariff.per_kg[bruk] && tariff.per_kg[bruk][kat];
         if (typeof kr !== "number") {
+          if (tariff.saknas && (tariff.saknas[bruk] || []).indexOf(kat) >= 0) {
+            throw new Error("Prislistan " + tariff.namn + " har inget pris för den kategorin (" +
+              (bruk === "privat" ? "privat bruk" : "annat än privat bruk") + "). Välj en annan prislista under Prislistor och Gröna Punkten.");
+          }
           throw new Error(tariff.org + ": ingen avgift för " + bruk + "/" + kat);
         }
         rader.push({ bruk: bruk, kategori: kat, kg: kg, kr_kg: kr * f,
@@ -89,8 +93,14 @@
     return (tariff.fasta_avgifter || []).filter(function (a) {
       return !(a.valfri && val && val[a.id] === false);
     }).map(function (a) {
-      return { id: a.id, namn: a.namn, ore: Math.round(a.kr_per_ar * 100) };
+      return { id: a.id, namn: a.namn, valfri: !!a.valfri, ore: Math.round(a.kr_per_ar * 100) };
     });
+  }
+
+  // Under per-kilo-only pricing an optional fee is not folded into the kilo
+  // rate: a producer who chooses it (the Gröna Punkten licence) pays it apart.
+  function valdaTillval(tariff, val) {
+    return fasta(tariff, val).filter(function (a) { return a.valfri && val && val[a.id] === true; });
   }
 
   // Top-up to a minimum on the per-kilo fees for one charging period.
@@ -107,7 +117,7 @@
     opts = opts || {};
     var kg = perKiloOre(tariff, volymer, opts.paslag);
     var perKg = sum(kg);
-    var fast = opts.endastPerKilo ? [] : fasta(tariff, opts.val);
+    var fast = opts.endastPerKilo ? valdaTillval(tariff, opts.val) : fasta(tariff, opts.val);
     var min = 0;
     var m = tariff.minimiavgift;
     if (m && !opts.endastPerKilo) {
@@ -160,14 +170,17 @@
   // Cost from `start` to the earliest exit, at the selected tariff's prices
   // for every year (stated on the page). Fixed fees are charged for every
   // calendar year touched, in full (assumption: no pro rata in the year of
-  // joining). Per-kilo fees follow the days in each period. A minimum applies
-  // per calendar year or quarter touched.
+  // joining). Per-kilo fees follow the days in each period: the year's volume
+  // is spread evenly, and each year's row says how many kilos that is (kg). A minimum applies
+  // per calendar year or quarter touched. With a quarterly minimum each year
+  // also lists its quarters (kvartal), so the page can show where it applies.
   function livstid(tariff, volymer, start, opts) {
     opts = opts || {};
     var b = bindning(tariff, start);
     var t0 = parse(start), t1 = parse(b.bundenTill);
     var perArOre = sum(perKiloOre(tariff, volymer, opts.paslag));
-    var fastOre = opts.endastPerKilo ? 0 : sum(fasta(tariff, opts.val));
+    var kgAr = kgTotal(volymer);
+    var fastOre = sum(opts.endastPerKilo ? valdaTillval(tariff, opts.val) : fasta(tariff, opts.val));
     var m = opts.endastPerKilo ? null : tariff.minimiavgift;
     var ar = [];
     var y0 = new Date(t0).getUTCFullYear(), y1 = new Date(t1).getUTCFullYear();
@@ -175,22 +188,29 @@
       var a = Math.max(t0, Date.UTC(y, 0, 1));
       var e = Math.min(t1, Date.UTC(y, 11, 31));
       var arsdagar = (Date.UTC(y + 1, 0, 1) - Date.UTC(y, 0, 1)) / DAY;
-      var perKg = 0, min = 0;
+      var perKg = 0, min = 0, kvartal = null;
       if (m && m.period === "kvartal") {
+        kvartal = [];
         for (var q = 0; q < 4; q++) {
           var qa = Math.max(a, Date.UTC(y, q * 3, 1));
           var qe = Math.min(e, endOfMonth(y, q * 3 + 2));
           if (qa > qe) continue;
-          var p = Math.round(perArOre * ((qe - qa) / DAY + 1) / arsdagar);
+          var qd = (qe - qa) / DAY + 1;
+          var p = Math.round(perArOre * qd / arsdagar);
+          var qm = paslagTillMinimum(p, m);
           perKg += p;
-          min += paslagTillMinimum(p, m);
+          min += qm;
+          kvartal.push({ kvartal: q + 1, fran: iso(qa), till: iso(qe), dagar: qd, kg: kgAr * qd / arsdagar,
+            perKiloOre: p, minimiOre: qm, totalOre: p + qm });
         }
       } else {
         perKg = Math.round(perArOre * ((e - a) / DAY + 1) / arsdagar);
         if (m) min = paslagTillMinimum(perKg, m);
       }
-      ar.push({ ar: y, fran: iso(a), till: iso(e), perKiloOre: perKg, fastaOre: fastOre,
-        minimiOre: min, totalOre: perKg + fastOre + min });
+      var dagar = (e - a) / DAY + 1;
+      ar.push({ ar: y, fran: iso(a), till: iso(e), dagar: dagar, kg: kgAr * dagar / arsdagar,
+        perKiloOre: perKg, fastaOre: fastOre,
+        minimiOre: min, totalOre: perKg + fastOre + min, kvartal: kvartal });
     }
     return { fran: start, till: b.bundenTill, ar: ar,
       totalOre: ar.reduce(function (s, x) { return s + x.totalOre; }, 0) };

@@ -1,0 +1,23 @@
+{%- comment -%}
+Breadcrumbs for the pages of an analysis split over several pages: the series'
+main page, then the part ("Del 3 av 9"), or for a deep-dive the part it
+belongs to (`fordjupning_av`, the part's slug). Nothing on the main page.
+{%- endcomment -%}
+{%- if page.serie -%}
+{%- assign delar = site.pages | where: "serie", page.serie | where_exp: "p", "p.ordning" | sort: "ordning" -%}
+{%- assign huvud = site.pages | where: "serie", page.serie | where_exp: "p", "p.ordning == nil" | where_exp: "p", "p.fordjupning_av == nil" | first -%}
+{%- if huvud and huvud.url != page.url -%}
+<nav class="brodsmulor" aria-label="Du är här"><ol>
+  <li><a href="{{ '/' | relative_url }}">Start</a></li>
+  <li><a href="{{ huvud.url | relative_url }}">{{ huvud.title }}</a></li>
+  {%- if page.ordning %}
+  <li aria-current="page">Del {{ page.ordning }} av {{ delar.size }}</li>
+  {%- elsif page.fordjupning_av -%}
+  {%- for d in delar -%}{%- assign slug = d.url | split: '/' | last -%}{%- if slug == page.fordjupning_av -%}
+  <li><a href="{{ d.url | relative_url }}">Del {{ d.ordning }}: {{ d.title }}</a></li>
+  {%- endif -%}{%- endfor %}
+  <li aria-current="page">Fördjupning</li>
+  {%- endif %}
+</ol></nav>
+{%- endif -%}
+{%- endif -%}

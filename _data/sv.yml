@@ -2,15 +2,17 @@
 # exists, so a section appears in the menu the day its page is committed.
 
 nav:
+  - title: Vad kostar det?
+    url: /kalkylator/
+    beskrivning: "Räkna fram avgifterna hos NPA och TMR för era mängder, och se vad de blir per kilo."
+  - title: Analys
+    url: /analys/dyrt-att-vara-liten/
+    prefix: /analys/
+    beskrivning: "Dyrt att vara liten: varför de fasta avgifterna slår hårdast mot små producenter, och hur de kan tas bort."
   - title: Referens
     url: /referens/
+    prefix: /referens/
     beskrivning: "Källor med ordagranna utdrag, tidslinjer, ärenden, avgifterna och ordlistan, återgivna utan att ta ställning."
-  - title: Exempel
-    url: /exempel/
-    beskrivning: "Vad en liten, en medelstor och en stor producent betalar hos NPA och TMR under ett år."
-  - title: Kalkylator
-    url: /kalkylator/
-    beskrivning: "Räkna fram avgifterna hos NPA och TMR för era mängder."
 
 # The parts of the reference section, shown as a second row on every page
 # under /referens/ (_includes/referens-meny.html) and as cards on the start

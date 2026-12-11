@@ -1,7 +1,7 @@
 # Site configuration. Swedish only.
 
-title: "Förpackningsavgifter — källor, tidslinjer och siffror"
-description: "En neutral referens om avgifterna inom producentansvaret för förpackningar: källor med ordagranna utdrag, tidslinjer, ordlista och kalkylator."
+title: "Förpackningsavgifter — vad producentansvaret kostar, och för vem"
+description: "Vad producentansvaret för förpackningar kostar, och varför den som sätter ut lite betalar mest per kilo. En kalkylator, en analys som tar ställning, och en neutral referens med källor och ordagranna utdrag."
 lang: sv
 locale: sv_SE
 url: "https://forpackningsavgifter.heterodox.se"
@@ -43,6 +43,7 @@ defaults:
 exclude:
   - README.md
   - CLAUDE.md
+  - analys/CLAUDE.md
   - SOURCES.md
   - LICENSE.md
   - Gemfile

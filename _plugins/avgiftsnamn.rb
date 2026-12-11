@@ -13,7 +13,7 @@
 # text inside links alone.
 
 module Avgiftsnamn
-  SKIP_TAG = %w[a abbr button code pre script style textarea h1 h2 h3 h4 h5 h6].freeze
+  SKIP_TAG = %w[a svg abbr button code pre script style textarea h1 h2 h3 h4 h5 h6].freeze
 
   class << self
     def regex(names)

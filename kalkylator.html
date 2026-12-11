@@ -1,74 +1,112 @@
 ---
-title: Kalkylator
+title: Vad kostar det?
 permalink: /kalkylator/
-ingress: "Räkna ut vad en producent betalar till NPA och TMR under ett år, och fram till den första dag ett avtal kan upphöra. Beloppen anges utan moms."
+ingress: "Räkna ut vad en producent betalar till NPA och TMR under ett år med dagens avgifter, och vad det skulle bli om allt togs ut per kilo. Beloppen anges utan moms."
 ---
-<noscript><p class="notis">Kalkylatorn behöver JavaScript. Avgifterna finns beskrivna på <a href="{{ '/referens/avgifterna/' | relative_url }}">Avgifterna</a>, med källa för varje uppgift.</p></noscript>
+<noscript><p class="notis">Sidan behöver JavaScript för att räkna. Avgifterna finns beskrivna på <a href="{{ '/referens/avgifterna/' | relative_url }}">Avgifterna</a>, med källa för varje uppgift.</p></noscript>
 
 <form id="kalkylator" class="kalkylator" hidden>
   <fieldset>
-    <legend>Förpackningar per år, i kilo</legend>
-    <p class="muted">Ange hur många kilo förpackningar ni tillhandahåller per år. Tomma fält räknas som noll.</p>
-    <h3>Förpackningar för privat bruk</h3>
-    <div class="falt-rutnat">
-    {%- for k in site.data.kategorier.privat %}
-      <label for="privat-{{ k.id }}">{{ k.namn }}</label>
-      <input id="privat-{{ k.id }}" name="privat.{{ k.id }}" type="number" min="0" step="any" inputmode="decimal" value="">
-    {%- endfor %}
+    <legend>Hur mycket förpackningar, i kilo per år?</legend>
+    <div id="forval" class="forval">
+      <p>
+        <button type="button" data-kg="0">Inga<br><small>0 kg</small></button>
+        <button type="button" data-kg="10">Mycket lite<br><small>10 kg</small></button>
+        <button type="button" data-kg="100">Lite<br><small>100 kg</small></button>
+        <button type="button" data-kg="1000">Måttligt<br><small>1 ton</small></button>
+        <button type="button" data-kg="10000">Mycket<br><small>10 ton</small></button>
+        <button type="button" data-kg="100000">Väldigt mycket<br><small>100 ton</small></button>
+      </p>
     </div>
-    <details>
-      <summary>Förpackningar för annat än privat bruk</summary>
-      <div class="falt-rutnat">
-      {%- for k in site.data.kategorier.ej_privat %}
-        <label for="ej_privat-{{ k.id }}">{{ k.namn }}</label>
-        <input id="ej_privat-{{ k.id }}" name="ej_privat.{{ k.id }}" type="number" min="0" step="any" inputmode="decimal" value="">
+    <details id="egna-mangder" class="egna-mangder">
+      <summary>Egna mängder, i kilo per år</summary>
+      {%- assign synliga = "papper_forenlig,plast_forenlig,glas" | split: "," %}
+      <div class="falt-rutnat falt-kg">
+      {%- for id in synliga %}{% assign k = site.data.kategorier.privat | where: "id", id | first %}
+        <label for="privat-{{ k.id }}">{{ k.namn }}</label>
+        <span class="kg-falt"><input id="privat-{{ k.id }}" name="privat.{{ k.id }}" type="number" min="0" step="any" inputmode="decimal" value="" aria-describedby="kg-enhet"><span class="enhet">kg per år</span></span>
       {%- endfor %}
       </div>
+      <p id="kg-enhet" class="muted">Kilo per år, för förpackningar som hamnar hos hushåll. Tomma fält räknas som noll.</p>
+      <details>
+        <summary>Fler material, och förpackningar för annat än privat bruk</summary>
+        <h3>Förpackningar för privat bruk</h3>
+        <div class="falt-rutnat falt-kg">
+        {%- for k in site.data.kategorier.privat %}{% unless synliga contains k.id %}
+          <label for="privat-{{ k.id }}">{{ k.namn }}</label>
+          <span class="kg-falt"><input id="privat-{{ k.id }}" name="privat.{{ k.id }}" type="number" min="0" step="any" inputmode="decimal" value=""><span class="enhet">kg per år</span></span>
+        {%- endunless %}{% endfor %}
+        </div>
+        <h3>Förpackningar för annat än privat bruk</h3>
+        <div class="falt-rutnat falt-kg">
+        {%- for k in site.data.kategorier.ej_privat %}
+          <label for="ej_privat-{{ k.id }}">{{ k.namn }}</label>
+          <span class="kg-falt"><input id="ej_privat-{{ k.id }}" name="ej_privat.{{ k.id }}" type="number" min="0" step="any" inputmode="decimal" value=""><span class="enhet">kg per år</span></span>
+        {%- endfor %}
+        </div>
+      </details>
     </details>
   </fieldset>
 
-  <fieldset>
-    <legend>Avtal och priser</legend>
+  <details class="installningar">
+    <summary>Prislistor och Gröna Punkten</summary>
     <div class="falt-rutnat">
-      <label for="start">Ansluter</label>
-      <input id="start" name="start" type="date" required>
       <label for="pris-npa">Prisuppsättning NPA</label>
       <select id="pris-npa" name="pris-npa"></select>
       <label for="pris-tmr">Prisuppsättning TMR</label>
       <select id="pris-tmr" name="pris-tmr"></select>
     </div>
-    <p><label><input type="checkbox" id="grona-punkten" checked> Licens för Gröna Punkten (NPA)</label>
+    <p><label><input type="checkbox" id="grona-punkten" checked> Licens för Gröna Punkten i dagens avgifter (NPA)</label>
       <a class="info" href="{{ '/referens/avgifterna/' | relative_url }}#grona-punkten">Vad är det?</a></p>
-    <p class="muted">Utan licensen är NPA:s årsavgift 2 000 kronor i stället för 2 500. Valet påverkar inte TMR.</p>
-  </fieldset>
+    <p class="muted">Hos NPA ingår licensen om producenten inte ber om att slippa den, så dagens avgifter räknas med den. Utan den är årsavgiften 2 000 kronor i stället för 2 500. Enbart per kilo räknas alltid utan licensen, eftersom den är ett frivilligt tillval (<a href="{{ '/analys/dyrt-att-vara-liten/losningen/' | relative_url }}#grona-punkten">varför</a>); vad det blir med licensen står bredvid. Valet påverkar inte TMR.</p>
+  </details>
 </form>
 
 <div id="resultat" aria-live="polite"></div>
 
+
+
+<div id="detaljer"></div>
+
+<section id="avtalstid" class="avtalstid" hidden>
+  <h2>Från anslutning till första möjliga utträde</h2>
+  <p>Beloppen ovan gäller ett helt år. Här räknas kostnaden från den dag ni ansluter till den första dag avtalet kan upphöra.</p>
+  <p class="falt-rad"><label for="start">Ansluter</label> <input id="start" name="start" type="date" required form="kalkylator"></p>
+  <div id="avtalstid-resultat"></div>
+</section>
+
+<h2 id="om-berakningen">Om beräkningen</h2>
+
+<section id="forslaget" class="forslaget" hidden>
+  <h3>Vad är enbart per kilo?</h3>
+  <p>Den visar vad avgiften skulle bli om PRO:erna inte tog ut några fasta avgifter eller någon utfyllnad, och i stället höjde varje kilopris så att de fick in lika mycket totalt. Hos NPA höjs kilopriset med 0,55 procent och hos TMR med 0,04 procent. Licensen för Gröna Punkten räknas inte in i kilopriset: den som vill ha den betalar 500 kronor om året för sig (<a href="{{ '/analys/dyrt-att-vara-liten/losningen/' | relative_url }}#grona-punkten">varför</a>). Det är förslaget i analysen <a href="{{ '/analys/dyrt-att-vara-liten/losningen/' | relative_url }}">Dyrt att vara liten</a>. Vad vi ber PRO:erna och Naturvårdsverket om står i <a href="{{ '/analys/dyrt-att-vara-liten/framat/' | relative_url }}#vad-vi-ber-om">Vad vi ber om</a>.</p>
+  <p>Påslagen är räknade i <a href="{{ '/analys/dyrt-att-vara-liten/intakterna/' | relative_url }}">Vad de fasta delarna ger</a>: de fasta delarnas intäkter delade med nettoomsättningen 2025, med antalet anslutna producenter i januari 2026. Utfyllnaden är uppskattad med en kurva över hur stora producenterna är. En tidigare uppskattning, i Heterodox AB:s skrivelse den 24 november 2026 i ärende KN2025/02333, räknade med producenterna i augusti 2026 och kom till omkring 1 respektive 0,4 procent {% include ref.html id="kn-skrivelse-2026-11-24" u="s1" t="skrivelse, punkt 5" %}.</p>
+</section>
+
+<section id="statliga" hidden>
+  <h3>Statens avgift</h3>
+  <div id="statliga-resultat"></div>
+</section>
+
+
 <section id="antaganden" class="antaganden" hidden>
-  <h2>Antaganden</h2>
+  <h3>Antaganden</h3>
   <ol>
     <li>Hos NPA tas en lägsta debitering om 500 kronor per år ut. Den står i prislistan 20251124-01 och i NPA:s frågor och svar från 2024, men inte i prislistan 20260608-01 {% include ref.html id="npa-forpackningsavgifter-20251124-01" u="s1e" t="prislista 20251124-01" %} {% include ref.html id="npa-faq-webbinarium-2024" u="s10b" t="frågor och svar 2024" %}.</li>
     <li>Hos NPA tas hela årsavgiften ut för varje kalenderår som avtalet gäller, också det år ni ansluter. NPA:s producentservice skrev så om den som ansluter under 2026 {% include ref.html id="npa-producentservice-2026-09-04" u="s2" t="NPA:s producentservice" %}.</li>
-    <li>Hos TMR tas den lägsta debiteringen om 1 000 kronor ut också för ett kvartal utan förpackningar. Prislistan säger inte om den gör det {% include ref.html id="tmr-prislista-2026-12" u="s1b" t="TMR, prislista" %}.</li>
-    <li>Förpackningarna antas fördelas jämnt över året.</li>
+    <li>Hos TMR tas den lägsta debiteringen om 1 000 kronor ut också för ett kvartal utan förpackningar. Prislistan säger det inte {% include ref.html id="tmr-prislista-2026-12" u="s1b" t="TMR, prislista" %}, men TMR har bekräftat det {% include ref.html id="tmr-svar-2026-11-19" u="s1" t="TMR, 19 november 2026" %}. Hos NPA antas detsamma gälla för ett år utan förpackningar, eftersom prislistan inte gör något undantag.</li>
+    <li>Exemplen överst är 60 procent papper och 30 procent plast, båda förenliga med materialåtervinning, och 10 procent glas.</li>
+    <li>Förpackningarna antas fördelas jämnt över året. Ett första år som börjar mitt i året räknas med den andel av årets mängd som motsvarar de dagar som återstår.</li>
+    <li>Den lägsta debiteringen tas ut i sin helhet också för ett år eller kvartal som avtalet bara gäller en del av. Prislistorna säger inte att den delas upp. Därför kan ett kort första år kosta nästan lika mycket som ett helt.</li>
     <li>Kostnaden fram till avtalets slut räknas med den valda prisuppsättningen för varje år.</li>
+    <li>Prislistorna går tillbaka till 2024, det första år PRO:erna var godkända. NPA:s prislista i ansökan till Naturvårdsverket, den som verket godkände den 24 oktober 2023, finns som ett eget val {% include ref.html id="nv-02916-23-bilaga-4" u="s18b" t="NPA, ansökan, bilaga 4" %}. Den skiljer sig från den som NPA publicerade i december 2023 bara för aluminium och stål för annat än privat bruk {% include ref.html id="npa-avgiftssidan-2023-12" u="s4-5" t="NPA, avgiftssidan december 2023" %}. TMR:s prisguide i ansökan har inte lämnats ut, så TMR:s första val är prislistan för första kvartalet 2024 {% include ref.html id="tmr-prislista-2024" u="s1b" t="TMR, prislista Q1 2024" %}. Den antas ha gällt även andra kvartalet, eftersom ingen prislista för det kvartalet har hittats.</li>
+    <li>Båda PRO:erna höjde kilopriserna den 1 juli 2024 och igen den 1 januari 2025 {% include ref.html id="npa-forpackningsavgifter-20240312-09" u="s1" t="NPA, prislista mars 2024" %} {% include ref.html id="npa-forpackningsavgifter-20240826-01" u="s1" t="NPA, prislista augusti 2024" %} {% include ref.html id="tmr-prislista-2024-q3" u="s1b" t="TMR, prislista Q3 2024" %} {% include ref.html id="tmr-prislista-2025" u="s1b" t="TMR, prislista 2025" %}. Prislistorna för 2025 antas ha gällt hela året. Under 2024 angav NPA:s avgiftssida ett lägsta totalbelopp på 3 000 kronor per år, årsavgiften inräknad. På sidan i april 2025 står årsavgiften kvar men inte det lägsta beloppet {% include ref.html id="npa-avgiftssidan-2025-04" u="s1" t="NPA, avgiftssidan april 2025" %}. Med 2025 års prislista räknas därför ingen lägsta debitering hos NPA. Det bygger på att meningen saknas, inte på en källa som säger att den togs bort.</li>
+    <li>Med 2024 och 2025 års prislistor ingår licensen för Gröna Punkten i NPA:s årsavgift på 2 500 kronor, och prislistan nämner ingen möjlighet att slippa den. Valet för Gröna Punkten påverkar därför inte beloppet {% include ref.html id="nv-02916-23-bilaga-4" u="s19" t="NPA, ansökan, bilaga 4" %}. Avtalstiderna antas ha varit desamma som i dag. Kolumnen Enbart per kilo använder samma påslag som för dagens prislistor, och tar med licensen bara med de prislistor där den går att välja.</li>
     <li>NPA:s avtalstid räknas enligt anslutningsavtalet: avtalet gäller till utgången av kalenderåret efter det år det undertecknas. NPA:s producentservice skrev den 8 september 2026 att avtalet gäller tillsvidare. Kalkylatorn räknar med avtalstexten {% include ref.html id="npa-anslutningsavtal" u="s2" t="anslutningsavtal 5.1" %} {% include ref.html id="npa-producentservice-2026-09-04" u="s2" t="NPA:s producentservice" %}.</li>
     <li>TMR:s avtal antas sägas upp samma dag som det börjar gälla. Uppsägningstiden är sex kalendermånader efter den månad uppsägningen görs {% include ref.html id="tmr-avtalsmall" u="s4" t="TMR, avtal 7.1" %}.</li>
-    <li>Organisationerna delar in förpackningar på olika sätt. Kalkylatorns kategorier motsvarar NPA:s artikelnummer och TMR:s kategorier; för annat än privat bruk räknas TMR:s plåtfat och stålband som stål {% include ref.html id="npa-forpackningsavgifter-20260608-01" t="NPA, prislista" %} {% include ref.html id="tmr-prislista-2026-08" t="TMR, prislista" %}.</li>
+    <li>PRO:erna delar in förpackningar på olika sätt. Kategorierna här motsvarar NPA:s artikelnummer och TMR:s kategorier; för annat än privat bruk räknas TMR:s plåtfat och stålband som stål {% include ref.html id="npa-forpackningsavgifter-20260608-01" t="NPA, prislista" %} {% include ref.html id="tmr-prislista-2026-08" t="TMR, prislista" %}.</li>
     <li>Förseningsavgifter och dröjsmålsränta ingår inte. De tas bara ut vid sen redovisning eller betalning {% include ref.html id="npa-instruktioner-3-0" u="s11b" t="NPA, Instruktioner 3.0" %} {% include ref.html id="tmr-prislista-2026-12" u="s1c" t="TMR, prislista" %}.</li>
   </ol>
-</section>
-
-<section id="per-kilo" class="per-kilo" hidden>
-  <p><label><input type="checkbox" id="visa-per-kilo"> Visa en jämförelse där allt tas ut per kilo</label></p>
-  <div id="per-kilo-innehall" hidden>
-    {% include analys-banner.html %}
-    <p>Jämförelsen visar vad avgiften skulle bli om organisationerna inte tog ut några fasta avgifter eller någon utfyllnad, och i stället höjde varje kilopris. Hos NPA höjs det med 1 procent och hos TMR med 0,4 procent.</p>
-    <p>Påslagen kommer från en uppskattning i Heterodox AB:s skrivelse den 24 november 2026 i ärende KN2025/02333. NPA hade 13 876 anslutna producenter i augusti 2026, och årsavgifterna blir då cirka 35 miljoner kronor, mot en nettoomsättning på 3,3 miljarder kronor 2025. För TMR blir den lägsta debiteringen högst 2,5 miljoner kronor, eller 0,4 procent av nettoomsättningen 2025 på 632 miljoner kronor {% include ref.html id="kn-skrivelse-2026-11-24" u="s1" t="skrivelse, punkt 5" %}.</p>
-    <p>Uppskattningen är ungefärlig. Den räknar med alla anslutna producenter och med hela nettoomsättningen.</p>
-    <div id="per-kilo-resultat"></div>
-  </div>
 </section>
 
 {%- assign kallor = site.data.sources | map: "id" -%}
@@ -77,8 +115,9 @@ ingress: "Räkna ut vad en producent betalar till NPA och TMR under ett år, och
   "kategorier": {{ site.data.kategorier | jsonify }},
   "statliga": {{ site.data.statliga_avgifter | jsonify }},
   "kallor": { {%- for s in site.data.sources -%}{{ s.id | jsonify }}: {{ s.title | jsonify }}{% unless forloop.last %},{% endunless %}{%- endfor -%} },
-  "paslag": { "npa": 0.01, "tmr": 0.004 },
-  "bas": {{ '/referens/' | relative_url | jsonify }}
+  "paslag": { "npa": 0.0055, "tmr": 0.0004 },
+  "bas": {{ '/referens/' | relative_url | jsonify }},
+  "analys": {{ '/analys/dyrt-att-vara-liten/' | relative_url | jsonify }}
 }</script>
 <script src="{{ '/assets/js/kalkylator.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/kalkylator-sida.js' | relative_url }}" defer></script>

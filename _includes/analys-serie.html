@@ -1,0 +1,29 @@
+{%- comment -%}
+The foot of every page in an analysis split over several pages: previous and
+next part, then all the parts with this one marked, then the deep-dives.
+A part carries `serie` and `ordning`; a deep-dive carries `serie` and
+`fordjupning_av`; the main page carries `serie` only.
+{%- endcomment -%}
+{%- assign delar = site.pages | where: "serie", page.serie | where_exp: "p", "p.ordning" | sort: "ordning" -%}
+{%- assign fordjupningar = site.pages | where: "serie", page.serie | where_exp: "p", "p.fordjupning_av" | sort: "title" -%}
+{%- assign huvud = site.pages | where: "serie", page.serie | where_exp: "p", "p.ordning == nil" | where_exp: "p", "p.fordjupning_av == nil" | first -%}
+{%- assign i = -1 -%}
+{%- for d in delar -%}{%- if d.url == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+<nav class="analys-serie" aria-label="Delarna i analysen">
+{%- if i >= 0 %}
+<p class="foregaende-nasta">
+{%- if i > 0 -%}{%- assign im = i | minus: 1 -%}{%- assign f = delar[im] -%}<a href="{{ f.url | relative_url }}" rel="prev">← {{ f.title }}</a>{%- endif -%}
+{%- assign n = i | plus: 1 -%}{%- if n < delar.size -%}{%- assign e = delar[n] -%}<a href="{{ e.url | relative_url }}" rel="next">{{ e.title }} →</a>{%- endif -%}
+</p>
+{%- endif %}
+<p class="serie-rubrik"><a href="{{ huvud.url | relative_url }}">{{ huvud.title }}</a>, alla delar</p>
+<ol class="serie-delar">
+{%- for d in delar %}
+  <li>{% if d.url == page.url %}<span aria-current="page">{{ d.title }}</span>{% else %}<a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% endif %}</li>
+{%- endfor %}
+</ol>
+{%- if fordjupningar.size > 0 %}
+<p class="serie-fordjupningar">Fördjupningar:
+{%- for d in fordjupningar %} {% if d.url == page.url %}<span aria-current="page">{{ d.title }}</span>{% else %}<a href="{{ d.url | relative_url }}">{{ d.title }}</a>{% endif %}{% unless forloop.last %} ·{% endunless %}{% endfor %}</p>
+{%- endif %}
+</nav>

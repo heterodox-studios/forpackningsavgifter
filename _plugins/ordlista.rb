@@ -17,7 +17,7 @@
 # exempt: they reproduce what a source says, and a source may say anything.
 
 module Ordlista
-  SKIP_TAG   = %w[a abbr button code pre script style textarea h1 h2 h3 h4 h5 h6].freeze
+  SKIP_TAG   = %w[a svg abbr button code pre script style textarea h1 h2 h3 h4 h5 h6].freeze
   SKIP_CHECK = %w[code pre script style].freeze
   MISSPELLINGS = [
     "TMR Sverige AB",
@@ -104,7 +104,12 @@ module Ordlista
 
         part.gsub(re) do |tok|
           t = terms[tok] or next tok
-          abbr = %(<abbr title="#{t['full'].gsub('"', '&quot;')}">#{tok}</abbr>)
+          esc = ->(v) { v.to_s.gsub("&", "&amp;").gsub('"', "&quot;").gsub("<", "&lt;") }
+          extra = +""
+          extra << %( data-orgnr="#{esc.(t['org_nr'])}") if t["org_nr"]
+          extra << %( data-forklaring="#{esc.(t['forklaring'])}") if t["forklaring"]
+          extra << %( data-webb="#{esc.(t['webbplats'])}") if t["webbplats"]
+          abbr = %(<abbr title="#{esc.(t['full'])}"#{extra}>#{tok}</abbr>)
           if on_glossary || linked[tok]
             abbr
           else

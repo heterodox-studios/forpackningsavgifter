@@ -13,7 +13,7 @@
 
 module Arendelankar
   NUMBER = %r{\A(?:NV-\d{2}-\d{5,6}|NV-\d{5}-\d{2}|M \d{3,5}-\d{2}|KN\d{4}/\d{5}|M\d{4}/\d{5})\z}
-  SKIP_TAG = %w[a button code pre script style textarea summary h1 h2 h3 h4 h5 h6].freeze
+  SKIP_TAG = %w[a svg button code pre script style textarea summary h1 h2 h3 h4 h5 h6].freeze
 
   class << self
     def matters(site)

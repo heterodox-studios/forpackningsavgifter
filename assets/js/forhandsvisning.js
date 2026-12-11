@@ -3,6 +3,7 @@
 //   /referens/<id>/#<extract>   the document, where the extract sits, and its start
 //   /referens/<id>/       the document's title, publisher and date
 //   a.avgiftsnamn, /referens/avgifterna/#x   what the fee is
+//   a glossary term (abbr from _plugins/ordlista.rb)   its full name and explanation
 // The page behind a link is fetched once and cached. Without JavaScript, or
 // on a touch screen, the links work as ordinary links.
 (function () {
@@ -49,6 +50,8 @@
   }
 
   function build(a) {
+    var ab = a.matches("abbr") ? a : a.querySelector("abbr[data-full]");
+    if (ab) return Promise.resolve(term(ab));
     var url = new URL(a.href, location.href);
     if (url.origin !== location.origin) return null;
     var path = url.pathname, hash = url.hash.slice(1);
@@ -87,6 +90,18 @@
       }
       return frag;
     });
+  }
+
+  function term(ab) {
+    var frag = document.createDocumentFragment();
+    frag.appendChild(el("p", "fv-titel", ab.dataset.full));
+    var meta = [];
+    if (ab.dataset.orgnr) meta.push("Org.nr " + ab.dataset.orgnr);
+    if (ab.dataset.webb) meta.push(ab.dataset.webb.replace(/^https?:\/\//, "").replace(/\/$/, ""));
+    if (meta.length) frag.appendChild(el("p", "fv-meta", meta.join(" · ")));
+    if (ab.dataset.forklaring) frag.appendChild(ai(el("p", null, " " + ab.dataset.forklaring)));
+    frag.appendChild(el("p", "fv-meta", "Förkortningen förklaras i ordlistan."));
+    return frag;
   }
 
   function fee(name, kort, vem) {
@@ -144,8 +159,15 @@
   }
   function hideSoon() { clearTimeout(hideTimer); hideTimer = setTimeout(hide, 200); }
 
+  // Glossary terms keep their title for readers without previews; here the
+  // preview replaces it, so the browser's own tooltip does not show as well.
+  document.querySelectorAll("main abbr[title]").forEach(function (ab) {
+    ab.dataset.full = ab.title;
+    ab.removeAttribute("title");
+  });
+
   function target(e) {
-    var a = e.target.closest && e.target.closest("main a[href]");
+    var a = e.target.closest && e.target.closest("main a[href], main abbr[data-full]");
     if (!a || a.closest(".forhandsvisning")) return null;
     return a;
   }

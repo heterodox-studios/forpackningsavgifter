@@ -3,24 +3,33 @@ title: Start
 layout: default
 ---
 <section class="hero">
-  <h1>Förpackningsavgifter <span>— källor, tidslinjer och siffror</span></h1>
-  <p>Den här webbplatsen samlar källor om de avgifter som producenter betalar inom producentansvaret för förpackningar i Sverige.</p>
+  <h1>Förpackningsavgifter <span>— vad producentansvaret kostar, och för vem</span></h1>
+  <p>Den som säljer förpackade varor i Sverige ska anlita en producentansvarsorganisation, NPA eller TMR, och betala för att förpackningarna samlas in och återvinns. Båda tar betalt per kilo. Båda tar också ut belopp som inte beror på mängden. Därför betalar den som sätter ut lite mycket mer per kilo än den som sätter ut mycket.</p>
 </section>
-{%- assign existing = site.pages | map: "url" -%}
-<h2>Referens</h2>
-<p class="muted">Handlingar och händelser, återgivna utan att ta ställning.</p>
+
 <ul class="cards">
-{%- for item in site.data.sv.referens_nav -%}
-  {%- if item.beskrivning and existing contains item.url -%}
-  <li><a class="card" href="{{ item.url | relative_url }}"><strong>{{ item.title }}</strong><span>{{ item.beskrivning }}</span></a></li>
-  {%- endif -%}
-{%- endfor -%}
+  <li><a class="card" href="{{ '/kalkylator/' | relative_url }}"><strong>Vad kostar det?</strong><span>Räkna fram årsavgiften hos båda PRO:erna, vad den blir per kilo, och vad avtalet kostar fram till dess att det kan sägas upp.</span></a></li>
+  <li><a class="card card-analys" href="{{ '/analys/dyrt-att-vara-liten/' | relative_url }}"><strong>Dyrt att vara liten</strong><span>{{ site.pages | where: "url", "/analys/dyrt-att-vara-liten/" | map: "ingress" | first }}</span><em>Analys som tar ställning.</em></a></li>
 </ul>
-<h2>Räkna</h2>
-<ul class="cards">
-{%- for item in site.data.sv.nav offset: 1 -%}
-  {%- if item.beskrivning and existing contains item.url -%}
-  <li><a class="card" href="{{ item.url | relative_url }}"><strong>{{ item.title }}</strong><span>{{ item.beskrivning }}</span></a></li>
+
+<h2 id="vad-det-kostar">Vad det kostar</h2>
+<div class="tabell"><table>
+<thead><tr><th class="num">Kilo per år</th><th class="num">NPA, per år</th><th class="num">NPA, per kilo</th><th class="num">TMR, per år</th><th class="num">TMR, per kilo</th></tr></thead>
+<tbody>
+<tr><td class="num">10</td><td class="num">3 000 kr</td><td class="num"><strong>300,00 kr</strong></td><td class="num">4 000 kr</td><td class="num"><strong>400,00 kr</strong></td></tr>
+<tr><td class="num">100</td><td class="num">3 167 kr</td><td class="num"><strong>31,67 kr</strong></td><td class="num">4 000 kr</td><td class="num"><strong>40,00 kr</strong></td></tr>
+<tr><td class="num">1 000</td><td class="num">9 170 kr</td><td class="num">9,17 kr</td><td class="num">6 380 kr</td><td class="num">6,38 kr</td></tr>
+<tr><td class="num">100 000</td><td class="num">669 500 kr</td><td class="num">6,70 kr</td><td class="num">638 000 kr</td><td class="num">6,38 kr</td></tr>
+</tbody></table></div>
+<p class="muted">Papper för privat bruk, förenligt med materialåtervinning, med 2026 års prislistor: kilopris 6,67 kronor hos NPA och 6,38 kronor hos TMR. Utan moms. Uträkningen och källorna finns i analysen, under <a href="{{ '/analys/dyrt-att-vara-liten/kostnad/' | relative_url }}#formlerna">Formlerna</a>.</p>
+
+<h2 id="referens">Underlaget</h2>
+<p>Allt bygger på {{ site.data.sources | size }} källor: lagar, beslut, prislistor, avtal, remissvar och korrespondens med myndigheter och PRO:erna, med ordagranna utdrag och arkiverade kopior. Referensdelen återger dem utan att ta ställning.</p>
+<ul class="lankrad">
+{%- assign existing = site.pages | map: "url" -%}
+{%- for item in site.data.sv.referens_nav -%}
+  {%- if existing contains item.url -%}
+  <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
   {%- endif -%}
 {%- endfor -%}
 </ul>

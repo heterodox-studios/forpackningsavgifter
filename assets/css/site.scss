@@ -32,6 +32,9 @@
   --c3: #475569;
   --c4: #f06292;
   --c5: #9a86e6;
+  // The calculator's total bars: a hue no pie slice uses, so the two charts
+  // are not read as sharing a key.
+  --stapel: #0f766e;
   --measure: 38rem;
 }
 
@@ -50,6 +53,7 @@
     --c3: #a8a3bd;
     --c4: #c2185b;
     --c5: #7b61d6;
+    --stapel: #5eead4;
   }
 }
 
@@ -78,7 +82,8 @@ h1 { font-size: 1.9rem; margin: 1.5rem 0 1rem; }
 h2 { font-size: 1.35rem; margin: 2rem 0 0.75rem; }
 h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
 
-.ingress { font-size: 1.15rem; }
+/* The analysis pages have no ingress field: their opening paragraph is the lead. */
+.ingress, article.analys > h1 + p { font-size: 1.15rem; }
 .meta, .muted { color: var(--muted); font-size: 0.95rem; }
 
 .skip { position: absolute; left: -999px; }
@@ -113,8 +118,8 @@ th, td { text-align: left; padding: 0.35rem 0.5rem; border-bottom: 1px solid var
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 
-abbr[title] { text-decoration: underline dotted; text-underline-offset: 0.2em; cursor: help; }
-a abbr[title] { text-decoration: none; }
+abbr[title], abbr[data-full] { text-decoration: underline dotted; text-underline-offset: 0.2em; cursor: help; }
+a abbr[title], a abbr[data-full] { text-decoration: none; }
 
 code { font-size: 0.92em; }
 
@@ -124,8 +129,6 @@ code { font-size: 0.92em; }
 
 // Analysis marker: anything that argues is labelled, and never mistaken for
 // the neutral reference section.
-.analys-banner { background: var(--pink-bg); border-left: 6px solid var(--raspberry); padding: 0.75rem 1rem; margin: 1rem 0; }
-.analys-banner strong { color: var(--raspberry); }
 
 // Timeline
 .filter { margin: 1rem 0; }
@@ -164,6 +167,8 @@ details.hash .hash-hel { font-size: 0.8rem; word-break: break-all; }
 .brodsmulor li + li::before { content: "›"; margin-right: 0.25rem; }
 .utdrag:target { background: var(--lavender-bg); outline: 0.5rem solid var(--lavender-bg); }
 .utdrag h3 { font-size: 1rem; margin: 0.5rem 0 0.25rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
+.rubriklank { font: inherit; font-weight: normal; color: var(--muted, #888); background: none; border: none; padding: 0 0.2rem; cursor: pointer; opacity: 0.6; }
+.rubriklank:hover, .rubriklank:focus { color: var(--violet); opacity: 1; }
 .kopiera, .kopiera-hash { font: inherit; font-size: 0.85rem; color: var(--violet); background: none; border: 1px solid var(--violet); border-radius: 0.3rem; padding: 0.05rem 0.5rem; cursor: pointer; }
 .sammanhang { color: var(--muted); font-size: 0.95rem; margin: 0.2rem 0; }
 .anmarkning { font-size: 0.95rem; border-left: 3px solid var(--muted); padding-left: 0.6rem; margin: 0.4rem 0; }
@@ -193,7 +198,7 @@ details.hash .hash-hel { font-size: 0.8rem; word-break: break-all; }
 .ordlista dd { margin: 0.2rem 0 0; }
 .ordlista dd p { margin: 0.2rem 0; }
 a.term { color: inherit; text-decoration: none; }
-a.term abbr[title] { text-decoration: underline dotted var(--violet); }
+a.term abbr[title], a.term abbr[data-full] { text-decoration: underline dotted var(--violet); }
 
 // Fee explainer
 .avgift { border-top: 1px solid var(--rule); margin-top: 1.5rem; scroll-margin-top: 1rem; }
@@ -213,11 +218,29 @@ a.term abbr[title] { text-decoration: underline dotted var(--violet); }
 .org { border-top: 3px solid var(--violet); margin-top: 1.5rem; }
 .summa { font-size: 1.6rem; font-weight: 700; color: var(--raspberry); margin: 0.25rem 0; font-variant-numeric: tabular-nums; }
 .org-rad { display: grid; grid-template-columns: 1fr; gap: 0.5rem; align-items: center; }
-@media (min-width: 34rem) { .org-rad { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 34rem) { .org-rad { grid-template-columns: 1fr 9rem; gap: 1.5rem; } }
 .uppdelning tfoot th, .uppdelning tfoot td { border-top: 2px solid var(--ink); border-bottom: 0; }
-.paj { width: 100%; max-width: 20rem; height: auto; justify-self: center; }
+.paj { width: 100%; max-width: 9rem; height: auto; justify-self: center; }
 .paj path, .paj circle { stroke: var(--paper); stroke-width: 0.02; }
-.paj-1 { fill: var(--c1); } .paj-2 { fill: var(--c2); } .paj-3 { fill: var(--c3); } .paj-4 { fill: var(--c4); } .paj-5 { fill: var(--c5); }
+/* One colour per kind of fee, in the pie, the bars and the legend. */
+.paj .slag-kilo { fill: var(--c2); } .paj .slag-arsavgift { fill: var(--c1); } .paj .slag-licens { fill: var(--c4); } .paj .slag-utfyllnad { fill: var(--c3); }
+.nyckel.slag-kilo { background: var(--c2); } .nyckel.slag-arsavgift { background: var(--c1); } .nyckel.slag-licens { background: var(--c4); } .nyckel.slag-utfyllnad { background: var(--c3); }
+.nyckel { display: inline-block; width: 0.75rem; height: 0.75rem; margin-right: 0.4rem; vertical-align: -0.05rem; border-radius: 0.15rem; }
+.indata { margin-bottom: 0.2rem; }
+.indata-pris { margin-top: 0; font-size: 0.85rem; }
+.skillnad { font-size: 1.05rem; }
+.statlig { font-size: 0.9rem; border-left: 3px solid var(--muted); padding-left: 0.7rem; }
+.stapel-summa small, .stapel-namn small { display: block; font-size: 0.75rem; color: var(--muted); }
+.staplar { margin: 1rem 0 1.25rem; }
+a.stapel-rad { color: var(--ink); text-decoration: none; }
+a.stapel-rad:hover .stapel-namn { color: var(--violet); text-decoration: underline; }
+.stapel-nu, .stapel-kilo { background: var(--stapel); }
+.smalankar { font-size: 0.85rem; color: var(--muted); }
+.stapel-rad { display: grid; grid-template-columns: 11rem 1fr 6.5rem; gap: 0.6rem; align-items: center; margin: 0.35rem 0; font-size: 0.9rem; }
+.stapel { display: flex; height: 1.4rem; background: var(--lavender-bg); border-radius: 0.2rem; overflow: hidden; }
+.stapel-del { display: block; height: 100%; min-width: 1px; border-right: 1px solid var(--paper); }
+.stapel-summa { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 34rem) { .stapel-rad { grid-template-columns: 1fr 5.5rem; } .stapel-rad .stapel { grid-column: 1 / -1; grid-row: 2; } }
 .paj-text { font-size: 0.17px; fill: var(--ink); }
 .statlig { border-left: 4px solid var(--muted); padding-left: 0.75rem; margin-top: 1.5rem; }
 .antaganden li { margin: 0.4rem 0; }
@@ -263,7 +286,9 @@ details.grupp[open] summary { margin-bottom: 0.3rem; }
 .formel { background: var(--lavender-bg); border-left: 4px solid var(--violet); padding: 0.5rem 0.75rem; font-weight: 600; }
 
 // Hover previews (assets/js/forhandsvisning.js) and the fee-name links they serve.
-a.avgiftsnamn { text-decoration-style: dotted; }
+/* Fee names read as text, like glossary terms: only a dotted underline says they lead somewhere. */
+a.avgiftsnamn { color: inherit; text-decoration: underline dotted var(--violet); text-underline-offset: 0.2em; }
+a.avgiftsnamn:hover { color: var(--violet); }
 .forhandsvisning { position: absolute; z-index: 20; box-sizing: border-box; padding: 0.75rem 0.9rem; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-top: 3px solid var(--violet); border-radius: 0.4rem; box-shadow: 0 6px 24px rgba(31, 26, 46, 0.18); font-size: 0.9rem; line-height: 1.45; }
 .forhandsvisning p { margin: 0 0 0.4rem; }
 .forhandsvisning p:last-child, .forhandsvisning blockquote:last-child { margin-bottom: 0; }
@@ -299,3 +324,91 @@ a.avgiftsnamn { text-decoration-style: dotted; }
 .samtycke p { margin: 0 0 0.5rem; }
 .samtycke-val { display: flex; gap: 0.6rem; margin: 0; }
 .samtycke button { font: inherit; padding: 0.3rem 1rem; border: 1px solid var(--violet); border-radius: 0.3rem; background: var(--lavender-bg); color: var(--ink); cursor: pointer; }
+
+/* Start page and calculator, after the restructure (December 2026). */
+.card-analys { background: var(--pink-bg); border-left-color: var(--raspberry); }
+.card-analys em { display: block; margin-top: 0.5rem; font-size: 0.9rem; color: var(--muted); }
+.lankrad { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.per-kg { margin-top: 0.25rem; }
+.till-analys { padding: 0.75rem 1rem; border-left: 5px solid var(--raspberry); background: var(--pink-bg); border-radius: 0.25rem; }
+
+/* Calculator, December 2026: presets, kg fields, settings, the per-kilo variant. */
+.forval p:last-child { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.4rem; }
+@media (max-width: 34rem) { .forval p:last-child { grid-template-columns: repeat(3, 1fr); } }
+.forval button { margin: 0; padding: 0.5rem; line-height: 1.25; }
+.forval button small { color: var(--muted); }
+.forval button[aria-pressed="true"] { background: var(--violet); color: var(--paper); border-color: var(--violet); }
+.forval button[aria-pressed="true"] small { color: inherit; }
+.kg-falt { display: flex; align-items: center; gap: 0.4rem; }
+.kg-falt input { flex: 1; min-width: 0; text-align: right; }
+.kg-falt .enhet { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
+.installningar { margin: 1rem 0; }
+.installningar > summary { cursor: pointer; }
+.installningar #installningar-sammanfattning { color: var(--muted); }
+.org-forslag { border-left: 5px solid var(--rule); padding-left: 1rem; }
+.falt-kg { grid-template-columns: 1fr 13rem; }
+.falt-rad input { font: inherit; padding: 0.2rem 0.4rem; border: 1px solid var(--muted); border-radius: 0.3rem; background: var(--paper); color: var(--ink); margin-left: 0.5rem; }
+
+/* Analysis charts (_plugins/diagram.rb). */
+.diagram { margin: 1.5rem 0; }
+.diagram-svg { width: 100%; height: auto; display: block; font-family: inherit; }
+.diagram figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; }
+.diagram .rutnat { stroke: var(--rule); stroke-width: 1; }
+.diagram .rutnat-fin { stroke: var(--rule); stroke-width: 0.5; opacity: 0.6; }
+.diagram .glapp { stroke: none; opacity: 0.14; }
+.diagram .band { stroke: none; opacity: 0.25; }
+.diagram .band-npa { fill: var(--c2); } .diagram .band-tmr { fill: var(--c1); }
+.diagram .nollinje { stroke: var(--muted); stroke-width: 1.2; }
+.diagram .stapel-idag { fill: var(--muted); opacity: 0.55; }
+.diagram .rubrik { font-weight: 700; }
+.diagram .del-kilo-npa { fill: var(--c2); } .diagram .del-kilo-tmr { fill: var(--c1); } .diagram .del-kilo-neutral { fill: var(--ink); }
+.diagram .del-fast-npa { fill: var(--c2); opacity: 0.3; } .diagram .del-fast-tmr { fill: var(--c1); opacity: 0.3; } .diagram .del-fast-neutral { fill: var(--ink); opacity: 0.3; }
+.diagram .skiljelinje { stroke: var(--paper); stroke-width: 3; }
+.diagram .liten { font-size: 11px; }
+.diagram .fet { font-weight: 700; }
+.diagram .stapel-npa { fill: var(--c2); } .diagram .stapel-tmr { fill: var(--c1); }
+.diagram .glapp-npa { fill: var(--c2); } .diagram .glapp-tmr { fill: var(--c1); }
+.diagram .axel { font-size: 11px; fill: var(--muted); }
+.diagram .axel-titel { font-size: 12px; fill: var(--muted); }
+.diagram .etikett { font-size: 12px; fill: var(--ink); }
+.diagram .namn { font-weight: 700; font-size: 13px; }
+.diagram .kurva { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
+.diagram .kurva-neutral { stroke: var(--ink); }
+.diagram .fore-yta { fill: var(--muted); opacity: 0.18; }
+.diagram .kurva-npa, .diagram .punkt-npa { stroke: var(--c2); }
+.diagram .kurva-tmr, .diagram .punkt-tmr { stroke: var(--c1); }
+.diagram .namn-npa { fill: var(--c2); } .diagram .namn-tmr { fill: var(--c1); }
+.diagram .punkt { fill: var(--paper); stroke-width: 2; }
+.diagram .punkt-lika { stroke: var(--ink); }
+.diagram .kilopris { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.diagram .kilopris-text { fill: var(--muted); }
+
+// Analysis entry page and the foot of each part
+.ikorthet { border-left: 4px solid var(--c2); background: var(--lavender-bg); padding: 0.75rem 1rem; margin: 1.25rem 0; border-radius: 0 0.3rem 0.3rem 0; }
+.ikorthet > p:first-child { margin-top: 0; }
+.ikorthet ul { margin: 0.5rem 0; padding-left: 1.2rem; }
+.ikorthet li { margin: 0.4rem 0; }
+.ikorthet > p:last-child { margin-bottom: 0; font-weight: 600; }
+.delar-lista { padding-left: 1.6rem; }
+.delar-lista li { margin: 0.6rem 0; }
+.delar-lista li > a { font-weight: 700; }
+.delar-ingress { display: block; color: var(--muted); font-size: 0.95rem; }
+details.invandningar > summary { cursor: pointer; font-weight: 600; }
+.analys-serie { border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 1rem; font-size: 0.95rem; }
+.analys-serie .foregaende-nasta { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.analys-serie .foregaende-nasta a[rel="next"] { margin-left: auto; text-align: right; }
+.analys-serie .serie-rubrik { font-weight: 600; margin-bottom: 0.25rem; }
+.analys-serie .serie-delar { margin-top: 0; padding-left: 1.6rem; }
+.analys-serie [aria-current="page"] { font-weight: 700; }
+
+
+// Traffic-light verdicts in the table on Vad PRO:erna säger.
+.trafik { display: inline-block; padding: 0.05rem 0.5rem; border-radius: 0.8rem; font-size: 0.85rem; font-weight: 600; }
+.trafik-ja { background: #dcefdc; color: #1e5b1e; }
+.trafik-delvis { background: #fbedc4; color: #6b4e00; }
+.trafik-nej { background: #f6d6d6; color: #8a1f1f; }
+@media (prefers-color-scheme: dark) {
+  .trafik-ja { background: #1f3d1f; color: #b8e0b8; }
+  .trafik-delvis { background: #4a3a0a; color: #f3dc94; }
+  .trafik-nej { background: #4a1c1c; color: #f2b8b8; }
+}
