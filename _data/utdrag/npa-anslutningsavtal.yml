@@ -26,3 +26,17 @@
   amnen: [publicering]
   text: |-
     1.2 Producenten ska till NPA betala de avgifter som NPA debiterar och som framgår av NPAs webbplats, npa.se.
+
+- id: s2b
+  sida: "2"
+  sammanhang: "Punkt 5.3 om partiell uppsägning."
+  amnen: [avtalstid]
+  text: |-
+    5.3 Motsvarande uppsägningstid och uppsägningsförfarande gäller om anslutningens omfattning förändras till att omfatta färre materialslag eller annars ha mindre omfattning än tidigare (partiell uppsägning).
+
+- id: s3b
+  sida: "3"
+  sammanhang: "Avsnitt 3 om rapportering, sista meningen."
+  amnen: [avtalstid]
+  text: |-
+    NPA har exklusivitet rörande denna rapportering till Naturvårdsverket för samtliga materialslag som omfattas av Anslutningsavtalet.

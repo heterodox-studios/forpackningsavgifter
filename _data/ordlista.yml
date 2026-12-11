@@ -9,17 +9,20 @@
 #   org_nr      organisationsnummer, for a company
 #   forklaring  one neutral line
 #   kalla       source id in _data/sources.yml, where one supports the line
+#   webbplats   the organisation's own website
 #   utom_fore   words after which the abbreviation means something else
 
 - term: NPA
   full: Näringslivets Producentansvar i Sverige AB
   org_nr: 559420-2391
+  webbplats: https://npa.se/
   forklaring: "En av de producentansvarsorganisationer för förpackningar som Naturvårdsverket har godkänt."
   kalla: nv-producentansvarsorganisationer
 
 - term: TMR
   full: TMResponsibility AB
   org_nr: 556685-2439
+  webbplats: https://tmr.se/
   forklaring: "En av de producentansvarsorganisationer för förpackningar som Naturvårdsverket har godkänt."
   kalla: nv-producentansvarsorganisationer
 
@@ -67,3 +70,31 @@
 - term: EPR
   full: Extended Producer Responsibility
   forklaring: "Engelska för utökat producentansvar."
+
+- term: KOM
+  full: Europeiska kommissionens dokument
+  forklaring: "Beteckningen på kommissionens förslag och meddelanden. KOM(2025) 982 är dokument 982 från 2025."
+
+- term: COD
+  full: ordinarie lagstiftningsförfarande
+  forklaring: "EU:s vanliga lagstiftningsförfarande, där parlamentet och rådet beslutar tillsammans. Förfarandets nummer skrivs till exempel 2025/0395(COD)."
+
+- term: RÅ
+  full: Regeringsrättens årsbok
+  forklaring: "Samlingen av Regeringsrättens vägledande avgöranden. RÅ 1995 ref. 62 är referat 62 från 1995. Regeringsrätten heter sedan 2011 Högsta förvaltningsdomstolen."
+  kalla: ra-1995-ref-62
+
+- term: MÖD
+  full: Miljööverdomstolen
+  forklaring: "Svea hovrätt som högsta instans i miljömål. MÖD 2009:16 är ett av domstolens vägledande avgöranden från 2009."
+  kalla: mod-2009-16
+
+- term: ECLI
+  full: European Case Law Identifier
+  forklaring: "En gemensam beteckning för domstolsavgöranden i EU, till exempel ECLI:EU:C:2008:728."
+  kalla: eu-domstolen-c-127-07
+
+- term: EGT
+  full: Europeiska gemenskapernas officiella tidning
+  forklaring: "EU:s officiella tidning före 2003, då den bytte namn till Europeiska unionens officiella tidning."
+  kalla: direktiv-2000-78

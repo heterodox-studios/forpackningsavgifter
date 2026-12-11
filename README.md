@@ -65,6 +65,7 @@ The calculator reads `_data/tariffer/<org>-<period>.yml`, one file per organisat
 | `giltig_till` | last day in force; leave the key out while the schedule has no end date |
 | `source_id` | the price list in `_data/sources.yml`; `utdrag` names its table extracts |
 | `per_kg` | SEK per kg excl. moms, by use (`privat`, `ej_privat`) and calculator category (see `_data/kategorier.yml`) |
+| `saknas` | categories the price list has no rate for, by use, e.g. `{ej_privat: [plast_ateranvandning]}`; never filled from another list. The calculator says so if a volume is entered for one |
 | `fasta_avgifter` | list of `{id, namn, kr_per_ar, valfri, utdrag}`; `valfri: true` marks a fee the producer can decline |
 | `minimiavgift` | `{kr, period: ar | kvartal, utdrag}`: the per-kilo fees for each period are topped up to `kr` |
 | `adminavgifter` | conditional charges (late reporting and the like), listed with their extract and not computed |

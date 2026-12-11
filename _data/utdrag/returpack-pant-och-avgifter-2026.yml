@@ -1,0 +1,11 @@
+- id: s3
+  sida: "3"
+  sammanhang: "Avsnitt 1 och 1.1, om förpackningsavgifterna i retursystemet för plastflaskor och metallburkar."
+  amnen: [ovriga-avgifter, avgiftssattning]
+  text: |-
+    Producenter och importörer anslutna till retursystemet betalar in pant och förpackningsavgifter för varje förpackning som släpps ut på svenska marknaden. Förpackningsavgiften delas upp i en administrationsavgift och en tilläggsavgift och skiljer sig åt för olika förpackningstyper. Administrationsavgiften används för att täcka kostnaden för att administrera och driva pantsystemet.
+  tabell:
+    - ["Förpackningsavgifter", "Metallburk", "Plastflaska <100 cl", "Plastflaska >100 cl"]
+    - ["Administrationsavgift", "0,00 kr", "0,24 kr", "0,59 kr"]
+    - ["Tilläggsavgift stålburk", "0,25 kr", "NA", "NA"]
+    - ["Tilläggsavgift färgad PET-flaska", "NA", "0,05 kr", "0,05 kr"]

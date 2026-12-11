@@ -26,7 +26,7 @@
 - id: bedomning
   grupp: amne
   namn: "Naturvårdsverkets bedömning av avgifterna"
-  beskrivning: "Det Naturvårdsverket har skrivit eller svarat om organisationernas avgifter, och frågorna till verket om dem."
+  beskrivning: "Det Naturvårdsverket har skrivit eller svarat om PRO:ernas avgifter, och frågorna till verket om dem."
 - id: utlamnande
   grupp: amne
   namn: "Utlämnande av handlingar"

@@ -946,6 +946,18 @@
   redacted: false
   original_sha256: 73ba955f36c532ca638236e12bd72f367a8dd87496cf009086c4a445b7688827
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/sfs-2022-1275-utfardad/sfs-2022-1275-utfardad.pdf
+- key: ep-ta-10-2026-0345/ep-ta-10-2026-0345.pdf
+  sha256: a9a483c7e2860f30fef90f897baa434f085c62ab41d9e2d9ed06fbc4df2a5f20
+  bytes: 157347
+  source_id: ep-ta-10-2026-0345
+  redacted: false
+  privat: true
+- key: jordbruksverket-remissvar-m2021-02118/jordbruksverket-remissvar-m2021-02118.pdf
+  sha256: ae074ce88304d0190643d8277f367a06f01289d940cc2e8c7b01a111b669345a
+  bytes: 660477
+  source_id: jordbruksverket-remissvar-m2021-02118
+  redacted: false
+  privat: true
 - key: kn-forarbeten-begaran-diarieforteckningar/kn-forarbeten-begaran-diarieforteckningar.pdf
   sha256: a1e2ad722275d380876ddd38ef24c67b2b03a3843e560bbb5eca2234ca6178c1
   bytes: 68487
@@ -1064,6 +1076,12 @@
   sha256: b879a2c03900be0c5becad9785be4cf2b22ac83597b97b829696115139e7a2fd
   bytes: 177849
   source_id: kn2025-02333-remissvar-tmr
+  redacted: false
+  privat: true
+- key: kn2026-01451-remissvar-npa/kn2026-01451-remissvar-npa.pdf
+  sha256: 9f47255acbbfdb3c40b92be29ebc824fdcbf5ce964eb26bdf28e7cba72f6539f
+  bytes: 637922
+  source_id: kn2026-01451-remissvar-npa
   redacted: false
   privat: true
 - key: m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf
@@ -1270,6 +1288,18 @@
   source_id: npa-allmanna-villkor
   redacted: false
   privat: true
+- key: npa-anslutna-producenter-2026-01-12/npa-anslutna-producenter-2026-01-12.pdf
+  sha256: 323728fe85671b94ef67cf0fd97ed12aa816a85d018838233c13c3754b977c87
+  bytes: 968119
+  source_id: npa-anslutna-producenter-2026-01-12
+  redacted: false
+  privat: true
+- key: npa-anslutna-producenter-2026-06-18/npa-anslutna-producenter-2026-06-18.pdf
+  sha256: d9d92f499bcaa62074cf1f73ecd5ce13df7ef7a988c7b80f05818efa25bfc5ee
+  bytes: 1286189
+  source_id: npa-anslutna-producenter-2026-06-18
+  redacted: false
+  privat: true
 - key: npa-anslutningsavtal/npa-anslutningsavtal.pdf
   sha256: 545420dd321135f7b3302d6eea81a28ad1a063465db89e6ca835011467cff831
   bytes: 256064
@@ -1294,6 +1324,12 @@
   source_id: npa-avgiftssidan-2023-12
   redacted: false
   privat: true
+- key: npa-avgiftssidan-2025-04/npa-avgiftssidan-2025-04.html
+  sha256: 95a4ffd49c036210e84ad06241b0b158dd79738689f1847c6d900844a2215912
+  bytes: 271946
+  source_id: npa-avgiftssidan-2025-04
+  redacted: false
+  privat: true
 - key: npa-avgiftssidan-2026-07-16/npa-avgiftssidan-2026-07-16.pdf
   sha256: a3ff2aaf349c433caa971fb78b79d17adeb69b703f358633c7fe0ee5d7acfa14
   bytes: 325844
@@ -1310,6 +1346,18 @@
   sha256: 0fa70dd09b20c62768d0dd4c751f06b872a245eb0ce3f54d4069e30847c39b80
   bytes: 197504
   source_id: npa-faq-webbinarium-2024
+  redacted: false
+  privat: true
+- key: npa-forpackningsavgifter-20240312-09/npa-forpackningsavgifter-20240312-09.pdf
+  sha256: ec0b79bc680636d3af54b413811e912395abc3d8897365346ed044d11408c87d
+  bytes: 111747
+  source_id: npa-forpackningsavgifter-20240312-09
+  redacted: false
+  privat: true
+- key: npa-forpackningsavgifter-20240826-01/npa-forpackningsavgifter-20240826-01.pdf
+  sha256: 221983f3109b18774e288b96d3f6a0a4b4bd49a8699a0ae57f1e04c690e16541
+  bytes: 254631
+  source_id: npa-forpackningsavgifter-20240826-01
   redacted: false
   privat: true
 - key: npa-forpackningsavgifter-20251124-01/npa-forpackningsavgifter-20251124-01.pdf
@@ -1436,6 +1484,12 @@
   sha256: 6ba093cc4d42207d4ae94dcc46e9e18c992ba5da9b24bf0471d83c38fdaab160
   bytes: 238410
   source_id: nv-06086-21-skrivelse
+  redacted: false
+  privat: true
+- key: nv-06915-22-delredovisning-3/nv-06915-22-delredovisning-3.pdf
+  sha256: ccfe424148bc55b1daa2c77af1a41b60ad14913d8b5441ebca9d77fa7beed8ba
+  bytes: 240823
+  source_id: nv-06915-22-delredovisning-3
   redacted: false
   privat: true
 - key: nv-09900-21-beslut/nv-09900-21-beslut.pdf
@@ -1966,6 +2020,12 @@
   source_id: nv-producentansvarsorganisationer-2026-07-19
   redacted: false
   privat: true
+- key: oeil-2025-0395/oeil-2025-0395.pdf
+  sha256: e7337cb0863a6a30c5991ed67f89f2de5a06bd9500d9a9554068957d4eb963cb
+  bytes: 108771
+  source_id: oeil-2025-0395
+  redacted: false
+  privat: true
 - key: pacson-hamtbox-2026-09-14/pacson-hamtbox-2026-09-14.pdf
   sha256: da54d49dcfb4bd9c422c33d85ddc22ee3221eb3d3625f1a10b3ec8a1fa9bb954
   bytes: 824095
@@ -2002,6 +2062,42 @@
   source_id: piw-kompletteringssvar
   redacted: false
   privat: true
+- key: pro-europe-participation-costs-2021/pro-europe-participation-costs-2021.pdf
+  sha256: 951cc92a745cc4cb4f6b3db123fecc5f9bbc42a0cbd2ad36c0e2d533425034f6
+  bytes: 4392967
+  source_id: pro-europe-participation-costs-2021
+  redacted: false
+  privat: true
+- key: pro-europe-participation-costs-2026/pro-europe-participation-costs-2026.pdf
+  sha256: 193177d0fb1672e6573369d702c111b8e850a6e7bf8304777f0618e30ace9bf7
+  bytes: 1317923
+  source_id: pro-europe-participation-costs-2026
+  redacted: false
+  privat: true
+- key: prot-2021-22-132/prot-2021-22-132.html
+  sha256: 4ea5eff4f4d4a635ee1ef8d7631e22542079061530308b533c66e084301cc8e9
+  bytes: 705689
+  source_id: prot-2021-22-132
+  redacted: false
+  privat: true
+- key: radet-st-14765-2026/radet-st-14765-2026.pdf
+  sha256: 24897675b3730e8a578a09d39132f1c8e93707487bba8bb63f6396b1a9ea781f
+  bytes: 316497
+  source_id: radet-st-14765-2026
+  redacted: false
+  privat: true
+- key: radet-st-16750-2026/radet-st-16750-2026.pdf
+  sha256: 5fd6b7bb1dd2830fd9b878e1baf7a8a2385b18c4d79f3b13e04203e294475f79
+  bytes: 438792
+  source_id: radet-st-16750-2026
+  redacted: false
+  privat: true
+- key: returpack-pant-och-avgifter-2026/returpack-pant-och-avgifter-2026.pdf
+  sha256: 5229d4eaa798301b4cdaee413e3bdb277670587f301b02de3dc84e1257c92f88
+  bytes: 588677
+  source_id: returpack-pant-och-avgifter-2026
+  redacted: false
+  privat: true
 - key: roland-berger-2019/roland-berger-2019.pdf
   sha256: 1cab7c020ecc9d6df698a17702421880fa02b8cac83bc57f65ef090e20e935c6
   bytes: 1117456
@@ -2018,6 +2114,18 @@
   sha256: 73ba955f36c532ca638236e12bd72f367a8dd87496cf009086c4a445b7688827
   bytes: 358064
   source_id: sfs-2022-1275-utfardad
+  redacted: false
+  privat: true
+- key: tmr-anslutna-producenter-2026-01-12/tmr-anslutna-producenter-2026-01-12.pdf
+  sha256: f63ec844331a482e6d4ef7cba3f3116ff09fee2fccf1becea3c4179b978fec4a
+  bytes: 654980
+  source_id: tmr-anslutna-producenter-2026-01-12
+  redacted: false
+  privat: true
+- key: tmr-anslutna-producenter-2026-06-18/tmr-anslutna-producenter-2026-06-18.pdf
+  sha256: 32e495deed4cad39c773ab39bc76f51246d01e1b6b2b411fae327cd3d2a48241
+  bytes: 729813
+  source_id: tmr-anslutna-producenter-2026-06-18
   redacted: false
   privat: true
 - key: tmr-arsredovisning-2025/tmr-arsredovisning-2025.pdf
@@ -2056,6 +2164,24 @@
   source_id: tmr-kund-2026-08-31
   redacted: false
   privat: true
+- key: tmr-prislista-2024/tmr-prislista-2024.pdf
+  sha256: 11b1f1db6995697b1a2f71aeb514853312eae27148d20b3451cc2ea8dbcdd2f2
+  bytes: 157463
+  source_id: tmr-prislista-2024
+  redacted: false
+  privat: true
+- key: tmr-prislista-2024-q3/tmr-prislista-2024-q3.pdf
+  sha256: '05875a1121cfde6dd2fbafa5c430c576c4c542dbae8567be3f3f5d4575dc1f2a'
+  bytes: 159014
+  source_id: tmr-prislista-2024-q3
+  redacted: false
+  privat: true
+- key: tmr-prislista-2025/tmr-prislista-2025.pdf
+  sha256: a713435a7d74acda24aebbc5926fd0d213c3fb20d751829f484842c688b4dafe
+  bytes: 180907
+  source_id: tmr-prislista-2025
+  redacted: false
+  privat: true
 - key: tmr-prislista-2026-01/tmr-prislista-2026-01.pdf
   sha256: 0f274bf5929b7a3ce4a49a70e785768f35e3baf55366c58cbf0cf2e01f1a3d24
   bytes: 180735
@@ -2078,6 +2204,18 @@
   sha256: dafbbfd1f53f162ad4bfb092ca152e8daa275c5bf1610ad5be0a11a5424898fc
   bytes: 180071
   source_id: tmr-prislista-2026-12
+  redacted: false
+  privat: true
+- key: tmr-remissvar-m2018-00852/tmr-remissvar-m2018-00852.pdf
+  sha256: 4aec61f0fe908a2cad6184dac2d455f29fc4f8d2ffaba1a2f4516fb1efb76eab
+  bytes: 2999492
+  source_id: tmr-remissvar-m2018-00852
+  redacted: false
+  privat: true
+- key: tmr-remissvar-m2021-02118/tmr-remissvar-m2021-02118.pdf
+  sha256: 9a4526d3f86c9d4c3af9a7dff617019997f2e4ce23ac6a608bc7074eba238590
+  bytes: 362005
+  source_id: tmr-remissvar-m2021-02118
   redacted: false
   privat: true
 - key: tmr-svar-2026-11-19/tmr-svar-2026-11-19.pdf

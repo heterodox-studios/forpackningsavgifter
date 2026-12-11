@@ -45,3 +45,10 @@
   amnen: [avtalstid]
   text: |-
     7.3 TMR har därutöver rätt att säga upp detta Avtal till omedelbart upphörande om Kunden inte betalar full förpackningsavgift inom föreskriven tid och Kunden inte vidtar full rättelse inom fem (5) arbetsdagar efter skriftligt påpekande därom.
+
+- id: s3c
+  sida: "3"
+  sammanhang: "Punkt 4.1.1 under rubriken ”ALLMÄNT”, om vilka förpackningar avtalet omfattar."
+  amnen: [avtalstid]
+  text: |-
+    4.1.1 Såvida inget annat särskilt avtalats vid avtalets ingående omfattas Kundens samtliga till svenska marknaden tillförda förpackningar, oberoende av materialslag.

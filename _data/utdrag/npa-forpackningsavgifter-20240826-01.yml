@@ -1,0 +1,49 @@
+# Extracts from NPA, Förpackningsavgifter version 20240826 01 (pdf, arkiverad i Wayback Machine 19 september 2024).
+# The PDF has no text layer: these extracts are transcribed from the page images and cannot be checked with verify.rb.
+
+- id: s1
+  sida: "1"
+  sammanhang: "Sidhuvudet och tabellen för privat bruk. Kolumnerna anger avgiften gällande från 1 juli 2024 och 1 januari 2025."
+  amnen: [avgift-per-kg, differentiering, avgiftsandringar]
+  text: |-
+    Förpackningsavgifter
+    Beslutade i NPA 2024-08-26
+    Publicerade på npa.se 2024-08-29
+    Gällande fr.o.m. 2025-01-01
+    Privat bruk
+  tabell:
+    - ["Art nr", "Artikel", "Materialåtervinning", "2024-07-01", "2025-01-01"]
+    - ["3110", "Pappersförpackningar", "Förenlig med materialåtervinning", "5,70", "7,00"]
+    - ["3150", "Pappersförpackningar", "Begränsat alt. ej förenlig med materialåtervinning", "9,90", "10,00"]
+    - ["4110", "Plastförpackningar", "Förenlig med materialåtervinning", "11,80", "11,90"]
+    - ["4130", "Plastförpackningar", "Begränsat förenlig med materialåtervinning", "15,00", "15,10"]
+    - ["4150", "Plastförpackningar", "Ej förenlig med materialåtervinning", "17,00", "17,10"]
+    - ["5110", "Aluminiumförpackningar", "Förenlig med materialåtervinning", "10,70", "10,90"]
+    - ["5120", "Stålförpackningar", "Förenlig med materialåtervinning", "20,40", "20,70"]
+    - ["6110", "Glasförpackningar", "Förenlig med materialåtervinning", "1,91", "2,08"]
+    - ["7110", "Träförpackningar – engångs", "", "10,00", "10,00"]
+    - ["7115", "Träförpackningar – i system för återanvändning", "", "0,05", "0,05"]
+    - ["8110", "Textilförpackningar", "", "10,00", "10,00"]
+    - ["8120", "Keramikförpackningar", "", "10,00", "10,00"]
+    - ["8130", "Förpackningar av övriga material", "", "10,00", "10,00"]
+
+- id: s2
+  sida: "2"
+  sammanhang: "Tabellen för annat än privat bruk."
+  amnen: [avgift-per-kg, differentiering]
+  text: |-
+    Annat än för privat bruk
+  tabell:
+    - ["Art nr", "Artikel", "Materialåtervinning", "2024-07-01", "2025-01-01"]
+    - ["3210", "Pappersförpackningar", "Förenlig med materialåtervinning", "0,10", "0,10"]
+    - ["3250", "Pappersförpackningar", "Begränsat alt. ej förenlig med materialåtervinning", "2,80", "2,80"]
+    - ["4210", "Plastförpackningar", "Förenlig med materialåtervinning", "0,20", "0,20"]
+    - ["4250", "Plastförpackningar", "Begränsat alt. ej förenlig med materialåtervinning", "12,90", "12,90"]
+    - ["5210", "Aluminiumförpackningar", "Förenlig med materialåtervinning", "0,80", "0,80"]
+    - ["5220", "Stålförpackningar", "Förenlig med materialåtervinning", "0,80", "0,80"]
+    - ["6210", "Glasförpackningar", "Förenlig med materialåtervinning", "1,91", "2,08"]
+    - ["7210", "Träförpackningar – engångs", "", "2,50", "2,50"]
+    - ["7215", "Träförpackningar – i system för återanvändning", "", "0,05", "0,05"]
+    - ["8210", "Textilförpackningar", "", "0,05", "0,05"]
+    - ["8220", "Keramikförpackningar", "", "0,05", "0,05"]
+    - ["8230", "Förpackningar av övriga material", "", "0,05", "0,05"]

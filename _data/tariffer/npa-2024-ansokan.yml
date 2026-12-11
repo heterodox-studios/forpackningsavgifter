@@ -1,0 +1,63 @@
+# NPA 2024, as in NPA's application to Naturvårdsverket (bilaga 4, 12 June 2023),
+# the price list in the material Naturvårdsverket approved on 24 October 2023.
+# Transcribed from the table extracts of nv-02916-23-bilaga-4 (s18b, s18-19).
+# Schema: README, "Tariff files".
+#
+# The application lists 5110 as steel and 5120 as aluminium, the reverse of
+# NPA's later lists; the rates are mapped by material, not article number.
+# Point 5.1 of the agreement in the application is masked, so the binding rule
+# is taken from the current agreement (assumption: unchanged since 2023).
+org: npa
+namn: NPA 2024, enligt ansökan (juni 2023)
+giltig_fran: '2024-01-01'
+giltig_till: '2024-12-31'
+per_kg:
+  privat:
+    papper_forenlig: 3.9
+    papper_begransat_ej: 5.4
+    plast_forenlig: 7.6
+    plast_begransat: 9.7
+    plast_ej: 11.0
+    aluminium: 6.0
+    stal: 11.4
+    glas: 2.0
+    tra_engangs: 10.0
+    textil: 10.0
+    keramik: 10.0
+    ovrigt: 10.0
+  ej_privat:
+    papper_forenlig: 0.05
+    papper_begransat_ej: 1.5
+    plast_forenlig: 0.05
+    plast_begransat_ej: 5.0
+    aluminium: 0.5
+    stal: 0.5
+    glas: 2.0
+    tra_engangs: 0.15
+    tra_ateranvandning: 0.05
+    textil: 0.05
+    keramik: 0.05
+    ovrigt: 0.05
+saknas:
+  ej_privat: [plast_ateranvandning]
+source_id: nv-02916-23-bilaga-4
+utdrag:
+- s18b
+- s18-19
+fasta_avgifter:
+- id: arsavgift
+  namn: Årsavgift, med licens för Gröna Punkten
+  kr_per_ar: 2500
+  valfri: false
+  utdrag: nv-02916-23-bilaga-4#s19
+minimiavgift:
+  kr: 500
+  period: ar
+  utdrag: nv-02916-23-bilaga-4#s19
+adminavgifter:
+- namn: Förseningsavgift vid sen redovisning, lägst 60 kr per faktureringstillfälle
+  utdrag: nv-02916-23-bilaga-4#s15
+bindning:
+  regel: kalenderaret_efter
+  uppsagningstid_manader: 6
+  utdrag: npa-anslutningsavtal#s2

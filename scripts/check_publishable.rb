@@ -107,7 +107,7 @@ end
 #
 # Protects: the line between reference and argument. Every page is either
 # `kind: referens` (the default) or `kind: analys`, and anything published
-# under /analys/ must say it is analysis, so that it carries the banner.
+# under /analys/ must say it is analysis, so that the checks for analysis apply to it.
 KINDS = %w[referens analys].freeze
 pages.each do |path|
   fm = load_front_matter(path)
@@ -494,6 +494,12 @@ Dir.glob(File.join(ROOT, "_data", "tariffer", "*.yml")).sort.each do |path|
   kategorier.each do |bruk, list|
     list.each do |k|
       v = t.dig("per_kg", bruk, k["id"])
+      # A price list that names no rate for a category says so under saknas,
+      # rather than a rate being borrowed from another list.
+      if Array(t.dig("saknas", bruk)).include?(k["id"])
+        err "#{label}: #{bruk}/#{k['id']} is both priced and listed under saknas." unless v.nil?
+        next
+      end
       err "#{label}: no rate for #{bruk}/#{k['id']}." unless v.is_a?(Numeric) && v >= 0
     end
   end

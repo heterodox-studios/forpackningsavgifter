@@ -1,0 +1,52 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Inledningen till prislistan, före tabellen över avgifterna per kilo."
+  amnen: [minimiavgift, avgift-per-kg]
+  text: |-
+    TMR ska fakturera Kunden förpackningsavgifter kvartalsvis i efterskott baserat på erhållen redovisning. Minsta debitering per kvartal är 1000 kr.
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Tabellen för privat bruk under rubriken ”PRISLISTA Q1 2024”."
+  amnen: [avgift-per-kg, differentiering]
+  text: |-
+    PRISLISTA Q1 2024
+  tabell:
+    - ["Privat bruk", "kategori", "kr/kg"]
+    - ["Plast", "A", "7,29"]
+    - ["Plast", "B", "9,31"]
+    - ["Plast", "C", "10,56"]
+    - ["Papper", "A", "3,74"]
+    - ["Papper", "B", "5,18"]
+    - ["Aluminium", "", "5,76"]
+    - ["Stålplåt", "", "10,94"]
+    - ["Glas", "", "2"]
+    - ["Trä - Single use", "", "10"]
+    - ["Trä - System för återanvändning", "", "0,05"]
+    - ["Keramik", "", "14,50"]
+    - ["Textil", "", "14,50"]
+    - ["Övrigt", "", "14,50"]
+
+- id: s2
+  sida: "2"
+  sammanhang: "Tabellen för ej privat bruk på s. 2, med texten under den."
+  amnen: [avgift-per-kg, differentiering, avgiftsandringar]
+  text: |-
+    För tillkommande förpackningstyper debiterar TMR från tid till annan gällande prislista.
+    Förpackningsavgifterna baseras i stor utsträckning på de kommunala insamlingskostnaderna. Dessa fastställs kvartalsvis av Naturvårdsverket.
+  tabell:
+    - ["Ej privat bruk", "kategori", "kr/kg"]
+    - ["Plast", "A", "0,05"]
+    - ["Plast", "B", "5"]
+    - ["Papper", "A", "0,05"]
+    - ["Papper", "B", "1,5"]
+    - ["Stålplåt", "", "0,5"]
+    - ["Aluminium", "", "0,5"]
+    - ["Plåtfat", "", "0,5"]
+    - ["Stålband/Tråd", "", "0,5"]
+    - ["Glas", "", "2"]
+    - ["Trä - Single use", "", "0,15"]
+    - ["Trä - System för återanvändning", "", "0,05"]
+    - ["Keramik", "", "0,05"]
+    - ["Textil", "", "0,05"]
+    - ["Övrigt", "", "0,05"]

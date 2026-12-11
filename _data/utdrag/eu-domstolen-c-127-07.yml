@@ -1,0 +1,62 @@
+# Extracts from the judgment of the Court of Justice of 16 December 2008 in Case C-127/07, Arcelor,
+# Swedish language version. Verbatim text. sida is the numbered punkt of the judgment. Citations of
+# earlier case law inside a punkt are left out and marked […].
+
+- id: punkt-23
+  sida: "punkt 23"
+  sammanhang: "Domstolens bedömning, avsnittet om likabehandlingsprincipen."
+  amnen: [likabehandling]
+  text: |-
+    Den allmänna gemenskapsrättsliga likabehandlingsprincipen innebär att lika situationer inte får behandlas olika och olika situationer inte får behandlas lika, såvida det inte finns sakliga skäl för en sådan behandling […].
+
+- id: punkt-25-26
+  sida: "punkt 25–26"
+  sammanhang: "Domstolens bedömning: hur jämförbarheten avgörs."
+  amnen: [likabehandling]
+  text: |-
+    En förutsättning för att likabehandlingsprincipen ska anses ha åsidosatts genom åtskillnad i behandlingen är att de aktuella situationerna är jämförbara med hänsyn till samtliga omständigheter som kännetecknar dem.
+    De omständigheter som kännetecknar de olika situationerna och därigenom deras jämförbarhet bör bland annat bestämmas och bedömas utifrån föremålet för och syftet med den gemenskapsrättsakt som medför den ifrågavarande skillnaden i behandling. Bland annat måste principerna och målsättningarna för det område rättsakten härrör ifrån beaktas […].
+
+- id: punkt-30
+  sida: "punkt 30"
+  sammanhang: "Domstolens bedömning: miljöpolitikens principer."
+  amnen: [likabehandling]
+  text: |-
+    Gemenskapens miljöpolitik, till vilken den rättsakt som är ifråga i målet vid den nationella domstolen hör, har miljöskydd som ett av sina huvudändamål. Enligt artikel 174.2 EG syftar denna politik till en hög skyddsnivå och ska bygga på försiktighetsprincipen och på principerna att förebyggande åtgärder bör vidtas och att förorenaren ska betala […].
+
+- id: punkt-36
+  sida: "punkt 36"
+  sammanhang: "Domstolens bedömning: konkurrensförhållandet mellan de sektorer som jämförs."
+  amnen: [likabehandling]
+  text: |-
+    Av detta följer angående frågan hur jämförbara de aktuella sektorerna är med hänsyn till direktiv 2003/87, att den konkurrenssituation som eventuellt föreligger mellan dessa sektorer inte kan anses vara ett avgörande kriterium, såsom generaladvokaten har funnit i punkt 43 i sitt förslag till avgörande.
+
+- id: punkt-47-48
+  sida: "punkt 47–48"
+  sammanhang: "Domstolens bedömning: när en skillnad i behandling är berättigad, och vem som ska visa det."
+  amnen: [likabehandling]
+  text: |-
+    En skillnad i behandling är berättigad då den är grundad på ett objektivt och skäligt kriterium, det vill säga då den hänger samman med ett laga ändamål som eftersträvas med den aktuella lagstiftningen, och skillnaden står i proportion till det mål som eftersträvas genom behandlingen i fråga […].
+    Med hänsyn till att det rör sig om en lagstiftningsakt som antagits av gemenskaperna ankommer det på gemenskapslagstiftaren att bevisa att de objektiva kriterier som anförts som skäl för skillnaden i behandling är uppfyllda och att förse domstolen med de uppgifter som är nödvändiga för att den ska kunna kontrollera att dessa kriterier är uppfyllda […].
+
+- id: punkt-57-58
+  sida: "punkt 57–58"
+  sammanhang: "Domstolens bedömning: lagstiftarens utrymme för skönsmässig bedömning."
+  amnen: [likabehandling]
+  text: |-
+    Domstolen har tillerkänt gemenskapslagstiftaren, vid utövandet av den behörighet som denne tilldelas, ett vidsträckt utrymme för skönsmässig bedömning på ett område inom vilket gemenskapslagstiftaren ställs inför val av politisk, ekonomisk och social art och måste göra komplicerade bedömningar […]. Vidare får lagstiftaren när denne ska omstrukturera eller skapa ett komplext system göra detta stegvis […], och bland annat beakta de erfarenheter som erhållits.
+    Trots att gemenskapslagstiftaren har ett sådant utrymme för bedömning krävs dock att denne grundar sina val på kriterier som är objektiva och lämpliga utifrån det mål som ska uppnås genom lagstiftningen i fråga […], med beaktande av alla faktiska omständigheter liksom de vetenskapliga och tekniska data som är tillgängliga vid tidpunkten för antagandet av rättsakten i fråga […].
+
+- id: punkt-65
+  sida: "punkt 65"
+  sammanhang: "Domstolens bedömning av kemisektorn, som inte togs med i systemets första fas."
+  amnen: [likabehandling]
+  text: |-
+    Om denna sektor skulle ha omfattats av tillämpningsområdet för direktiv 2003/87 skulle detta således ha inneburit att driften av, och den administrativa bördan för, systemet för handel med utsläppsrätter blev så tungrodda att det inte kan uteslutas att det skulle uppstå en risk för en störning av detta system i samband med att åtgärder vidtogs för att inbegripa kemisektorn. Vidare har gemenskapslagstiftaren kunnat anse att – för att kunna uppnå målen med direktiv 2003/87 – fördelarna med att utesluta hela denna sektor under inledningen av genomförandet av systemet för handel med utsläppsrätter vägde tyngre än fördelarna med att ta med den. Följaktligen har gemenskapslagstiftaren styrkt att denne har utgått från objektiva kriterier när kemisektorn i dess helhet uteslöts från tillämpningsområdet för direktiv 2003/87 under den första genomförandefasen av systemet för handel med utsläppsrätter.
+
+- id: punkt-69
+  sida: "punkt 69"
+  sammanhang: "Domstolens slutsats om kemisektorn."
+  amnen: [likabehandling]
+  text: |-
+    Mot bakgrund av det ovan anförda och med beaktande av det gradvisa förfarande för genomförandet av systemet för handel med utsläppsrätter på vilket direktiv 2003/87 grundas, ska skillnaden i behandling av kemisektorn jämfört med stålsektorn anses vara berättigad.

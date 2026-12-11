@@ -45,6 +45,20 @@
   text: |-
     Alla insamlings- och retursystem utgår i sina prislistor från principen att förorenaren betalar och att varje materialström ska täcka sina egna kostnader. Skillnader i priserna kan således bero på till exempel att förpackningsavfallet samlas in på olika sätt eller om materialåtervinningen kostar olika mycket för de olika materialen.
 
+- id: s30
+  sida: "30–31"
+  sammanhang: "Avsnitt om berörda aktörer: hur stora de anmälda producenterna är, efter vad de rapporterat för 2021. Texten löper över sidbrytningen."
+  amnen: [sma-producenter]
+  text: |-
+    Enligt de uppgifter som anmälda producenter rapporterat in till Naturvårdsverket för 2021 så visar fördelningen av företag att de flesta anmälda producenterna är ”mindre”, dvs de tillhandahåller mindre än 50 000 kg (50 ton) förpackningar/år. Endast ett fåtal producenter har angett att de tillhandahållit mer än 500 ton förpackningar/år.
+
+- id: s31
+  sida: "31"
+  sammanhang: "Texten under diagrammet Storleksfördelning mellan anmälda producenter."
+  amnen: [sma-producenter]
+  text: |-
+    Diagrammet visar en fördelning av storleken på anmälda producenter av förpackningar utifrån de uppgifter producenterna lämnat till Naturvårdsverket avseende mängden (kg) förpackningar som de tillhandahållit på marknaden under 2021. Cirka 500 producenter återfinns i spannet 0-100 kg. Det är 1470 producenter som angett att de tillhandahållit mellan 101 och 1000 kg på marknaden, cirka 2500 producenter i spannet 1-10 ton, 1800 producenter i spannet 10-50 ton, cirka 1300 producenter mellan 50-500 ton och drygt 350 producenter har angett att de tillhandahållit mer än 500 ton förpackningar på marknaden 2021.
+
 - id: s34
   sida: "34"
   sammanhang: "Avsnitt 9.2.2, Konkurrenssituationen."

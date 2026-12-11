@@ -16,6 +16,16 @@
     3. FAKTURERING
     Alla företag betalar en årsavgift. Därtill kommer förpackningsavgifter baserade på redovisade kilo (kg). All fakturering sker i SEK. Lagstadgad mervärdesskatt tillkommer.
 
+- id: s10a
+  sida: "10"
+  sammanhang: "Avsnitt 2.4, När ska det redovisas?"
+  amnen: [arsavgift, sma-producenter]
+  text: |-
+    Kvartalsvis redovisning
+    Företag vars förpackningsavgifter understiger 120 000 kr/kalenderår redovisar kvartalsvis, månaden efter avslutat kvartal (dvs april, juli, oktober och januari), om inte annat avtalats.
+    Månadsvis redovisning
+    Företag vars förpackningsavgifter överstiger 120 000 kr/kalenderår redovisar månadsvis, efter månadsskiftet.
+
 - id: s11
   sida: "11"
   sammanhang: "Sista stycket i avsnitt 3.1, Fakturerings- och betalningsdatum."
@@ -56,3 +66,17 @@
   text: |-
     3.1 Licensen upplåts mot betalning.
     3.2 Licensavgiften för användning av Varumärket är 500 (femhundra) kronor per år (exklusive mervärdesskatt).
+
+- id: s14
+  sida: "14"
+  sammanhang: "Bilaga 5.2, Gröna Punkten-instruktionerna, § 1 Definitioner. Den svenska kolumnen."
+  amnen: [grona-punkten]
+  text: |-
+    1.1 ”Territoriet” innebär Sverige.
+
+- id: s16
+  sida: "16"
+  sammanhang: "Bilaga 5.2, Gröna Punkten-instruktionerna, § 2.6 om export. Den svenska kolumnen."
+  amnen: [grona-punkten]
+  text: |-
+    2.6 Licensen ger inte Producenten någon rätt att använda Varumärket på förpackningar till varor som inte är satta på den inhemska (svenska) marknaden

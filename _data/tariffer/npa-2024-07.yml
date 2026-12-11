@@ -1,0 +1,59 @@
+# NPA, 1 July to 31 December 2024: the second column of NPA's list decided
+# 4 March 2024 (version 20240312-09, Wayback 22 April 2024).
+# Transcribed from the table extracts of npa-forpackningsavgifter-20240312-09.
+# Schema: README, "Tariff files".
+#
+# The annual fee and the 3 000 kr minimum total are as on the fee page in
+# December 2023; the captures of July and December 2024 carry the same sentence.
+# The binding rule is taken from the current agreement (assumption: unchanged).
+org: npa
+namn: NPA 2024, juli–december
+giltig_fran: '2024-07-01'
+giltig_till: '2024-12-31'
+per_kg:
+  privat:
+    papper_forenlig: 5.7
+    papper_begransat_ej: 9.9
+    plast_forenlig: 11.8
+    plast_begransat: 15.0
+    plast_ej: 17.0
+    aluminium: 10.7
+    stal: 20.4
+    glas: 1.91
+    tra_engangs: 10.0
+    textil: 10.0
+    keramik: 10.0
+    ovrigt: 10.0
+  ej_privat:
+    papper_forenlig: 0.1
+    papper_begransat_ej: 2.8
+    plast_forenlig: 0.2
+    plast_begransat_ej: 12.9
+    aluminium: 0.8
+    stal: 0.8
+    glas: 1.91
+    tra_engangs: 2.5
+    tra_ateranvandning: 0.05
+    textil: 0.05
+    keramik: 0.05
+    ovrigt: 0.05
+saknas:
+  ej_privat: [plast_ateranvandning]
+source_id: npa-forpackningsavgifter-20240312-09
+utdrag:
+- s1
+- s2
+fasta_avgifter:
+- id: arsavgift
+  namn: Årsavgift
+  kr_per_ar: 2500
+  valfri: false
+  utdrag: npa-avgiftssidan-2023-12#s3
+minimiavgift:
+  kr: 500
+  period: ar
+  utdrag: npa-avgiftssidan-2023-12#s3
+bindning:
+  regel: kalenderaret_efter
+  uppsagningstid_manader: 6
+  utdrag: npa-anslutningsavtal#s2

@@ -1,0 +1,54 @@
+# Extracts from TMR, PRISLISTA FRÅN 1 JANUARI 2025 (pdf skapad 21 januari 2025, arkiverad i Wayback Machine 22 maj 2025).
+
+- id: s1
+  sida: "1"
+  sammanhang: "Inledningen till prislistan, före tabellen över avgifterna per kilo."
+  amnen: [minimiavgift, avgift-per-kg]
+  text: |-
+    TMR ska fakturera kunden förpackningsavgifter kvartalsvis i efterskott baserat på erhållen redovisning. Minsta debitering per kvartal är 1000 kr.
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Tabellen för privat bruk under rubriken ”PRISLISTA FRÅN 1 JANUARI 2025”."
+  amnen: [avgift-per-kg, differentiering]
+  text: |-
+    PRISLISTA FRÅN 1 JANUARI 2025
+  tabell:
+    - ["Privat bruk (hushållsförpackningar)", "kategori", "kr/kg"]
+    - ["Plast", "A", "11,50"]
+    - ["Plast", "B", "14,55"]
+    - ["Plast", "C", "16,55"]
+    - ["Papper", "A", "6,70"]
+    - ["Papper", "B", "9,75"]
+    - ["Aluminium", "", "10,50"]
+    - ["Stålplåt", "", "19,90"]
+    - ["Glas", "", "2,05"]
+    - ["Trä - Single use", "", "10"]
+    - ["Trä - System för återanvändning", "", "0,05"]
+    - ["Keramik", "", "14,50"]
+    - ["Textil", "", "14,50"]
+    - ["Övrigt", "", "14,50"]
+
+- id: s2
+  sida: "2"
+  sammanhang: "Tabellen för ej privat bruk på s. 2, med texten under den."
+  amnen: [avgift-per-kg, differentiering, avgiftsandringar]
+  text: |-
+    För tillkommande förpackningstyper debiterar TMR från tid till annan gällande prislista.
+    Förpackningsavgifterna baseras i stor utsträckning på de kommunala insamlingskostnaderna. Dessa fastställs kvartalsvis av Naturvårdsverket.
+  tabell:
+    - ["Ej privat bruk (verksamhetsföpackningar)", "kategori", "kr/kg"]
+    - ["Plast", "A", "0,20"]
+    - ["Plast", "B", "12,90"]
+    - ["Papper", "A", "0,10"]
+    - ["Papper", "B", "2,80"]
+    - ["Stålplåt", "", "0,80"]
+    - ["Aluminium", "", "0,80"]
+    - ["Plåtfat", "", "0,80"]
+    - ["Stålband/Tråd", "", "0,80"]
+    - ["Glas", "", "2,08"]
+    - ["Trä - Single use", "", "2,50"]
+    - ["Trä - System för återanvändning", "", "0,05"]
+    - ["Keramik", "", "0,05"]
+    - ["Textil", "", "0,05"]
+    - ["Övrigt", "", "0,05"]

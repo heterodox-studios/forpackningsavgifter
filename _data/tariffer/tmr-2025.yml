@@ -1,0 +1,54 @@
+# TMR 2025: PRISLISTA FRÅN 1 JANUARI 2025 (pdf created 21 January 2025,
+# Wayback 22 May 2025). Assumed to apply for the whole of 2025; no later 2025
+# list has been found.
+# Transcribed from the table extracts of tmr-prislista-2025 (s1b, s2).
+# Schema: README, "Tariff files".
+#
+# Not for private use, plåtfat and stålband are steel, at the same rate.
+# The binding rule is taken from the current contract template (assumption).
+org: tmr
+namn: TMR 2025
+giltig_fran: '2025-01-01'
+giltig_till: '2025-12-31'
+per_kg:
+  privat:
+    papper_forenlig: 6.7
+    papper_begransat_ej: 9.75
+    plast_forenlig: 11.5
+    plast_begransat: 14.55
+    plast_ej: 16.55
+    aluminium: 10.5
+    stal: 19.9
+    glas: 2.05
+    tra_engangs: 10.0
+    textil: 14.5
+    keramik: 14.5
+    ovrigt: 14.5
+  ej_privat:
+    papper_forenlig: 0.1
+    papper_begransat_ej: 2.8
+    plast_forenlig: 0.2
+    plast_begransat_ej: 12.9
+    aluminium: 0.8
+    stal: 0.8
+    glas: 2.08
+    tra_engangs: 2.5
+    tra_ateranvandning: 0.05
+    textil: 0.05
+    keramik: 0.05
+    ovrigt: 0.05
+saknas:
+  ej_privat: [plast_ateranvandning]
+source_id: tmr-prislista-2025
+utdrag:
+- s1b
+- s2
+fasta_avgifter: []
+minimiavgift:
+  kr: 1000
+  period: kvartal
+  utdrag: tmr-prislista-2025#s1
+bindning:
+  regel: tillsvidare
+  uppsagningstid_manader: 6
+  utdrag: tmr-avtalsmall#s4

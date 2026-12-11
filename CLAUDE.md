@@ -32,7 +32,7 @@ one. Anything else stays out, and when in doubt it stays out.
    page numbers and a neutral context line. No remote ever points at it.
 4. **Neutral.** Every page describes; none argues. No claims about the motive
    of Naturvårdsverket or of the organisations. Analysis, when there is any,
-   carries `kind: analys` and its banner, and lives under `/analys/`.
+   carries `kind: analys` and lives under `/analys/`. Since December 2026 the analysis carries no banner of its own: the reference is the part that marks itself, with `_includes/referens-banner.html`.
 5. **Never backdate.** `date` is the real publication date. The event date goes
    in `covers` and in `_data/tidslinje.yml`.
 6. **Names.** Content uses the short forms NPA, TMR and PiW. The glossary

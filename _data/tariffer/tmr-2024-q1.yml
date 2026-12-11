@@ -1,0 +1,59 @@
+# TMR, first quarter of 2024: the organisation's first price list, created
+# February 2024, three months after Naturvårdsverket's approval. TMR's price
+# guide in the application (bilaga 10B) has not been released.
+# Transcribed from the table extracts of tmr-prislista-2024 (s1b, s2).
+# Schema: README, "Tariff files".
+#
+# Assumption: the same rates applied in the second quarter. No list headed Q2
+# has been found; TMR's English list uploaded in April 2024 still carries the
+# Q1 rates, and the 2025 list gives 1 July 2024 as the date of the next change.
+#
+# Not for private use, TMR's plåtfat and stålband are steel, as in later lists.
+# The binding rule is taken from the current contract template (assumption:
+# unchanged since 2024).
+org: tmr
+namn: TMR 2024, januari–juni
+giltig_fran: '2024-01-01'
+giltig_till: '2024-06-30'
+per_kg:
+  privat:
+    papper_forenlig: 3.74
+    papper_begransat_ej: 5.18
+    plast_forenlig: 7.29
+    plast_begransat: 9.31
+    plast_ej: 10.56
+    aluminium: 5.76
+    stal: 10.94
+    glas: 2.0
+    tra_engangs: 10.0
+    textil: 14.5
+    keramik: 14.5
+    ovrigt: 14.5
+  ej_privat:
+    papper_forenlig: 0.05
+    papper_begransat_ej: 1.5
+    plast_forenlig: 0.05
+    plast_begransat_ej: 5.0
+    aluminium: 0.5
+    stal: 0.5
+    glas: 2.0
+    tra_engangs: 0.15
+    tra_ateranvandning: 0.05
+    textil: 0.05
+    keramik: 0.05
+    ovrigt: 0.05
+saknas:
+  ej_privat: [plast_ateranvandning]
+source_id: tmr-prislista-2024
+utdrag:
+- s1b
+- s2
+fasta_avgifter: []
+minimiavgift:
+  kr: 1000
+  period: kvartal
+  utdrag: tmr-prislista-2024#s1
+bindning:
+  regel: tillsvidare
+  uppsagningstid_manader: 6
+  utdrag: tmr-avtalsmall#s4

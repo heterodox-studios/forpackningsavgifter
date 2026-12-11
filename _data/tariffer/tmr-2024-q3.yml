@@ -1,0 +1,54 @@
+# TMR, 1 July to 31 December 2024: PRISLISTA Q3 2024 (pdf created March
+# 2024, Wayback 20 May 2024). TMR's 2025 list gives these as the rates from
+# 2024-07-01, so they are taken to hold until the end of 2024.
+# Transcribed from the table extracts of tmr-prislista-2024-q3 (s1b, s2).
+# Schema: README, "Tariff files".
+#
+# Not for private use, plåtfat and stålband are steel, at the same rate.
+# The binding rule is taken from the current contract template (assumption).
+org: tmr
+namn: TMR 2024, juli–december
+giltig_fran: '2024-07-01'
+giltig_till: '2024-12-31'
+per_kg:
+  privat:
+    papper_forenlig: 5.4
+    papper_begransat_ej: 9.55
+    plast_forenlig: 11.2
+    plast_begransat: 14.35
+    plast_ej: 16.35
+    aluminium: 10.3
+    stal: 19.55
+    glas: 1.91
+    tra_engangs: 10.0
+    textil: 14.5
+    keramik: 14.5
+    ovrigt: 14.5
+  ej_privat:
+    papper_forenlig: 0.1
+    papper_begransat_ej: 2.8
+    plast_forenlig: 0.2
+    plast_begransat_ej: 12.9
+    aluminium: 0.8
+    stal: 0.8
+    glas: 1.91
+    tra_engangs: 2.5
+    tra_ateranvandning: 0.05
+    textil: 0.05
+    keramik: 0.05
+    ovrigt: 0.05
+saknas:
+  ej_privat: [plast_ateranvandning]
+source_id: tmr-prislista-2024-q3
+utdrag:
+- s1b
+- s2
+fasta_avgifter: []
+minimiavgift:
+  kr: 1000
+  period: kvartal
+  utdrag: tmr-prislista-2024-q3#s1
+bindning:
+  regel: tillsvidare
+  uppsagningstid_manader: 6
+  utdrag: tmr-avtalsmall#s4

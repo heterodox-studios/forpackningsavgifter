@@ -1,0 +1,12 @@
+#!/bin/sh
+# Refuse to push draft branches. Drafts live on local draft/* branches and
+# reach main as one squashed commit; their history is never published.
+while read local_ref local_sha remote_ref remote_sha; do
+  case "$local_ref $remote_ref" in
+    *refs/heads/draft/*)
+      echo "pre-push: refusing to push a draft branch ($local_ref -> $remote_ref)." >&2
+      echo "Squash it into main first: git merge --squash draft/<name>" >&2
+      exit 1 ;;
+  esac
+done
+exit 0

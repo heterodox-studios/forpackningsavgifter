@@ -1,0 +1,54 @@
+# Extracts from Naturvårdsverket's report Sveriges återvinning av förpackningar 2024
+# (December 2025, statistics by SMED). Verbatim text, checked against the PDF's
+# text layer. A table row is one line, cells separated by spaces as the PDF sets them.
+# sida is the page number printed in the document.
+
+- id: s2
+  sida: "2"
+  sammanhang: "Avsnittet Nytt inom förpackningsstatistiken 2024: hur uppgifterna samlas in."
+  amnen: [marknaden]
+  text: |-
+    Naturvårdsverket har använt en ny datainsamlingsmetod där uppgifter om förpackningsmängder samlas in via Naturvårdsverkets e-tjänst för producentansvar. I e-tjänsten rapporterar producenter, i de flesta fall via en producentansvarsorganisation, mängden förpackningar de har släppt ut på marknaden, uppdelat i materialslag.
+
+- id: s3
+  sida: "3"
+  sammanhang: "Avsnittet Resultat: varför mängden satt på marknaden är underskattad."
+  amnen: [marknaden]
+  text: |-
+    Att materialåtervinningsgraden närmar sig 100 procent för glas och papper är en indikation på att mängden satt på marknaden är underskattad eftersom dessa förpackningsslag finns i restavfallet som går till förbränning (se tabell 4 och 5). En anledning till att mängden satt på marknaden är underskattad är så kallade friåkare, det vill säga producenter som medvetet eller omedvetet inte tar sitt producentansvar och därmed inte rapporterar mängden förpackningar de släpper ut på marknaden.
+
+- id: s4
+  sida: "4"
+  sammanhang: "Tabell 1, urval av rader. Kolumnerna är tillförd mängd (ton), insamlad mängd (ton), materialåtervinning (ton), reparation för återanvändning (ton), materialåtervinning (viktprocent) och materialåtervinningsmål 2029 (viktprocent). Plast och aluminium omfattar pantflaskor och pantburkar, som också redovisas på egna rader."
+  amnen: [marknaden]
+  text: |-
+    Tabell 1: Tillförd och insamlad mängd (ton) förpackningar på den svenska marknaden 2024 samt materialåtervinning (ton) och måluppfyllnad 2024 (viktprocent).
+    Glas 222 064 229 447 219 201 – 98 90
+    Plast 262 845 139 420 82 778 – 31* 50
+    (inkl PET–flaskor med pant)
+    PET–flaskor med pant 30 244 26 416 24 181 – 80* 90
+    Papper, papp, kartong 614 817 622 367 611 757 – 99 85
+    Järnbaserad metall (stål) 25 613 – 16 595 – 65* 70
+    Aluminium (inkl pantburkar) 39 309 – 30 458 – 77 50
+    Pantburkar av aluminium 30 854 26 882 26 819 – 87* 90
+    Trä 105 629 29 179 1 451 29 707 23 15
+    Totalt 1 270 277 1 121 699 962 239 29 707 76 65
+
+- id: s5
+  sida: "5"
+  sammanhang: "Avsnittet Uppräknad mängd: hur Naturvårdsverket uppskattar den mängd som faktiskt sattes på marknaden."
+  amnen: [marknaden]
+  text: |-
+    Genom att räkna baklänges från mängden förpackningsavfall som uppstår i det kommunala restavfallet, kan en uppräkning göras av tillförd mängd förpackningar. Denna analys baseras på resultatet från plockanalyser från kommunalt restavfall.
+    Hänsyn bör även tas till att även de uppräknade mängderna troligen är underskattade eftersom de inte inkluderar ej utsorterat förpackningsavfall från verksamheter.
+
+- id: s5b
+  sida: "5"
+  sammanhang: "Tabell 4, urval av rader. Kolumnerna är uppräknad tillförd mängd (ton), tillförd mängd enligt rapportering (ton), uppräknad materialåtervinningsgrad och materialåtervinningsgrad (viktprocent)."
+  amnen: [marknaden]
+  text: |-
+    Tabell 4: Uppräknad och ej uppräknad tillförd mängd (ton) förpackningar 2024 samt måluppfyllnad gällande materialåtervinning (viktprocent).
+    Glas 263 646 222 064 83 98
+    Plast 282 065 262 845 29 31
+    Papper, papp, kartong 742 210 614 817 82 99
+    Totalt 1 458 473 1 270 277 66 76

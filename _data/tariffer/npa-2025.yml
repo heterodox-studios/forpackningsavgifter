@@ -1,0 +1,58 @@
+# NPA 2025: the second column of NPA's list decided 26 August 2024 (version
+# 20240826 01, Wayback 19 September 2024). The PDF is page images only; the
+# extracts are transcribed from them.
+# Schema: README, "Tariff files".
+#
+# The fee page of April 2025 states the 2 500 kr annual fee but no longer the
+# 3 000 kr minimum total it carried through 2024, and the 2025 list states
+# none. No minimum is modelled: an absence on the page, not a source saying
+# there was none. NPA's 2026 list has one again (lägsta debitering).
+# Assumed to apply for the whole of 2025; no list changing it mid-year found.
+# The binding rule is taken from the current agreement (assumption: unchanged).
+org: npa
+namn: NPA 2025
+giltig_fran: '2025-01-01'
+giltig_till: '2025-12-31'
+per_kg:
+  privat:
+    papper_forenlig: 7.0
+    papper_begransat_ej: 10.0
+    plast_forenlig: 11.9
+    plast_begransat: 15.1
+    plast_ej: 17.1
+    aluminium: 10.9
+    stal: 20.7
+    glas: 2.08
+    tra_engangs: 10.0
+    textil: 10.0
+    keramik: 10.0
+    ovrigt: 10.0
+  ej_privat:
+    papper_forenlig: 0.1
+    papper_begransat_ej: 2.8
+    plast_forenlig: 0.2
+    plast_begransat_ej: 12.9
+    aluminium: 0.8
+    stal: 0.8
+    glas: 2.08
+    tra_engangs: 2.5
+    tra_ateranvandning: 0.05
+    textil: 0.05
+    keramik: 0.05
+    ovrigt: 0.05
+saknas:
+  ej_privat: [plast_ateranvandning]
+source_id: npa-forpackningsavgifter-20240826-01
+utdrag:
+- s1
+- s2
+fasta_avgifter:
+- id: arsavgift
+  namn: Årsavgift
+  kr_per_ar: 2500
+  valfri: false
+  utdrag: npa-avgiftssidan-2025-04#s1
+bindning:
+  regel: kalenderaret_efter
+  uppsagningstid_manader: 6
+  utdrag: npa-anslutningsavtal#s2

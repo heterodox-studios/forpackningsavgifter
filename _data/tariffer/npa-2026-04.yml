@@ -1,9 +1,12 @@
 # NPA 2026, från april. Generated from the table extracts of npa-forpackningsavgifter-20260608-01
 # and cross-checked against an independent transcription. Schema: README, "Tariff files".
+#
+# Open-ended: on 4 December 2026 NPA withdrew the rise announced for January
+# 2027 and kept 2026's fees "tills vidare" (npa-nyhet-avgifter-2027-oforandrade,
+# andra-stycket). The 2027 column of the June 2026 list no longer applies.
 org: npa
-namn: NPA 2026, från april
+namn: NPA från april 2026 (gäller även 2027)
 giltig_fran: '2026-04-01'
-giltig_till: '2026-12-31'
 per_kg:
   privat:
     papper_forenlig: 6.67

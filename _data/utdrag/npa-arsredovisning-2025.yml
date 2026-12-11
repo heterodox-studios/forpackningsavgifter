@@ -1,3 +1,10 @@
+- id: s2
+  sida: "2 (14)"
+  sammanhang: "Förvaltningsberättelsen, väsentliga händelser under räkenskapsåret, punkt 1."
+  amnen: [avgiftssattning]
+  text: |-
+    1. Återföring av förpackningsavgifter till producenter: Under 2025 återfördes cirka 850 MSEK som en kreditering av förpackningsavgifter kopplat till ett överskott jämfört med kalkyl. Främsta orsaken till överskottet är utbyggnaden av fastighetsnära insamling skett långsammare än prognostiserat.
+  anmarkning: "Kopian är skannad och saknar textlager. Texten är läst ur sidbilden och kontrollerad mot den."
 - id: s4
   sida: "4 (14)"
   sammanhang: "Resultaträkningen, rörelsens intäkter. Den första kolumnen avser 2025-01-01–2025-12-31, den andra 2024-01-01–2024-12-31."
@@ -8,3 +15,15 @@
     - ["", "2025-01-01 -2025-12-31", "2024-01-01 -2024-12-31"]
     - [Nettoomsättning, "3 328 351 287", "3 409 177 401"]
   anmarkning: "Kopian är skannad och saknar textlager. Raden är läst ur sidbilden och kontrollerad mot den."
+- id: s4b
+  sida: "4 (14)"
+  sammanhang: "Resultaträkningen, rörelsens kostnader. Den första kolumnen avser 2025-01-01–2025-12-31, den andra 2024-01-01–2024-12-31."
+  amnen: [avgiftssattning]
+  text: |-
+    Rörelsens kostnader
+  tabell:
+    - ["", "Not", "2025-01-01 -2025-12-31", "2024-01-01 -2024-12-31"]
+    - [Operationella kostnader, "", "-3 224 346 292", "-2 962 731 317"]
+    - [Övriga externa kostnader, "2", "-46 782 906", "-42 867 293"]
+    - [Personalkostnader, "3", "-55 963 394", "-50 798 761"]
+  anmarkning: "Kopian är skannad och saknar textlager. Raderna är lästa ur sidbilden och kontrollerade mot den. Raderna för avskrivningar och övriga rörelsekostnader är utelämnade."

@@ -8,3 +8,17 @@
     - ["", "2025-01-01 2025-12-31", "2024-01-01 2024-12-31"]
     - [Nettoomsättning, "631 909 411", "375 136 893"]
   anmarkning: "Kopian är skannad och saknar textlager. Raden är läst ur sidbilden och kontrollerad mot den."
+- id: s4b
+  sida: "4(11)"
+  sammanhang: "Resultaträkningen, rörelsekostnader och rörelseresultat. Den första kolumnen avser 2025-01-01–2025-12-31, den andra 2024-01-01–2024-12-31."
+  amnen: [avgiftssattning]
+  text: |-
+    Rörelsekostnader
+  tabell:
+    - ["", "Not", "2025-01-01 2025-12-31", "2024-01-01 2024-12-31"]
+    - [Handelsvaror, "", "-553 583 383", "-364 384 395"]
+    - [Övriga externa kostnader, "3, 4", "-65 009 143", "-6 475 025"]
+    - [Personalkostnader, "5", "-3 588 566", "-3 280 910"]
+    - [Summa rörelsekostnader, "", "-622 181 092", "-374 140 330"]
+    - [Rörelseresultat, "", "9 775 033", "1 022 976"]
+  anmarkning: "Kopian är skannad och saknar textlager. Raderna är lästa ur sidbilden och kontrollerade mot den."

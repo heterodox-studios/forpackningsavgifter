@@ -273,6 +273,18 @@ it can be had.
 - **Terms** Författningstext, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 
+## Sveriges återvinning av förpackningar 2024
+
+- **id** `nv-forpackningsstatistik-2024`
+- **Publisher** Naturvårdsverket
+- **Date** 2025-12-03
+- **URL** <https://www.naturvardsverket.se/4adcca/globalassets/data-och-statistik/avfall/sveriges-atervinning-av-forpackningar-2024.pdf>
+- **Retrieved** 2026-12-10
+- **SHA-256** `eb85f966b12d669affe70a4cb04f27e3f024531c6d8f4df0487f82d6be08a8a2`
+- **Archived** <https://web.archive.org/web/20261017005927/https://www.naturvardsverket.se/4adcca/globalassets/data-och-statistik/avfall/sveriges-atervinning-av-forpackningar-2024.pdf>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras.
+- **Status** public
+
 ## Konsekvensutredning gällande föreskrifter om bestämmande av förpackningsavgifter med hänsyn till materialåtervinningsbarhet
 
 - **id** `nv-konsekvensutredning-nfs-2022-11`
@@ -475,6 +487,30 @@ it can be had.
 - **Retrieved** 2026-12-04
 - **Archived** <https://web.archive.org/web/20261127035330/https://www.pro-e.org/the-green-dot-trademark>
 - **Terms** © PRO Europe. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## PRO Europe Participation Costs Overview 2026
+
+- **id** `pro-europe-participation-costs-2026`
+- **Publisher** PRO Europe
+- **Date** 2026-02-01
+- **URL** <https://www.pro-e.org/files/PRO-Europe-Participation-Costs-Overview-2026.pdf>
+- **Retrieved** 2026-12-10
+- **SHA-256** `193177d0fb1672e6573369d702c111b8e850a6e7bf8304777f0618e30ace9bf7`
+- **Archived** <https://web.archive.org/web/20261210080021/https://www.pro-e.org/files/PRO-Europe-Participation-Costs-Overview-2026.pdf>
+- **Terms** © PRO Europe. Uppgifterna är lämnade av respektive organisation. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## PRO Europe Participation Costs Overview 2021
+
+- **id** `pro-europe-participation-costs-2021`
+- **Publisher** PRO Europe
+- **Date** 2021-10-01
+- **URL** <https://www.pro-e.org/files/PRO-Europe-Participation-Costs-Overview-2021.pdf>
+- **Retrieved** 2026-12-10
+- **SHA-256** `951cc92a745cc4cb4f6b3db123fecc5f9bbc42a0cbd2ad36c0e2d533425034f6`
+- **Archived** <https://web.archive.org/web/20261210080043/https://www.pro-e.org/files/PRO-Europe-Participation-Costs-Overview-2021.pdf>
+- **Terms** © PRO Europe. Uppgifterna är lämnade av respektive organisation. Citeras och arkiveras, sprids inte vidare.
 - **Status** public
 
 ## Frequently asked questions
@@ -1226,6 +1262,18 @@ it can be had.
 - **SHA-256** `518159f8810526efa2d105899254fcded1932008afaa5faa83b6142ecb855155`
 - **Terms** Allmän handling, bilaga till svaret den 2 december 2026.
 - **Status** filed in NV-26-113396
+
+## Riksdagens protokoll 2021/22:132, torsdagen den 16 juni 2022
+
+- **id** `prot-2021-22-132`
+- **Publisher** Sveriges riksdag
+- **Date** 2022-06-16
+- **URL** <https://data.riksdagen.se/dokument/H909132.html>
+- **Retrieved** 2026-12-10
+- **SHA-256** `4ea5eff4f4d4a635ee1ef8d7631e22542079061530308b533c66e084301cc8e9`
+- **Archived** <https://web.archive.org/web/20261210085616/https://data.riksdagen.se/dokument/H909132.html>
+- **Terms** Riksdagens protokoll, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Debatten om bet. 2021/22:MJU26 Ordning och reda på avfallet är anförandena 47–56.
+- **Status** public
 
 ## En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (M2021/02118), publicerad på regeringen.se
 
@@ -2564,6 +2612,53 @@ it can be had.
 - **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
 - **Status** public
 
+## Producenter anslutna till Näringslivets Producentansvar, 2026-06-18
+
+- **id** `npa-anslutna-producenter-2026-06-18`
+- **Publisher** NPA
+- **Date** 2026-06-18
+- **URL** <https://admin.npa.se/wp-content/uploads/2026/06/Producenter-NPA-tom-2026-06-18.pdf>
+- **Retrieved** 2026-06-18
+- **SHA-256** `d9d92f499bcaa62074cf1f73ecd5ce13df7ef7a988c7b80f05818efa25bfc5ee`
+- **Archived** <https://web.archive.org/web/20260711075426/https://admin.npa.se/wp-content/uploads/2026/06/Producenter-NPA-tom-2026-06-18.pdf>
+- **Terms** © NPA. Förteckningen publiceras enligt 5 kap. 11 § förordningen (2022:1274). Citeras och arkiveras, sprids inte vidare. Den arkiverade versionen har samma kontrollsumma som vår kopia.
+- **Status** public
+
+## Producenter anslutna till Näringslivets Producentansvar, 2026-01-12
+
+- **id** `npa-anslutna-producenter-2026-01-12`
+- **Publisher** NPA
+- **Date** 2026-01-12
+- **URL** <https://admin.npa.se/wp-content/uploads/2026/01/Producenter-som-anlitat-NPA-tom-2026-01-12.pdf>
+- **Retrieved** 2026-08-24
+- **SHA-256** `323728fe85671b94ef67cf0fd97ed12aa816a85d018838233c13c3754b977c87`
+- **Archived** <https://web.archive.org/web/20260119182843/https://admin.npa.se/wp-content/uploads/2026/01/Producenter-som-anlitat-NPA-tom-2026-01-12.pdf>
+- **Terms** © NPA. Förteckningen publiceras enligt 5 kap. 11 § förordningen (2022:1274). Citeras och arkiveras, sprids inte vidare. Den arkiverade versionen har samma kontrollsumma som vår kopia.
+- **Status** public
+
+## Producenter anslutna till TMR, 2026-01-12
+
+- **id** `tmr-anslutna-producenter-2026-01-12`
+- **Publisher** TMR
+- **Date** 2026-01-12
+- **URL** <https://tmr.se/wp-content/uploads/2026/01/TMR_producenter_anslutna_20260112.pdf>
+- **Retrieved** 2026-11-18
+- **SHA-256** `f63ec844331a482e6d4ef7cba3f3116ff09fee2fccf1becea3c4179b978fec4a`
+- **Archived** <https://web.archive.org/web/20260131090110/https://tmr.se/wp-content/uploads/2026/01/TMR_producenter_anslutna_20260112.pdf>
+- **Terms** © TMR. Förteckningen publiceras enligt 5 kap. 11 § förordningen (2022:1274). Citeras och arkiveras, sprids inte vidare. Filen svarar inte längre på sin adress. Vår kopia kommer från Internet Archive och har samma kontrollsumma som den arkiverade versionen.
+- **Status** public
+
+## Producenter anslutna till TMR, 2026-06-18
+
+- **id** `tmr-anslutna-producenter-2026-06-18`
+- **Publisher** TMR
+- **Date** 2026-06-18
+- **URL** <https://tmr.se/wp-content/uploads/2026/06/TMR_producenter_anslutna_20260618.pdf>
+- **Retrieved** 2026-06-19
+- **SHA-256** `32e495deed4cad39c773ab39bc76f51246d01e1b6b2b411fae327cd3d2a48241`
+- **Terms** © TMR. Förteckningen publiceras enligt 5 kap. 11 § förordningen (2022:1274). Citeras och arkiveras, sprids inte vidare. Filen svarar inte längre på sin adress (december 2026) och finns inte i Internet Archive; kontrollsumman visar om en annan kopia är densamma.
+- **Status** public
+
 ## Märk dina förpackningar (sida på npa.se)
 
 - **id** `npa-mark-dina-forpackningar`
@@ -2763,4 +2858,326 @@ it can be had.
 - **SHA-256** `a6d6a77610b7ff077c04b5eca376cf388880e5a9144841fe087847b2b2e500e6`
 - **Terms** E-post från NPA. Citeras, sprids inte vidare.
 - **Status** not published here: Utskriften publiceras inte på den här webbplatsen. Heterodox AB visar den på begäran. Kontrollsumman ovan visar om en kopia är densamma.
+
+## Delredovisning 3 inom Uppdrag om producentansvaret förpackningar
+
+- **id** `nv-06915-22-delredovisning-3`
+- **Publisher** Naturvårdsverket
+- **Date** 2024-03-28
+- **URL** <https://www.regeringen.se/contentassets/228075f386ac4ec98447e11073f1497e/naturvardsverkets-delredovisning-3-av-regeringsuppdraget-uppdrag-om-producentansvaret-forpackningar.pdf>
+- **Retrieved** 2026-12-09
+- **SHA-256** `ccfe424148bc55b1daa2c77af1a41b60ad14913d8b5441ebca9d77fa7beed8ba`
+- **Archived** <https://web.archive.org/web/20250325220525/https://www.regeringen.se/contentassets/228075f386ac4ec98447e11073f1497e/naturvardsverkets-delredovisning-3-av-regeringsuppdraget-uppdrag-om-producentansvaret-forpackningar.pdf>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets ärende NV-06915-22, redovisning av regeringsuppdraget M2022/01451. Remitterad av Klimat- och näringslivsdepartementet i ärende KN2024/00797; filen är den som regeringen.se publicerar.
+- **Status** public
+
+## Förpackningsavgifter beslutade i NPA 20240304 09
+
+- **id** `npa-forpackningsavgifter-20240312-09`
+- **Publisher** NPA
+- **Date** Odaterad (pdf-filen skapad 12 mars 2024, filnamnet anger version 20240312-09)
+- **URL** <https://admin.npa.se/wp-content/uploads/2024/03/Forpackningsavgifter-version-20240312-09.pdf>
+- **Retrieved** 2026-12-10
+- **SHA-256** `ec0b79bc680636d3af54b413811e912395abc3d8897365346ed044d11408c87d`
+- **Archived** <https://web.archive.org/web/20240422232927/https://admin.npa.se/wp-content/uploads/2024/03/Forpackningsavgifter-version-20240312-09.pdf>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare. Avgifterna gällande från 1 januari och 1 juli 2024. Hämtad från Wayback Machine, som arkiverade den den 22 april 2024.
+- **Status** public
+
+## Förpackningsavgifter, version 20240826 01
+
+- **id** `npa-forpackningsavgifter-20240826-01`
+- **Publisher** NPA
+- **Date** 2024-08-26
+- **URL** <https://admin.npa.se/wp-content/uploads/2024/08/Forpackningsavgifter-2025-version-20240826-01-SV.pdf>
+- **Retrieved** 2026-12-10
+- **SHA-256** `221983f3109b18774e288b96d3f6a0a4b4bd49a8699a0ae57f1e04c690e16541`
+- **Archived** <https://web.archive.org/web/20240919004428/https://admin.npa.se/wp-content/uploads/2024/08/Forpackningsavgifter-2025-version-20240826-01-SV.pdf>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare. Avgifterna gällande från 1 juli 2024 och 1 januari 2025, beslutade 26 augusti 2024. Texten i pdf-filen är bilder; utdragen är avskrivna efter sidbilden. Hämtad från Wayback Machine, som arkiverade den den 19 september 2024.
+- **Status** public
+
+## Förpackningsavgifter (avgiftssidan på npa.se, april 2025)
+
+- **id** `npa-avgiftssidan-2025-04`
+- **Publisher** NPA
+- **Date** 2025-04-17
+- **URL** <https://npa.se/producentansvaret/forpackningsavgifter>
+- **Retrieved** 2026-12-10
+- **SHA-256** `95a4ffd49c036210e84ad06241b0b158dd79738689f1847c6d900844a2215912`
+- **Archived** <https://web.archive.org/web/20250417235620/https://npa.se/producentansvaret/forpackningsavgifter>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare. Sidan som Wayback Machine arkiverade den 17 april 2025; den nuvarande sidan på samma adress återges separat.
+- **Status** public
+
+## PRISLISTA Q3 2024
+
+- **id** `tmr-prislista-2024-q3`
+- **Publisher** TMR
+- **Date** Odaterad (pdf-filen skapad 27 mars 2024)
+- **URL** <https://tmr.se/wp-content/uploads/2024/04/PRISLISTA_Q3_2024_SV.pdf>
+- **Retrieved** 2026-12-10
+- **SHA-256** `05875a1121cfde6dd2fbafa5c430c576c4c542dbae8567be3f3f5d4575dc1f2a`
+- **Archived** <https://web.archive.org/web/20240520060017/https://tmr.se/wp-content/uploads/2024/04/PRISLISTA_Q3_2024_SV.pdf>
+- **Terms** © TMR. Citeras och arkiveras, sprids inte vidare. Hämtad från Wayback Machine, som arkiverade den den 20 maj 2024.
+- **Status** public
+
+## Prislista från 1 januari 2025
+
+- **id** `tmr-prislista-2025`
+- **Publisher** TMR
+- **Date** Odaterad (pdf-filen skapad 21 januari 2025)
+- **URL** <https://tmr.se/wp-content/uploads/2025/01/PRISLISTA_information_2025_SV.pdf>
+- **Retrieved** 2026-12-10
+- **SHA-256** `a713435a7d74acda24aebbc5926fd0d213c3fb20d751829f484842c688b4dafe`
+- **Archived** <https://web.archive.org/web/20250522123840/https://tmr.se/wp-content/uploads/2025/01/PRISLISTA_information_2025_SV.pdf>
+- **Terms** © TMR. Citeras och arkiveras, sprids inte vidare. Hämtad från Wayback Machine, som arkiverade den den 22 maj 2025.
+- **Status** public
+
+## PRISLISTA Q1 2024
+
+- **id** `tmr-prislista-2024`
+- **Publisher** TMR
+- **Date** Odaterad (pdf-filen skapad 10 februari 2024)
+- **URL** <https://tmr.se/wp-content/uploads/2024/02/PRISLISTA_2024_SV.pdf>
+- **Retrieved** 2026-12-09
+- **SHA-256** `11b1f1db6995697b1a2f71aeb514853312eae27148d20b3451cc2ea8dbcdd2f2`
+- **Archived** <https://web.archive.org/web/20240229062121/https://tmr.se/wp-content/uploads/2024/02/PRISLISTA_2024_SV.pdf>
+- **Terms** © TMR. Citeras och arkiveras, sprids inte vidare. TMR:s prislista för det första verksamhetsåret. Den 9 december 2026 gav adressen inget svar (404); filen är hämtad från Wayback Machine, som arkiverade den den 29 februari 2024.
+- **Status** public
+
+## Bilaga 3 Pant och avgifter (version 2026-01-01)
+
+- **id** `returpack-pant-och-avgifter-2026`
+- **Publisher** Returpack Svenska AB
+- **Date** Version 2026-01-01 (pdf-filen skapad 18 december 2025)
+- **URL** <https://www.pantamera.nu/globalassets/documents/returpack_pant_och_avgifter_2026.pdf>
+- **Retrieved** 2026-12-09
+- **SHA-256** `5229d4eaa798301b4cdaee413e3bdb277670587f301b02de3dc84e1257c92f88`
+- **Archived** <https://web.archive.org/web/20261022190457/https://www.pantamera.nu/globalassets/documents/returpack_pant_och_avgifter_2026.pdf>
+- **Terms** © Returpack Svenska AB. Citeras och arkiveras, sprids inte vidare. Bilaga till Returpacks avtal med anslutna producenter, publicerad på pantamera.nu.
+- **Status** public
+
+## Remissvar över promemorian En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (TMR)
+
+- **id** `tmr-remissvar-m2021-02118`
+- **Publisher** TMR
+- **Date** 2022-02-07
+- **URL** <https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/tailor-made-responsibility-tmr-ab.pdf>
+- **Retrieved** 2026-12-09
+- **SHA-256** `9a4526d3f86c9d4c3af9a7dff617019997f2e4ce23ac6a608bc7074eba238590`
+- **Archived** <https://web.archive.org/web/20240917104930/https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/tailor-made-responsibility-tmr-ab.pdf>
+- **Terms** © TMR. Remissvar i Miljödepartementets ärende M2021/02118, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Remissvar på promemorian Mer fastighetsnära insamling av förpackningsavfall och returpapper (TMR)
+
+- **id** `tmr-remissvar-m2018-00852`
+- **Publisher** TMR
+- **Date** 2018-05-28
+- **URL** <https://www.regeringen.se/contentassets/478afa8c58ca4f85a6c84dc9dc0ba8b6/tmresponsibility-ab.pdf>
+- **Retrieved** 2026-12-09
+- **SHA-256** `4aec61f0fe908a2cad6184dac2d455f29fc4f8d2ffaba1a2f4516fb1efb76eab`
+- **Archived** <https://web.archive.org/web/20250909191810/https://www.regeringen.se/contentassets/478afa8c58ca4f85a6c84dc9dc0ba8b6/tmresponsibility-ab.pdf>
+- **Terms** © TMR. Remissvar i Miljö- och energidepartementets ärende M2018/00852/R, publicerat på regeringen.se. Filen är bildskannad; den är läst med teckentolkning. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Remissvar: Så kan svensk anpassning till PPWR förbättra återvinningen (nyhet på npa.se)
+
+- **id** `npa-nyhet-remissvar-ppwr-2026-04`
+- **Publisher** NPA
+- **Date** 2026-04-02
+- **URL** <https://npa.se/om-oss/nyheter/aktuellt/remissvar-sa-kan-svensk-anpassning-till-ppwr-forbattra-atervinningen>
+- **Retrieved** 2026-12-09
+- **Archived** <https://web.archive.org/web/20260417154010/https://npa.se/om-oss/nyheter/aktuellt/remissvar-sa-kan-svensk-anpassning-till-ppwr-forbattra-atervinningen>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare. Nyheten sammanfattar NPA:s remissvar i ärende KN2025/02333.
+- **Status** public
+
+## Remissvar: modell för miljösanktionsavgifter kan användas för avgifter mot friåkning (nyhet på npa.se)
+
+- **id** `npa-nyhet-remissvar-kn2026-01561`
+- **Publisher** NPA
+- **Date** 2026-11-11
+- **URL** <https://npa.se/om-oss/nyheter/remissvar/remissvar-modell-for-miljosanktionsavgifter-kan-anvandas-for-avgifter-mot-friakning>
+- **Retrieved** 2026-12-09
+- **Archived** <https://web.archive.org/web/20261209145634/https://npa.se/om-oss/nyheter/remissvar/remissvar-modell-for-miljosanktionsavgifter-kan-anvandas-for-avgifter-mot-friakning>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare. Nyheten sammanfattar NPA:s remissvar i ärende KN2026/01561.
+- **Status** public
+
+## Remissvar från Näringslivets Producentansvar om förslag på ändringar i förordningen (2021:1002) om nedskräpningsavgifter
+
+- **id** `kn2026-01451-remissvar-npa`
+- **Publisher** NPA
+- **Date** 2026-09-29
+- **URL** <https://admin.npa.se/wp-content/uploads/2026/10/Naringslivets-Producentansvar-NPA-remissvar-nedskrapningsavgifter-KN2026_01451-2026-09-29.pdf>
+- **Retrieved** 2026-12-09
+- **SHA-256** `9f47255acbbfdb3c40b92be29ebc824fdcbf5ce964eb26bdf28e7cba72f6539f`
+- **Archived** <https://web.archive.org/web/20261209145702/https://admin.npa.se/wp-content/uploads/2026/10/Naringslivets-Producentansvar-NPA-remissvar-nedskrapningsavgifter-KN2026_01451-2026-09-29.pdf>
+- **Terms** © NPA. Remissvar i Klimat- och näringslivsdepartementets ärende KN2026/01451, publicerat på npa.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Yttrande över promemorian En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (Jordbruksverket)
+
+- **id** `jordbruksverket-remissvar-m2021-02118`
+- **Publisher** Statens jordbruksverk
+- **Date** 2022-02-03
+- **URL** <https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/statens-jordbruksverk.pdf>
+- **Retrieved** 2026-12-09
+- **SHA-256** `ae074ce88304d0190643d8277f367a06f01289d940cc2e8c7b01a111b669345a`
+- **Terms** © Statens jordbruksverk. Citeras och arkiveras. Jordbruksverkets diarienummer 4.1.17-19007/2021; remissvar i Miljödepartementets ärende M2021/02118, publicerat på remissens sida på regeringen.se. Wayback Machine vägrade arkivera filen den 9 december 2026; en kopia finns i vårt arkiv.
+- **Status** public
+
+## Remiss av promemorian En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (remissida på regeringen.se)
+
+- **id** `m2021-02118-remiss`
+- **Publisher** Regeringskansliet, Miljödepartementet
+- **Date** Remissen skickades ut i november 2021
+- **URL** <https://www.regeringen.se/remisser/2021/11/remiss-av-promemorian-en-forbattrad-forpackningsinsamling/>
+- **Retrieved** 2026-12-09
+- **Archived** <https://web.archive.org/web/20260718182924/https://www.regeringen.se/remisser/2021/11/remiss-av-promemorian-en-forbattrad-forpackningsinsamling/>
+- **Terms** Regeringskansliets remissida med promemorian, remisslistan och de inkomna remissvaren. Fri att återge (1 kap. 9 § upphovsrättslagen 1960:729).
+- **Status** public
+
+## Förslag till Europaparlamentets och rådets förordning om tillfälligt upphävande av tillämpningen av reglerna om utseende av ett behörigt ombud för utökat producentansvar för batterier och förbrukade batterier samt förpackningar och förpackningsavfall, KOM(2025) 982
+
+- **id** `kom-2025-982`
+- **Publisher** Europeiska kommissionen
+- **Date** 2025-12-10
+- **URL** <https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:52025PC0982>
+- **Retrieved** 2026-12-10
+- **Archived** <https://web.archive.org/web/20261210054925/https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:52025PC0982>
+- **Terms** © Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Förfarande 2025/0395(COD), en del av det åttonde omnibuspaketet om miljölagstiftning.
+- **Status** public
+
+## Europaparlamentets ändringar antagna den 20 oktober 2026 av förslaget till förordning om tillfälligt upphävande av tillämpningen av reglerna om utseende av ett behörigt ombud för utökat producentansvar
+
+- **id** `ep-ta-10-2026-0345`
+- **Publisher** Europaparlamentet
+- **Date** 2026-10-20
+- **URL** <https://www.europarl.europa.eu/doceo/document/TA-10-2026-0345_SV.html>
+- **Retrieved** 2026-12-10
+- **SHA-256** `a9a483c7e2860f30fef90f897baa434f085c62ab41d9e2d9ed06fbc4df2a5f20`
+- **Terms** © Europeiska unionen. Vidareutnyttjande tillåtet med angivande av källan. Ärendet återförvisades till utskottet för interinstitutionella förhandlingar. Wayback Machine fick bara en robotkontroll den 10 december 2026.
+- **Status** public
+
+## Proposal for a Regulation … suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility … – Letter to the Chair of the European Parliament Committee for Environment, Climate and Food Safety (rådets dokument 16750/26)
+
+- **id** `radet-st-16750-2026`
+- **Publisher** Europeiska unionens råd
+- **Date** 2026-12-02
+- **URL** <https://data.consilium.europa.eu/doc/document/ST-16750-2026-INIT/en/pdf>
+- **Retrieved** 2026-12-10
+- **SHA-256** `5fd6b7bb1dd2830fd9b878e1baf7a8a2385b18c4d79f3b13e04203e294475f79`
+- **Archived** <https://web.archive.org/web/20261210085425/https://data.consilium.europa.eu/doc/document/ST-16750-2026-INIT/en/pdf>
+- **Terms** © Europeiska unionen. Den slutliga kompromisstexten efter den preliminära överenskommelsen mellan rådet och parlamentet, godkänd av Coreper den 2 december 2026. Ännu inte formellt antagen. Bara på engelska i rådets register den 10 december 2026.
+- **Status** public
+
+## Proposal for a Regulation … suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility … – Mandate for the negotiations with the European Parliament (rådets dokument 14765/26)
+
+- **id** `radet-st-14765-2026`
+- **Publisher** Europeiska unionens råd
+- **Date** 2026-10-21
+- **URL** <https://data.consilium.europa.eu/doc/document/ST-14765-2026-INIT/en/pdf>
+- **Retrieved** 2026-12-10
+- **SHA-256** `24897675b3730e8a578a09d39132f1c8e93707487bba8bb63f6396b1a9ea781f`
+- **Archived** <https://web.archive.org/web/20261210055538/https://data.consilium.europa.eu/doc/document/ST-14765-2026-INIT/en/pdf>
+- **Terms** © Europeiska unionen. Rådets förhandlingsmandat, bara på engelska i rådets register den 10 december 2026.
+- **Status** public
+
+## Procedure file 2025/0395(COD), Legislative Observatory
+
+- **id** `oeil-2025-0395`
+- **Publisher** Europaparlamentet
+- **Date** Löpande uppdaterad; hämtad som pdf den 10 december 2026
+- **URL** <https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)>
+- **Retrieved** 2026-12-10
+- **SHA-256** `e7337cb0863a6a30c5991ed67f89f2de5a06bd9500d9a9554068957d4eb963cb`
+- **Terms** © Europeiska unionen. Parlamentets ärendeblad, som skriver över sig självt. Utdragen återger pdf-utskriften från den 10 december 2026; Wayback Machine fick inte med innehållet.
+- **Status** public
+
+## Miljökravet som får baddräktsdesigner att ge upp
+
+- **id** `aftonbladet-baddraktsdesigner-2026-08-12`
+- **Publisher** Aftonbladet
+- **Date** 2026-08-12
+- **URL** <https://www.aftonbladet.se/nyheter/a/43xbpR/miljokravet-som-far-baddraktsdesigner-att-ge-upp>
+- **Retrieved** 2026-12-10
+- **Archived** <https://web.archive.org/web/20260815091201/https://www.aftonbladet.se/nyheter/a/43xbpR/miljokravet-som-far-baddraktsdesigner-att-ge-upp>
+- **Terms** © Aftonbladet. Citeras, sprids inte vidare.
+- **Status** public
+
+## Domstolens dom (stora avdelningen) den 16 december 2008, mål C-127/07, Arcelor Atlantique et Lorraine m.fl., ECLI:EU:C:2008:728
+
+- **id** `eu-domstolen-c-127-07`
+- **Publisher** Europeiska unionens domstol
+- **Date** 2008-12-16
+- **URL** <https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:62007CJ0127>
+- **Retrieved** 2026-12-11
+- **Archived** <https://web.archive.org/web/20230808054959/https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:62007CJ0127>
+- **Terms** © Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Gäller handel med utsläppsrätter och likabehandlingsprincipen.
+- **Status** public
+
+## Rådets direktiv 2000/78/EG om inrättande av en allmän ram för likabehandling i arbetslivet
+
+- **id** `direktiv-2000-78`
+- **Publisher** Europeiska unionen
+- **Date** 2000-11-27
+- **URL** <https://eur-lex.europa.eu/legal-content/sv/TXT/?uri=CELEX%3A32000L0078>
+- **Retrieved** 2026-12-11
+- **Archived** <https://web.archive.org/web/20261001143021/https://eur-lex.europa.eu/legal-content/sv/TXT/?uri=CELEX%3A32000L0078>
+- **Terms** © Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU.
+- **Status** public
+
+## Europaparlamentets och rådets direktiv 1999/62/EG om avgifter för användning av vissa infrastrukturer (konsoliderad)
+
+- **id** `eurovinjettdirektivet-1999-62`
+- **Publisher** Europeiska unionen
+- **Date** 1999-06-17
+- **URL** <https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:01999L0062-20220324>
+- **Retrieved** 2026-12-11
+- **Archived** <https://web.archive.org/web/20221229122311/https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:01999L0062-20220324>
+- **Terms** © Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Eurovinjettdirektivet.
+- **Status** public
+
+## Meddelande från kommissionen om nationella vägavgifter för lätta motordrivna privatfordon, KOM(2012) 199
+
+- **id** `kom-2012-199`
+- **Publisher** Europeiska kommissionen
+- **Date** 2012-05-14
+- **URL** <https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:52012DC0199>
+- **Retrieved** 2026-12-11
+- **Archived** <https://web.archive.org/web/20190620130529/https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:52012DC0199>
+- **Terms** © Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU.
+- **Status** public
+
+## Study to support preparation of the Commission's guidance for extended producer responsibility schemes: Recommendations for guidance
+
+- **id** `eunomia-2020-epr-guidance`
+- **Publisher** Eunomia Research & Consulting m.fl., på uppdrag av Europeiska kommissionen
+- **Date** 2020-04-27
+- **URL** <https://apambiente.pt/sites/default/files/2021-06/DG-Env-EPR-Guidance-Recommendations-for-Guidance.pdf>
+- **Retrieved** 2026-12-11
+- **SHA-256** `620999892ccb670c83026b8f4081b52562cc000358c68e1c924570becafd7ead`
+- **Archived** <https://web.archive.org/web/20250512081856/https://apambiente.pt/sites/default/files/2021-06/DG-Env-EPR-Guidance-Recommendations-for-Guidance.pdf>
+- **Terms** En konsultrapport till kommissionen, inte kommissionens vägledning. Citeras. Kopian ligger hos den portugisiska miljömyndigheten.
+- **Status** public
+
+## RÅ 1995 ref. 62, Regeringsrättens dom den 30 oktober 1995 om minimiavgift i Kristianstads sophämtningstaxa
+
+- **id** `ra-1995-ref-62`
+- **Publisher** Regeringsrätten (referat återgivet av lagen.nu)
+- **Date** 1995-10-30
+- **URL** <https://lagen.nu/dom/ra/1995:62>
+- **Retrieved** 2026-12-11
+- **Archived** <https://web.archive.org/web/20230426122154/https://lagen.nu/dom/ra/1995:62>
+- **Terms** Domstolsavgörande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Texten är lagen.nus återgivning av referatet.
+- **Status** public
+
+## MÖD 2009:16, Miljööverdomstolens dom om fast årlig tillsynsavgift för bostadsbolag
+
+- **id** `mod-2009-16`
+- **Publisher** Miljööverdomstolen (referat återgivet av lagen.nu)
+- **Date** 2009-05-14
+- **URL** <https://lagen.nu/dom/mod/2009:16>
+- **Retrieved** 2026-12-11
+- **Archived** <https://web.archive.org/web/20261211083547/https://lagen.nu/dom/mod/2009:16>
+- **Terms** Domstolsavgörande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Texten är lagen.nus återgivning av referatet.
+- **Status** public
 

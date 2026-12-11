@@ -31,3 +31,5 @@
   namn: "Avtalstid och uppsägning"
 - id: handlaggning
   namn: "Handläggning och utlämnande"
+- id: marknaden
+  namn: "Mängder på marknaden och friåkare"

@@ -105,8 +105,15 @@
   text: |-
     2. Utöver de kostnader som avses i artikel 8a.4 a i direktiv 2008/98/EG ska det ekonomiska bidrag som producenten betalar täcka följande kostnader:
     a) Kostnader för märkning av avfallsbehållare för insamling av förpackningsavfall enligt artikel 13 i denna förordning.
-    b) Kostnader för genomförande av plockanalys av insamlat blandat kommunalt avfall enligt kommissionens genomförandeförordning (EU) 2023/595 och enligt de genomförandeakter som ska antas i enlighet med artikel 56.7 a i den här förordningen, om dessa genomförandeakter föreskriver en skyldighet att genomföra sådana undersökningar.
+    b) Kostnader för genomförande av plockanalys av insamlat blandat kommunalt avfall enligt kommissionens genomförandeförordning (EU) 2023/595 (74) och enligt de genomförandeakter som ska antas i enlighet med artikel 56.7 a i den här förordningen, om dessa genomförandeakter föreskriver en skyldighet att genomföra sådana undersökningar.
     De kostnader som ska täckas ska fastställas på ett öppet, proportionellt, icke-diskriminerande och effektivt sätt.
+
+- id: artikel-45-3
+  sida: "artikel 45.3"
+  sammanhang: "Artikel 45, punkt 3, första meningen, om behörigt ombud för producenter som avses i artikel 3.1.15 c och d."
+  amnen: [sma-producenter]
+  text: |-
+    3. En sådan producent som avses i artikel 3.1.15 c och d ska genom skriftlig fullmakt utse ett behörigt ombud för utökat producentansvar i varje medlemsstat där producenten tillhandahåller förpackningar eller förpackade produkter för första gången än den där producenten är etablerad.
 
 - id: artikel-45-4-45-7
   sida: "artikel 45.4–45.7"
@@ -146,3 +153,10 @@
   amnen: [provning-och-tillsyn]
   text: |-
     5. Den behöriga myndigheten får besluta att återkalla godkännandet, särskilt om producenten eller producentansvarsorganisationen inte längre uppfyller kraven på organisering av behandlingen av förpackningsavfall eller underlåter att fullgöra andra skyldigheter avseende utökat producentansvar enligt de system som inrättats i enlighet med artiklarna 8 och 8a i direktiv 2008/98/EG eller i detta avsnitt, till exempel skyldigheter att rapportera till den behöriga myndigheten eller skyldigheter att underrätta den om ändringar i villkoren för godkännandet eller om producenten helt har upphört med verksamheten.
+
+- id: bilaga-1-etiketter
+  sida: "bilaga I, punkt 1"
+  sammanhang: "Bilaga I, exempel på artiklar som är förpackningar."
+  amnen: [sma-producenter]
+  text: |-
+    Etiketter hängda direkt på eller fästa på en vara

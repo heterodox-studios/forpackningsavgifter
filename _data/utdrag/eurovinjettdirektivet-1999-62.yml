@@ -1,0 +1,23 @@
+# Extracts from direktiv 1999/62/EG (Eurovinjettdirektivet), Swedish language version, in the wording
+# given by `lydelse` in sources.yml. Verbatim text.
+
+- id: artikel-7a
+  sida: "artikel 7a.1–7a.2"
+  sammanhang: "Artikel 7a om tidsbaserade vägavgifter, punkterna 1 och 2."
+  amnen: [likabehandling, sma-producenter]
+  text: |-
+    1. Vägavgifterna ska stå i proportion till den tidsperiod under vilken infrastrukturen används.
+    2. Om vägavgifter tillämpas på tunga fordon ska användningen av infrastrukturen göras tillgänglig för åtminstone följande perioder: en dag, en vecka, en månad och ett år. Månadsavgiften ska inte överstiga 10 % av årsavgiften, veckoavgiften ska inte överstiga 5 % av årsavgiften och dagsavgiften ska inte överstiga 2 % av årsavgiften.
+    En medlemsstat får, för fordon som är registrerade i den medlemsstaten, besluta att tillämpa endast årsavgifter.
+    Medlemsstaterna ska fastställa vägavgifter, inklusive administrativa kostnader, för samtliga tunga fordon, till en nivå som inte överstiger de maximisatser som fastställs i bilaga II.
+
+- id: artikel-7i-2
+  sida: "artikel 7i.2–7i.2a"
+  sammanhang: "Artikel 7i om rabatter och avdrag, punkterna 2 och 2a."
+  amnen: [likabehandling, sma-producenter]
+  text: |-
+    2. Medlemsstaterna får medge rabatter eller avdrag på infrastrukturavgiften under förutsättning att
+    a) den avgiftsstruktur som detta leder till är proportionell, offentliggjord, tillgänglig för alla användare på lika villkor och inte leder till att tilläggskostnader förs över på andra användare i form av högre tullar,
+    b) sådana rabatter eller avdrag speglar de faktiska besparingar i administrativa kostnader som görs vid hantering av ofta återkommande användare jämfört med tillfälliga användare, och
+    c) avdrag inte överstiger 13 % av den infrastrukturavgift som betalas av likvärdiga fordon som inte är berättigade till rabatten eller avdraget.
+    2a. Medlemsstaterna får föreskriva rabatter eller avdrag på infrastrukturavgiften för personbilar för återkommande användare, särskilt i glesbygdsområden och i städers ytterområden. Minskade intäkter till följd av rabatter som beviljats återkommande användare får inte införas för mindre återkommande användare.
