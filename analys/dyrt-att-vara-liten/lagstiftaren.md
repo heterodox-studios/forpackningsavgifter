@@ -1,0 +1,54 @@
+---
+title: "Vad lagstiftaren avsåg"
+permalink: /analys/dyrt-att-vara-liten/lagstiftaren/
+kind: analys
+serie: dyrt-att-vara-liten
+ordning: 6
+description: "Vad promemorian, propositionen och betänkandet bakom förordningen (2022:1274) säger om avgiften, om likabehandling och om små producenter."
+---
+
+Förarbetena beskriver en avgift som följer mängden, med administrationen inräknad. Regeringen avvisade alla former av volymrabatter. Den gjorde också om statens egna fasta avgifter för förpackningsproducenter så att de följer mängden. Ingen handling i lagstiftningsarbetet nämner en fast avgift eller en lägsta debitering från PRO:n till producenten.
+
+Förarbetena till förordningen (2022:1274) är Miljödepartementets promemoria M2021/02118 från november 2021 {% include ref.html id="m2021-02118-promemoria-publicerad" t="promemorian" %}, propositionen 2021/22:219 från april 2022 {% include ref.html id="prop-2021-22-219" t="propositionen" %} och miljö- och jordbruksutskottets betänkande 2021/22:MJU26 {% include ref.html id="bet-2021-22-mju26" t="betänkandet" %}. Till föreskrifterna om avgiftens miljöstyrning hör Naturvårdsverkets konsekvensutredning från augusti 2022 {% include ref.html id="nv-konsekvensutredning-nfs-2022-11" t="NV, konsekvensutredning" %}.
+
+## En avgift, efter mängd {#en-avgift-efter-mangd}
+
+- **Avgiften är en ersättning som betalas utifrån mängden.** Regeringen beskriver förpackningsavgifterna som det producenterna betalar _”utifrån hur många förpackningar som släpps ut på marknaden”_ {% include ref.html id="prop-2021-22-219" u="s92" t="prop. s. 92" %}. Utskottet upprepar det ordagrant {% include ref.html id="bet-2021-22-mju26" u="s32" t="bet. 2021/22:MJU26 s. 32" %}.
+- **Mindre mängd, mindre andel.** _”En producent som släpper ut färre produkter på marknaden bör därför betala en mindre andel av kostnaderna”_ {% include ref.html id="m2021-02118-promemoria-publicerad" u="s169" t="promemoria s. 169" %}.
+- **Administrationen ingår i avgiften.** _”Exempel på verksamhet som har samband med organisationens skyldigheter är administration, personalfunktion och utbildningar”_, och verksamheten bekostas genom att producenterna betalar _”en ersättning (s.k. förpackningsavgifter)”_ {% include ref.html id="prop-2021-22-219" u="s119-120" t="prop. s. 119–120" %}.
+- **Administration togs redan ut per kilo.** 2021 tog PRO:erna ut en avgift på verksamhetsförpackningar som _”enbart motsvarar producentansvarsorganisationernas administrativa kostnader”_ {% include ref.html id="m2021-02118-promemoria-publicerad" u="s225" t="promemoria s. 225" %}. För plast var den _”3 öre per kg”_ {% include ref.html id="m2021-02118-promemoria-publicerad" u="s97" t="promemoria s. 97" %}.
+
+## Likabehandling utesluter volymrabatter {#likabehandling-betyder-samma-pris-per-kilo}
+
+TMR ville att kravet på likabehandling skulle läsas som i konkurrensrätten, så att producenter kunde behandlas olika _”av objektiva skäl såsom exempelvis stora volymer”_ {% include ref.html id="prop-2021-22-219" u="s83-84" t="prop. s. 83–84" %}. Regeringen svarade att _”en likabehandling i en miljörättslig kontext förhindrar alla former av volymrabatter för stora kunder”_, eftersom den som producerar förpackningarna ska _”betala fullt ut för det förpackningsavfall som uppstår till följd av de volymer som sätts på marknaden”_ {% include ref.html id="prop-2021-22-219" u="s84-85" t="prop. s. 84–85" %}.
+
+Vi menar att en lägsta avgift är samma sak som en volymrabatt, sedd från den lilla producentens håll. Mer om detta på undersidan [Likabehandling i en miljörättslig kontext](/analys/dyrt-att-vara-liten/likabehandling/).
+
+## Små producenter {#sma-producenter}
+
+- **Syftet var att skydda små producenter mot PRO:ernas avgifter.** Bestämmelserna om likabehandling bör _”motverka att producentansvarsorganisationer tar ut proportionerligt högre avgifter för små producenter jämfört med större”_ {% include ref.html id="m2021-02118-promemoria-publicerad" u="s195-196" t="promemoria s. 195–196" %}.
+- **Staten tog bort sin egen fasta avgift för de minsta.** Fram till 2022 betalade varje producent 500 kronor om året i tillsynsavgift. Departementet räknade: för den som sätter ut _”ett 50-tal förpackade varor årligen”_ innebär det _”att varje vara belastas med cirka 10 kronor”_ {% include ref.html id="m2021-02118-promemoria-publicerad" u="s196" t="promemoria s. 196" %}. Avgiften togs bort för producenter under 1 000 kilo {% include ref.html id="forordning-1998-940" u="7-kap-8-s" t="förordningen (1998:940) 8 s §" %}. PRO:ernas fasta avgifter är sex till åtta gånger den avgiften.
+- **Avgiftsklasser efter volym ansågs nödvändiga.** När statens fasta avgift för retursystem byttes mot klasser efter volym var det _”nödvändigt för att möta minimikraven i EU avfallsdirektivs minimikrav om proportionerlig behandling av producenterna”_ {% include ref.html id="m2021-02118-promemoria-publicerad" u="s230" t="promemoria s. 230" %}.
+
+<figure class="diagram" id="diagram-statsavgifter">
+{% diagram statsavgifter %}
+<figcaption>Statens egna årliga avgifter till Naturvårdsverket, före och efter reformen 2022. Båda var lika för alla och följer nu mängden, i klasser. Tillsynsavgiften var 500 kronor för varje producent och är nu 0 under 1 000 kilo och 1 250 kronor över; den som betalar nedskräpningsavgifter betalar 1 250 kronor oavsett mängd. Avgiften för producenter i retursystemen var 10 000 kronor för varje producent och har nu fyra klasser efter antalet flaskor och burkar. Klasser är rimliga för staten, som tar ut en avgift om året och fakturerar efter producentens egen uppgift om föregående års mängd. PRO:erna fakturerar redan varje producent efter kilo, varje kvartal eller år, så för dem finns inget sådant skäl att ta ut en avgift som inte följer mängden. Den vågräta axeln är logaritmisk {% include ref.html id="forordning-1998-940" u="7-kap-8-s" t="7 kap. 8 s §" %} {% include ref.html id="forordning-1998-940" u="7-kap-8-r" t="7 kap. 8 r §" %} {% include ref.html id="m2021-02118-promemoria-publicerad" u="s196" t="promemoria s. 196" %} {% include ref.html id="m2021-02118-promemoria-publicerad" u="s230" t="promemoria s. 230" %}.</figcaption>
+</figure>
+
+## Det som aldrig togs upp {#det-som-aldrig-togs-upp}
+
+Ingen handling i lagstiftningsarbetet nämner en fast avgift, en lägsta debitering, en årsavgift eller en avgift per konto från PRO:n till producenten. Det gäller promemorian, propositionen, betänkandet, remissvaren och riksdagens debatt den 16 juni 2022, där ordet _avgift_ inte förekommer alls {% include ref.html id="prot-2021-22-132" t="protokollet" %}. Varje årsavgift i dem är statens avgift, som PRO:erna betalar till Naturvårdsverket. Regeringskansliet har på fråga svarat att det inte känner till någon annan allmän handling i frågan {% include ref.html id="kn-forarbeten-svar-foljdfraga" u="s1" t="Klimat- och näringslivsdepartementet, 27 november 2026" %}. Hur sökningen gjordes står på undersidan [Förarbetenas tystnad](/analys/dyrt-att-vara-liten/forarbetenas-tystnad/).
+
+## Starkaste invändningen {#invandning}
+
+**Tystnaden kan läsas åt båda hållen.** Man kan säga att lagstiftaren visste att fasta avgifter fanns och lät dem vara. Men handlingarna visar inte att någon övervägde dem alls. Förarbetena varken godtar eller behandlar fasta avgifter. Det de behandlar, behandlar de per kilo. Varför det inte räcker att en avgift kallas något annat står i [Vad lagen säger](/analys/dyrt-att-vara-liten/lagen/#invandning).
+
+**Statens nya avgifter är trappsteg, inte kilopriser.** Tillsynsavgiften är 0 eller 1 250 kronor, med gränsen vid 1 000 kilo {% include ref.html id="forordning-1998-940" u="7-kap-8-s" t="7 kap. 8 s §" %}, och avgiften för producenter i retursystemen har fyra klasser efter antal flaskor och burkar {% include ref.html id="forordning-1998-940" u="7-kap-8-r" t="7 kap. 8 r §" %}. Den som betalar nedskräpningsavgifter betalar dessutom tillsynsavgiften _”oavsett mängd förpackningar”_. Man kan alltså säga att lagstiftaren nöjde sig med ungefärlig proportionalitet. Men ett steg från 0 till 1 250 kronor vid 1 000 kilo är något helt annat än 3 000 till 4 000 kronor för den som sätter ut 15 kilo.
+
+**Rabatter, inte lägsta avgifter.** Regeringens mening gäller volymrabatter för stora kunder. Att den också träffar lägsta avgifter för små är vår slutsats. Steget är kort, eftersom argumentet för en lägsta avgift är detsamma som för en rabatt, bara vänt åt andra hållet.
+
+**Naturvårdsverkets egen formulering.** I konsekvensutredningen 2022 skrev verket att prissättningen är _”till största del fri”_ {% include ref.html id="nv-konsekvensutredning-nfs-2022-11" u="s35" t="NV, konsekvensutredning s. 35" %}. Det sades om avgiftens miljöstyrning, inte om fasta avgifter.
+
+{% include ai.html %}Texten på den här sidan bygger på Edmund von der Burgs underlag och är skriven på svenska av Claude. Den är granskad och antagen av honom, enligt [reglerna för analysen](https://github.com/{{ site.repository }}/blob/{{ site.repository_branch }}/analys/CLAUDE.md).
+
+{% include analys-serie.html %}

@@ -1,0 +1,107 @@
+---
+title: "Vad som behöver hända"
+permalink: /analys/dyrt-att-vara-liten/framat/
+kind: analys
+serie: dyrt-att-vara-liten
+ordning: 10
+description: "Vad vi ber NPA, TMR och Naturvårdsverket om, vad verket har gjort hittills och vad den nya förordningen bör säga om avgiften."
+---
+
+Vi ber NPA och TMR att ta bort de fasta avgifterna och lägga dem i kilopriset. Vi ber Naturvårdsverket att pröva avgifterna, och verket har redan verktygen för det. Förordningen ska dessutom ersättas, och Naturvårdsverkets utkast tar bort den enda svenska regeln som nämner producenternas storlek. Vi föreslår i stället en regel om att avgiften bara får tas ut per kilo eller per förpackning.
+
+## Vad vi ber om {#vad-vi-ber-om}
+
+### Till NPA {#till-npa}
+
+- **Ta bort årsavgiften och sluta lägga licensen för Gröna Punkten på alla.** Tillsammans är det de 2 500 kronor om året som varje producent betalar i dag, oavsett mängd, om den inte ber om att slippa licensen: 2 000 kronor i årsavgift och 500 kronor för en licens som ingår om producenten inte ber om att slippa den {% include ref.html id="npa-producentservice-2026-09-04" u="s2" t="NPA, 8 september 2026" %}.
+- **Ta bort den lägsta debiteringen** på 500 kronor om året {% include ref.html id="npa-forpackningsavgifter-20251124-01" u="s1e" t="NPA, prislista" %}.
+- **Höj kilopriserna med det som de gav,** enligt vår uppskattning omkring 0,55 procent ([Vad de fasta delarna ger](/analys/dyrt-att-vara-liten/intakterna/)). Ni har de verkliga siffrorna och kan räkna exakt.
+- **Erbjud licensen för Gröna Punkten som ett tillval** för 500 kronor om året, i den publicerade prislistan, för den som ber om den ([varför](/analys/dyrt-att-vara-liten/losningen/#grona-punkten)).
+
+### Till TMR {#till-tmr}
+
+- **Ta bort den lägsta debiteringen** på 1 000 kronor i kvartalet {% include ref.html id="tmr-prislista-2026-08" u="s1b" t="TMR, prislista" %}.
+- **Höj kilopriserna med det som den gav,** enligt vår uppskattning omkring 0,04 procent ([Vad de fasta delarna ger](/analys/dyrt-att-vara-liten/intakterna/)). Ni har de verkliga siffrorna och kan räkna exakt.
+
+**Till båda:** Ni kan göra det direkt, utan att vänta på nästa prisändring. Höjningen är under en procent och ryms väl inom de marginaler ni redan har. NPA förde 2025 tillbaka omkring 850 miljoner kronor till producenterna efter ett överskott mot kalkylen {% include ref.html id="npa-arsredovisning-2025" u="s2" t="NPA, årsredovisning 2025, förvaltningsberättelsen" %}, nästan 50 gånger det som de fasta delarna ger. TMR:s rörelseresultat 2025 var 9,8 miljoner kronor {% include ref.html id="tmr-arsredovisning-2025" u="s4b" t="TMR, årsredovisning 2025, resultaträkningen" %}, omkring 40 gånger den uppskattade utfyllnaden. Inget i förordningen hindrar det, ni behöver inte vänta på att Naturvårdsverket kräver det, och en avgift som bara följer mängden uppfyller varje bestämmelse som analysen går igenom, se [En avgift som uppfyller alla bestämmelser](/analys/dyrt-att-vara-liten/lagen/#en-avgift-som-uppfyller-alla-bestammelser). Era sammanlagda intäkter blir desamma.
+
+### Till Naturvårdsverket {#till-naturvardsverket}
+
+- **Pröva avgiftsstrukturerna** mot [5 kap. 5 och 6 §§](/referens/forordning-2022-1274/#5-kap-5) förordningen (2022:1274) och [art. 46.5](/referens/ppwr-2025-40/#artikel-46-5) i EU:s förpackningsförordning, och **gör bedömningen offentlig** med de skäl den bygger på. Det har inte gjorts, se [Vad Naturvårdsverket har gjort hittills](#hittills).
+- **Agera om avgifterna inte uppfyller kraven,** med de verktyg verket redan har: föreläggande eller omprövning av villkoren i godkännandet, se [Naturvårdsverket kan agera nu](#naturvardsverket-kan-agera-nu).
+- **Se till att den nya förordningen skyddar små producenter,** med en regel om att avgiften bara får beräknas per kilo eller per förpackning, och med art. 46.5 i prövningen av ansökningar, se [Vad förordningen bör säga](#vad-forordningen-bor-saga).
+
+### Om det inte görs {#om-det-inte-gors}
+
+Till NPA och TMR, om ni behåller de fasta delarna:
+
+- **Redovisa vad de kostar och ger.** Hur mycket årsavgiften och utfyllnaden gav 2025, och hur många producenter som betalade utfyllnad. Totaler räcker, inga uppgifter om enskilda producenter.
+- **Redovisa vad de ska täcka.** Vilka kostnader årsavgiften och golvet betalar, och hur beloppen är räknade. Naturvårdsverket har skrivit att handlingarna inte förklarar hur NPA:s årsavgift är konstruerad, se [Vad Naturvårdsverket har gjort hittills](#hittills).
+- **Redovisa hur de uppfyller kraven** i [5 kap. 5 §](/referens/forordning-2022-1274/#5-kap-5) och [art. 46.5](/referens/ppwr-2025-40/#artikel-46-5): varför en producent med 15 kilo papper ska betala 30–40 gånger så mycket per kilo som en stor ([Vad det kostar att vara liten](/analys/dyrt-att-vara-liten/kostnad/)).
+- **Ta under tiden de minsta stegen.** NPA: låt licensen för Gröna Punkten vara något producenten väljer till, inte något den måste be om att slippa, och skriv valet i prislistan. NPA: dela årsavgiften och den lägsta debiteringen efter hur stor del av året avtalet gäller. TMR: ta inte ut den lägsta debiteringen för kvartal utan förpackningar, och dela den efter hur stor del av kvartalet avtalet gäller.
+
+Till Naturvårdsverket, om verket inte prövar avgifterna:
+
+- **Hämta in siffrorna i tillsynen** om PRO:erna inte lämnar dem: vad de fasta delarna gav och hur många som betalade dem.
+- **Redovisa skälen** för att en fast avgift är tillåten eller skälig, med den bestämmelse som tillåter den. Det har sagts två gånger från verket, en gång i ett beslut och en gång i ett mejl från en handläggare, utan att skälen anges, se [Vad Naturvårdsverket har gjort hittills](#hittills).
+- **Säg vad som skulle få verket att pröva frågan.**
+
+## Vad Naturvårdsverket har gjort hittills {#hittills}
+
+- **2022: ingen särskild hänsyn.** I konsekvensutredningen till föreskrifterna om avgifternas miljöstyrning skrev verket: _”Naturvårdsverket gör bedömningen att ingen särskild hänsyn behöver tas till små aktörer”_ {% include ref.html id="nv-konsekvensutredning-nfs-2022-11" u="s36" t="NV, konsekvensutredning s. 36" %}. Bedömningen gällde PRO:erna, som föreskrifterna riktar sig till, inte producenterna som betalar avgifterna.
+- **2023: godkännandena.** Verket godkände båda PRO:erna den 24 oktober 2023 utan att pröva hur avgifterna var byggda, se [Godkännandet](/analys/dyrt-att-vara-liten/godkannandet/).
+- **2024: ingen insyn.** _”Hur dessa avgifter sätts har inte Naturvårdsverket insyn i”_ {% include ref.html id="nv-06915-22-delredovisning-3" u="s4" t="NV, delredovisning 3 s. 4" %}.
+- **Juli 2026: ärendet avslutades utan utredning.** På en anmälan om de fasta avgifterna svarade verket: _”Det finns ingenting som hindrar att en producentansvarsorganisation tar ut en administrativ avgift”_, och verket fann _”inte skäl att vidta närmare utredningsåtgärder”_ {% include ref.html id="nv-26-047294-beslut" u="s2" t="NV, beslut 3 juli 2026" %}. [Art. 46.5](/referens/ppwr-2025-40/#artikel-46-5) i EU:s förpackningsförordning prövades inte, eftersom den _”gäller inte ännu”_. Den gäller sedan den 12 augusti 2026. Om [5 kap. 6 §](/referens/forordning-2022-1274/#5-kap-6) räckte det för verket att PRO:erna _”beaktar mängden förpackningar”_, utan att säga hur en avgift som inte beror på mängden förhåller sig till det. Om diskrimineringsförbudet i [5 kap. 5 §](/referens/forordning-2022-1274/#5-kap-5) skrev verket bara att det _”kan inte heller se”_ att avgifterna strider mot det, utan motivering {% include ref.html id="nv-26-047294-beslut" u="s2" t="NV, beslut 3 juli 2026" %}.
+- **Juli 2026: ingen förklaring i akten.** _”Det finns ingen närmare förklaring i handlingarna som beskriver hur årsavgiften är konstruerad”_ {% include ref.html id="nv-26-080836-epost-08" u="s6" t="NV, 31 juli 2026" %}.
+- **September 2026: en handläggare om att avgiften är lika för alla.** En handläggare skrev till Regeringskansliet att det är _”svårt att reglera de admin avgifterna PRO tar”_. Visst arbete är lika för alla producenter, _”och därför är det skäligt att denna kostnad är samma för alla producenter oavsett volymerna producenten tillhandahåller”_ {% include ref.html id="nv-26-113396-epost-producent" u="s1" t="NV till Regeringskansliet, 7 september 2026" %}.
+
+Det har alltså sagts två gånger från verket att en fast avgift är tillåten eller skälig, en gång i ett beslut och en gång i ett mejl från en handläggare, men inte på vilken grund. Mejlet är handläggarens bedömning, inte verkets ställningstagande. Beslutet i juli anger ingen bestämmelse som tillåter avgiften. Mejlet i september pekar på arbete som är lika för alla, men en handläggare på verket hade i juli skrivit att handlingarna inte förklarar hur årsavgiften är konstruerad. Det är starka påståenden om en avgift som varje producent måste betala, och det vore rimligt att verket redovisade vad de bygger på.
+
+## Naturvårdsverket kan agera nu {#naturvardsverket-kan-agera-nu}
+
+- **Verket är tillsynsmyndighet** för PRO:erna, enligt förordningen (2022:1274) och EU:s förpackningsförordning {% include ref.html id="miljotillsynsforordningen-2011-13" u="2-kap-24-a" t="miljötillsynsförordningen 2 kap. 24 a §" %}.
+- **Verket kan förelägga.** En tillsynsmyndighet får i det enskilda fallet besluta om de förelägganden och förbud som behövs, enligt 26 kap. 9 § miljöbalken {% include ref.html id="miljobalken-1998-808" u="26-kap-9" t="miljöbalken 26 kap. 9 §" %}.
+- **Verket kan ompröva villkoren i ett godkännande** självmant, om det behövs för att PRO:n ska uppfylla kraven {% include ref.html id="forordning-2022-1274" u="5-kap-26" t="5 kap. 26 §" %}. Att återkalla godkännandet är sista utvägen.
+- **Ett föreläggande är proportionerligt här.** Ändringen är intäktsneutral, gäller en prislista och kostar PRO:n ingenting.
+
+## Förordningen ska ersättas {#forordningen-ska-ersattas}
+
+Naturvårdsverket föreslog i november 2025 en ny förordning som kompletterar EU:s förpackningsförordning, och att förordningen (2022:1274) upphävs. Förslaget ligger hos Klimat- och näringslivsdepartementet i ärende KN2025/02333. Förslaget är inte beslutat, och förordningen (2022:1274) gäller tills vidare.
+
+- **PRO:n bestämmer avgiften, och mängden ska bara ”beaktas”.** Förslaget lyder: _”Förpackningsavgiften bestäms av den anlitade producentansvarsorganisationen. Vid beräkningen av förpackningsavgiften ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden”_ {% include ref.html id="nv-25-004563-delredovisning-2" u="s15" t="NV, delredovisning s. 15" %}. Den andra meningen är dagens 6 § ordagrant.
+- **Administrationen ingår i avgiften.** _”Naturvårdsverket bedömer att producentansvarsorganisationens administrativa kostnader utgör en del av den avgift som producenten ska betala”_ {% include ref.html id="nv-25-004563-delredovisning-2" u="s123" t="NV, delredovisning s. 123" %}. Det är förpackningsavgiften, som redovisas per kilo.
+- **Regeln om storlek försvinner.** Den föreslagna texten innehåller inte ”oavsett storlek” eller ”diskriminerar”. Den ersätts av [art. 46.5](/referens/ppwr-2025-40/#artikel-46-5) i EU:s förpackningsförordning, men den artikeln nämns inte i prövningen av ansökningar eller i kraven på intern kontroll. Den enda regel som talar om små producenter skulle då inte längre vara något verket prövar.
+
+## Vad remissinstanserna sa {#vad-remissinstanserna-sa}
+
+- **Regelrådet** fann att konsekvensutredningen inte visar _”hur kraven och kostnaderna påverkar dessa företag i praktiken”_ för små och medelstora företag {% include ref.html id="kn2025-02333-remissvar-regelradet" u="s1b" t="Regelrådet" %}.
+- **Konkurrensverket** invände mot avgifter som PRO:n ensam bestämmer {% include ref.html id="kn2025-02333-remissvar-konkurrensverket" u="s3-4" t="Konkurrensverket" %}.
+- **Svensk Dagligvaruhandel** ville att varje nationell regel om avgifterna ska säkerställa _”proportionalitet mellan avgift och faktisk miljöpåverkan”_ {% include ref.html id="kn2025-02333-remissvar-svensk-dagligvaruhandel" u="s3" t="Svensk Dagligvaruhandel" %}.
+
+## Därför inte mer frihet för PRO:erna {#frihet}
+
+- **Lagstiftaren har aldrig prövat fasta avgifter.** Förarbetena nämner dem inte, se [Förarbetenas tystnad](/analys/dyrt-att-vara-liten/forarbetenas-tystnad/). Att lämna avgiftsstrukturen fri vore att godta något som aldrig övervägdes.
+- **Lagen läses redan fel.** TMR har skrivit till en producent att alla kunder enligt lagstiftningen måste ha samma priser {% include ref.html id="tmr-kund-2026-08-31" u="s1d" t="TMR, 10 september 2026" %}. En tydlig regel tar bort den osäkerheten.
+- **NPA ser problemet när det är staten som tar ut avgiften.** Om statens sanktionsavgift: _”I dag är avgiften sådan att den är kännbar för små företag men inte för stora. Det är inte ett rättvist upplägg”_ {% include ref.html id="npa-nyhet-remissvar-ppwr-2026-04" u="satt-stopp-for-friakningen" t="NPA, 2 april 2026" %}.
+
+## Vad förordningen bör säga {#vad-forordningen-bor-saga}
+
+Andra meningen i den föreslagna paragrafen ersätts med:
+
+> Förpackningsavgiften ska endast beräknas per kilogram förpackningar som producenten tillhandahåller på den svenska marknaden, eller per såld förpackning för förpackningar som ingår i ett retursystem. Avgiften får inte innehålla någon del som tas ut oberoende av den mängden, såsom en årsavgift, grundavgift eller lägsta debitering. Avgiften per kilogram och per förpackning ska vara densamma för alla producenter, vid alla mängder, för förpackningar av samma material och slag.
+
+Och ett nytt stycke:
+
+> Producentansvarsorganisationen får inte ta ut någon annan avgift av producenten för att fullgöra producentens skyldigheter avseende utökat producentansvar. Det hindrar inte ränta eller avgift vid försenad redovisning eller betalning.
+
+Lydelsen har lämnats till departementet {% include ref.html id="kn-skrivelse-2026-11-24" t="skrivelse 24 november 2026" %}. Dessutom bör prövningen av ansökningar och kraven på intern kontroll hänvisa till [art. 46.5](/referens/ppwr-2025-40/#artikel-46-5), på samma sätt som förslaget redan hänvisar till andra artiklar i EU-förordningen. Då måste Naturvårdsverket pröva den.
+
+## Starkaste invändningen {#invandning}
+
+**Naturvårdsverket har redan sagt att inget hindrar en administrativ avgift, så ett föreläggande saknar grund.** Beslutet i juli 2026 avslutade en anmälan utan utredning: verket fann _”inte skäl att vidta närmare utredningsåtgärder”_ {% include ref.html id="nv-26-047294-beslut" u="s2" t="NV, beslut 3 juli 2026" %}. Det prövade inte [art. 46.5](/referens/ppwr-2025-40/#artikel-46-5), som då inte gällde, och angav ingen bestämmelse som tillåter avgiften. En handläggare skrev senare att handlingarna inte förklarar hur årsavgiften är konstruerad {% include ref.html id="nv-26-080836-epost-08" u="s6" t="NV, 31 juli 2026" %}. Ett ärende som avslutas utan utredning avgör inte frågan, och sedan den 12 augusti 2026 finns en bestämmelse som verket ännu inte har prövat avgifterna mot.
+
+**[Art. 46.5](/referens/ppwr-2025-40/#artikel-46-5) gäller direkt, så en svensk kopia behövs inte, och EU-rätten avråder från sådana kopior.** Förslaget här är ingen kopia. Det är en hänvisning till artikeln i prövningen av ansökningar, vilket är vanlig lagteknik och det enda sättet att göra artikeln till något verket faktiskt prövar. Och eftersom artikeln gäller direkt kan den tillämpas på PRO:erna redan nu, utan att vänta på den nya förordningen.
+
+{% include ai.html %}Texten på den här sidan bygger på Edmund von der Burgs underlag och är skriven på svenska av Claude. Den är granskad och antagen av honom, enligt [reglerna för analysen](https://github.com/{{ site.repository }}/blob/{{ site.repository_branch }}/analys/CLAUDE.md).
+
+{% include analys-serie.html %}
