@@ -35,9 +35,19 @@ Vi antar att andelen gäller också för dagens avgifter, och den är det som f�
 2.  **Årsavgiften.** NPA tog 2025 ut en årsavgift på 2 500 kronor av varje producent {% include ref.html id="npa-avgiftssidan-2025-04" u="s1" t="NPA, avgiftssidan april 2025" %}, med licensen för Gröna Punkten. Utan licensen är årsavgiften 2 000 kronor {% include ref.html id="npa-producentservice-2026-09-04" u="s2" t="NPA:s producentservice, 8 september 2026" %}. 2 000 kronor gånger 9 042 producenter är 18,1 miljoner kronor. TMR har ingen årsavgift.
 3.  **Hur stora producenterna är.** Naturvårdsverket har redovisat hur många registrerade producenter som satte ut olika mängder förpackningar 2021 {% include ref.html id="nv-konsekvensutredning-nfs-2022-11" u="s31" t="NV, konsekvensutredning s. 31" %}. En kurva anpassad till de siffrorna ger andelen producenter vid varje mängd, se [Hur stora producenterna är](/analys/dyrt-att-vara-liten/kostnad/#storlekar).
 4.  **Utfyllnaden för en producent.** Kiloavgiften är mängden gånger kilopriset. Är den lägre än den lägsta debiteringen, betalar producenten skillnaden. TMR:s golv var 1 000 kronor i kvartalet 2025 {% include ref.html id="tmr-prislista-2025" u="s1" t="TMR, prislista 2025" %}, alltså 4 000 kronor om året om mängden är jämnt fördelad över året. NPA:s lägsta debitering är 500 kronor om året. Den fanns redan i ansökan 2023 och står i NPA:s frågor och svar från 2024 och i prislistan från november 2025 {% include ref.html id="nv-02916-23-bilaga-4" u="s19" t="NPA, ansökan, bilaga 4 s. 19" %}{% include ref.html id="npa-faq-webbinarium-2024" u="s10b" t="NPA, frågor och svar 2024" %}{% include ref.html id="npa-forpackningsavgifter-20251124-01" u="s1e" t="NPA, prislista 20251124-01" %}. Kilopriset är det för papper till privat bruk: 6,70 kronor hos TMR 2025 {% include ref.html id="tmr-prislista-2025" u="s1b" t="TMR, prislista 2025" %} och 6,67 kronor hos NPA i dag {% include ref.html id="npa-forpackningsavgifter-20260608-01" u="s1b" t="NPA, prislista" %}.
-5.  **Utfyllnaden för alla.** Utfyllnaden för varje mängd vägs med andelen producenter vid den mängden. Det ger ett genomsnitt per producent: omkring 470 kronor om året hos TMR och omkring 13 kronor hos NPA. Gånger antalet producenter blir det 0,25 miljoner kronor hos TMR och 0,1 miljoner kronor hos NPA.
+5.  **Utfyllnaden för alla.** Bara producenterna under golvet betalar utfyllnad. Vi vet inte vilka de är, men kurvan i steg 3 säger hur stor andel av producenterna som sätter ut mindre än golvmängden, och hur de fördelar sig under den. Det ger hur många de är och vad de i genomsnitt betalar enligt steg 4. Antalet gånger genomsnittet är summan.
+    - Hos TMR ligger omkring 19 procent av 528 producenter under golvet, alltså omkring 100. De betalar i genomsnitt omkring 2 500 kronor om året i utfyllnad. Det blir 0,25 miljoner kronor.
+    - Hos NPA ligger omkring 5 procent av 9 042 producenter under det lägre golvet, alltså omkring 430. De betalar i genomsnitt omkring 270 kronor om året. Det blir 0,1 miljoner kronor.
 
-Med samma kurva sätter omkring 19 procent av producenterna ut så lite att de hamnar under TMR:s golv, och omkring 5 procent under NPA:s.
+<figure class="diagram" id="diagram-utfyllnad">
+{% diagram utfyllnad tmr-2025 npa-2026-04 %}
+<figcaption>Steg 4: utfyllnaden för en producent är golvet minus kiloavgiften. Utan kiloavgift betalar producenten hela golvet, och utfyllnaden krymper med varje krona i kiloavgift tills den når golvet. För papper sker det vid omkring 600 kilo hos TMR och 75 kilo hos NPA. Årsavgiften är inte med, eftersom den inte är utfyllnad.</figcaption>
+</figure>
+
+<figure class="diagram" id="diagram-under-golvet">
+{% diagram storleksband golv@tmr-2025 golv@npa-2026-04 %}
+<figcaption>Steg 5: hur stor andel av producenterna som ligger under golvet. Kurvan är den från steg 3, andelen registrerade producenter som satte ut mindre än en viss mängd 2021. De skuggade fälten är producenterna under varje golv, de enda som betalar utfyllnad.</figcaption>
+</figure>
 
 ## Hur känslig siffran är {#kanslighet}
 

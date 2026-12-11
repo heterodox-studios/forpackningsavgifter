@@ -15,6 +15,8 @@ require "zlib"
 #   {% diagram bindning 2026 %}
 #   {% diagram statsavgifter %}
 #   {% diagram prishistorik npa:0.0082 tmr:0.0033 papper_forenlig glas %}
+#   {% diagram utfyllnad tmr-2025 npa-2026-04 %}
+#   {% diagram storleksband golv@tmr-2025 golv@npa-2026-04 %}
 #
 # kr_per_kilo: what one kilo of paper for private use (förenligt med
 # materialåtervinning) costs, all fees included, against the annual volume,
@@ -59,6 +61,16 @@ require "zlib"
 # (500 kr for every producer, now 0 or 1 250 kr at 1 000 kg, 1998:940 8 s §)
 # and the fee for producers in the retursystem (10 000 kr for every one, now
 # four bands by containers, 8 r §).
+#
+# utfyllnad: for each price list with a minimum, the top-up a producer pays
+# to reach it against the kilo fee, both in kronor per year: the floor minus
+# the kilo fee, down to nothing where the kilo fee reaches it. The point is
+# labelled with the volume of paper that gives that kilo fee.
+# Fixed fees are left out: they are not top-up. The floor is taken over a
+# whole year, with the volume spread evenly.
+#
+# storleksband also takes golv@<price list>: the share of producers under
+# that list's floor, read off the fitted curve, shaded and labelled.
 #
 # prishistorik: chosen materials for private use, as bars: each organisation's kilo price in
 # every list in force since the first, with the rise from the one before, and
@@ -415,6 +427,17 @@ module Diagram
     s << %(<text class="axel-titel" x="#{((v + w - hm) / 2).round(1)}" y="#{h - 6}" text-anchor="middle">förpackningar per år (varje steg är tio gånger mer)</text>)
     s << %(<text class="axel-titel" x="14" y="#{((o + h - u) / 2).round(1)}" text-anchor="middle" transform="rotate(-90 14 #{((o + h - u) / 2).round(1)})">andel producenter som sätter ut mindre</text>)
     args.each do |a|
+      if a.start_with?("golv@")
+        t = tariffer(site, [a.delete_prefix("golv@")]).first
+        b = brytpunkt(t) or raise ArgumentError, "diagram: #{t["namn"]} has no minimum"
+        andel = cdf.(b)
+        s << %(<rect class="fore-yta fore-yta-golv" x="#{sx.(10**x0).round(1)}" y="#{o}" width="#{(sx.(b) - sx.(10**x0)).round(1)}" height="#{h - o - u}"/>)
+        s << %(<circle class="punkt punkt-#{t["org"]}" cx="#{sx.(b).round(1)}" cy="#{sy.(andel).round(1)}" r="4"/>)
+        # Left of the point and a little above: the curve is lower there, and
+        # the band points' own labels sit to the right of theirs.
+        s << %(<text class="etikett" x="#{(sx.(b) - 9).round(1)}" y="#{(sy.(andel) - 6).round(1)}" text-anchor="end">#{t["org"].upcase}:s golv, #{tal(b)}#{NBSP}kg: #{(andel * 100).round}#{NBSP}%</text>)
+        next
+      end
       var, etikett = a.split(":", 2)
       etikett = etikett.to_s.tr("_", " ")
       if var.include?("-")
@@ -698,6 +721,49 @@ module Diagram
       %(<title id="diagram-prishistorik-t">Kilopriser i prislistorna sedan 2024 och med förslaget, för #{valda.map { |k| k["namn"] }.join(", ")}</title>#{s}</svg>)
   end
 
+  def utfyllnad(site, ids)
+    tariffer = tariffer(site, ids)
+    tariffer.each { |t| brytpunkt(t) or raise ArgumentError, "diagram: #{t["namn"]} has no minimum" }
+    golv = ->(t) { brytpunkt(t) * t.dig("per_kg", "privat", KATEGORI).to_f }
+    w, h = 640.0, 340.0
+    v, hm, o, u = 64.0, 24.0, 14.0, 46.0
+    top = ((tariffer.map { |t| golv.(t) }.max / 1000.0).round(6).floor + 1) * 1000.0
+    xmax = ymax = top
+    sx = ->(kr) { v + kr / xmax * (w - v - hm) }
+    sy = ->(kr) { o + (1 - kr / ymax) * (h - o - u) }
+    pt = ->(x, y) { format("%.1f,%.1f", sx.(x), sy.(y)) }
+
+    s = +""
+    (0..(top / 1000).to_i).each do |i|
+      kr = 1000.0 * i
+      s << %(<line class="rutnat" x1="#{sx.(kr).round(1)}" y1="#{o}" x2="#{sx.(kr).round(1)}" y2="#{h - u}"/>)
+      s << %(<text class="axel" x="#{sx.(kr).round(1)}" y="#{h - u + 18}" text-anchor="middle">#{tal(kr)}</text>)
+      s << %(<line class="rutnat" x1="#{v}" y1="#{sy.(kr).round(1)}" x2="#{w - hm}" y2="#{sy.(kr).round(1)}"/>)
+      s << %(<text class="axel" x="#{v - 8}" y="#{(sy.(kr) + 4).round(1)}" text-anchor="end">#{tal(kr)}</text>)
+    end
+    s << %(<text class="axel-titel" x="#{((v + w - hm) / 2).round(1)}" y="#{h - 6}" text-anchor="middle">kiloavgift, kronor per år</text>)
+    s << %(<text class="axel-titel" x="14" y="#{((o + h - u) / 2).round(1)}" text-anchor="middle" transform="rotate(-90 14 #{((o + h - u) / 2).round(1)})">utfyllnad, kronor per år</text>)
+
+    tariffer.each do |t|
+      g = golv.(t)
+      s << %(<polygon class="glapp glapp-#{t["org"]}" points="#{[pt.(0, g), pt.(g, 0), pt.(0, 0)].join(" ")}"/>)
+    end
+    tariffer.each do |t|
+      org = t["org"]
+      g = golv.(t)
+      s << %(<polyline class="kurva kurva-#{org}" points="#{[pt.(0, g), pt.(g, 0), pt.(xmax, 0)].join(" ")}"/>)
+      s << %(<circle class="punkt punkt-#{org}" cx="#{sx.(g).round(1)}" cy="#{sy.(0).round(1)}" r="3.5"/>)
+      # The volume too, so the point can be found on the size curve.
+      s << %(<text class="etikett" x="#{(sx.(g) + 6).round(1)}" y="#{(sy.(0) - 8).round(1)}">#{tal(brytpunkt(t))}#{NBSP}kg</text>)
+      # Above where the line starts: the axis has headroom over the highest floor.
+      s << %(<text class="etikett namn namn-#{org}" x="#{(sx.(0) + 8).round(1)}" y="#{(sy.(g) - 8).round(1)}">#{org.upcase}, golv #{tal(g)}#{NBSP}kr om året</text>)
+    end
+
+    namn = tariffer.map { |t| t["namn"] }.join(" och ")
+    %(<svg class="diagram-svg" viewBox="0 0 #{w.to_i} #{h.to_i}" role="img" aria-labelledby="diagram-utfyllnad-t">) +
+      %(<title id="diagram-utfyllnad-t">Utfyllnad upp till den lägsta debiteringen mot kiloavgiften, kronor per år, #{namn}</title>#{s}</svg>)
+  end
+
   def kr_per_ar(site, ids)
     tariffer = tariffer(site, ids)
     w, h = 640.0, 380.0
@@ -854,6 +920,7 @@ class DiagramTag < Liquid::Tag
     when "sammanslagning" then Diagram.sammanslagning(site, @ids)
     when "staplar" then Diagram.staplar(site, @ids)
     when "kartong" then Diagram.kartong(site, @ids)
+    when "utfyllnad" then Diagram.utfyllnad(site, @ids)
     when "storleksband" then Diagram.storleksband(site, @ids)
     when "bindning" then Diagram.bindning(site, @ids)
     when "statsavgifter" then Diagram.statsavgifter(site, @ids)

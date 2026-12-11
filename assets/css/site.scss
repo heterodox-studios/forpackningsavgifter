@@ -375,6 +375,7 @@ a.avgiftsnamn:hover { color: var(--violet); }
 .diagram .kurva { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
 .diagram .kurva-neutral { stroke: var(--ink); }
 .diagram .fore-yta { fill: var(--muted); opacity: 0.18; }
+.diagram .fore-yta-golv { opacity: 0.1; }
 .diagram .kurva-npa, .diagram .punkt-npa { stroke: var(--c2); }
 .diagram .kurva-tmr, .diagram .punkt-tmr { stroke: var(--c1); }
 .diagram .namn-npa { fill: var(--c2); } .diagram .namn-tmr { fill: var(--c1); }
