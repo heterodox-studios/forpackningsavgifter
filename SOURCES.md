@@ -1200,6 +1200,15 @@ it can be had.
 - **Terms** Allmän handling.
 - **Status** filed in NV-26-113396
 
+## Naturvårdsverkets utskrift av begäran den 19 november 2026
+
+- **id** `nv-26-113396-mottagningsbekraftelse-bilaga`
+- **Publisher** Heterodox AB
+- **Date** 2026-11-19
+- **SHA-256** `b1e4d701cfc4dd100b3de550b4ce30d1cb5b2db2abd2388e2efb959d2c8a1380`
+- **Terms** Bilaga till mottagningsbekräftelsen den 23 november 2026: Naturvårdsverkets utskrift av begäran den 19 november, så som den kom in till myndigheten.
+- **Status** filed in NV-26-113396
+
 ## Svar: handlingar lämnas ut delvis
 
 - **id** `nv-26-113396-svar`

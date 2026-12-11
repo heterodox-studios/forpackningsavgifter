@@ -2024,6 +2024,24 @@
   matter: "NV-26-113396"
   filed_on: 2026-11-23
 
+- id: nv-26-113396-mottagningsbekraftelse-bilaga
+  title: "Naturvårdsverkets utskrift av begäran den 19 november 2026"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  bifogad_till: nv-26-113396-mottagningsbekraftelse
+  utdrag_i: nv-26-113396-begaran
+  omfattning: urval
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-11-19
+  sha256: "b1e4d701cfc4dd100b3de550b4ce30d1cb5b2db2abd2388e2efb959d2c8a1380"
+  terms: "Bilaga till mottagningsbekräftelsen den 23 november 2026: Naturvårdsverkets utskrift av begäran den 19 november, så som den kom in till myndigheten."
+  public: false
+  filed: true
+  matter: "NV-26-113396"
+  filed_on: 2026-11-23
+
 - id: nv-26-113396-svar
   title: "Svar: handlingar lämnas ut delvis"
   publisher: "Naturvårdsverket"
