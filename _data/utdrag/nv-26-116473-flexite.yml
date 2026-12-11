@@ -1,0 +1,38 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Ärendets registrering i Naturvårdsverkets kundtjänstsystem."
+  amnen: [handlaggning]
+  text: |-
+    Registreringsdatum: 2026-08-28 klockan 11:28:12 (Totalt antal ärendedagar: 40) Rapportnr: NV202663841
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Avdelning och ärenderubrik."
+  amnen: [handlaggning]
+  text: |-
+    Nivå 4, avdelning Enheten för producentansvar 1
+    Fråga angående avgiftsmodeller för producentansvar (förpackningar) och
+    proportionalitet för mikroföretag
+  anmarkning: "Ärenderubriken står på två rader på var sin sida om fältnamnet ”Ärenderubrik”."
+
+- id: s2
+  sida: "2"
+  sammanhang: "Två av frågeställarens fem frågor till Naturvårdsverket. Frågeställaren är en privatperson och namnet är maskerat."
+  amnen: [arsavgift, sma-producenter, provning-och-tillsyn]
+  text: |-
+    Till Naturvårdsverket (Fråga 1-5):
+    1. Är NPA:s fasta årsavgift om 2 500 kr en del av den "ersättning" som avses i 5 kap. 6 §? Om ja, på vilket sätt anses mängden förpackninga ha beaktats i den fasta delen när samma belopp tas ut oavsett om man tillhandahåller 2 kg eller 20 ton förpackningar?
+    5. Har Naturvårdsverket i samband med godkännandet eller tillsynen av NPA prövat skäligheten eller lagligheten i en enhetlig fast årsavgift?
+  anmarkning: "Raderna är radbrutna mitt i meningar i handlingen och är sammanfogade här. ”förpackninga” står så i handlingen."
+
+- id: s3
+  sida: "3"
+  sammanhang: "Svaret till frågeställaren, under fältet ”2a linjen, svar till frågeställare”."
+  amnen: [arsavgift, ovriga-avgifter, provning-och-tillsyn, likabehandling]
+  text: |-
+    Accepterad av: Magdalena Salomonsson
+    Kvitteringsdatum: 2026-09-07 klockan 17:40:06
+    Tack för ditt mail. Avseende producentansvarsorganisationernas avgifter så ser vi inte att det finns något som hindrar dem från att ta ut en administrativ avgift. Denna sätts utifrån rådande läge och system i respektive land. Det finns ett visst arbete som organisationen behöver göra lika för alla producenter, oavsett volymer/hur mycket de tillhandahåller och därför är det skäligt att denna kostnad är samma för alla producenter oavsett volymerna producenten tillhandahåller. (Det rör sig om arbete såsom rapportera till Naturvårdsverket kvartalsvis, lägga upp producenter i systemen m.m).
+    Vi har dock inte granskat de två godkända producentansvarsorganisationernas avgifter i detalj och hur de är beräknade.
+    2a linjen, vidare hantering (val) Besvara och stäng ärende
+  anmarkning: "Svaret står i en kolumn bredvid fältnamnen och är kontrollerat mot ett utsnitt av kolumnen. Raderna är sammanfogade här."

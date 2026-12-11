@@ -953,6 +953,27 @@
   redacted: true
   original_sha256: 2b755319b3f8480f530e9a2c33d60f01a824a0b4df6203f5293475725d731471
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116359-svar/nv-26-116359-svar.pdf
+- key: nv-26-116473-flexite/nv-26-116473-flexite.pdf
+  sha256: c462463ef57a1c42969fa7430df299dda4c9c071a55ad311dd32bea81008faf8
+  bytes: 120989
+  source_id: nv-26-116473-flexite
+  redacted: true
+  original_sha256: b85549f6cfef45183a37c738b4997c4ae007b0eb39043b5f2a24c133895d69a6
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-flexite/nv-26-116473-flexite.pdf
+- key: nv-26-116473-kom-utkast-epr/nv-26-116473-kom-utkast-epr.pdf
+  sha256: d13aea03332a9fc9fe24d9bf796cef3c13ca1d0a8cc7ea0e228812969468779e
+  bytes: 858437
+  source_id: nv-26-116473-kom-utkast-epr
+  redacted: false
+  original_sha256: cd5fb4daae08efc37e3c38deb3361ad6fad30bfc9523d86d0f12ef9934ddb3ba
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-kom-utkast-epr/nv-26-116473-kom-utkast-epr.pdf
+- key: nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.pdf
+  sha256: 238d64b830ed9a724be8fbe6cd17f6919ab0d2ec913dbba8e0939f6555dad727
+  bytes: 65453
+  source_id: nv-26-116473-utlamnande-1
+  redacted: true
+  original_sha256: 36b7fe8a920cb8883e49290a72c5369d467cd59de195840d346bc6301b1b127f
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.pdf
 - key: nv-fordjupat-stod/nv-fordjupat-stod.pdf
   sha256: 276afb1cb3066b9d56394a61ed88ceeb8f66048b4fa1bacdfefa42143d4f38c2
   bytes: 957287
@@ -2089,6 +2110,30 @@
   sha256: 2b755319b3f8480f530e9a2c33d60f01a824a0b4df6203f5293475725d731471
   bytes: 102928
   source_id: nv-26-116359-svar
+  redacted: false
+  privat: true
+- key: nv-26-116473-flexite/nv-26-116473-flexite.pdf
+  sha256: b85549f6cfef45183a37c738b4997c4ae007b0eb39043b5f2a24c133895d69a6
+  bytes: 89417
+  source_id: nv-26-116473-flexite
+  redacted: false
+  privat: true
+- key: nv-26-116473-kom-utkast-epr/nv-26-116473-kom-utkast-epr.pdf
+  sha256: cd5fb4daae08efc37e3c38deb3361ad6fad30bfc9523d86d0f12ef9934ddb3ba
+  bytes: 720725
+  source_id: nv-26-116473-kom-utkast-epr
+  redacted: false
+  privat: true
+- key: nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.eml
+  sha256: 877a401a25effa17d9146f6a3df391418a971b48124af766b84506128a76cfff
+  bytes: 1114871
+  source_id: nv-26-116473-utlamnande-1
+  redacted: false
+  privat: true
+- key: nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.pdf
+  sha256: 36b7fe8a920cb8883e49290a72c5369d467cd59de195840d346bc6301b1b127f
+  bytes: 66559
+  source_id: nv-26-116473-utlamnande-1
   redacted: false
   privat: true
 - key: nv-fordjupat-stod/nv-fordjupat-stod.pdf

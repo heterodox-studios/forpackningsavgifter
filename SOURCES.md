@@ -2554,6 +2554,33 @@ it can be had.
 - **Terms** E-post till Naturvårdsverket.
 - **Status** filed in Uppföljning av NV-26-113396
 
+## Utlämnande del 1: kommissionens utkast till riktlinjer och ärendet om frågan till kundtjänst
+
+- **id** `nv-26-116473-utlamnande-1`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-08
+- **SHA-256** `36b7fe8a920cb8883e49290a72c5369d467cd59de195840d346bc6301b1b127f`
+- **Terms** Allmän handling. Ärende NV-26-116473, svar på punkterna 7 och 8 i begäran den 4 december 2026.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Commission Guidelines on the general minimum requirements for extended producer responsibility schemes set out in Article 8a of the Waste Framework Directive 2008/98/EC (draft version 18 September 2020)
+
+- **id** `nv-26-116473-kom-utkast-epr`
+- **Publisher** Europeiska kommissionen
+- **Date** 2020-09-18
+- **SHA-256** `cd5fb4daae08efc37e3c38deb3361ad6fad30bfc9523d86d0f12ef9934ddb3ba`
+- **Terms** Utkast från Europeiska kommissionen, utlämnat av Naturvårdsverket i NV-26-116473 som den handling som citeras i verkets e-post den 7 september 2026.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Ärende NV202663841 i Naturvårdsverkets kundtjänst: fråga om avgiftsmodeller och proportionalitet för mikroföretag
+
+- **id** `nv-26-116473-flexite`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-07
+- **SHA-256** `b85549f6cfef45183a37c738b4997c4ae007b0eb39043b5f2a24c133895d69a6`
+- **Terms** Allmän handling. Utskrift ur ärendesystemet Flexite den 7 december 2026. Frågeställaren är en privatperson och namn och e-postadress är maskerade.
+- **Status** filed in Uppföljning av NV-26-113396
+
 ## Årsredovisning för räkenskapsåret 2025 (Näringslivets Producentansvar i Sverige AB, 559420-2391)
 
 - **id** `npa-arsredovisning-2025`
