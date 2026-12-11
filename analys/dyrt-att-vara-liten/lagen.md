@@ -53,7 +53,7 @@ Invändningen är att _möjlighet_ betyder att ingen får nekas anslutning, inte
 4.  **Publicerad i kronor per kilo**, så att producenten kan kontrollera sin egen faktura.
 5.  **Ingen del som inte följer mängden:** ingen årsavgift, ingen lägsta debitering, ingen avgift per konto. Halva mängden ger halva avgiften.
 6.  **Villkor som väger lika för alla**, också för redovisning och fakturering.
-7.  **Samma val för alla, och alla val i prislistan.** Det som går att välja till eller bort, som licensen för Gröna Punkten, ska vara öppet för varje producent och stå i den publicerade prislistan, inte bara gå att få på fråga.
+7.  **Samma val för alla, och alla val i prislistan.** Det som går att välja till eller bort, som licensen för Gröna Punkten, ska vara öppet för varje producent och stå i den publicerade prislistan, inte bara gå att få på fråga. Kommissionens utkast till riktlinjer säger att PRO:erna bör göra avgifterna _”and their constituent parts”_ öppna och om möjligt offentliga {% include ref.html id="nv-26-116473-kom-utkast-epr" u="s6" t="kommissionens utkast 2020, avsnitt 3" %}.
 
 Om det kostar mer att fakturera mycket små belopp än de ger, kan PRO:n vänta med fakturan tills beloppet är värt att skicka, till exempel en gång om året. NPA gör redan så för belopp under 500 kronor {% include ref.html id="npa-allmanna-villkor" u="s2c" t="NPA, allmänna villkor" %}.
 

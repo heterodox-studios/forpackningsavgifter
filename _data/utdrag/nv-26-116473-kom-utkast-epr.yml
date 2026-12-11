@@ -1,3 +1,20 @@
+- id: s6
+  sida: "6"
+  sammanhang: "Inledningen till avsnitt 3 om likabehandling av producenter enligt artikel 8a.1 d i avfallsdirektivet."
+  amnen: [likabehandling, sma-producenter, publicering]
+  text: |-
+    This provision should be interpreted in light of the principle of proportionality, polluter pays principle, which is enshrined in Article 191(2) of the Treaty on the Functioning of the European Union and reporting requirements concerning the products placed on the market and their end-of-life treatment that is required to ensure prevention of “free riding”, integrity of data on products placed on the market and to ensure appropriate verification and enforcement of compliance with EPR obligations.
+    In order for Member States to verify that this requirement is complied with and in line with Article 8a(3)(c)(i) WFD, PROs should make the information about fees and their constituent parts and modulation applied transparent and, where possible, publicly available.
+  anmarkning: "Radbrytningarna i handlingen är sammanfogade här."
+
+- id: s7a
+  sida: "7"
+  sammanhang: "Slutet av avsnitt 3.1 om rapportering, efter stycket om en tröskel under vilken producenter rapporterar i förenklad form."
+  amnen: [sma-producenter, ovriga-avgifter, likabehandling]
+  text: |-
+    Reporting should be ensured for all producers subject to EPR, regardless of the fact they exercise EPR collectively or individually and regardless of the size and origin. For the latter, this can be arranged for instance by direct reporting to a central register or an obligation of joining an appropriate PRO and report accordingly. In this instance the producer need only be charged a simple administration fee.
+  anmarkning: "Radbrytningarna i handlingen är sammanfogade här."
+
 - id: s7
   sida: "7"
   sammanhang: "Avsnitt 3.2 om avgifter, under rubriken om likabehandling av producenter enligt artikel 8a.1 d i avfallsdirektivet. Det är avsnittet som citeras i Naturvårdsverkets e-post till Regeringskansliet den 7 september 2026."
@@ -12,6 +29,35 @@
     information to enable variable fees to be charged.
     Modulation of fees related to the operational or administrative costs of a PRO is likely to introduce an unnecessary level of complexity and administrative burden for the PRO and the producers and therefore should not be advisable.
     With regard to fees paid to PROs, any de minimis threshold should be set based on the specific circumstances of the Member State, in particular, the size of its market, whilst ensuring that only a very small proportion of products placed on the market falls under the threshold,
+
+- id: s18
+  sida: "18"
+  sammanhang: "Avsnitt 5.1.1 om avfallshanteringskostnader som producenterna ska bära. Ur listan är bara den punkt som gäller omkostnader återgiven."
+  amnen: [avgiftssattning, ovriga-avgifter]
+  text: |-
+    In accordance with Article 8a(4)(a) WFD19, the producers should bear the costs of collecting, transporting and treating with regard to the products they place on the market at the end of life in line with the waste hierarchy. These costs typically include, but are not limited to:
+    - Corporate overheads (e.g. IT, HR, financial services) associated with operating the operational service;
+  anmarkning: "Radbrytningarna i handlingen är sammanfogade här, och listans övriga punkter är utelämnade. 19 är en fotnotshänvisning."
+
+- id: s19
+  sida: "19"
+  sammanhang: "Samma avsnitt: stödtjänster som producenterna ska bära, bland dem rapporteringen."
+  amnen: [avgiftssattning, ovriga-avgifter]
+  text: |-
+    In addition, producers should bear the costs of services necessary to support the operational activities involved in collecting and managing the relevant waste type/material.
+    Supporting services include as a minimum:
+    - Data gathering, recording, analysis and reporting costs in relation to Article 8a(1)c WFD. This includes at least the costs related to the reporting system to gather data on the products placed on the market of the Member State by the producers of products subject to EPR and data on the collection and treatment of waste resulting from those products
+  anmarkning: "Radbrytningarna i handlingen är sammanfogade här, och punkten om information till avfallsinnehavare är utelämnad. Den återgivna punkten fortsätter i handlingen."
+
+- id: s20
+  sida: "20"
+  sammanhang: "Avsnitt 5.1.3 om producentansvarsorganisationernas egna kostnader."
+  amnen: [avgiftssattning, ovriga-avgifter, publicering]
+  text: |-
+    5.1.3. Producer Responsibility Organisations’ costs
+    In addition, producers should bear the reasonable and proportionate administrative costs of running PROs, including the waste management costs, that are established to perform EPR functions on the producers’ behalf.
+    PROs should be transparent regarding the costs they incur in fulfilling their functions.
+  anmarkning: "Radbrytningarna i handlingen är sammanfogade här."
 
 - id: s21
   sida: "21"

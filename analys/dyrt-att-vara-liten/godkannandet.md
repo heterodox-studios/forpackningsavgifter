@@ -25,6 +25,7 @@ TMR:s lägsta debitering på 1 000 kronor per kvartal verkar inte finnas i TMR:s
 - **Om avgiften upprepades PRO:ernas egna ord.** Inget av besluten nämner en årsavgift, en lägsta debitering eller en prislista.
 - **Handlingarna förklarar inte hur årsavgiften är byggd.** En handläggare skrev: _”Den avgift som inte är beroende av mängden förpackningsavfall avser en årsavgift. Det finns ingen närmare förklaring i handlingarna som beskriver hur årsavgiften är konstruerad”_ {% include ref.html id="nv-26-080836-epost-08" u="s6" t="NV, 31 juli 2026" %}.
 - **Fem månader efter godkännandet skrev verket till regeringen att det inte ser hur avgifterna sätts.** _”Hur dessa avgifter sätts har inte Naturvårdsverket insyn i”_ {% include ref.html id="nv-06915-22-delredovisning-3" u="s4" t="NV, delredovisning 3 s. 4" %}.
+- **I september 2026 skrev en handläggare att verket inte har granskat avgifterna.** En företagare hade frågat om verket vid godkännandet eller tillsynen hade _”prövat skäligheten eller lagligheten i en enhetlig fast årsavgift”_ {% include ref.html id="nv-26-116473-flexite" u="s2" t="frågan till NV, 28 augusti 2026" %}. Handläggaren svarade: _”Vi har dock inte granskat de två godkända producentansvarsorganisationernas avgifter i detalj och hur de är beräknade”_ {% include ref.html id="nv-26-116473-flexite" u="s3" t="NV till en företagare, 7 september 2026" %}. Det är en handläggares svar till en enskild, inte ett beslut.
 
 Prövningen gäller om PRO:n _kan antas_ uppfylla kraven, och en sökandes försäkran kan få väga tungt. Men för NPA fanns allt som behövdes i ansökan: årsavgiften, den lägsta debiteringen och kilopriserna i samma tabell. Tre rader räkning visar vad en producent med 10 eller 100 kilo betalar per kilo jämfört med en med 100 ton. Besluten visar inte att någon sådan räkning gjordes.
 
@@ -40,7 +41,7 @@ Vad verket har gjort sedan godkännandena står i [Vad Naturvårdsverket har gjo
 
 ## Starkaste invändningen {#invandning}
 
-**Handlingarna är bara delvis läsbara.** TMR:s avgiftsunderlag är sekretessbelagt i sin helhet, och NPA:s kalkyl är maskad. Att verket inte prövade avgifterna bygger därför på besluten, inte på hela akten.
+**Handlingarna är bara delvis läsbara.** TMR:s avgiftsunderlag är sekretessbelagt i sin helhet, och NPA:s kalkyl är maskad. Att verket inte prövade avgifterna bygger därför på besluten, inte på hela akten. Det stöds av en handläggares svar i september 2026 om att verket inte har granskat avgifterna _”i detalj och hur de är beräknade”_ {% include ref.html id="nv-26-116473-flexite" u="s3" t="NV till en företagare, 7 september 2026" %}, men det svaret är inte heller en genomgång av akten.
 
 **Handläggarens ”nej” för TMR kan förklaras på flera sätt.** Golvet kan ha kommit efter godkännandet (det syns första gången i prislistan för 2024), ett av de sekretessbelagda underlagen kan innehålla det, eller verket ser en lägsta debitering som ett faktureringsvillkor och inte som en avgift. Vi vet inte vilket. Gäller det sista är det just den läsningen den här analysen bestrider.
 
