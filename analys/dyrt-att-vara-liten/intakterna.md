@@ -51,13 +51,23 @@ Vi antar att andelen gäller också för dagens avgifter, och den är det som f�
 
 ## Hur känslig siffran är {#kanslighet}
 
-Det mesta av summan, NPA:s årsavgift, beror inte på kurvan alls. Utfyllnaden gör det, och den beror mest på vilket kilopris de små producenterna betalar. Med ett lägre kilopris hamnar fler under golvet:
+Det mesta av summan, NPA:s årsavgift, beror inte på kurvan alls. Utfyllnaden gör det, och den beror mest på vilket kilopris de små producenterna betalar. Golvet är ett belopp i kronor. Ju billigare kilot är, desto fler kilo behövs för att nå golvet, och desto fler producenter hamnar under det.
 
-| Kilopris för de små producenterna             | Utfyllnad NPA | Höjning NPA | Utfyllnad TMR | Höjning TMR |
-| --------------------------------------------- | ------------- | ----------- | ------------- | ----------- |
-| Papper för privat bruk, omkring 6,70 kr/kg    | 0,1 Mkr       | 0,55 %      | 0,25 Mkr      | 0,04 %      |
-| Genomsnittet på marknaden, omkring 3,30 kr/kg | 0,2 Mkr       | 0,55 %      | 0,4 Mkr       | 0,06 %      |
-| 1 kr/kg                                       | 0,5 Mkr       | 0,56 %      | 0,7 Mkr       | 0,11 %      |
+Raderna nedan är tre kilopriser: papper för privat bruk, som i uppskattningen, genomsnittet på marknaden, och 1 krona som en ytterlighet. Höjningen är hela summan som inte följer mängden, årsavgiften medräknad, som andel av omsättningen.
+
+| TMR                    | Golvet nås vid | Under golvet | Utfyllnad | Höjning |
+| ---------------------- | -------------- | ------------ | --------- | ------- |
+| Papper, 6,70 kr/kg     | 597 kg         | omkring 100  | 0,25 Mkr  | 0,04 %  |
+| Genomsnitt, 3,30 kr/kg | 1 200 kg       | omkring 140  | 0,4 Mkr   | 0,06 %  |
+| 1 kr/kg                | 4 000 kg       | omkring 230  | 0,7 Mkr   | 0,10 %  |
+
+| NPA                    | Golvet nås vid | Under golvet  | Utfyllnad | Höjning |
+| ---------------------- | -------------- | ------------- | --------- | ------- |
+| Papper, 6,67 kr/kg     | 75 kg          | omkring 430   | 0,1 Mkr   | 0,55 %  |
+| Genomsnitt, 3,30 kr/kg | 150 kg         | omkring 730   | 0,2 Mkr   | 0,55 %  |
+| 1 kr/kg                | 500 kg         | omkring 1 560 | 0,5 Mkr   | 0,56 %  |
+
+Hos NPA rör sig höjningen knappt, eftersom årsavgiften, 18,1 miljoner kronor, är densamma vid varje kilopris.
 
 Genomsnittet på marknaden är PRO:ernas sammanlagda omsättning 2025 delad med de omkring 1,21 miljoner ton förpackningar som rapporterades 2024. Pantflaskor och pantburkar är inte med, eftersom de inte går genom PRO:erna {% include ref.html id="nv-forpackningsstatistik-2024" u="s4" t="NV, förpackningsstatistik 2024, tabell 1" %}. Det är en grov siffra: åren är olika, och ton och kronor kommer inte från samma producenter.
 
