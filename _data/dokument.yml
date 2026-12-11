@@ -876,6 +876,13 @@
   redacted: true
   original_sha256: 7e3432c19bf336ce8825b7ba47371a91050aac2a237f5d50d33078d2a98591a8
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-mottagningsbekraftelse-foljdfragor/nv-26-113396-mottagningsbekraftelse-foljdfragor.pdf
+- key: nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga/nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga.pdf
+  sha256: c1d3e8e7feb99c30c8bcf3ee2e78837f77b59bc7aeb777b14ddd03ef4d059c25
+  bytes: 66263
+  source_id: nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga
+  redacted: false
+  original_sha256: 14d0edaaac7c174659b39ff4e95ce6bf0ec1418816e6699cdbcb59afe97fbb82
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga/nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga.pdf
 - key: nv-26-113396-svar/nv-26-113396-svar.pdf
   sha256: 126b92acd4a1d6139736fc9d70a522bf67b9cb31f1d19d08772ad030d289cd1a
   bytes: 143846
@@ -1983,6 +1990,12 @@
   sha256: 7e3432c19bf336ce8825b7ba47371a91050aac2a237f5d50d33078d2a98591a8
   bytes: 66803
   source_id: nv-26-113396-mottagningsbekraftelse-foljdfragor
+  redacted: false
+  privat: true
+- key: nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga/nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga.pdf
+  sha256: 14d0edaaac7c174659b39ff4e95ce6bf0ec1418816e6699cdbcb59afe97fbb82
+  bytes: 65512
+  source_id: nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga
   redacted: false
   privat: true
 - key: nv-26-113396-svar/nv-26-113396-svar.pdf

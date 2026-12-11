@@ -1313,6 +1313,15 @@ it can be had.
 - **Terms** Allmän handling.
 - **Status** filed in NV-26-113396
 
+## Naturvårdsverkets utskrift av följdfrågorna den 4 december 2026
+
+- **id** `nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-04
+- **SHA-256** `14d0edaaac7c174659b39ff4e95ce6bf0ec1418816e6699cdbcb59afe97fbb82`
+- **Terms** Bilaga till mottagningsbekräftelsen den 8 december 2026: Naturvårdsverkets utskrift av e-posten den 4 december, så som den kom in till myndigheten.
+- **Status** filed in NV-26-113396
+
 ## Avgiftsmodeller för små producenter – synpunkter och några uppgifter
 
 - **id** `nv-26-113396-brev-avgiftsmodeller`

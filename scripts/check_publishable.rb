@@ -349,6 +349,9 @@ if (list = data_file("sources.yml"))
     end
   end
   list.each do |s|
+    if s["bifogad_till"] && !sources.key?(s["bifogad_till"].to_s)
+      err "_data/sources.yml: '#{s['id']}' has bifogad_till '#{s['bifogad_till']}', which is not a source."
+    end
     if s["utlamnande_kalla"] && !sources.key?(s["utlamnande_kalla"].to_s)
       err "_data/sources.yml: '#{s['id']}' has utlamnande_kalla '#{s['utlamnande_kalla']}', which is not a source."
     end

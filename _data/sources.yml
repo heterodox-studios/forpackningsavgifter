@@ -36,6 +36,8 @@
 #   besvarar   on an answer: the requests it answers, which closes them
 #   delsvar    on an answer: the requests it answers in part, or puts off
 #   kvitterar  on an answer: the requests it acknowledges
+#   bifogad_till  on a file that came attached to an e-mail: the e-mail's id.
+#              The e-mail's page lists it under Bilagor.
 #              These three build /referens/begaranden/; a request is open until some
 #              source names it in besvarar.
 #
@@ -2219,6 +2221,24 @@
   date: 2026-12-08
   sha256: "7e3432c19bf336ce8825b7ba47371a91050aac2a237f5d50d33078d2a98591a8"
   terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-113396"
+  filed_on: 2026-12-08
+
+- id: nv-26-113396-mottagningsbekraftelse-foljdfragor-bilaga
+  title: "Naturvårdsverkets utskrift av följdfrågorna den 4 december 2026"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  bifogad_till: nv-26-113396-mottagningsbekraftelse-foljdfragor
+  utdrag_i: nv-26-113396-foljdfragor
+  omfattning: urval
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-12-04
+  sha256: "14d0edaaac7c174659b39ff4e95ce6bf0ec1418816e6699cdbcb59afe97fbb82"
+  terms: "Bilaga till mottagningsbekräftelsen den 8 december 2026: Naturvårdsverkets utskrift av e-posten den 4 december, så som den kom in till myndigheten."
   public: false
   filed: true
   matter: "NV-26-113396"
