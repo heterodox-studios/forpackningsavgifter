@@ -1304,6 +1304,15 @@ it can be had.
 - **Terms** E-post till Naturvårdsverket.
 - **Status** filed in NV-26-113396
 
+## Mottagningsbekräftelse på följdfrågorna
+
+- **id** `nv-26-113396-mottagningsbekraftelse-foljdfragor`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-08
+- **SHA-256** `7e3432c19bf336ce8825b7ba47371a91050aac2a237f5d50d33078d2a98591a8`
+- **Terms** Allmän handling.
+- **Status** filed in NV-26-113396
+
 ## Avgiftsmodeller för små producenter – synpunkter och några uppgifter
 
 - **id** `nv-26-113396-brev-avgiftsmodeller`

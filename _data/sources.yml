@@ -2207,6 +2207,23 @@
   matter: "NV-26-113396"
   filed_on: 2026-12-04
 
+- id: nv-26-113396-mottagningsbekraftelse-foljdfragor
+  title: "Mottagningsbekräftelse på följdfrågorna"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  kvitterar: [nv-26-113396-foljdfragor]
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-08
+  sha256: "7e3432c19bf336ce8825b7ba47371a91050aac2a237f5d50d33078d2a98591a8"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "NV-26-113396"
+  filed_on: 2026-12-08
+
 - id: nv-26-113396-brev-avgiftsmodeller
   title: "Avgiftsmodeller för små producenter – synpunkter och några uppgifter"
   publisher: "Heterodox AB"
