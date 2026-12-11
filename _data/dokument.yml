@@ -932,6 +932,13 @@
   redacted: false
   original_sha256: 521d0b3702048a513d45c25564244c0a925b59dbf74a6b85377130d05cdaa7fd
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-114281-svar/nv-26-114281-svar.pdf
+- key: nv-26-116359-begaran-smed/nv-26-116359-begaran-smed.pdf
+  sha256: 6cc164b60b59d27760e2398a8c66c84e47e3bfa632f33a42b016a828052957e5
+  bytes: 109679
+  source_id: nv-26-116359-begaran-smed
+  redacted: true
+  original_sha256: 43a6348878b4d2bd33ac66112c28a61c239c7186e7ac93d3d0f7e95dc67afc0f
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116359-begaran-smed/nv-26-116359-begaran-smed.pdf
 - key: nv-26-116359-bekraftelse/nv-26-116359-bekraftelse.pdf
   sha256: 02e85fcc2360b5cfec161f211e3c8641cc7b73fcf2d05cc887c753163c38721c
   bytes: 70216
@@ -2052,6 +2059,18 @@
   sha256: 521d0b3702048a513d45c25564244c0a925b59dbf74a6b85377130d05cdaa7fd
   bytes: 103007
   source_id: nv-26-114281-svar
+  redacted: false
+  privat: true
+- key: nv-26-116359-begaran-smed/nv-26-116359-begaran-smed.eml
+  sha256: 8d2f0815ce6e366e9cae73dc5f5d4acbf1e7795807fad1cb82ab2162d4e175a8
+  bytes: 15395
+  source_id: nv-26-116359-begaran-smed
+  redacted: false
+  privat: true
+- key: nv-26-116359-begaran-smed/nv-26-116359-begaran-smed.pdf
+  sha256: 43a6348878b4d2bd33ac66112c28a61c239c7186e7ac93d3d0f7e95dc67afc0f
+  bytes: 111435
+  source_id: nv-26-116359-begaran-smed
   redacted: false
   privat: true
 - key: nv-26-116359-bekraftelse/nv-26-116359-bekraftelse.pdf

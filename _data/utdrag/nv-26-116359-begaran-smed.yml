@@ -1,0 +1,10 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Heterodox AB:s svar den 11 december 2026: begäran om Excelfilen som Naturvårdsverket har lämnat till SMED med uppgifterna för 2025, utan krav på företagens identitet."
+  amnen: [handlaggning, publicering]
+  text: |-
+    Tack för svaren, de hjälper mycket.
+    Ni skriver att ni lämnar uppgifterna vidare till SMED i Excelform. Jag begär att få ta del av den eller de Excelfiler som ni har lämnat till SMED med uppgifterna för kalenderåret 2025. Det verkar vara det enklaste för oss båda, eftersom filen redan finns.
+    Företagens identitet behöver jag inte för min analys. Uppgifter som organisationsnummer och namn kan alltså tas bort. Är det enklare för er att lämna ut filen med dem kvar går det också bra.
+    Om det är besvärligt att ta bort uppgifter ur filen tar jag gärna emot bara kolumnrubrikerna och några rader som exempel först. Då kan jag se om innehållet räcker för analysen innan ni lägger mer tid på den.
+    Bra att veta att uppgifterna ligger i en SQL-databas. Om Excelfilen inte räcker hjälper jag gärna till att beskriva vilket uttag som behövs, men förhoppningsvis blir det inte aktuellt.

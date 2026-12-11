@@ -3934,6 +3934,23 @@
   matter: "NV-26-114281"
   filed_on: 2026-12-11
 
+- id: nv-26-116359-begaran-smed
+  title: "Begäran om Excelfilen till SMED med uppgifterna för 2025"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  begar: true
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-12-11
+  sha256: "43a6348878b4d2bd33ac66112c28a61c239c7186e7ac93d3d0f7e95dc67afc0f"
+  terms: "E-post till Naturvårdsverket, svar i ärende NV-26-116359."
+  public: false
+  filed: true
+  matter: "NV-26-114281"
+  filed_on: 2026-12-11
+
 # --- Förarbeten till förordningen (2022:1274): diarieförteckningar och handlingar hos Regeringskansliet
 
 - id: kn-forarbeten-begaran-diarieforteckningar

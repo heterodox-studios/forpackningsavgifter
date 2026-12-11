@@ -2221,6 +2221,15 @@ it can be had.
 - **Terms** Allmän handling. Svar i ärende NV-26-116359 på frågorna den 2 december 2026.
 - **Status** filed in NV-26-114281
 
+## Begäran om Excelfilen till SMED med uppgifterna för 2025
+
+- **id** `nv-26-116359-begaran-smed`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-11
+- **SHA-256** `43a6348878b4d2bd33ac66112c28a61c239c7186e7ac93d3d0f7e95dc67afc0f`
+- **Terms** E-post till Naturvårdsverket, svar i ärende NV-26-116359.
+- **Status** filed in NV-26-114281
+
 ## Begäran om diarieförteckningar – förordningen (2022:1274) om producentansvar för förpackningar
 
 - **id** `kn-forarbeten-begaran-diarieforteckningar`
