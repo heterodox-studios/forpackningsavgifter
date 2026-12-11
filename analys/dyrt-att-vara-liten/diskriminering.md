@@ -41,7 +41,7 @@ Det är skillnaden mellan att behandla alla lika och att behandla alla likadant.
 3. **Följer bördan det som producenterna jämförs efter?** Olika situationer får inte heller behandlas lika {% include ref.html id="eu-domstolen-c-127-07" u="punkt-23" t="Arcelor, p. 23" %}. Två producenter jämförs efter hur mycket förpackningar de släpper ut. Halva mängden ska ge halva bördan.
 4. **Finns det ett godtagbart skäl, om svaret på någon av de andra är nej?** Skälet ska vara objektivt, hänga samman med regelns syfte och stå i proportion till det {% include ref.html id="eu-domstolen-c-127-07" u="punkt-47-48" t="Arcelor, p. 47–48" %}. Medlen ska vara _”lämpliga och nödvändiga”_ {% include ref.html id="direktiv-2000-78" u="artikel-2-2-b" t="dir. 2000/78 art. 2.2 b" %}.
 
-Var frågorna kommer ifrån, och varför de gäller här, står i [Hur testet är byggt](/analys/dyrt-att-vara-liten/diskrimineringstestet/).
+Bakgrunden till frågorna, och varför de gäller här, står i [Var diskrimineringstestet kommer ifrån](/analys/dyrt-att-vara-liten/diskrimineringstestet/).
 
 Tre regler för hur tabellen är ifylld:
 

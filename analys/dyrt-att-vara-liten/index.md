@@ -59,7 +59,7 @@ Ersättningen ska beräknas med hänsyn till hur mycket förpackningar producent
 ## Fördjupningar {#fordjupningar}
 
 - [Likabehandling i en miljörättslig kontext](/analys/dyrt-att-vara-liten/likabehandling/): hur regeringen avvisade TMR:s konkurrensrättsliga syn på likabehandling.
-- [Hur testet är byggt](/analys/dyrt-att-vara-liten/diskrimineringstestet/): var de fyra frågorna om diskriminering kommer ifrån, och vad annan avgiftsrätt säger.
+- [Var diskrimineringstestet kommer ifrån](/analys/dyrt-att-vara-liten/diskrimineringstestet/): EU-domstolen, likabehandlingsdirektiven och kommissionens texter om avgifter, och vad annan avgiftsrätt säger.
 - [Förarbetenas tystnad](/analys/dyrt-att-vara-liten/forarbetenas-tystnad/): hur sökningen i förarbetena gjordes, så att den kan upprepas.
 - [Vad de fasta delarna ger](/analys/dyrt-att-vara-liten/intakterna/): hur mycket de fasta avgifterna gav NPA och TMR 2025, hur det är uppskattat och vad det högst kan vara.
 

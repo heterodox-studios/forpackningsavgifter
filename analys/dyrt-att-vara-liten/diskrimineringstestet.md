@@ -1,5 +1,5 @@
 ---
-title: "Hur testet är byggt"
+title: "Var diskrimineringstestet kommer ifrån"
 permalink: /analys/dyrt-att-vara-liten/diskrimineringstestet/
 kind: analys
 serie: dyrt-att-vara-liten
