@@ -2212,6 +2212,15 @@ it can be had.
 - **Terms** Allmän handling. Ärendet gäller troligen frågorna den 2 december 2026.
 - **Status** filed in NV-26-114281
 
+## Svar på frågorna om hur rapporterna kommer in, lagras och lämnas till SMED
+
+- **id** `nv-26-116359-svar`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-08
+- **SHA-256** `2b755319b3f8480f530e9a2c33d60f01a824a0b4df6203f5293475725d731471`
+- **Terms** Allmän handling. Svar i ärende NV-26-116359 på frågorna den 2 december 2026.
+- **Status** filed in NV-26-114281
+
 ## Begäran om diarieförteckningar – förordningen (2022:1274) om producentansvar för förpackningar
 
 - **id** `kn-forarbeten-begaran-diarieforteckningar`

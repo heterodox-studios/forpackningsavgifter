@@ -3917,6 +3917,23 @@
   matter: "NV-26-114281"
   filed_on: 2026-12-04
 
+- id: nv-26-116359-svar
+  title: "Svar på frågorna om hur rapporterna kommer in, lagras och lämnas till SMED"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  besvarar: [nv-26-114281-fragor]
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-08
+  sha256: "2b755319b3f8480f530e9a2c33d60f01a824a0b4df6203f5293475725d731471"
+  terms: "Allmän handling. Svar i ärende NV-26-116359 på frågorna den 2 december 2026."
+  public: false
+  filed: true
+  matter: "NV-26-114281"
+  filed_on: 2026-12-11
+
 # --- Förarbeten till förordningen (2022:1274): diarieförteckningar och handlingar hos Regeringskansliet
 
 - id: kn-forarbeten-begaran-diarieforteckningar

@@ -952,3 +952,12 @@
   sv: >-
     Heterodox AB begär tjänsteanteckningarna om överklagandet i NV-26-080803 och NV-26-047294, handlingen om överlämnandet till domstolen och diariekorten för de två ärendena.
   sources: [nv-26-080803-begaran-2026-12-07]
+
+
+- date: 2026-12-08
+  matter: "NV-26-114281"
+  spar: [utlamnande]
+  typ: handling
+  sv: >-
+    Naturvårdsverket svarar på följdfrågorna. Producenterna rapporterar oftast till sin PRO, som för mängderna vidare till verket via API, och uppgifterna lagras i tabeller i en SQL-databas. Verket hänvisar till vägledningen på webbplatsen som den information företagen får om rapporteringen, och lämnar uppgifterna vidare till SMED i Excelform. Tabellen från den 1 december visar producenter som inte har lämnat någon rapport för 2025, så deras mängder är okända.
+  sources: [nv-26-116359-svar]

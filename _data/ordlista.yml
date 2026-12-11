@@ -48,6 +48,10 @@
   kalla: forordning-2022-1274
   utom_fore: [Europe]
 
+- term: SMED
+  full: Svenska MiljöEmissionsData
+  forklaring: "Det konsortium som tar fram miljöstatistik på uppdrag av Naturvårdsverket, bland annat statistiken över förpackningar."
+
 - term: PPWR
   full: Europaparlamentets och rådets förordning (EU) 2025/40 om förpackningar och förpackningsavfall
   forklaring: "EU:s förordning om förpackningar och förpackningsavfall."

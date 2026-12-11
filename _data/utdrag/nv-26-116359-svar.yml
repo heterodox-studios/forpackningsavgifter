@@ -1,0 +1,37 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Naturvårdsverkets svar den 8 december 2026 på fråga 1, hur rapporterna kommer in och vilken dokumentation som ges till dem som rapporterar."
+  amnen: [provning-och-tillsyn, publicering]
+  text: |-
+    De flesta förpackningsproducenter skickar in sina förpackningsmängder till den/de PRO:er de anlitat. PRO:erna skickar in sin tur in mängderna till Naturvårdsverktet via API. Det finns även företag som väljer att skicka in sin rapportering själva via Naturvårdsverkets e-tjänster.
+    I förordningen 2022:1274 finns beskrivet vilka rapporteringsskyldigheter producenter och PRO:er har. Naturvårdsverket vägleder om rapportering på vår hemsida. På sidan för förpackningsproducenter finns en sektion som heter ”Rapportera uppgifter till Naturvårdsverket”. Du hittar den under ”Hitta på sidan”: Förpackningsproducent – det här gäller för dig
+    Detta är den information vi tillhandahåller företag när det kommer till rapportering av förpackningar.
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Samma svar, fråga 2: hur uppgifterna lagras i den digitala lösningen enligt 5 § NFS 2023:13."
+  amnen: [provning-och-tillsyn, publicering]
+  text: |-
+    Uppgifterna lagras i tabeller i en SQL-databas. Vilka uppgifter som ska rapporteras in och lagras framgår av förordningen. Någon särskilt format för redovisningen finns inte.
+
+- id: s1c
+  sida: "1"
+  sammanhang: "Samma svar, fråga 3: vilka uppgifter som lämnas till SMED och i vilken form."
+  amnen: [provning-och-tillsyn, publicering]
+  text: |-
+    Producenter och PRO:er rapporterar uppgifter till oss enligt förordningen (2022:1274) om producentansvar för förpackningar. Naturvårdsverket lämnar sedan vidare denna information till SMED i Excelform.
+
+- id: s1d
+  sida: "1"
+  sammanhang: "Samma svar, fråga 4: vad tabellen i svaret den 1 december visar, med tabellen upprepad."
+  amnen: [provning-och-tillsyn, publicering]
+  text: |-
+    Tabellen visar antal producenter som inte lämnat in någon rapport för kalenderåret 2025. Mängderna i dessa fall är alltså okända.
+  anmarkning: "Tabellen är återgiven för hand. I handlingen står namnen i första kolumnen på flera rader."
+  tabell:
+    - ["PRO", "Antal producenter som inte rapporterat för kalenderåret 2025"]
+    - ["Näringslivets Producentansvar i Sverige AB", "650"]
+    - ["Näringslivets Producentansvar i Sverige AB, Returpack AB", "7"]
+    - ["Näringslivets Producentansvar i Sverige AB, TMResponsibility AB", "5"]
+    - ["Returpack AB", "47"]
+    - ["TMResponsibility AB", "47"]

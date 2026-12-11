@@ -939,6 +939,13 @@
   redacted: false
   original_sha256: 59156b94a5a7d4e8fa05bc824e06135a87919e96375fb30b81f2c01a7070d664
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116359-bekraftelse/nv-26-116359-bekraftelse.pdf
+- key: nv-26-116359-svar/nv-26-116359-svar.pdf
+  sha256: ab1d6182fc701ea1f3edc99fafa5cdf80f36d59c11579f2d75f8a7544988edfd
+  bytes: 101316
+  source_id: nv-26-116359-svar
+  redacted: true
+  original_sha256: 2b755319b3f8480f530e9a2c33d60f01a824a0b4df6203f5293475725d731471
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116359-svar/nv-26-116359-svar.pdf
 - key: nv-fordjupat-stod/nv-fordjupat-stod.pdf
   sha256: 276afb1cb3066b9d56394a61ed88ceeb8f66048b4fa1bacdfefa42143d4f38c2
   bytes: 957287
@@ -2051,6 +2058,18 @@
   sha256: 59156b94a5a7d4e8fa05bc824e06135a87919e96375fb30b81f2c01a7070d664
   bytes: 71254
   source_id: nv-26-116359-bekraftelse
+  redacted: false
+  privat: true
+- key: nv-26-116359-svar/nv-26-116359-svar.eml
+  sha256: 96ceff1ad73c15bc4b25594252a9ba5fd897e3616bb31b03cd6fcf8c755bdba0
+  bytes: 11749
+  source_id: nv-26-116359-svar
+  redacted: false
+  privat: true
+- key: nv-26-116359-svar/nv-26-116359-svar.pdf
+  sha256: 2b755319b3f8480f530e9a2c33d60f01a824a0b4df6203f5293475725d731471
+  bytes: 102928
+  source_id: nv-26-116359-svar
   redacted: false
   privat: true
 - key: nv-fordjupat-stod/nv-fordjupat-stod.pdf
