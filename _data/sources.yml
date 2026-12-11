@@ -4989,6 +4989,23 @@
   matter: "NV-26-113396"
   filed_on: 2026-12-07
 
+- id: nv-26-113396-underlag-avgiftsmodeller
+  title: "Underlaget till handläggarna vid Regeringskansliet och Naturvårdsverket – webbplatsen i stället för en promemoria"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Regeringskansliet, Klimat- och näringslivsdepartementet, och Naturvårdsverket"
+  date: 2026-12-11
+  tid: "14.15"
+  sha256: "066f6808fb21ea2acbf620626677262004c1c2b01fab1607ee992acbdb774b23"
+  terms: "E-post till två handläggare, en vid Regeringskansliet och en vid Naturvårdsverket, i samma tråd som brevet den 4 december 2026."
+  public: false
+  filed: true
+  matter: "NV-26-113396"
+  filed_on: 2026-12-11
+
 - id: tmr-kund-2026-08-31
   title: "E-postväxling med TMR om anslutningsvillkoren och minsta debiteringen, 31 augusti–18 november 2026"
   publisher: "TMR"
@@ -5491,3 +5508,22 @@
   terms: "Domstolsavgörande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Texten är lagen.nus återgivning av referatet."
   public: true
   filed: false
+
+# --- Förhandsbesked om webbplatsen till NPA, TMR och Naturvårdsverket
+
+- id: forhandsbesked-2026-12-11-nv
+  title: "Förpackningsavgifterna och små producenter – en webbplats"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-12-11
+  tid: "14.15"
+  sha256: "c5f6209b8eab2fad358b95294ee02629f411d9f070ee10e8387905f7b2123a69"
+  terms: "E-post till Naturvårdsverkets registrator. Samma brev gick samtidigt som separata e-postmeddelanden till NPA och TMR, där det står ”delar av era avgifter” i stället för ”delar av NPA:s och TMR:s avgifter”."
+  public: false
+  filed: true
+  matter: "Förhandsbesked om webbplatsen"
+  filed_on: 2026-12-11

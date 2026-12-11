@@ -979,3 +979,22 @@
   sv: >-
     Heterodox AB begär den Excelfil som Naturvårdsverket har lämnat till SMED med uppgifterna för 2025. Företagens identitet behövs inte och kan tas bort. Är det besvärligt räcker kolumnrubrikerna och några rader som exempel först.
   sources: [nv-26-116359-begaran-smed]
+
+
+- date: 2026-12-11
+  matter: "Förhandsbesked om webbplatsen"
+  spar: [bedomning, npa, tmr, arsavgift, lagsta]
+  typ: handling
+  sv: >-
+    Heterodox AB skriver till Naturvårdsverket, NPA och TMR om den här webbplatsen innan den delas med andra. Brevet kallar delar av avgifterna ”olagliga” och säger att NPA och TMR kan ta bort dem själva genom att höja kilopriserna med omkring 0,55 respektive 0,04 procent.
+  sources: [forhandsbesked-2026-12-11-nv]
+
+
+- date: 2026-12-11
+  matter: "NV-26-113396"
+  spar: [bedomning]
+  typ: handling
+  sv: >-
+    Heterodox AB skickar underlaget till handläggarna vid Regeringskansliet och Naturvårdsverket: en hänvisning till webbplatsen i stället för en promemoria, och ett svar på att administrativa avgifter skulle vara svåra att reglera.
+  sources: [nv-26-113396-underlag-avgiftsmodeller]
+

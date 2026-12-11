@@ -2877,6 +2877,15 @@ it can be had.
 - **Terms** Allmänna handlingar. Två svar på Heterodox AB:s e-post den 4 december 2026, som citeras först i utskriften och finns som egen handling.
 - **Status** filed in NV-26-113396
 
+## Underlaget till handläggarna vid Regeringskansliet och Naturvårdsverket – webbplatsen i stället för en promemoria
+
+- **id** `nv-26-113396-underlag-avgiftsmodeller`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-11
+- **SHA-256** `066f6808fb21ea2acbf620626677262004c1c2b01fab1607ee992acbdb774b23`
+- **Terms** E-post till två handläggare, en vid Regeringskansliet och en vid Naturvårdsverket, i samma tråd som brevet den 4 december 2026.
+- **Status** filed in NV-26-113396
+
 ## E-postväxling med TMR om anslutningsvillkoren och minsta debiteringen, 31 augusti–18 november 2026
 
 - **id** `tmr-kund-2026-08-31`
@@ -3252,4 +3261,13 @@ it can be had.
 - **Archived** <https://web.archive.org/web/20261211083547/https://lagen.nu/dom/mod/2009:16>
 - **Terms** Domstolsavgörande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Texten är lagen.nus återgivning av referatet.
 - **Status** public
+
+## Förpackningsavgifterna och små producenter – en webbplats
+
+- **id** `forhandsbesked-2026-12-11-nv`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-11
+- **SHA-256** `c5f6209b8eab2fad358b95294ee02629f411d9f070ee10e8387905f7b2123a69`
+- **Terms** E-post till Naturvårdsverkets registrator. Samma brev gick samtidigt som separata e-postmeddelanden till NPA och TMR, där det står ”delar av era avgifter” i stället för ”delar av NPA:s och TMR:s avgifter”.
+- **Status** filed in Förhandsbesked om webbplatsen
 

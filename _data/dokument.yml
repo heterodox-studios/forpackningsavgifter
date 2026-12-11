@@ -8,6 +8,13 @@
 # url              public copies only
 # privat           true for the private archive; such an entry has no url
 
+- key: forhandsbesked-2026-12-11-nv/forhandsbesked-2026-12-11-nv.pdf
+  sha256: 6a41e5bd584a04541dc7fd43b540ef52ca019ab367a8983aa094d2c043383123
+  bytes: 69811
+  source_id: forhandsbesked-2026-12-11-nv
+  redacted: true
+  original_sha256: c5f6209b8eab2fad358b95294ee02629f411d9f070ee10e8387905f7b2123a69
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/forhandsbesked-2026-12-11-nv/forhandsbesked-2026-12-11-nv.pdf
 - key: kn-forarbeten-begaran-diarieforteckningar/kn-forarbeten-begaran-diarieforteckningar.pdf
   sha256: fe1b6a4a472edeb36a92cf3ec1274723244ea1ce3fe67853a2ca884fe238788d
   bytes: 67321
@@ -904,6 +911,13 @@
   redacted: true
   original_sha256: f127ff0bf7f362147697078698846e3b5dee20eecf909cd4f8440511f43a4d7b
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-svar-avgiftsmodeller/nv-26-113396-svar-avgiftsmodeller.pdf
+- key: nv-26-113396-underlag-avgiftsmodeller/nv-26-113396-underlag-avgiftsmodeller.pdf
+  sha256: d048967daadf755c5a0de26e1fe61febc90a1de5ea0b9df7dd5cd7c84bc72ff7
+  bytes: 139989
+  source_id: nv-26-113396-underlag-avgiftsmodeller
+  redacted: true
+  original_sha256: 066f6808fb21ea2acbf620626677262004c1c2b01fab1607ee992acbdb774b23
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-underlag-avgiftsmodeller/nv-26-113396-underlag-avgiftsmodeller.pdf
 - key: nv-26-114281-begaran/nv-26-114281-begaran.pdf
   sha256: 8ff2eb015e45ac88049e92295b6479f386c4a9120ae9a9531c35b8a5d64415d2
   bytes: 68745
@@ -1006,6 +1020,18 @@
   sha256: a9a483c7e2860f30fef90f897baa434f085c62ab41d9e2d9ed06fbc4df2a5f20
   bytes: 157347
   source_id: ep-ta-10-2026-0345
+  redacted: false
+  privat: true
+- key: forhandsbesked-2026-12-11-nv/forhandsbesked-2026-12-11-nv.eml
+  sha256: d8bc27ffc5dbfbbe53ed90e5bee1a68b236d5bed0271810c9b6a6eddc61104ee
+  bytes: 5554
+  source_id: forhandsbesked-2026-12-11-nv
+  redacted: false
+  privat: true
+- key: forhandsbesked-2026-12-11-nv/forhandsbesked-2026-12-11-nv.pdf
+  sha256: c5f6209b8eab2fad358b95294ee02629f411d9f070ee10e8387905f7b2123a69
+  bytes: 71056
+  source_id: forhandsbesked-2026-12-11-nv
   redacted: false
   privat: true
 - key: jordbruksverket-remissvar-m2021-02118/jordbruksverket-remissvar-m2021-02118.pdf
@@ -2056,6 +2082,18 @@
   sha256: f127ff0bf7f362147697078698846e3b5dee20eecf909cd4f8440511f43a4d7b
   bytes: 160516
   source_id: nv-26-113396-svar-avgiftsmodeller
+  redacted: false
+  privat: true
+- key: nv-26-113396-underlag-avgiftsmodeller/nv-26-113396-underlag-avgiftsmodeller.eml
+  sha256: 1348e52702d1f7116aa18e1ba01b5600e6bd693b68c1d79decf9ff2f7f67d27b
+  bytes: 19258
+  source_id: nv-26-113396-underlag-avgiftsmodeller
+  redacted: false
+  privat: true
+- key: nv-26-113396-underlag-avgiftsmodeller/nv-26-113396-underlag-avgiftsmodeller.pdf
+  sha256: 066f6808fb21ea2acbf620626677262004c1c2b01fab1607ee992acbdb774b23
+  bytes: 142232
+  source_id: nv-26-113396-underlag-avgiftsmodeller
   redacted: false
   privat: true
 - key: nv-26-114281-begaran/nv-26-114281-begaran.pdf
