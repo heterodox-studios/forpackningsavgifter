@@ -59,9 +59,6 @@ Om det kostar mer att fakturera mycket små belopp än de ger, kan PRO:n vänta 
 
 ## Bestämmelserna {#bestammelserna}
 
-<details class="invandningar" markdown="1">
-<summary>Bestämmelserna om avgiften, med citat</summary>
-
 | Bestämmelse                                                                        | Vad den säger                                                                                                                                                                                                                                                                                                    |
 | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [4 kap. 1 §](/referens/forordning-2022-1274/#4-kap-1)                              | Varje producent ska vara ansluten till en godkänd organisation. Det finns ingen nedre gräns {% include ref.html id="forordning-2022-1274" u="4-kap-1" t="4 kap. 1 §" %}.                                                                                                                                         |
@@ -78,8 +75,6 @@ Om det kostar mer att fakturera mycket små belopp än de ger, kan PRO:n vänta 
 | EU:s förpackningsförordning [art. 45.2](/referens/ppwr-2025-40/#artikel-45-2)      | Kostnaderna ska fastställas _”på ett öppet, proportionellt, icke-diskriminerande och effektivt sätt”_ {% include ref.html id="ppwr-2025-40" u="artikel-45-2" t="art. 45.2" %}.                                                                                                                                   |
 | [Art. 46.5](/referens/ppwr-2025-40/#artikel-46-5)                                  | PRO:erna ska själva säkerställa likabehandling _”oavsett ursprung eller storlek, utan att lägga en oproportionell börda på producenter av små mängder förpackningar”_. Gäller direkt sedan den 12 augusti 2026 {% include ref.html id="ppwr-2025-40" u="artikel-46-5" t="art. 46.5" %}.                          |
 | [Art. 47.5](/referens/ppwr-2025-40/#artikel-47-5)                                  | Myndigheten får återkalla ett godkännande när PRO:n inte uppfyller sina skyldigheter {% include ref.html id="ppwr-2025-40" u="artikel-47-5" t="art. 47.5" %}.                                                                                                                                                    |
-
-</details>
 
 ## Starkaste invändningen {#invandning}
 
