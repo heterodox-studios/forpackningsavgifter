@@ -10,6 +10,22 @@
 
   var data = JSON.parse(el.textContent);
   var tariffer = Object.keys(data.tariffer).map(function (k) { return data.tariffer[k]; });
+  // The licence for Gröna Punkten is treated as optional under every price
+  // list. Where a list has one årsavgift of 2 500 kr with the licence inside
+  // it (NPA 2024 and 2025), it is split here into 2 000 kr and an optional
+  // licence of 500 kr, as in the lists from 2026. An assumption, stated under
+  // Antaganden.
+  var LICENS_KR = 500;
+  tariffer.forEach(function (t) {
+    if (t.org !== "npa") return;
+    var f = t.fasta_avgifter || [];
+    if (f.some(function (x) { return x.id === "licens_grona_punkten"; })) return;
+    var ars = f.filter(function (x) { return x.id === "arsavgift"; })[0];
+    if (!ars || ars.kr_per_ar <= LICENS_KR) return;
+    t.fasta_avgifter = f.map(function (x) {
+      return x === ars ? { id: x.id, namn: "Årsavgift, utan licens för Gröna Punkten", kr_per_ar: x.kr_per_ar - LICENS_KR, valfri: false, utdrag: x.utdrag } : x;
+    }).concat([{ id: "licens_grona_punkten", namn: "Licens för Gröna Punkten, ingår i årsavgiften", kr_per_ar: LICENS_KR, valfri: true, utdrag: ars.utdrag }]);
+  });
   var ORG = [
     { id: "npa", namn: "NPA", full: "Näringslivets Producentansvar i Sverige AB" },
     { id: "tmr", namn: "TMR", full: "TMResponsibility AB" }
@@ -53,6 +69,9 @@
   function kgText(n) {
     return n >= 10 ? K.kg(n) : String(Math.round(n * 10) / 10).replace(".", ",") + " kg";
   }
+
+  // Whole kronor, rounded, not cut off.
+  function krHel(ore) { return K.kr(Math.round(ore / 100) * 100).replace(/,\d\d(?=\s*kr)/, ""); }
 
   function abbr(o) {
     return "<abbr title=\"" + esc(o.full) + "\">" + o.namn + "</abbr>";
@@ -125,33 +144,37 @@
   function rader(r) {
     // Each kind of fee keeps one colour everywhere: pie, bars and legend.
     var ut = [{ namn: "Kiloavgift", kort: "Kiloavgift", slag: "kilo", ore: r.perKiloOre }];
+    // The top-up belongs with the kilo fee it fills up, so it comes next.
+    if (r.minimiOre > 0) ut.push({ namn: "Utfyllnad upp till lägsta debitering", kort: "Utfyllnad", slag: "utfyllnad", ore: r.minimiOre });
     r.fasta.forEach(function (f) {
       var ars = f.id === "arsavgift";
       ut.push({ namn: ars ? "Årsavgift" : (f.id === "licens_grona_punkten" ? "Licens för Gröna Punkten" : f.namn),
         kort: ars ? "Årsavgift" : "Licens", slag: ars ? "arsavgift" : "licens", ore: f.ore });
     });
-    if (r.minimiOre > 0) ut.push({ namn: "Utfyllnad upp till lägsta debitering", kort: "Utfyllnad", slag: "utfyllnad", ore: r.minimiOre });
     return ut;
   }
 
   // The table is the pie's key: each row carries its slice's colour.
   function procent(del, hel) {
     if (hel <= 0) return "–";
-    var p = 100 * del / hel;
-    return (p > 0 && p < 1 ? "<\u00a01" : String(Math.round(p))) + "\u00a0%";
+    return (100 * del / hel).toFixed(2).replace(".", ",") + "\u00a0%";
   }
-  // One decimal below ten percent, so a small difference never reads as zero.
+  // Two decimals, so a small difference never reads as zero.
   function andel(del, hel) {
-    var p = 100 * del / hel;
-    return (p < 10 ? p.toFixed(1).replace(".", ",") : String(Math.round(p))) + "\u00a0%";
+    return (100 * del / hel).toFixed(2).replace(".", ",") + "\u00a0%";
+  }
+  // Links a fee's name to its explanation on Avgifterna.
+  var ORD = { kilo: "per-kilo", arsavgift: "arsavgift", utfyllnad: "lagsta", licens: "grona-punkten" };
+  function ord(text, avsnitt) {
+    return "<a class=\"ord\" href=\"" + esc(data.avgifterna) + "#" + avsnitt + "\">" + esc(text) + "</a>";
   }
   function tabell(ut, total) {
     return "<table class=\"uppdelning\"><thead><tr><th></th><th class=\"num\">Per år</th><th class=\"num\">Andel</th></tr></thead><tbody>" +
       ut.map(function (x) {
-        return "<tr><td><i class=\"nyckel slag-" + x.slag + "\" aria-hidden=\"true\"></i>" + esc(x.namn) + "</td><td class=\"num\">" +
+        return "<tr><td><i class=\"nyckel slag-" + x.slag + "\" aria-hidden=\"true\"></i>" + (ORD[x.slag] ? ord(x.namn, ORD[x.slag]) : esc(x.namn)) + "</td><td class=\"num\">" +
           K.kr(x.ore) + "</td><td class=\"num\">" + procent(x.ore, total) + "</td></tr>";
       }).join("") + "</tbody><tfoot><tr><th scope=\"row\">Summa</th><td class=\"num\"><strong>" +
-      K.kr(total) + "</strong></td><td class=\"num\">100\u00a0%</td></tr></tfoot></table>";
+      K.kr(total) + "</strong></td><td class=\"num\">100,00\u00a0%</td></tr></tfoot></table>";
   }
 
   function materialTabell(r, oppen) {
@@ -180,47 +203,46 @@
   }
 
   // Both variants for one organisation.
-  function varianter(o, v, val) {
+  // val.licens_grona_punkten: the licence is in today's bill.
+  // behall: the producer wants to keep it, so the proposal adds it as its own
+  // line; it is an optional extra, never in the kilo price.
+  function varianter(o, v, val, behall) {
     var t = vald(o.id);
     var a = {
       o: o, t: t,
       nu: K.arskostnad(t, v, { val: val }),
-      // Per kilo only never includes the licence: it is an optional extra,
-      // not part of producer responsibility. The note gives the amount with it.
       forslag: K.arskostnad(t, v, { val: UTAN_LICENS, endastPerKilo: true, paslag: data.paslag[o.id] })
     };
     var lic = (t.fasta_avgifter || []).filter(function (f) { return f.id === "licens_grona_punkten" && f.valfri; })[0];
-    if (lic) {
-      a.licensOre = Math.round(lic.kr_per_ar * 100);
-      a.licensIdag = !!val.licens_grona_punkten;
-      a.annan = K.arskostnad(t, v, { val: { licens_grona_punkten: true }, endastPerKilo: true, paslag: data.paslag[o.id] });
-    }
+    a.licensOre = lic && behall ? Math.round(lic.kr_per_ar * 100) : 0;
+    a.forslagTotalOre = a.forslag.totalOre + a.licensOre;
     return a;
   }
 
   var UTAN_LICENS = { licens_grona_punkten: false };
 
-  function licensNot(a) {
-    if (!a.annan) return "";
-    return "Med licensen för Gröna Punkten: " + K.kr(a.annan.totalOre).replace(/,\d\d(?=\s*kr)/, "");
-  }
+  function stor(x) { return x.charAt(0).toUpperCase() + x.slice(1); }
 
-  // One bar per organisation and variant, on a common scale, each linking
-  // to its breakdown further down. Each row states its amount in text.
+  // Two bars per organisation, today and the proposal, on a common scale,
+  // each linking to its breakdown further down. The proposal is drawn
+  // differently, so it is never read as one more price on offer.
   function staplar(alla, kg) {
-    var rad = [];
-    alla.forEach(function (a) {
-      rad.push({ namn: a.o.namn + ", " + etikett(a), id: a.o.id + "-nu", klass: "stapel-nu", total: a.nu.totalOre });
-      rad.push({ namn: a.o.namn + ", enbart per kilo", not: licensNot(a), id: a.o.id + "-per-kilo", klass: "stapel-kilo", total: a.forslag.totalOre });
-    });
-    rad.forEach(function (r) { r.kg = kg; });
-    var max = Math.max.apply(null, rad.map(function (r) { return r.total; }));
+    var max = Math.max.apply(null, alla.map(function (a) { return Math.max(a.nu.totalOre, a.forslagTotalOre); }));
     if (max <= 0) return "";
-    return "<div class=\"staplar\">" + rad.map(function (r) {
-      return "<a class=\"stapel-rad\" href=\"#" + r.id + "\"><span class=\"stapel-namn\">" + esc(r.namn) +
+    function rad(r) {
+      return "<a class=\"stapel-rad" + (r.radKlass ? " " + r.radKlass : "") + "\" href=\"#" + r.id + "\"><span class=\"stapel-namn\">" + r.namn +
         (r.not ? "<small>" + esc(r.not) + "</small>" : "") + "</span><span class=\"stapel\" aria-hidden=\"true\"><span class=\"stapel-del " + r.klass + "\" style=\"width:" +
-        (100 * r.total / max).toFixed(3) + "%\"></span></span><span class=\"stapel-summa\">" + K.kr(r.total).replace(/,\d\d(?=\s*kr)/, "") +
-        (r.kg > 0 ? "<small>" + perKg(r.total, r.kg) + "/kg</small>" : "") + "</span></a>";
+        (100 * r.total / max).toFixed(3) + "%\"></span></span><span class=\"stapel-summa\">" + krHel(r.total) +
+        (kg > 0 && r.kgText !== false ? "<small>" + (r.effektivt ? "effektivt " : "") + perKg(r.total, kg) + "/kg</small>" : "") + "</span></a>";
+    }
+    return "<div class=\"staplar\">" + alla.map(function (a) {
+      return "<div class=\"stapel-grupp\"><p class=\"stapel-org\">" + abbr(a.o) + "</p>" +
+        rad({ namn: esc(stor(etikett(a))), id: a.o.id + "-nu", klass: "stapel-nu", total: a.nu.totalOre, effektivt: true }) +
+        rad({ namn: "<span class=\"tagg\">Förslag</span> allt per kilo", id: a.o.id + "-per-kilo", klass: "stapel-forslag", total: a.forslag.totalOre }) +
+        (a.licensOre ? rad({ namn: "Licens för Gröna Punkten", not: "som ni vill behålla", id: a.o.id + "-per-kilo", klass: "stapel-licens", total: a.licensOre, kgText: false }) +
+          rad({ namn: "<span class=\"tagg\">Förslag</span> totalt", id: a.o.id + "-per-kilo", klass: "stapel-forslag", total: a.forslagTotalOre, effektivt: true, radKlass: "stapel-totalt" }) : "") +
+        "<p class=\"stapel-lank\"><a href=\"#uppdelning-" + a.o.id + "\">Uppdelning för " + abbr(a.o) + "</a>: avgift för avgift, och material för material</p>" +
+        "</div>";
     }).join("") + "</div>";
   }
 
@@ -239,7 +261,7 @@
     var h = "<p class=\"indata\"><strong>" + kgText(kg) + " förpackningar per år</strong>" + (delar.length ? ": " + esc(delar.join(", ")) : "") + ".";
     h += " <a href=\"#kalkylator\" class=\"smalankar\">Ändra</a></p>";
     h += "<p class=\"muted indata-pris\">Prislistor: " + esc(document.getElementById("pris-npa").value) + " och " +
-      esc(document.getElementById("pris-tmr").value) + ", " + "dagens avgifter " + (val.licens_grona_punkten ? "med" : "utan") + " licens för Gröna Punkten, enbart per kilo utan. Utan moms.</p>";
+      esc(document.getElementById("pris-tmr").value) + ", " + "dagens avgifter " + (val.licens_grona_punkten ? "med" : "utan") + " licens för Gröna Punkten, förslaget " + (behallVald() ? "med licensen för sig" : "utan") + ". Utan moms.</p>";
     return h;
   }
 
@@ -248,6 +270,7 @@
     h += indata(v, kg, val);
     h += "<h3>Ett helt år</h3>";
     h += staplar(alla, kg);
+    h += "<p class=\"forslag-forklaring\"><span class=\"tagg\">Förslag</span> är det vi menar att <a href=\"" + esc(data.analys) + "lagen/\">lagen kräver</a>: allt per kilo, utan fasta avgifter, med kilopriset höjt med " + String(Math.round(data.paslag.npa * 10000) / 100).replace(".", ",") + "\u00a0% hos NPA och " + String(Math.round(data.paslag.tmr * 10000) / 100).replace(".", ",") + "\u00a0% hos TMR så att var och en får in lika mycket totalt från alla sina producenter. Det är inget PRO:erna erbjuder i dag. <a href=\"#forslaget\">Mer om förslaget</a></p>";
     (data.statliga || []).forEach(function (x) {
       var ore = K.statligAvgiftOre(x, v);
       if (ore > 0) {
@@ -259,7 +282,7 @@
     if (kg > 0) {
       var storst = 0, delar = [];
       alla.forEach(function (a) {
-        var g = a.nu.totalOre / a.forslag.totalOre;
+        var g = a.nu.totalOre / a.forslagTotalOre;
         if (g > storst) storst = g;
         if (g >= 1.1) delar.push("hos " + abbr(a.o) + " " + ganger(g));
       });
@@ -267,14 +290,13 @@
         h += "<p>Med " + (allaIdag(alla) ? "dagens avgifter" : "avgifterna i de valda prislistorna") + " betalar ni " + delar.join(" och ") + " det ni skulle betala om allt togs ut per kilo.</p>";
       }
       if (storst >= 1.2) {
-        h += "<p class=\"till-analys\">Varför den som sätter ut lite betalar mest per kilo, och om det går ihop med lagen: <a href=\"" +
-          esc(data.analys) + "\">Dyrt att vara liten</a>.</p>";
+        h += "<p class=\"till-analys\">Varför den som sätter ut lite betalar mest per kilo: <a href=\"" + esc(data.analys) + "kostnad/\">Vad det kostar att vara liten</a>. Om det går ihop med lagen: <a href=\"" + esc(data.analys) + "lagen/\">Vad lagen säger</a>.</p>";
       }
     } else {
-      h += "<p class=\"muted\">Utan förpackningar består " + (allaIdag(alla) ? "dagens avgifter" : "avgifterna") + " bara av det som inte beror på mängden, till exempel för ett år utan försäljning. Enbart per kilo blir avgiften noll.</p>";
+      h += "<p class=\"muted\">Utan förpackningar består " + (allaIdag(alla) ? "dagens avgifter" : "avgifterna") + " bara av det som inte beror på mängden, till exempel för ett år utan försäljning. Med förslaget blir avgiften noll.</p>";
     }
-    h += "<p class=\"smalankar\"><a href=\"#uppdelning\">Uppdelning</a> · <a href=\"#avtalstid\">Från anslutning till utträde</a> · " +
-      "<a href=\"#forslaget\">Vad är enbart per kilo?</a> · <a href=\"#statliga\">Statens avgift</a> · <a href=\"#antaganden\">Antaganden</a></p>";
+    h += "<p class=\"smalankar\"><a href=\"#uppdelning\">Uppdelning</a> · <a href=\"#avtalstid\">Från anslutning till utträde eller byte</a> · " +
+      "<a href=\"#forslaget\">Vad är förslaget?</a> · <a href=\"#statliga\">Statens avgift</a> · <a href=\"#antaganden\">Antaganden</a></p>";
     return h + "</section>";
   }
 
@@ -285,8 +307,8 @@
   function detaljNu(a, kg) {
     var o = a.o, t = a.t, r = a.nu;
     var ut = rader(r);
-    var h = "<section class=\"org\"><h3 id=\"" + o.id + "-nu\">" + abbr(o) + ", " + etikett(a) + "</h3>";
-    h += "<p class=\"summa\">" + K.kr(r.totalOre) + " <span class=\"muted\">per år, " + perKg(r.totalOre, kg) + " per kilo</span></p>";
+    var h = "<section class=\"org-del\"><h4 id=\"" + o.id + "-nu\">" + esc(stor(etikett(a))) + "</h4>";
+    h += "<p class=\"summa\">" + K.kr(r.totalOre) + " <span class=\"muted\">per år, " + ord("effektivt kilopris", "effektivt") + " " + perKg(r.totalOre, kg) + " per kilo</span></p>";
     h += "<p class=\"muted\">Priser: " + esc(t.namn) + ", gäller " + giltig(t) + ". Källa: " + kalla(t.source_id) + ".</p>";
     h += "<div class=\"org-rad\">" + tabell(ut, r.totalOre) + paj(ut) + "</div>";
     h += materialTabell(r, false);
@@ -294,17 +316,18 @@
   }
 
   function detaljForslag(a, kg) {
-    var o = a.o, r = a.forslag, d = r.totalOre - a.nu.totalOre;
-    var h = "<section class=\"org org-forslag\"><h3 id=\"" + o.id + "-per-kilo\">" + abbr(o) + ", enbart per kilo</h3>";
-    h += "<p class=\"summa\">" + K.kr(r.totalOre) + " <span class=\"muted\">per år, " + perKg(r.totalOre, kg) + " per kilo</span></p>";
+    var o = a.o, r = a.forslag, tot = a.forslagTotalOre, d = tot - a.nu.totalOre;
+    var h = "<section class=\"org-del org-forslag\"><h4 id=\"" + o.id + "-per-kilo\"><span class=\"tagg\">Förslag</span> Allt per kilo</h4>";
+    h += "<p class=\"summa\">" + K.kr(tot) + " <span class=\"muted\">per år, " + (a.licensOre ? ord("effektivt kilopris", "effektivt") + " " : "") + perKg(tot, kg) + " per kilo</span></p>";
     h += "<p class=\"skillnad\"><strong>" + K.kr(Math.abs(d)) + (d <= 0 ? " mindre" : " mer") + "</strong> än " + etikett(a) +
       (a.nu.totalOre > 0 ? ", " + (d <= 0 ? "−" : "+") + andel(Math.abs(d), a.nu.totalOre) : "") + ".</p>";
-    h += "<p>Så menar vi att lagen kräver att avgiften tas ut: i proportion till mängden, med PRO:ns övriga kostnader inräknade i kilopriset. Varför: <a href=\"" +
-      esc(data.analys) + "\">Dyrt att vara liten</a>.</p>";
-    h += "<p class=\"muted\">Samma prisuppsättning, varje kilopris höjt med " + String(Math.round(data.paslag[o.id] * 10000) / 100).replace(".", ",") +
-      " procent. Inga fasta avgifter, ingen utfyllnad." + (a.annan ? " Licensen för Gröna Punkten räknas inte in i kilopriset; den som vill ha den betalar 500 kronor om året för sig." : "") + "</p>";
-    if (a.annan) h += "<p class=\"licens-not\">" + esc(licensNot(a)) + " per år." +
-      (a.licensIdag && d < 0 ? " Av skillnaden mot dagens avgifter är " + K.kr(a.licensOre) + " licensen." : "") + "</p>";
+    h += "<p class=\"muted\">Samma prisuppsättning, varje " + ord("kilopris", "per-kilo") + " höjt med " + String(Math.round(data.paslag[o.id] * 10000) / 100).replace(".", ",") +
+      " procent. Inga " + ord("fasta avgifter", "arsavgift") + ", ingen " + ord("utfyllnad", "lagsta") + "." + (a.licensOre ? " Licensen för Gröna Punkten, som ni vill behålla, betalas för sig och räknas inte in i kilopriset." : "") + "</p>";
+    if (a.licensOre) {
+      h += "<table class=\"uppdelning\"><tbody><tr><td><i class=\"nyckel slag-kilo\" aria-hidden=\"true\"></i>Kiloavgift</td><td class=\"num\">" + K.kr(r.totalOre) +
+        "</td></tr><tr><td><i class=\"nyckel slag-licens\" aria-hidden=\"true\"></i>Licens för Gröna Punkten</td><td class=\"num\">" + K.kr(a.licensOre) +
+        "</td></tr></tbody><tfoot><tr><th scope=\"row\">Summa</th><td class=\"num\"><strong>" + K.kr(tot) + "</strong></td></tr></tfoot></table>";
+    }
     h += materialTabell(r, false) || "<p class=\"muted\">Inga förpackningar, ingen avgift.</p>";
     return h + "</section>";
   }
@@ -340,7 +363,7 @@
       var o = a.o, t = a.t;
       var b = K.bindning(t, s);
       var l = K.livstid(t, v, s, { val: val });
-      var p = K.livstid(t, v, s, { val: UTAN_LICENS, endastPerKilo: true, paslag: data.paslag[o.id] });
+      var p = K.livstid(t, v, s, { val: { licens_grona_punkten: a.licensOre > 0 }, endastPerKilo: true, paslag: data.paslag[o.id] });
       // A column of zeros says nothing: show fixed fees only where there are some.
       var fast = l.ar.some(function (x) { return x.fastaOre > 0; });
       var h = "<section class=\"org\"><h3>" + abbr(o) + "</h3>";
@@ -353,7 +376,7 @@
             K.kr(x.perKiloOre) + "</td>" + (fast ? "<td class=\"num\">" + K.kr(x.fastaOre) + "</td>" : "") + "<td class=\"num\">" + K.kr(x.minimiOre) +
             "</td><td class=\"num\"><strong>" + K.kr(x.totalOre) + "</strong></td></tr>";
         }).join("") + "</tbody><tfoot><tr><th scope=\"row\" colspan=\"" + (fast ? 5 : 4) + "\">Hela perioden, " + etikett(a) + "</th><td class=\"num\"><strong>" +
-        K.kr(l.totalOre) + "</strong></td></tr><tr><th scope=\"row\" colspan=\"" + (fast ? 5 : 4) + "\">Hela perioden, enbart per kilo</th><td class=\"num\">" +
+        K.kr(l.totalOre) + "</strong></td></tr><tr class=\"rad-forslag\"><th scope=\"row\" colspan=\"" + (fast ? 5 : 4) + "\"><span class=\"tagg\">Förslag</span> allt per kilo" + (a.licensOre ? ", med licensen för Gröna Punkten" : "") + ", hela perioden</th><td class=\"num\">" +
         K.kr(p.totalOre) + "</td></tr></tfoot></table></div>";
       villkor.push(lank(b.utdrag, a.o.namn));
       return h + "</section>";
@@ -361,23 +384,31 @@
       "). Vad den betyder för den som vill byta organisation: <a href=\"" + esc(data.analys) + "inlasningen/\">Inlåsningen</a> i analysen.</p>";
   }
 
+  function behallVald() { return document.getElementById("grona-punkten-behall").checked; }
+
   function rakna() {
     var v = volymer();
     var s = start.value || idag();
     var val = { licens_grona_punkten: document.getElementById("grona-punkten").checked };
+    var behall = behallVald();
     var kg = K.kgTotal(v);
     var res = "", det = "";
     try {
-      var alla = ORG.map(function (o) { return varianter(o, v, val); });
+      var alla = ORG.map(function (o) { return varianter(o, v, val, behall); });
       res = sammanfattning(alla, kg, v, val);
       document.getElementById("avtalstid-resultat").innerHTML = avtalstid(alla, v, s, val);
       det = "<h2 id=\"uppdelning\">Uppdelning för ett helt år</h2>" + alla.map(function (a) {
-        return detaljNu(a, kg) + detaljForslag(a, kg);
+        return "<section class=\"org\" id=\"uppdelning-" + a.o.id + "\"><h3>" + abbr(a.o) + "</h3>" + detaljNu(a, kg) + detaljForslag(a, kg) + "</section>";
       }).join("");
     } catch (e) {
       res = "<p class=\"notis\">" + esc(e.message) + "</p>";
     }
-    document.getElementById("resultat").innerHTML = res;
+    var ruta = document.getElementById("resultat");
+    ruta.innerHTML = res;
+    // A brief highlight, so a change made above shows that the figures moved.
+    ruta.classList.remove("uppdaterad");
+    void ruta.offsetWidth;
+    ruta.classList.add("uppdaterad");
     document.getElementById("detaljer").innerHTML = det;
     document.getElementById("statliga-resultat").innerHTML = (data.statliga || []).map(function (x) {
       var ore = K.statligAvgiftOre(x, v);
@@ -398,6 +429,8 @@
     });
     Array.prototype.forEach.call(document.querySelectorAll("#forval button"), function (b) { b.setAttribute("aria-pressed", b === knapp ? "true" : "false"); });
     rakna();
+    // A choice made by the reader takes them to what it changed.
+    if (e.isTrusted) document.getElementById("resultat").scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
   form.hidden = false;

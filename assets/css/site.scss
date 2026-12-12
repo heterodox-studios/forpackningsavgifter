@@ -212,6 +212,20 @@ a.term abbr[title], a.term abbr[data-full] { text-decoration: underline dotted v
 .falt-rutnat { display: grid; grid-template-columns: 1fr 9rem; gap: 0.35rem 0.75rem; align-items: center; }
 .falt-rutnat input, .falt-rutnat select { font: inherit; padding: 0.2rem 0.4rem; border: 1px solid var(--muted); border-radius: 0.3rem; background: var(--paper); color: var(--ink); width: 100%; }
 .kalkylator details { margin-top: 0.75rem; }
+.falt-fel { margin: 0.4rem 0 0.75rem; padding: 0.5rem 0.75rem; border-left: 4px solid var(--raspberry); background: var(--pink-bg); border-radius: 0.25rem; font-size: 0.95rem; }
+.kalkylator input[aria-invalid="true"] { border-color: var(--raspberry); box-shadow: 0 0 0 1px var(--raspberry); }
+/* The PRO choice as two large buttons: the first thing to set. */
+.org-val { border-color: var(--violet); border-width: 2px; }
+.org-val legend { font-size: 1.15rem; }
+.org-val-knappar { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.25rem; }
+.org-val-knappar label { flex: 1 1 10rem; display: flex; flex-direction: column; align-items: center; gap: 0.1rem; padding: 0.75rem 1rem; border: 2px solid var(--rule); border-radius: 0.5rem; cursor: pointer; background: var(--paper); }
+.org-val-knappar label:hover { border-color: var(--violet); }
+.org-val-knappar input { position: absolute; opacity: 0; pointer-events: none; }
+.org-val-namn { font-size: 1.5rem; font-weight: 700; letter-spacing: 0.03em; }
+.org-val-full { font-size: 0.85rem; color: var(--muted); }
+.org-val-knappar label:has(input:checked) { border-color: var(--violet); background: var(--lavender-bg); box-shadow: inset 0 0 0 1px var(--violet); }
+.org-val-knappar label:has(input:checked) .org-val-namn { color: var(--violet); }
+.org-val-knappar label:has(input:focus-visible) { outline: 3px solid var(--violet); outline-offset: 2px; }
 .kalkylator summary { cursor: pointer; color: var(--violet); }
 .info { font-size: 0.9rem; margin-left: 0.4rem; }
 .notis { background: var(--lavender-bg); padding: 0.5rem 1rem; border-radius: 0.4rem; }
@@ -234,13 +248,38 @@ a.term abbr[title], a.term abbr[data-full] { text-decoration: underline dotted v
 .staplar { margin: 1rem 0 1.25rem; }
 a.stapel-rad { color: var(--ink); text-decoration: none; }
 a.stapel-rad:hover .stapel-namn { color: var(--violet); text-decoration: underline; }
-.stapel-nu, .stapel-kilo { background: var(--stapel); }
+.stapel-nu { background: var(--stapel); }
+/* The proposal: hatched and outlined in violet, never the solid colour of a real price. */
+@keyframes uppdaterad { from { background: var(--lavender-bg); } to { background: transparent; } }
+#resultat.uppdaterad { animation: uppdaterad 0.9s ease-out; }
+@media (prefers-reduced-motion: reduce) { #resultat.uppdaterad { animation: none; } }
+.licens-val .falt-rad { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.licens-val .falt-rad label { font-weight: 400; }
+a.ord { color: inherit; text-decoration: underline dotted; text-underline-offset: 2px; }
+a.ord:hover { color: var(--violet); }
+.stapel-lank { font-size: 0.85rem; margin: 0.3rem 0 0; }
+.stapel-licens { background: var(--c4); }
+.stapel-totalt { font-weight: 700; border-top: 1px solid var(--rule); padding-top: 0.3rem; }
+.falt-hjalp summary { font-size: 0.9rem; }
+.stapel-forslag { background: repeating-linear-gradient(135deg, var(--violet) 0 3px, transparent 3px 7px); box-shadow: inset 0 0 0 2px var(--violet); }
+.stapel-grupp { margin: 0.75rem 0; }
+.stapel-grupp .stapel-rad { margin: 0.2rem 0; }
+.stapel-org { margin: 0; font-weight: 700; }
+.tagg { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: var(--paper); background: var(--violet); border-radius: 0.2rem; padding: 0.05rem 0.35rem; vertical-align: 0.1rem; }
+.forslag-forklaring { font-size: 0.9rem; }
+.berakning { width: 100%; max-width: 30rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.berakning th { text-align: left; font-weight: 400; padding: 0.2rem 0.5rem 0.2rem 0; }
+.berakning td { text-align: right; padding: 0.2rem 0; white-space: nowrap; }
+.berakning .summa-rad th, .berakning .summa-rad td { border-top: 1px solid var(--ink); font-weight: 700; }
+.berakning .rad-forslag th, .berakning .rad-forslag td { color: var(--violet); }
+.livstid tr.rad-forslag th, .livstid tr.rad-forslag td { color: var(--violet); border-top: 1px dashed var(--violet); }
 .smalankar { font-size: 0.85rem; color: var(--muted); }
-.stapel-rad { display: grid; grid-template-columns: 11rem 1fr 6.5rem; gap: 0.6rem; align-items: center; margin: 0.35rem 0; font-size: 0.9rem; }
+.stapel-rad { display: grid; grid-template-columns: 11rem 1fr 8.5rem; gap: 0.6rem; align-items: center; margin: 0.35rem 0; font-size: 0.9rem; }
 .stapel { display: flex; height: 1.4rem; background: var(--lavender-bg); border-radius: 0.2rem; overflow: hidden; }
 .stapel-del { display: block; height: 100%; min-width: 1px; border-right: 1px solid var(--paper); }
 .stapel-summa { text-align: right; font-variant-numeric: tabular-nums; }
-@media (max-width: 34rem) { .stapel-rad { grid-template-columns: 1fr 5.5rem; } .stapel-rad .stapel { grid-column: 1 / -1; grid-row: 2; } }
+.stapel-summa small { white-space: nowrap; }
+@media (max-width: 34rem) { .stapel-rad { grid-template-columns: 1fr auto; } .stapel-rad .stapel { grid-column: 1 / -1; grid-row: 2; } }
 .paj-text { font-size: 0.17px; fill: var(--ink); }
 .statlig { border-left: 4px solid var(--muted); padding-left: 0.75rem; margin-top: 1.5rem; }
 .antaganden li { margin: 0.4rem 0; }
@@ -330,6 +369,10 @@ a.avgiftsnamn:hover { color: var(--violet); }
 .card-analys em { display: block; margin-top: 0.5rem; font-size: 0.9rem; color: var(--muted); }
 .lankrad { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
 .per-kg { margin-top: 0.25rem; }
+.varning { margin: 1rem 0; padding: 0.75rem 1rem; border: 3px solid var(--raspberry); background: var(--pink-bg); border-radius: 0.4rem; }
+.varning p { margin: 0.5rem 0; }
+.till-kalkylator { padding: 0.75rem 1rem; border-left: 5px solid var(--violet); background: var(--lavender-bg); border-radius: 0.25rem; }
+.varning-rubrik { font-size: 1.25rem; font-weight: 700; color: var(--raspberry); }
 .till-analys { padding: 0.75rem 1rem; border-left: 5px solid var(--raspberry); background: var(--pink-bg); border-radius: 0.25rem; }
 
 /* Calculator, December 2026: presets, kg fields, settings, the per-kilo variant. */
@@ -345,7 +388,8 @@ a.avgiftsnamn:hover { color: var(--violet); }
 .installningar { margin: 1rem 0; }
 .installningar > summary { cursor: pointer; }
 .installningar #installningar-sammanfattning { color: var(--muted); }
-.org-forslag { border-left: 5px solid var(--rule); padding-left: 1rem; }
+.org-del h4 { margin-bottom: 0.25rem; }
+.org-forslag { border-left: 5px solid var(--violet); background: var(--lavender-bg); padding: 0.25rem 1rem 0.75rem; margin-top: 1.25rem; border-radius: 0 0.3rem 0.3rem 0; }
 .falt-kg { grid-template-columns: 1fr 13rem; }
 .falt-rad input { font: inherit; padding: 0.2rem 0.4rem; border: 1px solid var(--muted); border-radius: 0.3rem; background: var(--paper); color: var(--ink); margin-left: 0.5rem; }
 

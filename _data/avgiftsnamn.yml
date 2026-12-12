@@ -26,6 +26,11 @@
   kort: "Kilo × kilopris för varje kategori, summerat över alla kategorier producenten redovisar."
   till: NPA eller TMR
   former: [kiloavgift, kiloavgiften, kiloavgifter, kiloavgifterna]
+- namn: Effektivt kilopris
+  avsnitt: per-kilo
+  kort: "Allt en producent betalar under ett år, fasta avgifter och utfyllnad inräknade, delat med antalet kilo."
+  till: "—"
+  former: [effektivt kilopris, effektiva kilopriset, effektiva kilopriser]
 - namn: Fast avgift
   avsnitt: arsavgift
   kort: "Ett belopp per producent som inte beror på mängden: NPA:s årsavgift, som innehåller licensavgiften för Gröna Punkten."

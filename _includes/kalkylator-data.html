@@ -1,0 +1,16 @@
+{%- comment -%}
+The data both calculators read: price lists, categories, the per-kilo
+mark-ups from the analysis, and links. One copy, so the two pages cannot
+disagree.
+{%- endcomment -%}
+{%- assign kallor = site.data.sources | map: "id" -%}
+<script type="application/json" id="kalkylator-data">{
+  "tariffer": {{ site.data.tariffer | jsonify }},
+  "kategorier": {{ site.data.kategorier | jsonify }},
+  "statliga": {{ site.data.statliga_avgifter | jsonify }},
+  "kallor": { {%- for s in site.data.sources -%}{{ s.id | jsonify }}: {{ s.title | jsonify }}{% unless forloop.last %},{% endunless %}{%- endfor -%} },
+  "paslag": { "npa": 0.0055, "tmr": 0.0004 },
+  "bas": {{ '/referens/' | relative_url | jsonify }},
+  "analys": {{ '/analys/dyrt-att-vara-liten/' | relative_url | jsonify }},
+  "avgifterna": {{ '/referens/avgifterna/' | relative_url | jsonify }}
+}</script>
