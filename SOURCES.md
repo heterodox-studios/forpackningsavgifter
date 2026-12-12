@@ -553,6 +553,28 @@ it can be had.
 - **Terms** © Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets ärende NV-25-004563. Remitterad av Klimat- och näringslivsdepartementet den 15 december 2025 i ärende KN2025/02333; filen är den som remissidan på regeringen.se länkar till. I utdragen är avstavningar vid radbrytning borttagna.
 - **Status** public
 
+## Förslag till komplettering av EU-förordningen om förpackningar i svensk rätt – Delredovisning 3 av ett regeringsuppdrag
+
+- **id** `nv-25-004563-delredovisning-3`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-11-20
+- **URL** <https://www.naturvardsverket.se/globalassets/om-oss/pagaende-regeringsuppdrag/delredovisning-3-ru-eus-forpackningsforordning-svensk-ratt.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `99e24cd074eaffd7dfcba213e909fbed89c85cedd46192ba5e09cdfbe68f91ea`
+- **Archived** <https://web.archive.org/web/20261212184851/https://www.naturvardsverket.se/globalassets/om-oss/pagaende-regeringsuppdrag/delredovisning-3-ru-eus-forpackningsforordning-svensk-ratt.pdf>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets ärende NV-25-004563. Publicerad på Naturvårdsverkets sida för regeringsuppdraget. I utdragen är avstavningar vid radbrytning borttagna.
+- **Status** public
+
+## Förslag till kompletteringar av EU:s förpackningsförordning i svensk rätt
+
+- **id** `nv-uppdrag-ppwr-kompletteringar`
+- **Publisher** Naturvårdsverket
+- **URL** <https://www.naturvardsverket.se/om-oss/regeringsuppdrag/pagaende-regeringsuppdrag/uppdrag-till-naturvardsverket-att-lamna-forslag-till-kompletteringar-av-eus-forpackningsforordning-i-svensk-ratt>
+- **Retrieved** 2026-12-12
+- **Archived** <https://web.archive.org/web/20261212184904/https://www.naturvardsverket.se/om-oss/regeringsuppdrag/pagaende-regeringsuppdrag/uppdrag-till-naturvardsverket-att-lamna-forslag-till-kompletteringar-av-eus-forpackningsforordning-i-svensk-ratt>
+- **Terms** © Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets sida om regeringsuppdraget, granskad 23 november 2026. Sidan listar uppdragets delredovisningar.
+- **Status** public
+
 ## Remissvar från Näringslivets Producentansvar om Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall
 
 - **id** `kn2025-02333-remissvar-npa`
@@ -2950,6 +2972,138 @@ it can be had.
 - **SHA-256** `ccfe424148bc55b1daa2c77af1a41b60ad14913d8b5441ebca9d77fa7beed8ba`
 - **Archived** <https://web.archive.org/web/20250325220525/https://www.regeringen.se/contentassets/228075f386ac4ec98447e11073f1497e/naturvardsverkets-delredovisning-3-av-regeringsuppdraget-uppdrag-om-producentansvaret-forpackningar.pdf>
 - **Terms** © Naturvårdsverket. Citeras och arkiveras. Naturvårdsverkets ärende NV-06915-22, redovisning av regeringsuppdraget M2022/01451. Remitterad av Klimat- och näringslivsdepartementet i ärende KN2024/00797; filen är den som regeringen.se publicerar.
+- **Status** public
+
+## Remissvar på Naturvårdsverkets delredovisning 3 av regeringsuppdraget Uppdrag om producentansvaret förpackningar
+
+- **id** `kn2024-00797-remissvar-npa`
+- **Publisher** NPA
+- **Date** 2025-02-03
+- **URL** <https://www.regeringen.se/contentassets/2a580804bba64d2b939290213b674dd9/naringslivets-producentansvar.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `53e4bb867299969330d884ee02590b72f9a4cd5a4276baa55b3cc1d92e7541fb`
+- **Archived** <https://web.archive.org/web/20261212182454/https://www.regeringen.se/contentassets/2a580804bba64d2b939290213b674dd9/naringslivets-producentansvar.pdf>
+- **Terms** © NPA. Remissvar i Klimat- och näringslivsdepartementets ärende KN2024/00797, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Remissvar på Naturvårdsverkets delredovisning 3 av regeringsuppdraget Uppdrag om producentansvaret förpackningar
+
+- **id** `kn2024-00797-remissvar-tmr`
+- **Publisher** TMR
+- **Date** 2025-02-12
+- **URL** <https://www.regeringen.se/contentassets/2a580804bba64d2b939290213b674dd9/tmresponsibility-ab.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `365d69c926865c538c0c6f0aa12d4f1c6ab02bba959b832adb95230fbbff795c`
+- **Archived** <https://web.archive.org/web/20261212182506/https://www.regeringen.se/contentassets/2a580804bba64d2b939290213b674dd9/tmresponsibility-ab.pdf>
+- **Terms** © TMR. Remissvar i Klimat- och näringslivsdepartementets ärende KN2024/00797, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Yttrande över promemorian En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (Konkurrensverket, Dnr 684/2021)
+
+- **id** `m2021-02118-remissvar-konkurrensverket`
+- **Publisher** Konkurrensverket
+- **Date** 2022-02-07
+- **URL** <https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/konkurrensverket.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `2a136ff3d54165398737f26f78f4f5e59e224ac4333f684514f810996b0438d4`
+- **Archived** <https://web.archive.org/web/20261212183314/https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/konkurrensverket.pdf>
+- **Terms** Remissvar i Miljödepartementets ärende M2021/02118, publicerat på remissens sida på regeringen.se. Citeras och arkiveras.
+- **Status** public
+
+## Ekonomistyrningsverkets remissvar på promemorian En förbättrad förpackningsinsamling – nya roller för kommuner och producenter
+
+- **id** `m2021-02118-remissvar-esv`
+- **Publisher** Ekonomistyrningsverket
+- **Date** 2022-02-03
+- **URL** <https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/ekonomistyrningsverket.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `e099c403edc35fa04ec67fa8b4eec6bbdb71c2168c1c43b9fff9da51cd3c6bdd`
+- **Archived** <https://web.archive.org/web/20261212183347/https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/ekonomistyrningsverket.pdf>
+- **Terms** Remissvar i Miljödepartementets ärende M2021/02118, publicerat på remissens sida på regeringen.se. Citeras och arkiveras.
+- **Status** public
+
+## Yttrande över promemorian En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (Regelrådet)
+
+- **id** `m2021-02118-remissvar-regelradet`
+- **Publisher** Regelrådet
+- **Date** 2022-02-07
+- **URL** <https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/regelradet.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `83a5fd14511c2533b08b26c309e2d1770464c2bd10d574d2ba2fe07ebc00325f`
+- **Archived** <https://web.archive.org/web/20240915184719/https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/regelradet.pdf>
+- **Terms** Remissvar i Miljödepartementets ärende M2021/02118, publicerat på remissens sida på regeringen.se. Regelrådet granskar kvaliteten på konsekvensutredningen, inte förslaget i sak. Citeras och arkiveras.
+- **Status** public
+
+## En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (remissvar från Svenska Förpackningsinsamlingen AB och Svenskt Producentansvar AB)
+
+- **id** `m2021-02118-remissvar-fti`
+- **Publisher** FTI
+- **Date** 2022-02-07
+- **URL** <https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/svenska-forpackningsinsamlingen-ab-fti.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `e12c1950942face67630e85680f0907676d7f3e69e10536a374b77dc65fe2b25`
+- **Archived** <https://web.archive.org/web/20261212183330/https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/svenska-forpackningsinsamlingen-ab-fti.pdf>
+- **Terms** © FTI. Remissvar i Miljödepartementets ärende M2021/02118, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## En förbättrad förpackningsinsamling – nya roller för kommuner och producenter (remissvar från Småföretagarnas Riksförbund)
+
+- **id** `m2021-02118-remissvar-smaforetagarna`
+- **Publisher** Småföretagarnas Riksförbund
+- **Date** 2022-02-07
+- **URL** <https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/smaforetagarnas-riksforbund.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `61abd5a336af511239976699d08f913621278abdf4d7d9dd037177ad56d6c9f6`
+- **Archived** <https://web.archive.org/web/20261212183405/https://www.regeringen.se/contentassets/014683bd8ee54ebe904d967356e278d0/smaforetagarnas-riksforbund.pdf>
+- **Terms** © Småföretagarnas Riksförbund. Remissvar i Miljödepartementets ärende M2021/02118, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## LRF:s remissyttrande gällande Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall
+
+- **id** `kn2025-02333-remissvar-lrf`
+- **Publisher** LRF
+- **Date** 2026-03-18
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/lantbrukarnas-riksforbund-lrf.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `1d5de896d17c70fc64f40fbee42527aba453beaad4ce951c3aca2df1917c9962`
+- **Archived** <https://web.archive.org/web/20260514044204/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/lantbrukarnas-riksforbund-lrf.pdf>
+- **Terms** © LRF. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Svenskt Näringslivs yttrande över Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall
+
+- **id** `kn2025-02333-remissvar-svenskt-naringsliv`
+- **Publisher** Svenskt Näringsliv
+- **Date** 2026-04-01
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/svenskt-naringsliv.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `1ab611f048abf7b27bd15d645a8eecdc8d3c03597f55076f7e2971b56159e745`
+- **Archived** <https://web.archive.org/web/20260516020750/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/svenskt-naringsliv.pdf>
+- **Terms** © Svenskt Näringsliv. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Remissyttrande om Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Svensk Handel)
+
+- **id** `kn2025-02333-remissvar-svensk-handel`
+- **Publisher** Svensk Handel
+- **Date** 2026-04-02
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/svensk-handel.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `f4a95e03f4a51595cbc660ca4fd47fee2fdfd663e8848dea5f7961339332575a`
+- **Archived** <https://web.archive.org/web/20260516023450/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/svensk-handel.pdf>
+- **Terms** © Svensk Handel. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
+## Remissvar på Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Sprit & Vinleverantörsföreningen)
+
+- **id** `kn2025-02333-remissvar-svl`
+- **Publisher** SVL
+- **Date** 2026-04-02
+- **URL** <https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/sprit--vinleverantorsforeningen-svl.pdf>
+- **Retrieved** 2026-12-12
+- **SHA-256** `3303304d827b0f7ceb3f2472d8342b01c4f461683a225f40f76d1d4a3d52ff6a`
+- **Archived** <https://web.archive.org/web/20260518121808/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/sprit--vinleverantorsforeningen-svl.pdf>
+- **Terms** © SVL. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare.
 - **Status** public
 
 ## Förpackningsavgifter beslutade i NPA 20240304 09

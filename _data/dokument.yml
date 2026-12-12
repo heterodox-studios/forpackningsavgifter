@@ -253,6 +253,27 @@
   redacted: false
   original_sha256: 0d28c45ebe1b13d8e0d2bd24fae993ab117b54618ea496a53e775c71c1d588eb
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/m2021-02118-promemoria/m2021-02118-promemoria.pdf
+- key: m2021-02118-remissvar-esv/m2021-02118-remissvar-esv.pdf
+  sha256: f5e92d9956c2ec4de570bea9e7a13d576d6856f08a1b42fab228150205a27098
+  bytes: 407279
+  source_id: m2021-02118-remissvar-esv
+  redacted: true
+  original_sha256: e099c403edc35fa04ec67fa8b4eec6bbdb71c2168c1c43b9fff9da51cd3c6bdd
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/m2021-02118-remissvar-esv/m2021-02118-remissvar-esv.pdf
+- key: m2021-02118-remissvar-konkurrensverket/m2021-02118-remissvar-konkurrensverket.pdf
+  sha256: a9382278055206b51d72d6273b570ea32af025bde923f800a1fee1977c141532
+  bytes: 212296
+  source_id: m2021-02118-remissvar-konkurrensverket
+  redacted: true
+  original_sha256: 2a136ff3d54165398737f26f78f4f5e59e224ac4333f684514f810996b0438d4
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/m2021-02118-remissvar-konkurrensverket/m2021-02118-remissvar-konkurrensverket.pdf
+- key: m2021-02118-remissvar-regelradet/m2021-02118-remissvar-regelradet.pdf
+  sha256: b72dcdac99edf576e0f45a87a67b195492d3caad9915aed13770ef7c0a16ca25
+  bytes: 224222
+  source_id: m2021-02118-remissvar-regelradet
+  redacted: true
+  original_sha256: 83a5fd14511c2533b08b26c309e2d1770464c2bd10d574d2ba2fe07ebc00325f
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/m2021-02118-remissvar-regelradet/m2021-02118-remissvar-regelradet.pdf
 - key: m2022-00664-dagboksblad/m2022-00664-dagboksblad.pdf
   sha256: 41c8b0229e53430b725e7f61ea6426f21c32573c24700b8c7c0afd4b9d73d16f
   bytes: 119900
@@ -393,6 +414,13 @@
   redacted: false
   original_sha256: 7931b835f20151d34f059de4741cb32c859338747d8ffbe789ab20a1f681ef33
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-25-004563-delredovisning-2/nv-25-004563-delredovisning-2.pdf
+- key: nv-25-004563-delredovisning-3/nv-25-004563-delredovisning-3.pdf
+  sha256: c44eb9f8c3c96157a33acb95189c275c6692a6b6ac5d8e7c86bad035e9b5d40c
+  bytes: 1528204
+  source_id: nv-25-004563-delredovisning-3
+  redacted: false
+  original_sha256: 99e24cd074eaffd7dfcba213e909fbed89c85cedd46192ba5e09cdfbe68f91ea
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-25-004563-delredovisning-3/nv-25-004563-delredovisning-3.pdf
 - key: nv-25-052925-tillsynsrapport/nv-25-052925-tillsynsrapport.pdf
   sha256: afad7d138af0c26b3ebf38675661ea491547968c0016cdea252d85e9dd8ddbf1
   bytes: 239238
@@ -1112,6 +1140,18 @@
   source_id: kn-skrivelse-2026-11-24-foljebrev
   redacted: false
   privat: true
+- key: kn2024-00797-remissvar-npa/kn2024-00797-remissvar-npa.pdf
+  sha256: 53e4bb867299969330d884ee02590b72f9a4cd5a4276baa55b3cc1d92e7541fb
+  bytes: 158166
+  source_id: kn2024-00797-remissvar-npa
+  redacted: false
+  privat: true
+- key: kn2024-00797-remissvar-tmr/kn2024-00797-remissvar-tmr.pdf
+  sha256: 365d69c926865c538c0c6f0aa12d4f1c6ab02bba959b832adb95230fbbff795c
+  bytes: 177027
+  source_id: kn2024-00797-remissvar-tmr
+  redacted: false
+  privat: true
 - key: kn2025-02333-remissvar-ikea/kn2025-02333-remissvar-ikea.pdf
   sha256: 8d778e63728036e4410733ab30ff26c2352fc4d497e3930b3102cd4bdf461828
   bytes: 136942
@@ -1122,6 +1162,12 @@
   sha256: d42d393c423403a6f9b3ec40533e5932cd1f707486f07a6833d76a7d4cb06969
   bytes: 7437506
   source_id: kn2025-02333-remissvar-konkurrensverket
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-lrf/kn2025-02333-remissvar-lrf.pdf
+  sha256: 1d5de896d17c70fc64f40fbee42527aba453beaad4ce951c3aca2df1917c9962
+  bytes: 161970
+  source_id: kn2025-02333-remissvar-lrf
   redacted: false
   privat: true
 - key: kn2025-02333-remissvar-npa/kn2025-02333-remissvar-npa.pdf
@@ -1152,6 +1198,24 @@
   sha256: 6ef73a88f2523086bb27c02e47e39dc0a22ae123c7aa582e692680e76e547a27
   bytes: 456509
   source_id: kn2025-02333-remissvar-svensk-dagligvaruhandel
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-svensk-handel/kn2025-02333-remissvar-svensk-handel.pdf
+  sha256: f4a95e03f4a51595cbc660ca4fd47fee2fdfd663e8848dea5f7961339332575a
+  bytes: 242647
+  source_id: kn2025-02333-remissvar-svensk-handel
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-svenskt-naringsliv/kn2025-02333-remissvar-svenskt-naringsliv.pdf
+  sha256: 1ab611f048abf7b27bd15d645a8eecdc8d3c03597f55076f7e2971b56159e745
+  bytes: 96007
+  source_id: kn2025-02333-remissvar-svenskt-naringsliv
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-svl/kn2025-02333-remissvar-svl.pdf
+  sha256: 3303304d827b0f7ceb3f2472d8342b01c4f461683a225f40f76d1d4a3d52ff6a
+  bytes: 119759
+  source_id: kn2025-02333-remissvar-svl
   redacted: false
   privat: true
 - key: kn2025-02333-remissvar-tmr/kn2025-02333-remissvar-tmr.pdf
@@ -1320,6 +1384,36 @@
   sha256: 0d28c45ebe1b13d8e0d2bd24fae993ab117b54618ea496a53e775c71c1d588eb
   bytes: 1621035
   source_id: m2021-02118-promemoria
+  redacted: false
+  privat: true
+- key: m2021-02118-remissvar-esv/m2021-02118-remissvar-esv.pdf
+  sha256: e099c403edc35fa04ec67fa8b4eec6bbdb71c2168c1c43b9fff9da51cd3c6bdd
+  bytes: 419068
+  source_id: m2021-02118-remissvar-esv
+  redacted: false
+  privat: true
+- key: m2021-02118-remissvar-fti/m2021-02118-remissvar-fti.pdf
+  sha256: e12c1950942face67630e85680f0907676d7f3e69e10536a374b77dc65fe2b25
+  bytes: 808318
+  source_id: m2021-02118-remissvar-fti
+  redacted: false
+  privat: true
+- key: m2021-02118-remissvar-konkurrensverket/m2021-02118-remissvar-konkurrensverket.pdf
+  sha256: 2a136ff3d54165398737f26f78f4f5e59e224ac4333f684514f810996b0438d4
+  bytes: 203874
+  source_id: m2021-02118-remissvar-konkurrensverket
+  redacted: false
+  privat: true
+- key: m2021-02118-remissvar-regelradet/m2021-02118-remissvar-regelradet.pdf
+  sha256: 83a5fd14511c2533b08b26c309e2d1770464c2bd10d574d2ba2fe07ebc00325f
+  bytes: 200819
+  source_id: m2021-02118-remissvar-regelradet
+  redacted: false
+  privat: true
+- key: m2021-02118-remissvar-smaforetagarna/m2021-02118-remissvar-smaforetagarna.pdf
+  sha256: 61abd5a336af511239976699d08f913621278abdf4d7d9dd037177ad56d6c9f6
+  bytes: 182671
+  source_id: m2021-02118-remissvar-smaforetagarna
   redacted: false
   privat: true
 - key: m2022-00664-dagboksblad/m2022-00664-dagboksblad.pdf
@@ -1608,6 +1702,12 @@
   sha256: 7931b835f20151d34f059de4741cb32c859338747d8ffbe789ab20a1f681ef33
   bytes: 2427351
   source_id: nv-25-004563-delredovisning-2
+  redacted: false
+  privat: true
+- key: nv-25-004563-delredovisning-3/nv-25-004563-delredovisning-3.pdf
+  sha256: 99e24cd074eaffd7dfcba213e909fbed89c85cedd46192ba5e09cdfbe68f91ea
+  bytes: 1262241
+  source_id: nv-25-004563-delredovisning-3
   redacted: false
   privat: true
 - key: nv-25-052925-tillsynsrapport/nv-25-052925-tillsynsrapport.pdf

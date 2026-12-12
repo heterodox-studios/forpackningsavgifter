@@ -36,6 +36,24 @@
   sources: [m2021-02118-dagboksblad, m2021-02118-promemoria]
 
 
+- date: 2022-02-03
+  matter: "Förarbeten till 2022:1274"
+  spar: [forarbeten]
+  typ: handling
+  sv: >-
+    Ekonomistyrningsverket svarar på remissen av promemorian En förbättrad förpackningsinsamling. Om förslaget att producenter som sätter ut mindre än 1 000 kg om året ska slippa tillsynsavgiften anser verket att en differentiering av tillsynsavgifterna efter företagens storlek kan uppfattas som mer rättvis än ett undantag.
+  sources: [m2021-02118-remissvar-esv]
+
+
+- date: 2022-02-07
+  matter: "Förarbeten till 2022:1274"
+  spar: [forarbeten]
+  typ: handling
+  sv: >-
+    Konkurrensverket svarar på samma remiss. Om förpackningsavgifterna skriver verket att de ”bör vara desamma för samma typ av förpackning, oavsett vem betalar och oavsett vem som tar emot avgiften”, och att ”det bör vara Naturvårdsverket som beslutar om förpackningsavgifterna”.
+  sources: [m2021-02118-remissvar-konkurrensverket]
+
+
 - date: 2022-03-10
   matter: "Förarbeten till 2022:1274"
   spar: [forarbeten]
@@ -135,6 +153,23 @@
   sources: [ppwr-2025-40]
 
 
+- date: 2025-02-03
+  matter: "KN2024/00797"
+  spar: [lagstiftning, npa]
+  typ: handling
+  sv: >-
+    NPA lämnar remissvar på Naturvårdsverkets förslag att höja producentansvarsorganisationernas årsavgift för att täcka kostnaderna för transfereringssystemet och fördela höjningen efter marknadsandel. NPA föreslår att kostnaderna i stället fördelas lika mellan organisationerna, om de inte beror på organisationens storlek.
+  sources: [kn2024-00797-remissvar-npa]
+
+
+- date: 2025-02-12
+  matter: "KN2024/00797"
+  spar: [lagstiftning, tmr]
+  typ: handling
+  sv: >-
+    TMR lämnar remissvar på samma förslag. TMR godtar fördelningen efter marknadsandel, anger som alternativ lika stor kostnad per ansluten producent, 450 kronor, och bedömer att en fördelning som inte tar hänsyn till vare sig antalet producenter eller marknadsandelarna inte är konkurrensneutral.
+  sources: [kn2024-00797-remissvar-tmr]
+
 - date: 2025-11-20
   matter: "KN2025/02333"
   spar: [lagstiftning, bedomning]
@@ -180,6 +215,15 @@
   sources: [nv-25-052932-inspektionsrapport]
 
 
+- date: 2026-03-18
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    LRF yttrar sig över Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. LRF skriver att krav som tillämpas oavsett företagsstorlek riskerar att slå särskilt hårt mot mikroföretag med mycket små förpackningsvolymer.
+  sources: [kn2025-02333-remissvar-lrf]
+
+
 - date: 2026-03-24
   matter: "NV-26-022147"
   spar: [tillsyn, piw, per-kilo]
@@ -223,6 +267,15 @@
   sv: >-
     NPA lämnar remissvar på Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. NPA motsätter sig bland annat att minst två procent av förpackningsavgifterna ska avsättas till avfallsförebyggande åtgärder och föreslår högst en halv procent.
   sources: [kn2025-02333-remissvar-npa]
+
+
+- date: 2026-04-01
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Svenskt Näringsliv yttrar sig över samma delredovisning och skriver bland annat att ”nationella särkrav, exempelvis avseende mikroföretag och särskilda insamlingssystem, bör undvikas”.
+  sources: [kn2025-02333-remissvar-svenskt-naringsliv]
 
 
 - date: 2026-04-01
@@ -817,6 +870,15 @@
   sv: >-
     Heterodox AB begär ut de handlingar som visar hur Naturvårdsverket bedömer om avgifternas uppbyggnad följer bland annat 5 kap. 5 och 6 §§ förordningen (2022:1274) och artikel 46.5 i förordning (EU) 2025/40.
   sources: [nv-26-113396-begaran, nv-26-113396-mottagningsbekraftelse]
+
+
+- date: 2026-11-20
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Naturvårdsverket lämnar sin tredje delredovisning av uppdraget att föreslå kompletteringar till EU-förordningen om förpackningar. Den föreslår bland annat att producenterna via sina producentansvarsorganisationer ska ersätta kommunerna för märkningen av avfallsbehållare.
+  sources: [nv-25-004563-delredovisning-3, nv-uppdrag-ppwr-kompletteringar]
 
 
 - date: 2026-11-24

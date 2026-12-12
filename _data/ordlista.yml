@@ -71,6 +71,16 @@
   forklaring: "Drev insamlingssystem för förpackningar enligt de förordningar som gällde före förordningen (2022:1274)."
   kalla: m2021-02118-promemoria-publicerad
 
+- term: LRF
+  full: Lantbrukarnas Riksförbund
+  forklaring: "Intresse- och företagarorganisation för de gröna näringarna. Remissinstans i ärendet KN2025/02333."
+  kalla: kn2025-02333-remissvar-lrf
+
+- term: SVL
+  full: Sprit & Vinleverantörsföreningen
+  forklaring: "Branschorganisation för företag som producerar och importerar vin och spritdrycker. Delägare i NPA, enligt föreningens remissvar."
+  kalla: kn2025-02333-remissvar-svl
+
 - term: EPR
   full: Extended Producer Responsibility
   forklaring: "Engelska för utökat producentansvar."

@@ -1,0 +1,17 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Sammanfattningen, om förpackningsavgifterna och vem som beslutar om dem."
+  amnen: [avgiftssattning, likabehandling]
+  text: |-
+    Konkurrensverket anser att förpackningsavgifterna bör vara lika för samma typ av förpackning, eftersom det inte finns något samband mellan vilken producent-ansvarsorganisation som tar emot avgifter för att fullgöra producentansvaret för en viss förpackning och vem som tar hand om förpackningen när den har blivit avfall.
+
+- id: s6-7
+  sida: "6–7"
+  sammanhang: "Avsnitten 9.9.3 Likabehandling och 9.9.4 Beräkning av förpackningsavgifterna i promemorian, som blev 5 kap. 5 och 6 §§ förordningen (2022:1274)."
+  amnen: [avgiftssattning, likabehandling, differentiering]
+  text: |-
+    9.9.3 Likabehandling och 9.9.4 Beräkning av förpackningsavgifterna
+    I promemorian föreslås att en producentansvarsorganisation ska ge producenter oavsett storlek och ursprung möjlighet att anlita organisationen utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde. Vid beräkningen av den ersätt-ning som en producent ska betala ska hänsyn tas till vikten på de förpackningar som producenten släpper ut eller tillhandahåller på den svenska marknaden.
+    Hänsyn ska också tas till bland annat förpackningarnas återanvändbarhet, mate-rialåtervinningsbarhet och innehåll av återvunnet material. Naturvårdsverket ska få meddela föreskrifter om kriterier för hur ersättningen ska bestämmas.
+    Konkurrensverket anser att det är viktigt att förpackningsavgifterna utformas så att de styreffekter som åsyftas omfattar alla producenter och alla typer av förpack-ningar och förpackningsavfall på ett likvärdigt sätt. Eftersom det inte finns något samband mellan vilken producentansvarsorganisation som tar emot avgift för att fullgöra producentansvaret för en viss förpackning och vilken producentansvars-organisation som tar hand om förpackningen när den blivit avfall bör förpack-ningsavgifterna vara desamma för samma typ av förpackning, oavsett vem betalar och oavsett vem som tar emot avgiften. Konkurrensverket anser därför att det bör vara Naturvårdsverket som beslutar om förpackningsavgifterna.
+    Konkurrensverket anser också att avgifterna bör spegla de faktorer som är kost-nadsdrivande för hanteringen av avfallet, och att kostnadsfördelningen därför bör kunna baseras på andra faktorer än vikt. Om exempelvis vissa typer av avfall på grund av sin volym behöver hämtas oftare, trots att vikten är låg, medan andra material som hanteras samtidigt har högre vikt men skulle kunna hämtas mer sällan, bör fördelningen av kostnader kunna ta hänsyn till faktorer som gör det nödvändigt att hämta avfallet oftare, om det är detta som är kostnadsdrivande.
