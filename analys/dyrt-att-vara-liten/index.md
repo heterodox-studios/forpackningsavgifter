@@ -17,6 +17,7 @@ Analysen tar ställning. Varje del nedan har en egen sida med underlaget och de 
 - **Lagen beskriver en avgift, beräknad med hänsyn till mängden.** NPA tar ut tre slags belopp och TMR två, och bara ett av dem följer mängden. Förordningen räknar per kilo och förbjuder villkor som diskriminerar en producent på grund av storlek. EU-reglerna skyddar uttryckligen producenter av små mängder. [Vad lagen säger](/analys/dyrt-att-vara-liten/lagen/)
 - **Lösningen kostar ingenting totalt.** Lägg de fasta delarna i kilopriset: det höjs med omkring 0,55 procent hos NPA och 0,04 procent hos TMR, och de små betalar upp till 97 procent mindre. [Lösningen](/analys/dyrt-att-vara-liten/losningen/)
 - **PRO:erna kan göra det själva, redan nu.** [Vad vi ber om](/analys/dyrt-att-vara-liten/framat/#vad-vi-ber-om)
+- **Du kan hjälpa till.** Fråga din PRO, räkna på vad du betalar, och få besked när något händer. [Om du vill hjälpa till](/hjalpa-till/)
 
 [Räkna på ditt eget företag i kalkylatorn](/kalkylator/)
 

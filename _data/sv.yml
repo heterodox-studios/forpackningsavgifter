@@ -13,6 +13,9 @@ nav:
     url: /referens/
     prefix: /referens/
     beskrivning: "Källor med ordagranna utdrag, tidslinjer, ärenden, avgifterna och ordlistan, återgivna utan att ta ställning."
+  - title: Hjälp till
+    url: /hjalpa-till/
+    beskrivning: "Vad en liten producent, en branschorganisation eller en journalist kan göra för att avgiften ska tas ut per kilo."
 
 # The parts of the reference section, shown as a second row on every page
 # under /referens/ (_includes/referens-meny.html) and as cards on the start

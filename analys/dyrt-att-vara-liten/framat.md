@@ -46,6 +46,8 @@ Till Naturvårdsverket, om verket inte prövar avgifterna:
 - **Redovisa skälen** för att en fast avgift är tillåten eller skälig, med den bestämmelse som tillåter den. Det har sagts tre gånger från verket, en gång i ett beslut och två gånger av handläggare i mejl, utan att den bestämmelse som tillåter avgiften anges, se [Vad Naturvårdsverket har gjort hittills](#hittills).
 - **Säg vad som skulle få verket att pröva frågan.**
 
+Vad andra kan göra, producenter, branschorganisationer och journalister, står i [Om du vill hjälpa till](/hjalpa-till/).
+
 ## Vad Naturvårdsverket har gjort hittills {#hittills}
 
 - **2022: ingen särskild hänsyn.** I konsekvensutredningen till föreskrifterna om avgifternas miljöstyrning skrev verket: _”Naturvårdsverket gör bedömningen att ingen särskild hänsyn behöver tas till små aktörer”_ {% include ref.html id="nv-konsekvensutredning-nfs-2022-11" u="s36" t="NV, konsekvensutredning s. 36" %}. Bedömningen gällde PRO:erna, som föreskrifterna riktar sig till, inte producenterna som betalar avgifterna.
