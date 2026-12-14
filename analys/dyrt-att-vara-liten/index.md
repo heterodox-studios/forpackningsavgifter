@@ -3,7 +3,7 @@ title: "Dyrt att vara liten"
 permalink: /analys/dyrt-att-vara-liten/
 kind: analys
 serie: dyrt-att-vara-liten
-description: "En analys i tio delar av NPA:s och TMR:s fasta avgifter: vad de kostar små producenter, hur de står sig mot lagen och hur de kan tas bort. Med kalkylator, källor och de starkaste invändningarna."
+description: "En analys i elva delar av NPA:s och TMR:s fasta avgifter: vad de kostar små producenter, hur de står sig mot lagen och hur de kan tas bort. Med kalkylator, källor och de starkaste invändningarna."
 ---
 
 Säljer du förpackade varor i Sverige, hur lite det än är, måste ditt företag vara anslutet till en producentansvarsorganisation och betala för förpackningarna. För ett litet företag blir det minst 3 000 kronor om året hos NPA och 4 000 kronor hos TMR, också när förpackningarna till kilopris hade kostat några hundra kronor eller mindre. Den här analysen visar varför det blir så, varför det inte går ihop med lagen och hur det kan rättas utan att någon behöver betala mer än en bråkdel av en procent.
@@ -50,6 +50,7 @@ Ersättningen ska beräknas med hänsyn till hur mycket förpackningar producent
 - **”Förordningen säger bara att mängden ska beaktas, och årsavgiften är något annat än förpackningsavgiften.”** 6 § gäller hela ersättningen, och storleken är inte en av de omständigheter som får spela roll. [Vad lagen säger](/analys/dyrt-att-vara-liten/lagen/#invandning)
 - **”Administrativa kostnader kan motivera olika behandling.”** Bara när skillnaden är nödvändig och visad, och PRO:erna bär redan samma kostnader i kilopriset. [Diskriminerar villkoren?](/analys/dyrt-att-vara-liten/diskriminering/#invandning)
 - **”Lagstiftaren kände till fasta avgifter och lät dem vara.”** Inget i förarbetena visar att någon övervägde dem. [Vad lagstiftaren avsåg](/analys/dyrt-att-vara-liten/lagstiftaren/#invandning)
+- **”Reservregeln är en nödlösning för staten, inte en modell för en PRO.”** Den är det enda ställe där förordningen säger hur producenterna själva debiteras, och den har ingen fast del per producent. [Livet utan PRO](/analys/dyrt-att-vara-liten/livet-utan-pro/#invandning)
 - **”Naturvårdsverket har prövat avgifterna.”** Besluten visar ingen sådan prövning, men handlingarna är delvis sekretessbelagda. [Hur avgifterna godkändes](/analys/dyrt-att-vara-liten/godkannandet/#invandning)
 - **”Den som är missnöjd kan byta organisation.”** Ett byte måste planeras efter NPA:s kalenderår, och väntan kostar de små mest. [Vad PRO:erna säger](/analys/dyrt-att-vara-liten/organisationerna/#invandning)
 - **”Kilopriserna är redan lika, så ingen vinner på att byta.”** Det visar att problemet inte är kilopriserna utan de fasta delarna, och de finns hos båda PRO:erna. [Inlåsningen](/analys/dyrt-att-vara-liten/inlasningen/#invandning)

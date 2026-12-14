@@ -438,6 +438,21 @@
   public: true
   filed: false
 
+- id: prop-2007-08-129
+  title: "Prop. 2007/08:129 Förhandsgodkända insamlingssystem för förpackningar och papper"
+  publisher: "Regeringen, Miljödepartementet"
+  upphov: lagstiftare
+  kind: proposition
+  omfattning: urval
+  date: 2008-03-27
+  url: "https://data.riksdagen.se/fil/F7E4ECF7-5F10-47AF-B18F-EBE07D9861DC"
+  retrieved: 2026-12-12
+  sha256: "079112283884654781df020adcb48194db8c9828e3d785419dce1d0d1266602f"
+  wayback: "https://web.archive.org/web/20261212215924/https://data.riksdagen.se/fil/F7E4ECF7-5F10-47AF-B18F-EBE07D9861DC"
+  terms: "Regeringens proposition, fri att återge (1 kap. 9 § upphovsrättslagen 1960:729)"
+  public: true
+  filed: false
+
 - id: prop-2020-21-198
   title: "Prop. 2020/21:198 Producentansvar och straffansvar för nedskräpning"
   publisher: "Regeringen, Miljödepartementet"
@@ -5625,6 +5640,49 @@
   retrieved: 2026-12-11
   wayback: "https://web.archive.org/web/20230808054959/https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:62007CJ0127"
   terms: "© Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Gäller handel med utsläppsrätter och likabehandlingsprincipen."
+  public: true
+  filed: false
+
+- id: kommissionen-2001-463-dsd
+  title: "Kommissionens beslut 2001/463/EG av den 20 april 2001 om ett förfarande enligt artikel 82 i EG-fördraget (Ärende COMP D3/34493 — DSD)"
+  publisher: "Europeiska kommissionen"
+  upphov: eu
+  kind: beslut
+  omfattning: urval
+  date: 2001-04-20
+  url: "https://eur-lex.europa.eu/legal-content/SV/TXT/HTML/?uri=CELEX:32001D0463"
+  retrieved: 2026-12-13
+  wayback: "https://web.archive.org/web/20240217014748/https://eur-lex.europa.eu/legal-content/SV/TXT/HTML/?uri=CELEX:32001D0463"
+  terms: "© Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Gäller Der Grüne Punkt – Duales System Deutschland och licensavgiften för Gröna Punkten."
+  public: true
+  filed: false
+
+- id: eu-domstolen-c-385-07-p
+  title: "Domstolens dom (stora avdelningen) den 16 juli 2009, mål C-385/07 P, Der Grüne Punkt – Duales System Deutschland mot kommissionen, ECLI:EU:C:2009:456"
+  publisher: "Europeiska unionens domstol"
+  upphov: eu
+  kind: dom
+  omfattning: urval
+  date: 2009-07-16
+  url: "https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:62007CJ0385"
+  retrieved: 2026-12-13
+  wayback: "https://web.archive.org/web/20240610023235/https://eur-lex.europa.eu/legal-content/SV/TXT/?uri=CELEX:62007CJ0385"
+  terms: "© Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Fastställer kommissionens beslut 2001/463/EG om Gröna Punkten."
+  public: true
+  filed: false
+
+- id: kommissionen-at-39759-ara
+  title: "Kommissionens beslut av den 20 september 2016, ärende AT.39759 – ARA Foreclosure (offentlig version, på engelska)"
+  publisher: "Europeiska kommissionen"
+  upphov: eu
+  kind: beslut
+  omfattning: urval
+  date: 2016-09-20
+  url: "https://ec.europa.eu/competition/antitrust/cases/dec_docs/39759/39759_3071_5.pdf"
+  retrieved: 2026-12-13
+  sha256: "e49936983e3b199ffaba7cdab694a07c03a5061987404fb028d1cb459348a124"
+  wayback: "https://web.archive.org/web/20260114165505/https://ec.europa.eu/competition/antitrust/cases/dec_docs/39759/39759_3071_5.pdf"
+  terms: "© Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Endast den engelska texten är giltig. Gäller Altstoff Recycling Austria och tillträdet till insamlingen från hushållen."
   public: true
   filed: false
 

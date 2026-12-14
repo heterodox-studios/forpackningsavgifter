@@ -3,7 +3,7 @@ title: "Vad som behöver hända"
 permalink: /analys/dyrt-att-vara-liten/framat/
 kind: analys
 serie: dyrt-att-vara-liten
-ordning: 10
+ordning: 11
 description: "Vad vi ber NPA, TMR och Naturvårdsverket om, vad verket har gjort hittills och vad den nya förordningen bör säga om avgiften."
 ---
 

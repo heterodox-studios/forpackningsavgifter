@@ -106,6 +106,38 @@
 
     Första stycket gäller endast om producenterna har anlitat samma producentansvarsorganisation.
 
+- id: 5-kap-8
+  sida: "5 kap. 8 §"
+  sammanhang: "Bestämmelsen om den säkerhet som en producentansvarsorganisation ska ställa."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    En producentansvarsorganisation ska ställa en säkerhet som motsvarar kostnaderna för att under en period av en månad samla in det förpackningsavfall som producentansvarsorganisationen ansvarar för och för att behandla det förpackningsavfall som samlas in under fyra månader.
+
+    Vid beräkning av säkerhetens storlek ska kostnaderna enligt första stycket kunna minskas med hänsyn till
+
+    1. förpackningsavfallets positiva värde, och
+
+    2. om sökanden bedrivit motsvarande verksamhet under lång tid och verksamheten varit finansiellt stabil under denna tid.
+
+- id: 5-kap-10
+  sida: "5 kap. 10 §"
+  sammanhang: "Bestämmelsen om producentansvarsorganisationens skyldigheter för det insamlade förpackningsavfallet, i lydelsen till och med 2027."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    En producentansvarsorganisation ska
+
+    1. se till att allt förpackningsavfall som har samlats in separat
+
+    a) genomgår en fullständig behandling enligt 15 kap. 11 och 28 §§ miljöbalken, och
+
+    b) inte förbränns i strid med 4 kap. 10 § avfallsförordningen (2020:614),
+
+    2. effektivt bidra till att nå materialåtervinningsmålen i 4 kap. samma förordning,
+
+    3. effektivt bidra till att nå materialåtervinningsmålen och målen för minskad nedskräpning i 2 kap., och
+
+    4. verka för att de producenter som anlitar producentansvarsorganisationen ökar andelen återanvändbara förpackningar som släpps ut på marknaden och på annat sätt förebygger förpackningsavfall. Förordning (2026:682).
+
 - id: 5-kap-11
   sida: "5 kap. 11 §"
   sammanhang: "Bestämmelsen om vilken information en producentansvarsorganisation ska göra tillgänglig på sin webbplats."
@@ -207,12 +239,103 @@
 
     4. omständigheter utöver de som anges i 1-3 och som innebär att en förpacknings miljöpåverkan under dess livscykel beaktas.
 
+- id: 6-kap-12
+  sida: "6 kap. 12 §"
+  sammanhang: "Bestämmelsen om producentansvarsorganisationens mottagande av det förpackningsavfall som kommunen samlat in."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    En producentansvarsorganisation ska ta emot det förpackningsavfall som kommunen samlat in i en mängd av respektive material som motsvarar organisationens marknadsandel enligt 8 kap. 4 § andra stycket 1.
+
+- id: 6-kap-17
+  sida: "6 kap. 17 §"
+  sammanhang: "Bestämmelsen om kommunens ansvar för hushållens förpackningsavfall när det inte finns någon godkänd producentansvarsorganisation."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Om det inte finns någon godkänd producentansvarsorganisation ska kommunen se till att det förpackningsavfall som samlas in enligt detta kapitel behandlas.
+
+- id: 7-kap-1
+  sida: "7 kap. 1 §"
+  sammanhang: "Bestämmelsen om mottagningsplatser för verksamheternas förpackningsavfall."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Den producentansvarsorganisation som har den största sammanvägda marknadsandelen enligt 8 kap. 5 § andra stycket 2 ska benämnas ansvarig producentansvarsorganisation. Den organisationen ska ordna och driva mottagningsplatser för utsorterat förpackningsavfall som producerats i samband med en verksamhet.
+
+    Den som driver mottagningsplatserna ska, utan kostnad och utan begränsningar i avfallsmängder, ta emot verksamheternas förpackningsavfall.
+
+    Den som driver mottagningsplatserna ska även, utan kostnad och utan begränsningar i avfallsmängder, ta emot avfall som till övervägande del består av förpackningsavfall och som har sorterats ut genom yrkesmässig sortering av restavfall enligt 4 kap. 9 § avfallsförordningen (2020:614). Förordning (2025:825).
+
+- id: 7-kap-2
+  sida: "7 kap. 2 §"
+  sammanhang: "Bestämmelsen om var mottagningsplatserna för verksamheternas förpackningsavfall ska finnas."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Från och med den 1 januari 2024 ska den ansvariga producentansvarsorganisationen ordna mottagningsplatser i hela landet.
+
+    Senast den 1 januari 2026 ska antalet mottagningsplatser vara minst en per kommun och i övrigt bestämmas utifrån att insamlingen ska vara lättillgänglig. Mottagningsplatserna ska dimensioneras utifrån antalet verksamheter och det förpackningsavfall som produceras i de olika kommunerna.
+
+- id: 7-kap-4
+  sida: "7 kap. 4 §"
+  sammanhang: "Bestämmelsen om information till verksamheterna."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Den ansvariga producentansvarsorganisationen ska årligen tillgängliggöra lättillgänglig information till verksamheterna om
+
+    1. verksamheters skyldighet att sortera ut förpackningsavfall och hur sorteringen ska gå till,
+
+    2. hur verksamheterna lämnar sitt förpackningsavfall till mottagningsplatserna,
+
+    3. hur verksamheterna kan förebygga förpackningsavfall,
+
+    4. hur verksamheter kan bidra till ökad materialåtervinning, och
+
+    5. de återvinningsresultat som sorteringen bidrar till.
+
+    Informationen ska tas fram per kommun. Kommunen och övriga producentansvarsorganisationer ska ges möjlighet att lämna synpunkter på den framtagna informationen innan den görs tillgänglig för verksamheterna.
+
+- id: 7-kap-8
+  sida: "7 kap. 8 §"
+  sammanhang: "Bestämmelsen om hämtning från mottagningsplatserna för verksamheternas förpackningsavfall."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    En producentansvarsorganisation ska hämta det förpackningsavfall som samlats in vid mottagningsplatserna i en mängd av respektive förpackningsmaterial som motsvarar organisationens marknadsandel enligt 8 kap. 4 § andra stycket 2.
+
+- id: 7-kap-9
+  sida: "7 kap. 9 §"
+  sammanhang: "Bestämmelsen om överlämnande av verksamheternas förpackningsavfall mellan producentansvarsorganisationerna."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Den ansvariga producentansvarsorganisationen ska till övriga producentansvarsorganisationer överlämna förpackningsavfall i en mängd av respektive material som, så långt som möjligt, motsvarar varje producentansvarsorganisations marknadsandel enligt 8 kap. 4 § andra stycket 2.
+
+    Rutiner för överlämnande ska inrättas av den ansvariga producentansvarsorganisationen för att på ett skäligt sätt beräkna och kontrollera att rätt avfallsmängd överlämnas till övriga producentansvarsorganisationer.
+
+- id: 7-kap-17
+  sida: "7 kap. 17 §"
+  sammanhang: "Bestämmelsen om verksamheternas ansvar för sitt förpackningsavfall när det inte finns någon godkänd producentansvarsorganisation."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Om det inte finns någon godkänd producentansvarsorganisation ska en verksamhet se till att dess avfall behandlas enligt 5 kap. 10 § 1 och 2.
+
 - id: 8-kap-2
   sida: "8 kap. 2 §"
   sammanhang: "Bestämmelsen om vad som avses med förpackningar avsedda för privat bruk."
   amnen: [avgift-per-kg]
   text: |-
     Med förpackningar som är avsedda för privat bruk avses i detta kapitel förpackningar som normalt används av privatpersoner eller som är avsedda att användas av både privatpersoner och verksamheter.
+
+- id: 8-kap-3
+  sida: "8 kap. 3 §"
+  sammanhang: "Bestämmelsen om producentansvarsorganisationens kvartalsvisa uppgifter till Naturvårdsverket."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    En producentansvarsorganisation ska till Naturvårdsverket lämna uppgift om
+
+    1. ändringar i fråga om vilka producenter som anlitat producentansvars-organisationen och på vilken grund de är producenter enligt 1 kap. 6 §,
+
+    2. den mängd förpackningar som de producenter som anlitat producent-ansvarsorganisationen har släppt ut på marknaden, angett i kilogram per material, och
+
+    3. hur stor andel av den mängd som redovisas enligt 2 som är avsedd för privat bruk enligt 2 §.
+
+    Uppgifterna ska lämnas kvartalsvis senast en vecka efter utgången av varje kalenderkvartal.
 
 - id: 8-kap-5
   sida: "8 kap. 5 §"
@@ -223,6 +346,20 @@
     Den sammanvägda marknadsandelen ska fastställas för förpackningar som
     1. är avsedda för privat bruk, och
     2. inte är sådana som avses i 1.
+
+- id: 9-kap-7
+  sida: "9 kap. 7 §"
+  sammanhang: "Bestämmelsen om kommunernas kostnadsuppgifter när det inte finns någon godkänd producentansvarsorganisation."
+  amnen: [statliga-avgifter]
+  text: |-
+    Om det inte finns någon godkänd producentansvarsorganisation ska en kommun efter utgången av varje kalenderkvartal lämna uppgifter till Naturvårdsverket om vilka kostnader kommunen har haft för behandlingen av förpackningsavfall som samlats in enligt 6 kap.
+
+- id: 9-kap-8
+  sida: "9 kap. 8 §"
+  sammanhang: "Bestämmelsen om att ersättningen till kommunerna också omfattar behandlingen när det inte finns någon godkänd producentansvarsorganisation."
+  amnen: [statliga-avgifter]
+  text: |-
+    Om det inte finns någon godkänd producentansvarsorganisation ska ersättning till kommunerna även omfatta kostnaderna för behandlingen av förpackningsavfallet.
 
 - id: 10-kap-1
   sida: "10 kap. 1 §"

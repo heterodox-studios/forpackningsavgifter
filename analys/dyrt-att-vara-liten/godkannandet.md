@@ -3,7 +3,7 @@ title: "Hur avgifterna godkändes"
 permalink: /analys/dyrt-att-vara-liten/godkannandet/
 kind: analys
 serie: dyrt-att-vara-liten
-ordning: 7
+ordning: 8
 description: "Hur Naturvårdsverket godkände NPA och TMR 2023: vad ansökningarna sa om avgifterna, vad besluten säger och vad som inte prövades."
 ---
 

@@ -1,0 +1,42 @@
+# Extracts from Commission Decision 2001/463/EC of 20 April 2001, Case COMP D3/34493 — DSD, Swedish language
+# version as published in EGT L 166, 21.6.2001, from EUR-Lex. Verbatim, including the source's spelling
+# ("Gröna punken" in skäl 111). Footnote markers are left out. sida is the skäl or artikel.
+
+- id: skal-86
+  sida: "skäl 86"
+  sammanhang: "Kommissionens bedömning av den relevanta marknaden."
+  amnen: [grona-punkten, avgiftssattning]
+  text: |-
+    Som framgår nedan har DSD en dominerande ställning oberoende av vilken produktmarknad som kommer i fråga (skälen 95 - 97).
+
+- id: skal-100
+  sida: "skäl 100"
+  sammanhang: "Kommissionens bedömning av missbruket, avsnittet om avgiftsvillkoren i märkesanvändningsavtalet."
+  amnen: [grona-punkten, avgiftssattning]
+  text: |-
+    I det märkesanvändningsavtal som anmälts av DSD föreskrivs det i artiklarna 4.1 och 5.1 att alla avtalsparter måste betala en avgift till DSD för alla förpackningar försedda med "Gröna punkten" som de distribuerar i Tyskland. För att få ett undantag från detta krävs en separat skriftlig överenskommelse (skäl 40). Den avgift som enligt avtalet skall erläggas är således inte kopplad till utnyttjandet av den tjänst som enligt artikel 2 i avtalet innebär en befrielse från skyldigheten att återta och återvinna förpackningar, utan till användningen av miljömärket "Gröna punkten" på konsumentförpackningen. Därutöver kräver DSD att avtalsparten skall placera miljömärket på varje registrerad konsumentförpackning som den distribuerar i landet (se skäl 39). Av avtalet följer att DSD själv kan bestämma om en avtalspart inte behöver uppfylla detta krav och att den frihet DSD har i det avseendet inte begränsas på något sätt.
+
+- id: skal-111
+  sida: "skäl 111"
+  sammanhang: "Kommissionens bedömning av missbrukets effekter, om oskäliga priser."
+  amnen: [grona-punkten, avgiftssattning]
+  text: |-
+    Om ett företag använder "Gröna punkten" utan att utnyttja DSD:s undantagstjänst, tillämpar DSD oskäliga priser och kommersiella villkor. Om priset för en tjänst uppenbarligen inte står i proportion till kostnaderna för att tillhandahålla den föreligger en överträdelse av artikel 82.2 a i EG-fördraget. DSD:s främsta kostnad är förvaltningen av ett system för insamling, sortering och återvinning av använda konsumentförpackningar enligt artikel 2 i avtalet. Beviljande av rätten att märka konsumentförpackningar med "Gröna punken" utan att företagets tjänster bevisligen tas i anspråk, orsakar DSD endast låga omkostnader och när det gäller omhändertagande av en delvolym uppkommer inga ytterligare kostnader. Detta framgår av avtalet, enligt vilket licensavgifterna är till för att täcka kostnaderna för insamlingen, sorteringen och återvinningen samt för förvaltningen av systemet (skäl 42). DSD:s kostnader för användningen av märket kan därför - om alls - bara utgöra en del av de administrativa kostnaderna. Beteckningen "licensavgift" är därför missvisande, eftersom avgiften i sig - enligt DSD:s formulering i avtalet - i första hand skall täcka kostnaderna för undantagstjänsten. Även om DSD i avtalen gör användningen av miljömärket beroende av betalning av licensavgiften, beror de kostnader som DSD har på omfattningen av den undantagstjänst som avtalsparten faktiskt har tagit i anspråk. Av detta följer att DSD alltid kan anses ta oskäliga priser om antalet förpackningar som försetts med "Gröna punkten" är större än antalet förpackningar som samlas in genom undantagstjänsten.
+
+- id: skal-112
+  sida: "skäl 112, början"
+  sammanhang: "Kommissionens bedömning av missbrukets effekter, om oskäliga affärsvillkor. Stycket fortsätter."
+  amnen: [grona-punkten, avgiftssattning]
+  text: |-
+    Oskäliga affärsvillkor föreligger när det dominerande företaget inte beaktar proportionalitetsprinciper. Genom att ställa företagen inför valet mellan att införa olika förpackningar och distributionskanaler eller betala en oskälig licensavgift uppställer DSD oskäliga affärsvillkor. När olika intressen i detta fall vägs mot varandra, förefaller det inte rimligt att DSD inte vill att den avgift som skall betalas av avtalsparterna inte skall kopplas till den undantagstjänst som faktiskt tagits i anspråk utan till märkesanvändningens omfattning (skäl 136 f.). Även om DSD kan bevilja undantag (skäl 40), har företaget utformat avtalet på ett sådant sätt att det utan hänvisning till tidigare fastställda kriterier kan besluta om kopplingen mellan den avgift som skall erläggas enligt avtalet och märkesanvändningen skall upphävas.
+
+- id: artikel-1
+  sida: "artikel 1"
+  sammanhang: "Beslutets artikel 1, som anger överträdelsen."
+  amnen: [grona-punkten, avgiftssattning]
+  text: |-
+    Företaget Der Grüne Punkt - Duales System Deutschland AG, Köln (nedan kallat DSD) har uppträtt på ett sätt som är oförenligt med den gemensamma marknaden genom att i enlighet med artikel 4.1 första meningen och artikel 5.1 första meningen i märkesanvändningsavtalet kräva att en licensavgift erläggs för samtliga konsumentförpackningar som marknadsförs i Tyskland och som märkts med miljömärket "Gröna punkten", även när de företag som skall fullgöra de skyldigheter som följer av förpackningsförordningen
+
+    a) utnyttjar DSD:s undantagstjänst enligt artikel 2 i märkesanvändningsavtalet endast i fråga om delvolymer, eller inte tar dem i anspråk alls, utan marknadsför en enhetligt utformad förpackning i Tyskland som också marknadsförs i ett annat land som ingår i Europeiska ekonomiska samarbetsområdet, och som är anslutna till ett insamlingssystem som använder miljömärket "Gröna punkten", och
+
+    b) bevisar att de avseende de förpackningar eller den delvolym för vilken de inte utnyttjar undantagstjänsten, fullgör sina skyldigheter enligt förpackningsförordningen genom att utnyttja konkurrerande undantagssystem eller genom egna insamlingssystem.

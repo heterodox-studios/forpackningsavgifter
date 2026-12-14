@@ -4,10 +4,10 @@ permalink: /analys/dyrt-att-vara-liten/lagstiftaren/
 kind: analys
 serie: dyrt-att-vara-liten
 ordning: 6
-description: "Vad promemorian, propositionen och betänkandet bakom förordningen (2022:1274) säger om avgiften, om likabehandling och om små producenter."
+description: "Vad promemorian, propositionen och betänkandet bakom förordningen (2022:1274) säger om avgiften, om likabehandling, om små producenter och om vad producenterna betalar om ingen PRO är godkänd."
 ---
 
-Förarbetena beskriver en avgift som följer mängden, med administrationen inräknad. Regeringen avvisade alla former av volymrabatter. Den gjorde också om statens egna fasta avgifter för förpackningsproducenter så att de följer mängden. Ingen handling i lagstiftningsarbetet nämner en fast avgift eller en lägsta debitering från PRO:n till producenten.
+Förarbetena beskriver en avgift som följer mängden, med administrationen inräknad. Regeringen avvisade alla former av volymrabatter. Den gjorde också om statens egna fasta avgifter för förpackningsproducenter så att de följer mängden. Och om ingen PRO är godkänd tar staten själv betalt av producenterna, fördelat efter deras andel av förpackningarna och ingenting annat. Ingen handling i lagstiftningsarbetet nämner en fast avgift eller en lägsta debitering från PRO:n till producenten.
 
 Förarbetena till förordningen (2022:1274) är Miljödepartementets promemoria M2021/02118 från november 2021 {% include ref.html id="m2021-02118-promemoria-publicerad" t="promemorian" %}, propositionen 2021/22:219 från april 2022 {% include ref.html id="prop-2021-22-219" t="propositionen" %} och miljö- och jordbruksutskottets betänkande 2021/22:MJU26 {% include ref.html id="bet-2021-22-mju26" t="betänkandet" %}. Till föreskrifterna om avgiftens miljöstyrning hör Naturvårdsverkets konsekvensutredning från augusti 2022 {% include ref.html id="nv-konsekvensutredning-nfs-2022-11" t="NV, konsekvensutredning" %}.
 
@@ -35,6 +35,10 @@ Vi menar att en lägsta avgift är samma sak som en volymrabatt, sedd från den 
 {% diagram statsavgifter %}
 <figcaption>Statens egna årliga avgifter till Naturvårdsverket, före och efter reformen 2022. Båda var lika för alla och följer nu mängden, i klasser. Tillsynsavgiften var 500 kronor för varje producent och är nu 0 under 1 000 kilo och 1 250 kronor över; den som betalar nedskräpningsavgifter betalar 1 250 kronor oavsett mängd. Avgiften för producenter i retursystemen var 10 000 kronor för varje producent och har nu fyra klasser efter antalet flaskor och burkar. Klasser är rimliga för staten, som tar ut en avgift om året och fakturerar efter producentens egen uppgift om föregående års mängd. PRO:erna fakturerar redan varje producent efter kilo, varje kvartal eller år, så för dem finns inget sådant skäl att ta ut en avgift som inte följer mängden. Den vågräta axeln är logaritmisk {% include ref.html id="forordning-1998-940" u="7-kap-8-s" t="7 kap. 8 s §" %} {% include ref.html id="forordning-1998-940" u="7-kap-8-r" t="7 kap. 8 r §" %} {% include ref.html id="m2021-02118-promemoria-publicerad" u="s196" t="promemoria s. 196" %} {% include ref.html id="m2021-02118-promemoria-publicerad" u="s230" t="promemoria s. 230" %}.</figcaption>
 </figure>
+
+## Om det inte finns någon PRO {#om-det-inte-finns-nagon-pro}
+
+Förordningen säger också vad producenterna betalar om ingen PRO är godkänd. Regeln skrevs sedan ingen hade fått tillstånd 2020 {% include ref.html id="m2021-02118-promemoria-publicerad" u="s176" t="promemoria s. 176" %}. Då betalar producenterna Naturvårdsverket direkt, och kostnaden fördelas _”mellan producenterna utifrån deras marknadsandelar”_, det vill säga efter _”den andel förpackningar som en producent har tillhandahållit på marknaden”_ {% include ref.html id="forordning-2022-1274" u="10-kap-15" t="10 kap. 15 §" %}. Det finns ingen fast avgift per producent. Den enda gång förordningen säger hur producenterna själva ska debiteras, utan en PRO emellan, följer avgiften alltså bara mängden. Regeln, en jämförelse med i dag och vad den skulle betyda för en liten producent står i nästa del, [Livet utan PRO](/analys/dyrt-att-vara-liten/livet-utan-pro/).
 
 ## Det som aldrig togs upp {#det-som-aldrig-togs-upp}
 

@@ -3,7 +3,7 @@ title: "Inlåsningen"
 permalink: /analys/dyrt-att-vara-liten/inlasningen/
 kind: analys
 serie: dyrt-att-vara-liten
-ordning: 9
+ordning: 10
 description: "Bindningstid, uppsägningstid och ensamrätt hos NPA och TMR, och vad det kostar en liten producent att byta organisation."
 ---
 

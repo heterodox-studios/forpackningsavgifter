@@ -72,6 +72,15 @@
   text: |-
     2 § En producent som årligen släpper ut mindre än 1 000 kilogram förpackningar på den svenska marknaden behöver inte rapportera in uppgifter till Naturvårdsverket enligt 1 §. Undantaget från rapporteringsplikten gäller inte förpackningar som omfattas av avgiftsskyldigheten enligt 8 § förordningen (2021:1002) om nedskräpningsavgifter.
 
+- id: s86
+  sida: "86"
+  sammanhang: "Avsnitt 6.4.3–6.4.4 om Naturvårdsverkets prövning våren 2020 enligt förordningen (2018:1462) och regeringens beslut att skjuta upp tillämpningen."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    I prövningen av ansökningarna om tillstånd för att driva ett insamlingssystem för förpackningsavfall konstaterade Naturvårdsverket att ingen av de två sökandena vare sig ensamt eller tillsammans med varandra kunnat uppfylla kravet på borttransport av förpackningsavfall från bostadsfastigheter i den omfattning som krävs enligt 45 §.
+    […]
+    I och med att Naturvårdsverket den 20 maj 2020 meddelade avslag på ansökningarna om tillstånd blev det tydligt att det inte skulle finnas något tillståndspliktigt insamlingssystem som skulle kunna sköta insamlingen från och med den 1 januari 2021. Inte heller kommunernas pågående insamling skulle vara tillåten efter den 1 januari 2021. Därför beslutade regeringen den 24 september 2020 att skjuta fram tillämpningen av bestämmelserna om tillståndspliktiga insamlingssystem och därmed sammanhängande bestämmelser till och med utgången av december 2022 (se SFS 2020:815).
+
 - id: s97
   sida: "97"
   sammanhang: "Beskrivning av dåvarande förhållanden, avsnitt 7.9, om FTI:s avgifter."
@@ -228,6 +237,36 @@
   amnen: [avgiftssattning, differentiering]
   text: |-
     Direktivet kräver även att kontrollen ska säkerställa att producenten uppfyller de krav om kostnader för avfallshanteringen som anges i direktivet (artikel 8a.3 d i)). Om producenterna fullgör sina skyldigheter kollektivt innebär dessa krav att avgiften som en enskild producent ska betala till det kollektiva systemet differentieras om det är möjligt (artikel 8a.4 b, se vidare avsnitt 9.9.4). Rutinen för internkontroll bör därför även säkerställa att beräkningen av producenternas avgifter är i överensstämmelse med de krav som anges i förordningen och i Naturvårdsverket kommande föreskrifter.
+
+- id: s175
+  sida: "175"
+  sammanhang: "Förslaget i avsnitt 9.9.10 om godkännande av en producentansvarsorganisation, om ansvaret när det inte finns någon godkänd organisation."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Om det inte finns någon godkänd producentansvarsorganisation ska kommunen ansvara för att behandla det förpackningsavfall som kommunen samlat in. När det gäller verksamheternas förpackningsavfall ska verksamheterna ha ansvaret.
+
+- id: s176
+  sida: "176"
+  sammanhang: "Skälen för förslaget i avsnitt 9.9.10 om godkännande av en producentansvarsorganisation."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Med den förändring av prövningens omfattning som nu görs bör den situation som inträffade vid prövningen enligt 2018 års förordning då ingen producentansvarsorganisation erhöll tillstånd undvikas. De regler om ansvar för det fall det inte finns någon godkänd producentansvarsorganisation som redogörs för nedan bör också förhindra denna situation.
+
+- id: s178
+  sida: "178"
+  sammanhang: "Skälen för förslaget i avsnitt 9.9.10, under rubriken Ansvar i andra hand."
+  amnen: [statliga-avgifter, provning-och-tillsyn]
+  text: |-
+    Det behöver regleras hur staten hanterar en situation i vilken det inte längre skulle finnas någon (godkänd) producentansvarsorganisation. I och med att ansvaret för insamling föreslås flyttas till kommunerna, säkerställs att det hela tiden sker en insamling. Om det inte finns någon godkänd producentansvarsorganisation uppstår dock frågan vem som ska ta ansvar för den fortsatta hanteringen av det insamlade förpackningsavfallet.
+    Om det inte finns någon godkänd producentansvarsorganisation bör kommunen se till att det insamlade förpackningsavfallet blir behandlat. I den situationen bör det vara producenterna som, via Naturvårdsverket, betalar producentavgift och årsavgift samt ersätter de kostnader som kommunerna har för att behandla förpackningsavfallet.
+    Om det inte finns någon godkänd producentansvarsorganisation behöver det också finnas någon som tar ansvar för verksamheternas förpackningsavfall. De verksamheter som i normalfallet lämnar sitt avfall till mottagningsstationerna bör i sådana fall själva ansvara för behandling.
+
+- id: s186
+  sida: "186"
+  sammanhang: "Skälen för förslaget i avsnitt 9.11.1 om utgångspunkter för ett nytt finansieringssystem."
+  amnen: [statliga-avgifter]
+  text: |-
+    Ersättningsbestämmelserna bör innehålla en möjlighet att ta ut ersättningen direkt från producenterna om det inte finns någon godkänd producentansvarsorganisation.
 
 - id: s187
   sida: "187"

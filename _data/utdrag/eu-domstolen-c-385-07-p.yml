@@ -1,0 +1,31 @@
+# Extracts from the judgment of the Court of Justice of 16 July 2009 in Case C-385/07 P, Der Grüne Punkt –
+# Duales System Deutschland v Commission, Swedish language version from EUR-Lex. Verbatim text. sida is the
+# numbered punkt of the judgment. Citations of earlier case law inside a punkt are left out and marked […].
+
+- id: punkt-30
+  sida: "punkt 30"
+  sammanhang: "Bakgrunden till tvisten, domstolens sammanfattning av kommissionens beslut."
+  amnen: [grona-punkten, avgiftssattning]
+  text: |-
+    Enligt skälen 100–102 i det omtvistade beslutet, bestod missbruket av dominerande ställning i att den avgift som DSD tog ut av tillverkare och distributörer som anslöt sig till DSD-systemet inte var villkorad av huruvida dessa verkligen anlitade systemet. Avgiften beräknades i stället på grundval av antalet förpackningar med DGP-symbolen som dessa tillverkare och distributörer saluförde i Tyskland. Tillverkare och distributörer som anslöt sig till DSD-systemet var tvungna att förse alla förpackningar som anmäldes till DSD, och som var avsedda för försäljning i Tyskland, med DGP-symbolen. Det följer av kommissionens undersökning att beräkningsmetoden för den avgift som erlades till DSD hindrar vissa tillverkare, som var anslutna till DSD-systemet, att använda egna självständiga system eller anlita ett annat kollektivt system för en del av förpackningarna de saluför.
+
+- id: punkt-32
+  sida: "punkt 32"
+  sammanhang: "Bakgrunden till tvisten, domstolens sammanfattning av kommissionens beslut."
+  amnen: [grona-punkten, avgiftssattning]
+  text: |-
+    Kommissionen konstaterade i skälen 111–115 i det omtvistade beslutet att missbruket av dominerande ställning hade två verkningar. Genom att kräva att avgiften erlades vid användning av DGP-symbolen, tillämpade DSD oskäliga priser och affärsvillkor för företag som inte nyttjade dess tjänst, eller som endast nyttjade denna tjänst för en del av sina förpackningar. Med anledning av att skillnaden var avsevärd mellan kostnaden för tjänstens tillhandahållande och dess pris, var det fråga om missbruk av dominerande ställning i den mening som avses i artikel 82 andra stycket a EG. Det avgiftssystem som reglerades i avtalet om användning av symbolen gjorde det ekonomiskt olönsamt för anslutna företag att delta i ett konkurrerande självständigt eller kollektivt system. Företagen skulle då nämligen vara tvungna att antingen erlägga en avgift till DSD, utöver den ersättning som betalades till konkurrenten, eller etablera skilda förpackningslinjer och distributionskanaler. Avgiftssystemet försvårade därför för konkurrenter till DSD-systemet att inträda på marknaden.
+
+- id: punkt-89
+  sida: "punkt 89"
+  sammanhang: "Domstolens bedömning av den första grunden."
+  amnen: [grona-punkten, avgiftssattning]
+  text: |-
+    Det framgår bland annat av artikel 1 i det omtvistade beslutet att det missbruk av dominerande ställning som kommissionen fastställde utgörs av den omständigheten att det enligt avtalet om användning av symbolen krävdes att DSD:s kunder betalade en avgift för samtliga förpackningar som de anmälde till DSD, även då det har bevisats att vissa av dem återtas och återvinns genom konkurrerande kollektiva system eller självständiga system.
+
+- id: punkt-142
+  sida: "punkt 142"
+  sammanhang: "Domstolens bedömning av grunden om åsidosättande av artikel 82 EG."
+  amnen: [grona-punkten, avgiftssattning]
+  text: |-
+    Förstainstansrätten påminde i samma punkt om fast rättspraxis enligt vilken missbruk av en dominerande ställning föreligger när ett företag som innehar en sådan ställning tar ut avgifter för sina tjänster som är oskäliga eller som inte står i proportion till det ekonomiska värdet av den utförda prestationen […].

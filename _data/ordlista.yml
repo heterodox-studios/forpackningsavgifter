@@ -32,6 +32,16 @@
   forklaring: "Ansökte den 24 mars 2026 hos Naturvårdsverket om godkännande som producentansvarsorganisation för förpackningar. Ansökan avslogs den 26 oktober 2026."
   kalla: nv-26-022147-beslut
 
+- term: ARA
+  full: Altstoff Recycling Austria Aktiengesellschaft
+  forklaring: "Det österrikiska insamlingssystemet för förpackningar som Europeiska kommissionen 2016 bötfällde för missbruk av dominerande ställning."
+  kalla: kommissionen-at-39759-ara
+
+- term: DSD
+  full: Der Grüne Punkt – Duales System Deutschland
+  forklaring: "Det tyska insamlingssystemet för förpackningar vars licensavgift för Gröna Punkten Europeiska kommissionen 2001 fann vara missbruk av dominerande ställning, ett beslut som EU-domstolen fastställde 2009."
+  kalla: kommissionen-2001-463-dsd
+
 - term: NV
   full: Naturvårdsverket
   forklaring: "Myndigheten som godkänner producentansvarsorganisationer för förpackningar."
