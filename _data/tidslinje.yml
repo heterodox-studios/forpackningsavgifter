@@ -215,6 +215,15 @@
   sources: [nv-25-052932-inspektionsrapport]
 
 
+- date: 2026-02-03
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Företagarna yttrar sig över Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. Företagarna skriver att delredovisningen saknar en grundlig analys av hur de nya skyldigheterna påverkar små och medelstora företag och hur den samlade kostnadsbilden ser ut.
+  sources: [kn2025-02333-remissvar-foretagarna]
+
+
 - date: 2026-03-18
   matter: "KN2025/02333"
   spar: [lagstiftning]
@@ -287,6 +296,15 @@
   sources: [kn2025-02333-remissvar-ikea, kn2025-02333-remissvar-skogsindustrierna, kn2025-02333-remissvar-svensk-dagligvaruhandel, kn2025-02333-remissvar-returpack]
 
 
+- date: 2026-04-01
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Visita yttrar sig över Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. Visita motsätter sig förslaget att det ska bli obligatoriskt för producenter att anlita en producentansvarsorganisation, och vill att förordningens undantag för mikroföretag ska gälla i Sverige.
+  sources: [kn2025-02333-remissvar-visita]
+
+
 - date: 2026-04-02
   matter: "KN2025/02333"
   spar: [lagstiftning, tmr]
@@ -294,6 +312,24 @@
   sv: >-
     TMR lämnar remissvar på Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. TMR tillstyrker förslaget om en minimiandel för avfallsförebyggande åtgärder men finner ”summan 2% oproportionerligt hög”.
   sources: [kn2025-02333-remissvar-tmr]
+
+
+- date: 2026-04-02
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Avfall Sverige yttrar sig över Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. Om sanktionsavgifterna skriver Avfall Sverige att det finns ”en uppenbar risk för oproportionerliga effekter, inte minst för små verksamheter”.
+  sources: [kn2025-02333-remissvar-avfall-sverige]
+
+
+- date: 2026-04-02
+  matter: "KN2025/02333"
+  spar: [lagstiftning]
+  typ: handling
+  sv: >-
+    Livsmedelsföretagen yttrar sig över Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. Livsmedelsföretagen skriver att många nya producenter är små och medelstora företag, och att sanktionsavgifterna behöver ta hänsyn till företagets storlek.
+  sources: [kn2025-02333-remissvar-livsmedelsforetagen]
 
 
 - date: 2026-05-08

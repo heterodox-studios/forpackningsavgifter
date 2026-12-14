@@ -1152,6 +1152,18 @@
   source_id: kn2024-00797-remissvar-tmr
   redacted: false
   privat: true
+- key: kn2025-02333-remissvar-avfall-sverige/kn2025-02333-remissvar-avfall-sverige.pdf
+  sha256: f019e35eec8d3d318735a8da8196bf107e6515eb442f6121df607873ed422baa
+  bytes: 370127
+  source_id: kn2025-02333-remissvar-avfall-sverige
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-foretagarna/kn2025-02333-remissvar-foretagarna.pdf
+  sha256: a1706e70ef45ec898e909ed700dcfc755b706fdba93a515be217d63b5ba3c7d4
+  bytes: 163827
+  source_id: kn2025-02333-remissvar-foretagarna
+  redacted: false
+  privat: true
 - key: kn2025-02333-remissvar-ikea/kn2025-02333-remissvar-ikea.pdf
   sha256: 8d778e63728036e4410733ab30ff26c2352fc4d497e3930b3102cd4bdf461828
   bytes: 136942
@@ -1162,6 +1174,12 @@
   sha256: d42d393c423403a6f9b3ec40533e5932cd1f707486f07a6833d76a7d4cb06969
   bytes: 7437506
   source_id: kn2025-02333-remissvar-konkurrensverket
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-livsmedelsforetagen/kn2025-02333-remissvar-livsmedelsforetagen.pdf
+  sha256: 3a2883023a2be3b310a3988015d88dd10e9085a839422373eaf17a20db4ab27d
+  bytes: 318849
+  source_id: kn2025-02333-remissvar-livsmedelsforetagen
   redacted: false
   privat: true
 - key: kn2025-02333-remissvar-lrf/kn2025-02333-remissvar-lrf.pdf
@@ -1222,6 +1240,12 @@
   sha256: b879a2c03900be0c5becad9785be4cf2b22ac83597b97b829696115139e7a2fd
   bytes: 177849
   source_id: kn2025-02333-remissvar-tmr
+  redacted: false
+  privat: true
+- key: kn2025-02333-remissvar-visita/kn2025-02333-remissvar-visita.pdf
+  sha256: 2fbc0b31519f5f787226414ecf25e2f93de513fb9d0565e057fd0738840a2608
+  bytes: 370263
+  source_id: kn2025-02333-remissvar-visita
   redacted: false
   privat: true
 - key: kn2026-01451-remissvar-npa/kn2026-01451-remissvar-npa.pdf

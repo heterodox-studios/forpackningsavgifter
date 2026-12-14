@@ -5290,6 +5290,70 @@
   filed: false
   matter: "KN2025/02333"
 
+- id: kn2025-02333-remissvar-foretagarna
+  title: "Remissyttrande: Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Företagarna)"
+  publisher: "Företagarna"
+  upphov: foretag
+  kind: remissvar
+  omfattning: urval
+  date: 2026-02-03
+  url: https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/foretagarna.pdf
+  retrieved: 2026-12-14
+  sha256: "a1706e70ef45ec898e909ed700dcfc755b706fdba93a515be217d63b5ba3c7d4"
+  wayback: https://web.archive.org/web/20260516020337/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/foretagarna.pdf
+  terms: "© Företagarna. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
+- id: kn2025-02333-remissvar-visita
+  title: "Remissvar: Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Visita)"
+  publisher: "Visita"
+  upphov: foretag
+  kind: remissvar
+  omfattning: urval
+  date: 2026-04-01
+  url: https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/visita.pdf
+  retrieved: 2026-12-14
+  sha256: "2fbc0b31519f5f787226414ecf25e2f93de513fb9d0565e057fd0738840a2608"
+  wayback: https://web.archive.org/web/20260514035734/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/visita.pdf
+  terms: "© Visita. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
+- id: kn2025-02333-remissvar-livsmedelsforetagen
+  title: "Livsmedelsföretagens remissvar på Naturvårdsverkets skrivelse om genomförandet av EU:s förordning om förpackningar och förpackningsavfall"
+  publisher: "Livsmedelsföretagen"
+  upphov: foretag
+  kind: remissvar
+  omfattning: urval
+  date: 2026-04-02
+  url: https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/livsmedelsforetagen.pdf
+  retrieved: 2026-12-14
+  sha256: "3a2883023a2be3b310a3988015d88dd10e9085a839422373eaf17a20db4ab27d"
+  wayback: https://web.archive.org/web/20260517190039/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/livsmedelsforetagen.pdf
+  terms: "© Livsmedelsföretagen. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
+- id: kn2025-02333-remissvar-avfall-sverige
+  title: "Remissvar: Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall (Avfall Sverige, dnr R-2026-5)"
+  publisher: "Avfall Sverige"
+  upphov: foretag
+  kind: remissvar
+  omfattning: urval
+  date: 2026-04-02
+  url: https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/avfall-sverige.pdf
+  retrieved: 2026-12-14
+  sha256: "f019e35eec8d3d318735a8da8196bf107e6515eb442f6121df607873ed422baa"
+  wayback: https://web.archive.org/web/20260518183526/https://www.regeringen.se/contentassets/e563fb0f023e428c8814dffd826585bf/avfall-sverige.pdf
+  terms: "© Avfall Sverige. Remissvar i Klimat- och näringslivsdepartementets ärende KN2025/02333, publicerat på remissens sida på regeringen.se. Citeras och arkiveras, sprids inte vidare."
+  public: true
+  filed: false
+  matter: "KN2025/02333"
+
 - id: kn2025-02333-remissvar-svenskt-naringsliv
   title: "Svenskt Näringslivs yttrande över Naturvårdsverkets delredovisning om genomförandet av EU:s förordning om förpackningar och förpackningsavfall"
   publisher: "Svenskt Näringsliv"
