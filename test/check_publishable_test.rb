@@ -154,6 +154,17 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/'s1' has ersatt_av but no wayback capture/, out)
   end
 
+  # `url_bruten: <date>` marks the address as a bad link; it needs an address
+  # to mark, and a real date.
+  def test_url_bruten_needs_a_url_and_a_date
+    files = reference(extract("s1"))
+    files["_data/sources.yml"] = SOURCE.sub("- id: s1\n", "- id: s1\n  url_bruten: snart\n")
+    ok, out = run_check(files)
+    refute ok
+    assert_match(/'s1' has url_bruten but no url/, out)
+    assert_match(/'s1' has url_bruten "snart"; it must be a date/, out)
+  end
+
   def test_utdrag_i_must_point_at_extracts
     files = reference(extract("s1"))
     files.delete("_data/utdrag/s1.yml")

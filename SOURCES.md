@@ -2201,6 +2201,24 @@ it can be had.
 - **Terms** Allmän handling, bilaga till domstolens svar.
 - **Status** filed in M 6211-26
 
+## Upplysning om fortsatt arbete och webbplatsen
+
+- **id** `m-6211-26-upplysning-2026-12-14`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-14
+- **SHA-256** `f8b9c7e68f4fd117a62a81895c10205680bb77dcc2834c2d39369e2af0dbe979`
+- **Terms** Ingiven handling. E-post till domstolen, med kopia till föredraganden.
+- **Status** filed in M 6211-26
+
+## Mottagningsbekräftelse
+
+- **id** `m-6211-26-upplysning-2026-12-14-kvitto`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-12-14
+- **SHA-256** `8fee6d98809963e466279aded079b962b09305e0ba9aafc5d87d82ab47f4462e`
+- **Terms** Automatiskt svar.
+- **Status** filed in M 6211-26
+
 ## Begäran om allmän handling – förpackningsmängder per producent 2025
 
 - **id** `nv-26-114281-begaran`
@@ -2664,6 +2682,17 @@ it can be had.
 - **Terms** E-post till Naturvårdsverket.
 - **Status** filed in M 6211-26
 
+## Ny produkt från monsterfabriken i Bryssel (debattartikel i Dagens industri)
+
+- **id** `di-debatt-2026-10-29-smaforetagarna`
+- **Publisher** Dagens industri; Sten Lindgren, Småföretagarnas Riksförbund
+- **Date** 2026-10-29
+- **URL** <https://www.di.se/debatt/ny-produkt-fran-monsterfabriken-i-bryssel/>
+- **Retrieved** 2026-12-14
+- **Archived** <https://web.archive.org/web/20261214111829/https://www.di.se/debatt/ny-produkt-fran-monsterfabriken-i-bryssel/>
+- **Terms** © Dagens industri och artikelförfattaren. Citeras och arkiveras, sprids inte vidare. Debattartikel; författaren hänvisade till den i ett svar till Heterodox AB den 14 december 2026.
+- **Status** public
+
 ## Förpackningsavgifterna för 2027 ligger tills vidare kvar på 2026 års nivå (nyhet på npa.se)
 
 - **id** `npa-nyhet-avgifter-2027-oforandrade`
@@ -2918,6 +2947,15 @@ it can be had.
 - **Date** 2026-12-11
 - **SHA-256** `066f6808fb21ea2acbf620626677262004c1c2b01fab1607ee992acbdb774b23`
 - **Terms** E-post till två handläggare, en vid Regeringskansliet och en vid Naturvårdsverket, i samma tråd som brevet den 4 december 2026.
+- **Status** filed in NV-26-113396
+
+## Svar från Regeringskansliet: tack för underlaget
+
+- **id** `nv-26-113396-svar-underlag`
+- **Publisher** Regeringskansliet
+- **Date** 2026-12-11
+- **SHA-256** `f9815776b55c3d5044b55cc76ad9d6328800bca6619abc96d12c30fbb9aeebd1`
+- **Terms** Allmän handling. Svar på Heterodox AB:s e-post samma dag kl. 14.15, med Naturvårdsverkets handläggare i kopia.
 - **Status** filed in NV-26-113396
 
 ## E-postväxling med TMR om anslutningsvillkoren och minsta debiteringen, 31 augusti–18 november 2026
@@ -3381,7 +3419,7 @@ it can be had.
 - **id** `oeil-2025-0395`
 - **Publisher** Europaparlamentet
 - **Date** Löpande uppdaterad; hämtad som pdf den 10 december 2026
-- **URL** <https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)>
+- **URL** <https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)>
 - **Retrieved** 2026-12-10
 - **SHA-256** `e7337cb0863a6a30c5991ed67f89f2de5a06bd9500d9a9554068957d4eb963cb`
 - **Terms** © Europeiska unionen. Parlamentets ärendeblad, som skriver över sig självt. Utdragen återger pdf-utskriften från den 10 december 2026; Wayback Machine fick inte med innehållet.
@@ -3518,4 +3556,49 @@ it can be had.
 - **SHA-256** `c5f6209b8eab2fad358b95294ee02629f411d9f070ee10e8387905f7b2123a69`
 - **Terms** E-post till Naturvårdsverkets registrator. Samma brev gick samtidigt som separata e-postmeddelanden till NPA och TMR, där det står ”delar av era avgifter” i stället för ”delar av NPA:s och TMR:s avgifter”.
 - **Status** filed in Förhandsbesked om webbplatsen
+
+## Återkoppling på ärende NV202692499
+
+- **id** `forhandsbesked-2026-12-11-nv-kvitto`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-14
+- **SHA-256** `7d15d77d735f786f017d46f23d968853824ec7da1b823da4b2c926edab3d63b6`
+- **Terms** Automatiskt svar. Brevet den 11 december är registrerat som ärende NV202692499 och skickat till handläggare.
+- **Status** filed in Förhandsbesked om webbplatsen
+
+## Svar på följdfrågorna om svaret den 2 december 2026
+
+- **id** `nv-26-113396-svar-foljdfragor`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-15
+- **SHA-256** `ead6b811cc412027ddede856efb32eae3ba16e2a7d4e30e43c23007b02f3cd2a`
+- **Terms** Allmän handling. Svar i ärende NV-26-113396 på följdfrågorna den 4 december 2026.
+- **Status** filed in NV-26-113396
+
+## Excelfilen till SMED lämnas inte ut
+
+- **id** `nv-26-116359-avslag-smed`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-15
+- **SHA-256** `70f078290f48a696fd9b84b7c5eb5da7a8b2b1332f316f3f99cd178d42e71d74`
+- **Terms** Allmän handling. Svar på begäran den 11 december 2026 i ärende NV-26-116359. Verket hänvisar till 24 kap. 8 § offentlighets- och sekretesslagen och erbjuder ett överklagbart beslut.
+- **Status** filed in NV-26-114281
+
+## Begäran om kolumnrubrikerna i Excelfilen till SMED
+
+- **id** `nv-26-116359-kolumnrubriker`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-17
+- **SHA-256** `632a6686f7f72151beb9c304460702f4565fb352567aba31fba4a8a6ac27ece2`
+- **Terms** E-post till Naturvårdsverket, svar i ärende NV-26-116359.
+- **Status** filed in NV-26-114281
+
+## Påminnelse om övriga punkter i begäran den 4 december
+
+- **id** `nv-26-116473-paminnelse`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-17
+- **SHA-256** `9c3275d21c7a611886fad3ac2fa2aa95907bca9c5bb6d3d92e9099b9cdd10852`
+- **Terms** E-post till Naturvårdsverket, svar i ärende NV-26-116473.
+- **Status** filed in Uppföljning av NV-26-113396
 

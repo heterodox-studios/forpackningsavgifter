@@ -1,0 +1,24 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Ingressen till debattartikeln av Sten Lindgren, förbundssekreterare i Småföretagarnas Riksförbund, i Dagens industri den 29 oktober 2026."
+  amnen: [sma-producenter]
+  text: |-
+    Lagom till Halloween börjar det gå upp för näringslivet vilket byråkratiskt monster som skapats i form av EU:s nya förpackningsförordning, PPWR, skriver Sten Lindgren, Småföretagarnas Riksförbund.
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Vilka intressen som enligt artikeln har påverkat förordningen; producentansvarsorganisationerna nämns bland dem."
+  amnen: [marknaden]
+  text: |-
+    Kommersiella intressen som ser en fördel med regleringen i form av potentiella monopolfördelar.Exempel på sådana intressen är större förpackningstillverkare, storföretag generellt, större e-handlare som slipper konkurrens från mindre konkurrenter, producentansvarsorganisationer, tredjepartstjänster som tar hand om det byråkratiska m.m. Bland dem som inte tillfrågas eller tillåts påverka regelutformningen återfinns olika användarintressen, såsom:
+
+- id: s1c
+  sida: "1"
+  sammanhang: "Artikelns fyra exempel på konsekvenser av förpackningsförordningen."
+  amnen: [sma-producenter, marknaden]
+  text: |-
+    Vilka är då eller blir då konsekvenserna av den nya förordningen som det ser ut idag? Några exempel:
+    1. Regelverket slår ut småskalig gränsöverskridande handel inom EU.
+    2. Regelverket gynnar stora företag och kan ge leverantörsintressen närmast monopolställning, exempelvis förpackningstillverkare eller producentansvarsorganisationer.
+    3. Det finns ingen undre gräns satt för när småföretag kan bortse från reglerna, det företag som säljer en produkt om året i respektive EU-land måste registrera sig och betala avgifter i samtliga länder.
+    4. Det finns ingen central funktion via vilken företag kan anmäla sig till nationella system, hur dessa är uppbyggda varierar.

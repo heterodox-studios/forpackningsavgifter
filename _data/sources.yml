@@ -142,6 +142,7 @@
   omfattning: urval
   lydelse: "granskad 22 januari 2025"
   url: "https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/stod-till-foretag-med-producentansvar/fordjupat-stod-till-forpackningsproducenter/"
+  url_bruten: 2026-12-15
   retrieved: 2026-07-16
   sha256: "503b4ed000db10fefe0b242db46b5c0757fe42acfa4e7187ef4692bf4b21e775"
   wayback: "https://web.archive.org/web/20250910081309/https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/stod-till-foretag-med-producentansvar/fordjupat-stod-till-forpackningsproducenter/"
@@ -177,6 +178,7 @@
   kind: prislista
   omfattning: urval
   url: "https://tmr.se/wp-content/uploads/2025/08/PRISLISTA_20260101_SE-2.pdf"
+  url_bruten: 2026-12-15
   retrieved: 2026-12-07
   sha256: "b44290e624e805a0f6590f570b1de4873ac8225abff647c9265424acf4a0d463"
   wayback: "https://web.archive.org/web/20251216061534/https://tmr.se/wp-content/uploads/2025/08/PRISLISTA_20260101_SE-2.pdf"
@@ -3695,6 +3697,7 @@
   omfattning: urval
   date: 2026-09-14
   url: "https://pacson.se/sortiment/servering-catering/formar-folie/hamtbox-170x170x80mm-brun-vit-125st-fp"
+  url_bruten: 2026-12-15
   retrieved: 2026-09-14
   sha256: "da54d49dcfb4bd9c422c33d85ddc22ee3221eb3d3625f1a10b3ec8a1fa9bb954"
   terms: "© PacsOn. Citeras, sprids inte vidare. Utskrift av sidan den 14 september 2026 kl. 10.52; kontrollsumman avser utskriften. Internet Archive har ingen fångst av sidan från det datumet, så utskriften är arkiverad hos Heterodox AB."
@@ -3709,6 +3712,7 @@
   omfattning: urval
   date: 2026-09-14
   url: "https://pacson.se/sortiment/emballage-och-forpackningar/wellador-kartonger/wellada-slits-320x225x60mm-brun"
+  url_bruten: 2026-12-15
   retrieved: 2026-09-14
   sha256: "9583fc7a6d18e568bd3aac135a202217481764e2f8ddf29a948e8d1747639379"
   terms: "© PacsOn. Citeras, sprids inte vidare. Utskrift av sidan den 14 september 2026 kl. 10.53; kontrollsumman avser utskriften. Internet Archive har ingen fångst av sidan, så utskriften är arkiverad hos Heterodox AB."
@@ -3877,6 +3881,43 @@
   filed_on: 2026-11-18
 
 # --- NV-26-114281: förpackningsmängder per producent 2025
+
+
+- id: m-6211-26-upplysning-2026-12-14
+  title: "Upplysning om fortsatt arbete och webbplatsen"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen"
+  date: 2026-12-14
+  tid: "12.06"
+  sha256: "f8b9c7e68f4fd117a62a81895c10205680bb77dcc2834c2d39369e2af0dbe979"
+  terms: "Ingiven handling. E-post till domstolen, med kopia till föredraganden."
+  hela_handlingen: "Ingiven i mål M 6211-26 vid mark- och miljödomstolen vid Nacka tingsrätt. Hela handlingen kan begäras ut från domstolen."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-12-14
+
+- id: m-6211-26-upplysning-2026-12-14-kvitto
+  title: "Mottagningsbekräftelse"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: e-post
+  omfattning: hel
+  fran: "Mark- och miljödomstolen"
+  till: "Heterodox AB"
+  date: 2026-12-14
+  tid: "12.07"
+  sha256: "8fee6d98809963e466279aded079b962b09305e0ba9aafc5d87d82ab47f4462e"
+  terms: "Automatiskt svar."
+  hela_handlingen: "Automatiskt svar från mark- och miljödomstolen vid Nacka tingsrätt i mål M 6211-26. Hela handlingen kan begäras ut från domstolen."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-12-14
 
 - id: nv-26-114281-begaran
   title: "Begäran om allmän handling – förpackningsmängder per producent 2025"
@@ -4555,7 +4596,7 @@
   publisher: "Naturvårdsverket"
   upphov: myndighet
   kind: e-post
-  besvarar: [nv-2026-12-04-begaran-tillsyn]
+  delsvar: [nv-2026-12-04-begaran-tillsyn]
   omfattning: hel
   fran: "Naturvårdsverket"
   till: "Heterodox AB"
@@ -4670,6 +4711,20 @@
   matter: "M 6211-26"
   filed_on: 2026-12-07
 
+- id: di-debatt-2026-10-29-smaforetagarna
+  title: "Ny produkt från monsterfabriken i Bryssel (debattartikel i Dagens industri)"
+  publisher: "Dagens industri; Sten Lindgren, Småföretagarnas Riksförbund"
+  upphov: foretag
+  kind: nyhet
+  omfattning: urval
+  date: 2026-10-29
+  url: "https://www.di.se/debatt/ny-produkt-fran-monsterfabriken-i-bryssel/"
+  retrieved: 2026-12-14
+  wayback: "https://web.archive.org/web/20261214111829/https://www.di.se/debatt/ny-produkt-fran-monsterfabriken-i-bryssel/"
+  terms: "© Dagens industri och artikelförfattaren. Citeras och arkiveras, sprids inte vidare. Debattartikel; författaren hänvisade till den i ett svar till Heterodox AB den 14 december 2026."
+  public: true
+  filed: false
+
 - id: npa-nyhet-avgifter-2027-oforandrade
   title: "Förpackningsavgifterna för 2027 ligger tills vidare kvar på 2026 års nivå (nyhet på npa.se)"
   publisher: "NPA"
@@ -4777,6 +4832,7 @@
   omfattning: urval
   date: 2026-01-12
   url: "https://tmr.se/wp-content/uploads/2026/01/TMR_producenter_anslutna_20260112.pdf"
+  url_bruten: 2026-12-15
   retrieved: 2026-11-18
   sha256: "f63ec844331a482e6d4ef7cba3f3116ff09fee2fccf1becea3c4179b978fec4a"
   wayback: "https://web.archive.org/web/20260131090110/https://tmr.se/wp-content/uploads/2026/01/TMR_producenter_anslutna_20260112.pdf"
@@ -4792,6 +4848,7 @@
   omfattning: urval
   date: 2026-06-18
   url: "https://tmr.se/wp-content/uploads/2026/06/TMR_producenter_anslutna_20260618.pdf"
+  url_bruten: 2026-12-15
   retrieved: 2026-06-19
   sha256: "32e495deed4cad39c773ab39bc76f51246d01e1b6b2b411fae327cd3d2a48241"
   terms: "© TMR. Förteckningen publiceras enligt 5 kap. 11 § förordningen (2022:1274). Citeras och arkiveras, sprids inte vidare. Filen svarar inte längre på sin adress (december 2026) och finns inte i Internet Archive; kontrollsumman visar om en annan kopia är densamma."
@@ -4959,6 +5016,7 @@
   omfattning: "urval"
   date: 2026-07-19
   url: "https://pacson.se/sortiment/emballage-och-forpackningar/wellador-kartonger/wellada-slits-320x225x60mm-brun"
+  url_bruten: 2026-12-15
   retrieved: 2026-07-19
   sha256: "f7a38378e77eb49f744aea0cbaaeb8a8552c9d7786252b4ecd421a8049a4a248"
   terms: "© PacsOn. Citeras, sprids inte vidare. Utskrift av sidan den 19 juli 2026 kl. 08.33, ingiven som bilaga J i mål M 6211-26; kontrollsumman avser utskriften. Internet Archive har ingen fångst av sidan från den dagen, så utskriften är arkiverad hos Heterodox AB."
@@ -5050,6 +5108,24 @@
   filed: true
   matter: "NV-26-113396"
   filed_on: 2026-12-11
+
+- id: nv-26-113396-svar-underlag
+  title: "Svar från Regeringskansliet: tack för underlaget"
+  publisher: "Regeringskansliet"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Eva Dalenstam, Regeringskansliet"
+  till: "Heterodox AB"
+  date: 2026-12-11
+  tid: "16.04"
+  sha256: "f9815776b55c3d5044b55cc76ad9d6328800bca6619abc96d12c30fbb9aeebd1"
+  terms: "Allmän handling. Svar på Heterodox AB:s e-post samma dag kl. 14.15, med Naturvårdsverkets handläggare i kopia."
+  hela_handlingen: "E-post från Regeringskansliet. Hela handlingen kan begäras ut från Regeringskansliet."
+  public: false
+  filed: true
+  matter: "NV-26-113396"
+  filed_on: 2026-12-14
 
 - id: tmr-kund-2026-08-31
   title: "E-postväxling med TMR om anslutningsvillkoren och minsta debiteringen, 31 augusti–18 november 2026"
@@ -5410,6 +5486,7 @@
   omfattning: urval
   datering: "Odaterad (pdf-filen skapad 12 mars 2024, filnamnet anger version 20240312-09)"
   url: "https://admin.npa.se/wp-content/uploads/2024/03/Forpackningsavgifter-version-20240312-09.pdf"
+  url_bruten: 2026-12-15
   retrieved: 2026-12-10
   sha256: "ec0b79bc680636d3af54b413811e912395abc3d8897365346ed044d11408c87d"
   wayback: "https://web.archive.org/web/20240422232927/https://admin.npa.se/wp-content/uploads/2024/03/Forpackningsavgifter-version-20240312-09.pdf"
@@ -5449,6 +5526,7 @@
   omfattning: urval
   datering: "Odaterad (pdf-filen skapad 27 mars 2024)"
   url: "https://tmr.se/wp-content/uploads/2024/04/PRISLISTA_Q3_2024_SV.pdf"
+  url_bruten: 2026-12-15
   retrieved: 2026-12-10
   sha256: "05875a1121cfde6dd2fbafa5c430c576c4c542dbae8567be3f3f5d4575dc1f2a"
   wayback: "https://web.archive.org/web/20240520060017/https://tmr.se/wp-content/uploads/2024/04/PRISLISTA_Q3_2024_SV.pdf"
@@ -5475,6 +5553,7 @@
   omfattning: urval
   datering: "Odaterad (pdf-filen skapad 10 februari 2024)"
   url: "https://tmr.se/wp-content/uploads/2024/02/PRISLISTA_2024_SV.pdf"
+  url_bruten: 2026-12-15
   retrieved: 2026-12-09
   sha256: "11b1f1db6995697b1a2f71aeb514853312eae27148d20b3451cc2ea8dbcdd2f2"
   wayback: "https://web.archive.org/web/20240229062121/https://tmr.se/wp-content/uploads/2024/02/PRISLISTA_2024_SV.pdf"
@@ -5672,7 +5751,7 @@
   kind: webbsida
   omfattning: urval
   datering: "Löpande uppdaterad; hämtad som pdf den 10 december 2026"
-  url: "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)"
+  url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)"
   retrieved: 2026-12-10
   sha256: "e7337cb0863a6a30c5991ed67f89f2de5a06bd9500d9a9554068957d4eb963cb"
   terms: "© Europeiska unionen. Parlamentets ärendeblad, som skriver över sig självt. Utdragen återger pdf-utskriften från den 10 december 2026; Wayback Machine fick inte med innehållet."
@@ -5855,3 +5934,92 @@
   filed: true
   matter: "Förhandsbesked om webbplatsen"
   filed_on: 2026-12-11
+
+- id: forhandsbesked-2026-12-11-nv-kvitto
+  title: "Återkoppling på ärende NV202692499"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-14
+  tid: "11.39"
+  sha256: "7d15d77d735f786f017d46f23d968853824ec7da1b823da4b2c926edab3d63b6"
+  terms: "Automatiskt svar. Brevet den 11 december är registrerat som ärende NV202692499 och skickat till handläggare."
+  hela_handlingen: "Automatiskt svar från Naturvårdsverket, ärende NV202692499. Hela handlingen kan begäras ut från Naturvårdsverket."
+  public: false
+  filed: true
+  matter: "Förhandsbesked om webbplatsen"
+  filed_on: 2026-12-14
+
+- id: nv-26-113396-svar-foljdfragor
+  title: "Svar på följdfrågorna om svaret den 2 december 2026"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  besvarar: [nv-26-113396-foljdfragor]
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-15
+  tid: "16.49"
+  sha256: "ead6b811cc412027ddede856efb32eae3ba16e2a7d4e30e43c23007b02f3cd2a"
+  terms: "Allmän handling. Svar i ärende NV-26-113396 på följdfrågorna den 4 december 2026."
+  public: false
+  filed: true
+  matter: "NV-26-113396"
+  filed_on: 2026-12-17
+
+- id: nv-26-116359-avslag-smed
+  title: "Excelfilen till SMED lämnas inte ut"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  besvarar: [nv-26-116359-begaran-smed]
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-15
+  tid: "17.41"
+  sha256: "70f078290f48a696fd9b84b7c5eb5da7a8b2b1332f316f3f99cd178d42e71d74"
+  terms: "Allmän handling. Svar på begäran den 11 december 2026 i ärende NV-26-116359. Verket hänvisar till 24 kap. 8 § offentlighets- och sekretesslagen och erbjuder ett överklagbart beslut."
+  public: false
+  filed: true
+  matter: "NV-26-114281"
+  filed_on: 2026-12-17
+
+- id: nv-26-116359-kolumnrubriker
+  title: "Begäran om kolumnrubrikerna i Excelfilen till SMED"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  begar: true
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-12-17
+  tid: "12.26"
+  sha256: "632a6686f7f72151beb9c304460702f4565fb352567aba31fba4a8a6ac27ece2"
+  terms: "E-post till Naturvårdsverket, svar i ärende NV-26-116359."
+  public: false
+  filed: true
+  matter: "NV-26-114281"
+  filed_on: 2026-12-17
+
+- id: nv-26-116473-paminnelse
+  title: "Påminnelse om övriga punkter i begäran den 4 december"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-12-17
+  tid: "12.26"
+  sha256: "9c3275d21c7a611886fad3ac2fa2aa95907bca9c5bb6d3d92e9099b9cdd10852"
+  terms: "E-post till Naturvårdsverket, svar i ärende NV-26-116473."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-17

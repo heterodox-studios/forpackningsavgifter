@@ -12,10 +12,9 @@
 //              #017ba7 #113266 #ffffdc #ffce44 #f2a94f
 // So: no cream, yellow, orange, coral, olive, teal or navy anywhere.
 //
-// Contrast (WCAG), light:  ink on paper 16.9:1, raspberry 5.9:1, violet 7.3:1,
+// Contrast (WCAG): ink on paper 16.9:1, raspberry 5.9:1, violet 7.3:1,
 //   slate 7.6:1, raspberry on pale pink 5.0:1, violet on pale lavender 6.1:1.
-// Contrast, dark:          ink on paper 15.3:1, raspberry 8.2:1, violet 8.7:1,
-//   muted 7.5:1, raspberry on dark pink 7.6:1, violet on dark lavender 7.7:1.
+// Light only: no dark mode, by decision of 2026-12-15.
 
 :root {
   --paper: #ffffff;
@@ -36,25 +35,6 @@
   // are not read as sharing a key.
   --stapel: #0f766e;
   --measure: 38rem;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #16131f;
-    --ink: #ece9f6;
-    --raspberry: #f48fb1;
-    --violet: #b8a9f0;
-    --muted: #a8a3bd;
-    --pink-bg: #2a1622;
-    --lavender-bg: #231d36;
-    --rule: #3a3350;
-    --c1: #f48fb1;
-    --c2: #b8a9f0;
-    --c3: #a8a3bd;
-    --c4: #c2185b;
-    --c5: #7b61d6;
-    --stapel: #5eead4;
-  }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -177,7 +157,6 @@ details.hash .hash-hel { font-size: 0.8rem; word-break: break-all; }
    Drawn as the black box it is in the document; the brackets stay in the
    text for copying and screen readers. Ours are magenta, and only in PDFs. */
 .nv-mask { background: #000; color: #fff; padding: 0 0.4em; font-size: 0.8em; letter-spacing: 0.03em; border-radius: 1px; white-space: nowrap; }
-@media (prefers-color-scheme: dark) { .nv-mask { outline: 1px solid var(--muted); } }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .tabell .tillagd { font-style: italic; border-left: 2px solid var(--muted); }
 // The added column stays in view when a wide register scrolls sideways.
@@ -292,7 +271,7 @@ details.grupp[open] summary { margin-bottom: 0.3rem; }
 
 // AI label: the EU's basic "AI" icon at the start of text written by Claude.
 // Muted colour at the icon's own 50% opacity, so it reads
-// as a quiet marker in light and dark mode.
+// as a quiet marker.
 .ai-merke { display: inline-block; width: 1.05em; height: 1.05em; margin-right: 0.3em; vertical-align: -0.15em; color: var(--muted); text-decoration: none; }
 .ai-merke svg { width: 100%; height: 100%; display: block; }
 .ai-merke-ring { fill: currentColor; opacity: 0.5; }
@@ -453,8 +432,3 @@ details.invandningar > summary { cursor: pointer; font-weight: 600; }
 .trafik-ja { background: #dcefdc; color: #1e5b1e; }
 .trafik-delvis { background: #fbedc4; color: #6b4e00; }
 .trafik-nej { background: #f6d6d6; color: #8a1f1f; }
-@media (prefers-color-scheme: dark) {
-  .trafik-ja { background: #1f3d1f; color: #b8e0b8; }
-  .trafik-delvis { background: #4a3a0a; color: #f3dc94; }
-  .trafik-nej { background: #4a1c1c; color: #f2b8b8; }
-}

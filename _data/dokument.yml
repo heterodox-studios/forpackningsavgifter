@@ -939,6 +939,13 @@
   redacted: true
   original_sha256: f127ff0bf7f362147697078698846e3b5dee20eecf909cd4f8440511f43a4d7b
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-svar-avgiftsmodeller/nv-26-113396-svar-avgiftsmodeller.pdf
+- key: nv-26-113396-svar-foljdfragor/nv-26-113396-svar-foljdfragor.pdf
+  sha256: 28a135ead89c31fbbf289b6a564ec25c528ac625a3d58b8074b58291257cfa57
+  bytes: 81966
+  source_id: nv-26-113396-svar-foljdfragor
+  redacted: true
+  original_sha256: ead6b811cc412027ddede856efb32eae3ba16e2a7d4e30e43c23007b02f3cd2a
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-svar-foljdfragor/nv-26-113396-svar-foljdfragor.pdf
 - key: nv-26-113396-underlag-avgiftsmodeller/nv-26-113396-underlag-avgiftsmodeller.pdf
   sha256: d048967daadf755c5a0de26e1fe61febc90a1de5ea0b9df7dd5cd7c84bc72ff7
   bytes: 139989
@@ -974,6 +981,13 @@
   redacted: false
   original_sha256: 521d0b3702048a513d45c25564244c0a925b59dbf74a6b85377130d05cdaa7fd
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-114281-svar/nv-26-114281-svar.pdf
+- key: nv-26-116359-avslag-smed/nv-26-116359-avslag-smed.pdf
+  sha256: 2590e1c5a77c77e7f115393a12b8ab798d60c7a8aa1824ffb46c48cdc942be25
+  bytes: 103862
+  source_id: nv-26-116359-avslag-smed
+  redacted: false
+  original_sha256: 70f078290f48a696fd9b84b7c5eb5da7a8b2b1332f316f3f99cd178d42e71d74
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116359-avslag-smed/nv-26-116359-avslag-smed.pdf
 - key: nv-26-116359-begaran-smed/nv-26-116359-begaran-smed.pdf
   sha256: 6cc164b60b59d27760e2398a8c66c84e47e3bfa632f33a42b016a828052957e5
   bytes: 109679
@@ -988,6 +1002,13 @@
   redacted: false
   original_sha256: 59156b94a5a7d4e8fa05bc824e06135a87919e96375fb30b81f2c01a7070d664
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116359-bekraftelse/nv-26-116359-bekraftelse.pdf
+- key: nv-26-116359-kolumnrubriker/nv-26-116359-kolumnrubriker.pdf
+  sha256: ed50f08f6e442badeb556ab112f8682172999524ef518ed5d5af309ac822a032
+  bytes: 119822
+  source_id: nv-26-116359-kolumnrubriker
+  redacted: true
+  original_sha256: 632a6686f7f72151beb9c304460702f4565fb352567aba31fba4a8a6ac27ece2
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116359-kolumnrubriker/nv-26-116359-kolumnrubriker.pdf
 - key: nv-26-116359-svar/nv-26-116359-svar.pdf
   sha256: ab1d6182fc701ea1f3edc99fafa5cdf80f36d59c11579f2d75f8a7544988edfd
   bytes: 101316
@@ -1009,6 +1030,13 @@
   redacted: false
   original_sha256: cd5fb4daae08efc37e3c38deb3361ad6fad30bfc9523d86d0f12ef9934ddb3ba
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-kom-utkast-epr/nv-26-116473-kom-utkast-epr.pdf
+- key: nv-26-116473-paminnelse/nv-26-116473-paminnelse.pdf
+  sha256: 4fd98882e8962194e6ca53dc9642f1e4d4a5e3e3c5e1da1a868e71cec5a15ec8
+  bytes: 67651
+  source_id: nv-26-116473-paminnelse
+  redacted: true
+  original_sha256: 9c3275d21c7a611886fad3ac2fa2aa95907bca9c5bb6d3d92e9099b9cdd10852
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-paminnelse/nv-26-116473-paminnelse.pdf
 - key: nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.pdf
   sha256: 238d64b830ed9a724be8fbe6cd17f6919ab0d2ec913dbba8e0939f6555dad727
   bytes: 65453
@@ -1060,6 +1088,18 @@
   sha256: c5f6209b8eab2fad358b95294ee02629f411d9f070ee10e8387905f7b2123a69
   bytes: 71056
   source_id: forhandsbesked-2026-12-11-nv
+  redacted: false
+  privat: true
+- key: forhandsbesked-2026-12-11-nv-kvitto/forhandsbesked-2026-12-11-nv-kvitto.eml
+  sha256: d703011f06e759b2b39b855663aa1ca8b060349693db86f3fe12a08ecc2a8e18
+  bytes: 168451
+  source_id: forhandsbesked-2026-12-11-nv-kvitto
+  redacted: false
+  privat: true
+- key: forhandsbesked-2026-12-11-nv-kvitto/forhandsbesked-2026-12-11-nv-kvitto.pdf
+  sha256: 7d15d77d735f786f017d46f23d968853824ec7da1b823da4b2c926edab3d63b6
+  bytes: 247625
+  source_id: forhandsbesked-2026-12-11-nv-kvitto
   redacted: false
   privat: true
 - key: jordbruksverket-remissvar-m2021-02118/jordbruksverket-remissvar-m2021-02118.pdf
@@ -1354,6 +1394,30 @@
   sha256: 05717e4d92a77c0e0a8c19ad155e72d350377dc130933097eb48014d74541429
   bytes: 194958
   source_id: m-6211-26-status-2026-11-18
+  redacted: false
+  privat: true
+- key: m-6211-26-upplysning-2026-12-14/m-6211-26-upplysning-2026-12-14.eml
+  sha256: 6ca96e0fc229e4f53f73173e36573eccfcdf394fe3924700a847fd596b80f847
+  bytes: 3302
+  source_id: m-6211-26-upplysning-2026-12-14
+  redacted: false
+  privat: true
+- key: m-6211-26-upplysning-2026-12-14/m-6211-26-upplysning-2026-12-14.pdf
+  sha256: f8b9c7e68f4fd117a62a81895c10205680bb77dcc2834c2d39369e2af0dbe979
+  bytes: 69721
+  source_id: m-6211-26-upplysning-2026-12-14
+  redacted: false
+  privat: true
+- key: m-6211-26-upplysning-2026-12-14-kvitto/m-6211-26-upplysning-2026-12-14-kvitto.eml
+  sha256: 1eab06cf0790e096c09a8fe65779cbace844bbeb5f9ec47104151d4eac756a02
+  bytes: 4905
+  source_id: m-6211-26-upplysning-2026-12-14-kvitto
+  redacted: false
+  privat: true
+- key: m-6211-26-upplysning-2026-12-14-kvitto/m-6211-26-upplysning-2026-12-14-kvitto.pdf
+  sha256: 8fee6d98809963e466279aded079b962b09305e0ba9aafc5d87d82ab47f4462e
+  bytes: 63958
+  source_id: m-6211-26-upplysning-2026-12-14-kvitto
   redacted: false
   privat: true
 - key: m2021-01423-dagboksblad/m2021-01423-dagboksblad.pdf
@@ -2208,6 +2272,30 @@
   source_id: nv-26-113396-svar-avgiftsmodeller
   redacted: false
   privat: true
+- key: nv-26-113396-svar-foljdfragor/nv-26-113396-svar-foljdfragor.eml
+  sha256: 33f135fbd3d3dc01d21738ae7a1d17308141cdb7728f2de7634c18422a6292e5
+  bytes: 11083
+  source_id: nv-26-113396-svar-foljdfragor
+  redacted: false
+  privat: true
+- key: nv-26-113396-svar-foljdfragor/nv-26-113396-svar-foljdfragor.pdf
+  sha256: ead6b811cc412027ddede856efb32eae3ba16e2a7d4e30e43c23007b02f3cd2a
+  bytes: 83406
+  source_id: nv-26-113396-svar-foljdfragor
+  redacted: false
+  privat: true
+- key: nv-26-113396-svar-underlag/nv-26-113396-svar-underlag.eml
+  sha256: 9ca21b567d0313fb570a3dcb3484ae91e50558cff6771bfc25f9509b7dd9abc6
+  bytes: 38338
+  source_id: nv-26-113396-svar-underlag
+  redacted: false
+  privat: true
+- key: nv-26-113396-svar-underlag/nv-26-113396-svar-underlag.pdf
+  sha256: f9815776b55c3d5044b55cc76ad9d6328800bca6619abc96d12c30fbb9aeebd1
+  bytes: 154935
+  source_id: nv-26-113396-svar-underlag
+  redacted: false
+  privat: true
 - key: nv-26-113396-underlag-avgiftsmodeller/nv-26-113396-underlag-avgiftsmodeller.eml
   sha256: 1348e52702d1f7116aa18e1ba01b5600e6bd693b68c1d79decf9ff2f7f67d27b
   bytes: 19258
@@ -2244,6 +2332,18 @@
   source_id: nv-26-114281-svar
   redacted: false
   privat: true
+- key: nv-26-116359-avslag-smed/nv-26-116359-avslag-smed.eml
+  sha256: 6e30ecdae21875e7a63b589c59e5aa11c24a46ced75fe73230bbab13e7dfdce7
+  bytes: 21260
+  source_id: nv-26-116359-avslag-smed
+  redacted: false
+  privat: true
+- key: nv-26-116359-avslag-smed/nv-26-116359-avslag-smed.pdf
+  sha256: 70f078290f48a696fd9b84b7c5eb5da7a8b2b1332f316f3f99cd178d42e71d74
+  bytes: 106067
+  source_id: nv-26-116359-avslag-smed
+  redacted: false
+  privat: true
 - key: nv-26-116359-begaran-smed/nv-26-116359-begaran-smed.eml
   sha256: 8d2f0815ce6e366e9cae73dc5f5d4acbf1e7795807fad1cb82ab2162d4e175a8
   bytes: 15395
@@ -2260,6 +2360,18 @@
   sha256: 59156b94a5a7d4e8fa05bc824e06135a87919e96375fb30b81f2c01a7070d664
   bytes: 71254
   source_id: nv-26-116359-bekraftelse
+  redacted: false
+  privat: true
+- key: nv-26-116359-kolumnrubriker/nv-26-116359-kolumnrubriker.eml
+  sha256: 96d61a5ab9319dd8c2e45ba912ae3fe53da2c1c0c18bab36424ce572f26f09d5
+  bytes: 20096
+  source_id: nv-26-116359-kolumnrubriker
+  redacted: false
+  privat: true
+- key: nv-26-116359-kolumnrubriker/nv-26-116359-kolumnrubriker.pdf
+  sha256: 632a6686f7f72151beb9c304460702f4565fb352567aba31fba4a8a6ac27ece2
+  bytes: 122469
+  source_id: nv-26-116359-kolumnrubriker
   redacted: false
   privat: true
 - key: nv-26-116359-svar/nv-26-116359-svar.eml
@@ -2284,6 +2396,18 @@
   sha256: cd5fb4daae08efc37e3c38deb3361ad6fad30bfc9523d86d0f12ef9934ddb3ba
   bytes: 720725
   source_id: nv-26-116473-kom-utkast-epr
+  redacted: false
+  privat: true
+- key: nv-26-116473-paminnelse/nv-26-116473-paminnelse.eml
+  sha256: a4ca68a96ee38af237859149416081466c41f60798a802862a7b5b7e37153b6d
+  bytes: 4252
+  source_id: nv-26-116473-paminnelse
+  redacted: false
+  privat: true
+- key: nv-26-116473-paminnelse/nv-26-116473-paminnelse.pdf
+  sha256: 9c3275d21c7a611886fad3ac2fa2aa95907bca9c5bb6d3d92e9099b9cdd10852
+  bytes: 68857
+  source_id: nv-26-116473-paminnelse
   redacted: false
   privat: true
 - key: nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.eml

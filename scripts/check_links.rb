@@ -12,11 +12,17 @@
 #   ruby scripts/check_links.rb --dokument FILE      # another store map (tests)
 #
 # Each source is put in one of these:
-#   Gone            404 or 410, or redirected to an unrelated page (another
-#                   site, or the front page in place of a document)
-#   Changed         the file's SHA-256 differs from the register. For an HTML
-#                   page this is a warning only: pages change for reasons that
-#                   have nothing to do with their text.
+#   Gone            the address no longer gives the document we cite: 404 or
+#                   410, a redirect to an unrelated page (another site, or the
+#                   front page in place of a document), or a file whose
+#                   SHA-256 differs from the register (including a same-site
+#                   redirect to another file). A bad link: mark it
+#                   `url_bruten: <date>` and readers are sent to the fallback.
+#                   For an HTML page a differing SHA-256 is a warning only:
+#                   pages change markup for reasons that have nothing to do
+#                   with their text.
+#   Bad link        the source is already marked `url_bruten`: only the
+#                   Wayback capture is checked.
 #   Archive missing the Wayback capture does not load
 #   Could not check server error, timeout, or the site refuses automated
 #                   requests (401, 403, 429). Each is retried once.
@@ -26,13 +32,12 @@
 #   OK
 #
 # A Gone source also says what a reader can fall back on: the Wayback
-# capture, our archived copy (from _data/dokument.yml; its checksum is on the source page),
-# or nothing.
+# capture, our hosted copy (a public copy in _data/dokument.yml), or nothing
+# public (we may still hold a private copy).
 #
 # This is a maintenance tool, not part of the publishability check or the
 # build: a source that has gone is news to act on, not a reason to refuse a
-# commit. It exits 1 when anything is Gone, Changed (non-HTML) or Archive
-# missing, so a scheduled run can flag it.
+# commit. It exits 1 when anything is Gone or Archive missing, so a scheduled run can flag it. Run locally, not in GitHub Actions.
 
 require "net/http"
 require "openssl"
@@ -104,18 +109,27 @@ def unrelated?(from, to)
   deep && ["", "/"].include?(to.path.to_s)
 end
 
-COPIED = (File.exist?(opts[:dokument]) ? (YAML.safe_load_file(opts[:dokument], permitted_classes: [Date]) || []) : [])
-         .map { |d| d["source_id"].to_s }
+DOKUMENT = File.exist?(opts[:dokument]) ? (YAML.safe_load_file(opts[:dokument], permitted_classes: [Date]) || []) : []
+HOSTED = DOKUMENT.reject { |d| d["privat"] }.map { |d| d["source_id"].to_s }
+HELD = DOKUMENT.map { |d| d["source_id"].to_s }
 
 def fallback(s)
   return "fallback: Wayback capture" unless s["wayback"].to_s.empty?
-  return "fallback: our archived copy" if COPIED.include?(s["id"].to_s)
+  return "fallback: our hosted copy" if HOSTED.include?(s["id"].to_s)
+  return "no public fallback (we hold a private copy)" if HELD.include?(s["id"].to_s)
 
   "no fallback"
 end
 
 def check(s)
   id = s["id"]
+  if s["url_bruten"]
+    return Result.new(id, "Bad link", "marked bad #{s['url_bruten']}; #{fallback(s)}") if s["wayback"].to_s.empty?
+    wres, _, werr = fetch_retry(s["wayback"])
+    return Result.new(id, "Could not check", "archive #{s['wayback']}: #{werr}") if werr
+    return Result.new(id, "Archive missing", "#{s['wayback']}: HTTP #{wres.code}") unless wres.code.to_i == 200
+    return Result.new(id, "Bad link", "marked bad #{s['url_bruten']}; archive checked")
+  end
   if s["ersatt_av"]
     return Result.new(id, "Archive missing", "superseded by #{s['ersatt_av']} and has no Wayback capture") if s["wayback"].to_s.empty?
     wres, _, werr = fetch_retry(s["wayback"])
@@ -136,8 +150,9 @@ def check(s)
     got = Digest::SHA256.hexdigest(res.body.to_s)
     if got != s["sha256"]
       html = res["content-type"].to_s.include?("html")
-      msg = "#{s['url']}: sha256 #{got[0, 12]}… differs from the register's #{s['sha256'][0, 12]}…"
-      return Result.new(id, "Changed", msg) unless html
+      moved = final.to_s == s["url"] ? "" : " (redirected to #{final})"
+      msg = "#{s['url']}#{moved}: sha256 #{got[0, 12]}… differs from the register's #{s['sha256'][0, 12]}…"
+      return Result.new(id, "Gone", "#{s['url']} no longer serves the registered file#{moved}: sha256 #{got[0, 12]}… differs from the register's #{s['sha256'][0, 12]}…; #{fallback(s)}") unless html
 
       warning = "#{msg} (HTML page; warning only)"
     end
@@ -164,7 +179,7 @@ results = sources.map do |s|
   r
 end
 
-order = ["Gone", "Changed", "Archive missing", "Could not check", "Superseded", "OK"]
+order = ["Gone", "Archive missing", "Could not check", "Bad link", "Superseded", "OK"]
 counts = order.to_h { |st| [st, results.count { |r| r.status == st }] }
 warns = results.count(&:warning)
 puts
@@ -188,4 +203,4 @@ if opts[:markdown]
   File.write(opts[:markdown], md)
 end
 
-exit(results.any? { |r| ["Gone", "Changed", "Archive missing"].include?(r.status) } ? 1 : 0)
+exit(results.any? { |r| ["Gone", "Archive missing"].include?(r.status) } ? 1 : 0)

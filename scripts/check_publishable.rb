@@ -295,6 +295,13 @@ if (list = data_file("sources.yml"))
       err "_data/sources.yml: '#{id}' has ersatt_av itself." if e == id
       err "_data/sources.yml: '#{id}' has ersatt_av but no wayback capture." if s["wayback"].to_s.empty?
     end
+    # `url_bruten: <date>`: on that date the address was found not to give the
+    # document any more (gone, or serving another file). The page shows the
+    # address unlinked and sends the reader to the fallback.
+    if s.key?("url_bruten")
+      err "_data/sources.yml: '#{id}' has url_bruten but no url." if s["url"].to_s.empty?
+      err "_data/sources.yml: '#{id}' has url_bruten #{s['url_bruten'].to_s.inspect}; it must be a date." unless s["url_bruten"].is_a?(Date)
+    end
     # `utdrag_i: <source-id>` says the part on the topics is extracted as a
     # source of its own (an application inside the e-mail that sent it).
     if s.key?("utdrag_i")

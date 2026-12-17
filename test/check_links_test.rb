@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 #
 # Tests for scripts/check_links.rb against a local server: a page that has
-# gone, a file that has changed, a redirect to the front page, a request that
+# gone, a file that no longer matches the register (a bad link, so Gone), a redirect to the front page, a request that
 # times out, a missing archive capture, and an unchanged file. No external
 # request is made.
 #
@@ -66,7 +66,8 @@ class CheckLinksTest < Minitest::Test
     assert_equal 1, code
     assert_match(/^OK\s+ok$/, out)
     assert_match(/^Gone\s+gone .*HTTP 404/, out)
-    assert_match(/^Changed\s+changed .*differs/, out)
+    assert_match(/^Gone\s+changed .*no longer serves the registered file.*sha256 .*differs/, out)
+    refute_match(/^Changed/, out)
     assert_match(/^OK\s+page\n\s+warning: .*HTML page; warning only/, out)
     assert_match(/^Gone\s+moved .*redirects to/, out)
     assert_match(/^Could not check\s+slow .*Timeout/, out)
@@ -78,16 +79,18 @@ class CheckLinksTest < Minitest::Test
   # A gone source says which fallback it has: Wayback, our archived copy, or none.
   def test_gone_source_names_its_fallback
     bare = ->(id) { "- id: #{id}\n  url: #{@base}/gone\n" }
-    yaml = entry("withwayback", "/gone") + bare.("withcopy") + bare.("nofallback")
+    yaml = entry("withwayback", "/gone") + bare.("withcopy") + bare.("privonly") + bare.("nofallback")
     Dir.mktmpdir do |dir|
       f = File.join(dir, "sources.yml")
       d = File.join(dir, "dokument.yml")
       File.write(f, yaml)
-      File.write(d, "- key: withcopy/a.pdf\n  source_id: withcopy\n  privat: true\n")
+      File.write(d, "- key: withcopy/a.pdf\n  source_id: withcopy\n- key: withcopy/a.pdf\n  source_id: withcopy\n  privat: true\n" \
+                    "- key: privonly/a.pdf\n  source_id: privonly\n  privat: true\n")
       out, status = Open3.capture2e("ruby", SCRIPT, "--sources", f, "--dokument", d, "--timeout", "1")
       assert_equal 1, status.exitstatus
       assert_match(/^Gone\s+withwayback .*fallback: Wayback capture/, out)
-      assert_match(/^Gone\s+withcopy .*fallback: our archived copy/, out)
+      assert_match(/^Gone\s+withcopy .*fallback: our hosted copy/, out)
+      assert_match(/^Gone\s+privonly .*no public fallback \(we hold a private copy\)/, out)
       assert_match(/^Gone\s+nofallback .*no fallback/, out)
     end
   end
@@ -100,6 +103,20 @@ class CheckLinksTest < Minitest::Test
     assert_match(/Archive missing\s+old2/, out)
     refute_match(/^Changed/, out)
     assert_equal 1, code
+  end
+
+  # A source marked `url_bruten` is a known bad link: only its archive is
+  # checked, and it does not fail the run.
+  def test_marked_bad_link_checks_only_its_archive
+    yaml = entry("bad", "/gone") + "  url_bruten: 2026-12-15\n" +
+           entry("bad2", "/gone", archive: "/archive/missing") + "  url_bruten: 2026-12-15\n"
+    code, out, = run_links(yaml)
+    assert_match(/^Bad link\s+bad\s+marked bad 2026-12-15; archive checked/, out)
+    assert_match(/^Archive missing\s+bad2/, out)
+    refute_match(/^Gone {2,}/, out)
+    assert_equal 1, code
+    code, out, = run_links(entry("bad", "/gone") + "  url_bruten: 2026-12-15\n")
+    assert_equal 0, code, out
   end
 
   def test_all_well_exits_zero

@@ -1084,8 +1084,8 @@
   spar: [bedomning, npa, tmr, arsavgift, lagsta]
   typ: handling
   sv: >-
-    Heterodox AB skriver till Naturvårdsverket, NPA och TMR om den här webbplatsen innan den delas med andra. Brevet kallar delar av avgifterna ”olagliga” och säger att NPA och TMR kan ta bort dem själva genom att höja kilopriserna med omkring 0,55 respektive 0,04 procent.
-  sources: [forhandsbesked-2026-12-11-nv]
+    Heterodox AB skriver till Naturvårdsverket, NPA och TMR om den här webbplatsen innan den delas med andra. Brevet kallar delar av avgifterna ”olagliga” och säger att NPA och TMR kan ta bort dem själva genom att höja kilopriserna med omkring 0,55 respektive 0,04 procent. Naturvårdsverket registrerar brevet som ärende NV202692499 och skickar det till handläggare.
+  sources: [forhandsbesked-2026-12-11-nv, forhandsbesked-2026-12-11-nv-kvitto]
 
 
 - date: 2026-12-11
@@ -1093,6 +1093,50 @@
   spar: [bedomning]
   typ: handling
   sv: >-
-    Heterodox AB skickar underlaget till handläggarna vid Regeringskansliet och Naturvårdsverket: en hänvisning till webbplatsen i stället för en promemoria, och ett svar på att administrativa avgifter skulle vara svåra att reglera.
-  sources: [nv-26-113396-underlag-avgiftsmodeller]
+    Heterodox AB skickar underlaget till handläggarna vid Regeringskansliet och Naturvårdsverket: en hänvisning till webbplatsen i stället för en promemoria, och ett svar på att administrativa avgifter skulle vara svåra att reglera. Handläggaren vid Regeringskansliet tackar samma dag för sammanställningen.
+  sources: [nv-26-113396-underlag-avgiftsmodeller, nv-26-113396-svar-underlag]
 
+
+- date: 2026-12-14
+  matter: "M 6211-26"
+  spar: [tillsyn]
+  typ: handling
+  sv: >-
+    Heterodox AB upplyser domstolen om webbplatsen med källmaterial och analys. Yrkandena är oförändrade. Webbplatsen åberopas inte som bevisning; om domstolen vill ha någon del av den i målet ges den in som bilaga. Domstolen bekräftar att meddelandet har kommit in.
+  sources: [m-6211-26-upplysning-2026-12-14, m-6211-26-upplysning-2026-12-14-kvitto]
+
+
+- date: 2026-12-15
+  matter: "NV-26-113396"
+  spar: [bedomning, utlamnande]
+  typ: handling
+  sv: >-
+    Naturvårdsverket svarar på följdfrågorna. Juristernas handlingar och interna vägledningar lämnas inte ut eftersom de är arbetsmaterial (2 kap. 10 § tryckfrihetsförordningen), och någon förteckning över vägledningarna finns inte. Rättsliga analyser av 5 kap. 5 och 6 §§ och artikel 46.5 finns inte, och inte heller beräkningar eller analyser av avgifterna utöver dem Heterodox AB själv har lämnat in. Frågan om PRO:ernas kontroll enligt 5 kap. 12 § hanteras i NV-26-116473. Ansökningarna om godkännande bedömdes utifrån förordningen (2022:1274).
+  sources: [nv-26-113396-svar-foljdfragor]
+
+
+- date: 2026-12-15
+  matter: "NV-26-114281"
+  spar: [utlamnande]
+  typ: handling
+  sv: >-
+    Naturvårdsverket lämnar inte ut Excelfilen till SMED. Enligt verket är filen arbetsmaterial för statistikbearbetning i verkets särskilda statistikverksamhet och omfattas av absolut sekretess enligt 24 kap. 8 § offentlighets- och sekretesslagen. Verket erbjuder ett överklagbart beslut om Heterodox AB begär det.
+  sources: [nv-26-116359-avslag-smed]
+
+
+- date: 2026-12-17
+  matter: "NV-26-114281"
+  spar: [utlamnande]
+  typ: begaran
+  sv: >-
+    Heterodox AB ber Naturvårdsverket om kolumnrubrikerna från alla flikar i Excelfilen till SMED, och om någon beskrivning av filens format, för att kunna avgöra om uppgifterna passar för analysen.
+  sources: [nv-26-116359-kolumnrubriker]
+
+
+- date: 2026-12-17
+  matter: "Uppföljning av NV-26-113396"
+  spar: [utlamnande, tillsyn]
+  typ: begaran
+  sv: >-
+    Heterodox AB frågar Naturvårdsverket hur det går med de punkter i begäran den 4 december som ännu inte har lämnats ut, och föreslår att ärendenummer och diariekort skickas först.
+  sources: [nv-26-116473-paminnelse]
