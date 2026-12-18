@@ -6123,3 +6123,255 @@
   filed: true
   matter: "Uppföljning av NV-26-113396"
   filed_on: 2026-12-18
+
+- id: nv-26-116473-diariekort-nv-26-088219
+  title: "Diariekort NV-26-088219, Naturvårdsverkets tillsyn av NPA 2026"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: diariekort
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: hel
+  date: 2026-12-16
+  sha256: "d665028cc1cfc1e152dcd3354f5b3c4e6a3184ead393f14ff9d0b7083ad9de28"
+  terms: "Allmän handling, bilaga till utlämnande del 2 i NV-26-116473."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-diariekort-nv-26-088220
+  title: "Diariekort NV-26-088220, Naturvårdsverkets tillsyn av TMR 2026"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: diariekort
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: hel
+  date: 2026-12-16
+  sha256: "fd4221e90c50fbe7b0a0d4047799d0cc25afed11731624efbd1552f35bd2691a"
+  terms: "Allmän handling, bilaga till utlämnande del 2 i NV-26-116473."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-diariekort-nv-25-052932
+  title: "Diariekort NV-25-052932, Naturvårdsverkets tillsyn av NPA 2025"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: diariekort
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: hel
+  date: 2026-12-17
+  sha256: "7692ebd086ac3194292b27f735f9396c033d492a055b2b1e0f964639d31b2bed"
+  terms: "Allmän handling, bilaga till utlämnande del 2 i NV-26-116473."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-diariekort-nv-25-052925
+  title: "Diariekort NV-25-052925, Naturvårdsverkets tillsyn av TMR 2025"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: diariekort
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: hel
+  date: 2026-12-17
+  sha256: "9787b0b8fc7d24441ae5c607e7521550bd75c45d2cd418b3d84886aa8c557b7d"
+  terms: "Allmän handling, bilaga till utlämnande del 2 i NV-26-116473."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-faktura-npa-1
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052932, utlämnad maskad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "Faktura från NPA till en kund, förpackningsredovisning juli–september 2025 (maskad)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: faktura
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  date: 2025-10-17
+  sha256: "fefcbe9bf3c83e0a223bf15fa5faf3753659d46c40bee4b6e3ce48f515edd7d0"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052932, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-faktura-npa-2
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052932, utlämnad maskad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "Faktura från NPA till en kund, förpackningsredovisning oktober 2025 (maskad)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: faktura
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  date: 2025-11-21
+  sha256: "4f3a4003a3afe11a46a714660a42e08070cc0f7cae0d2f9f996316705916d995"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052932, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-faktura-tmr-1
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052925, utlämnad maskad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "Faktura från TMR till en kund, juli–september 2025 (maskad)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: faktura
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  date: 2025-10-03
+  sha256: "76c11dfa72adedfde88ba530c6eeb7889596381461e3ec9066beb0f4389e375d"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-faktura-tmr-2
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052925, utlämnad maskad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "Faktura från TMR till en kund, juli–september 2025, med minimidebitering (maskad)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: faktura
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  datering: "Fakturadatumet är maskerat. Fakturan avser perioden 1 juli–30 september 2025."
+  sha256: "970c9c7359cb02007913f47d794ce09c5616fa866efb4e2d8af27cbd32c53970"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, fakturadatum, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-faktura-tmr-3
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052925, utlämnad maskad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "Faktura från TMR till en kund, oktober 2025 (maskad)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: faktura
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  datering: "Fakturadatumet är maskerat. Fakturan avser perioden 1–31 oktober 2025."
+  sha256: "16bf5475c7d7f40e98958864a870ea3ed6847cf5be77d1240086e34cd59c6455"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, fakturadatum, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-faktura-tmr-4
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052925, utlämnad maskad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "Faktura från TMR till en kund, november 2025 (maskad)"
+  publisher: "TMR"
+  upphov: foretag
+  kind: faktura
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  datering: "Fakturadatumet är maskerat. Fakturan avser perioden 1–30 november 2025."
+  sha256: "36f197b2f2268f496dce9c7a1b4b246ad78d2117a27e601c5044fecc980c8590"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, fakturadatum, kundnummer, referens och VAT-nummer är maskerade. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-tmr-svar-2026-02-26
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052925 (handling 0008), utlämnad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "TMR:s svar på rapporten från Naturvårdsverkets tillsynsbesök, 26 februari 2026"
+  publisher: "TMR"
+  upphov: foretag
+  kind: skrivelse
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  date: 2026-02-26
+  sha256: "25dd82402baf90b55055ef5b15c855cc17f53c4ce0edee994042df3e0c58c9a9"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-sekretess-31-16-osl
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052925, utlämnad maskad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "E-post mellan Naturvårdsverket och TMR om rutinen för avfallsbehandling och sekretess enligt 31 kap. 16 § offentlighets- och sekretesslagen, 17–19 december 2025 (maskad)"
+  publisher: "Naturvårdsverket och TMResponsibility AB"
+  upphov: blandad
+  kind: e-post
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  utan_utdrag: true
+  date: 2025-12-19
+  sha256: "aa117e73170227381b14f15d91a4714c5f6f37ec8d0118c569f6caa31c66939b"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. TMR:s text om rutinen och den bifogade produktionsrapporten är maskerade. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-npa-fraga-om-underlag
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052932, utlämnad maskad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "E-post mellan Naturvårdsverket och NPA om underlag inför tillsynen, 27 november 2025–14 januari 2026 (maskad)"
+  publisher: "Naturvårdsverket och Näringslivets Producentansvar i Sverige AB"
+  upphov: blandad
+  kind: e-post
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  date: 2026-01-14
+  sha256: "e9f8025ed037b3de6dd818f2f2e82d809ea45013abebde64d6a05ab303c6eb3c"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052932, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Vissa uppgifter är maskerade. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-tack-for-igar
+  title: "E-post mellan Naturvårdsverket och TMR efter tillsynsbesöket, 10–17 december 2025"
+  publisher: "Naturvårdsverket och TMResponsibility AB"
+  upphov: blandad
+  kind: e-post
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: hel
+  date: 2025-12-17
+  sha256: "fe3f547565cc5cbfc04fcbfe83500a663f5fdc261021f3f13f52cd1d6583864d"
+  terms: "Allmän handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-npa-presentation-2025-12-03
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052932, utlämnad maskad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "NPA:s presentation vid Naturvårdsverkets tillsynsbesök den 3 december 2025 (maskad)"
+  publisher: "NPA"
+  upphov: foretag
+  kind: presentation
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  date: 2025-12-03
+  sha256: "aba7b52ad360c55c7abb37253c65b6a1e03399444d53eda29789b2caac17fc7f"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052932, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Vissa uppgifter är maskerade. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
+- id: nv-26-116473-tmr-presentation-2025-12-09
+  hela_handlingen: "Allmän handling i Naturvårdsverkets ärende NV-25-052925, utlämnad i NV-26-116473. Hela handlingen kan begäras ut från Naturvårdsverket."
+  title: "TMR:s presentation vid Naturvårdsverkets tillsynsbesök den 9 december 2025"
+  publisher: "TMR"
+  upphov: foretag
+  kind: presentation
+  bifogad_till: nv-26-116473-utlamnande-2
+  omfattning: urval
+  date: 2025-12-09
+  sha256: "471565e206cd5cd4525179c2859e58bceaf8f97f94bae53e8e5b5353c11d31a2"
+  terms: "Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Citeras, sprids inte vidare."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18

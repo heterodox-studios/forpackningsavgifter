@@ -1,0 +1,51 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Diariekortets huvud, utskrivet den 2026-12-17, för Naturvårdsverkets tillsyn av NPA 2025. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Diariekort 2026-12-17
+    Ärendemening: Tillsyn- PRO förpackningar
+  tabell:
+    - ["Fält", "Uppgift"]
+    - ["Processtillhörighet", "4.4.01 Hantera tillsynsfrågor"]
+    - ["Ärendenr", "NV-25-052932"]
+    - ["Registrerat:", "2025-11-04"]
+    - ["Startat:", "2025-11-04"]
+    - ["Sekretess:", "Ingen sekretess"]
+    - ["Avdelning:", ""]
+    - ["Enhet:", ""]
+    - ["Ansvarig:", "Anna Baggström"]
+    - ["Status:", "Avslutat"]
+    - ["Avslutat:", "2026-04-17"]
+  anmarkning: "Fälten Avdelning, Enhet och Kommentar är tomma på diariekortet."
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Nr Datum Riktn. Avsändare/Mottagare Beskrivning
+  tabell:
+    - ["Nr", "Datum", "Riktn.", "Avsändare/Mottagare", "Beskrivning", "Sekretess"]
+    - ["0001", "2025-11-04", "UT", "NPA", "E-post Bokning av tillsynsbesök", ""]
+    - ["0002", "2025-12-09", "IN", "NPA", "E-post Svar på bokning", ""]
+    - ["0003", "2025-11-27", "UT", "NPA", "E-post Svar till NPA", ""]
+    - ["0004", "2025-12-02", "IN", "NPA", "E-post Underlag för tillsyn", ""]
+    - ["0005", "2025-12-09", "UPP", "NPA", "E-post Svar till NPA", ""]
+    - ["0006", "2025-12-03", "UPP", "Naturvårdsverket", "Tillsynsbesök", ""]
+    - ["0007", "2026-01-14", "IN", "NPA", "Tillsynsunderlag från NPA", ""]
+    - ["0008", "2025-12-08", "IN", "NPA", "E-post Tillsynsunderlag från NPA", "Sekretess"]
+    - ["0009", "2025-12-22", "UT", "NPA", "E-post fråga om tillsynsunderlag", ""]
+    - ["0010", "2025-12-22", "UT", "Naturvårdsverket", "E-post överenskommelse om tid för svar", ""]
+    - ["0011", "2026-01-14", "IN", "NPA", "Underlag för tillsyn, svar på ställd fråga", "Sekretess"]
+    - ["0012", "2026-01-26", "UPP", "", "Tillsynsmeddelande", ""]
+    - ["0013", "2026-01-26", "UT", "helena Nylen NPA", "Expedierat- tillsynsrapport från Naturvårdsverkets tillsynsbesök", ""]
+    - ["0014", "2026-03-11", "UT", "NPA", "E-post fråga om tillsynsmeddelande tagits emot", ""]
+    - ["0015", "2026-03-11", "IN", "NPA", "E-post bekräftelse om att tillsynsmeddelande tagits emot", ""]
+    - ["0016", "2026-03-11", "UT", "NPA", "E-post svar på bekräftelse", ""]
+    - ["0017", "2026-03-12", "IN", "NPA", "E-post svar på tillsynsmeddelande", ""]
+    - ["0018", "2026-03-12", "UT", "NPA", "E-post svar till NPA", ""]
+    - ["0019", "2026-04-14", "UPP", "", "Beslut att lämna tillsynsärende utan ytterligare åtgärd", ""]
+    - ["0020", "2026-04-14", "UT", "Helena Nylén NPA", "Exp av beslut", ""]
+  lankar: [ej-begard, ej-begard, nv-26-116473-npa-fraga-om-underlag, nv-26-116473-npa-fraga-om-underlag, nv-26-116473-npa-fraga-om-underlag, ej-begard, begard:nv-2026-12-04-begaran-tillsyn, nv-26-116473-npa-presentation-2025-12-03, nv-26-116473-npa-fraga-om-underlag, nv-26-116473-npa-fraga-om-underlag, nv-26-116473-npa-fraga-om-underlag, nv-25-052932-inspektionsrapport, nv-25-052932-inspektionsrapport, ej-begard, ej-begard, ej-begard, begard:nv-2026-12-04-begaran-tillsyn, begard:nv-2026-12-04-begaran-tillsyn, begard:nv-2026-12-04-begaran-tillsyn, begard:nv-2026-12-04-begaran-tillsyn]
+  anmarkning: "Kolumnen Sekretess har ingen rubrik på diariekortet; markeringen står längst till höger på raden. Kolumnen längst till höger är tillagd här och visar om handlingen finns på den här webbplatsen."

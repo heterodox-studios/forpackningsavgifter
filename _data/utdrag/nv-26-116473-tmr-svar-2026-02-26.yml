@@ -1,0 +1,36 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Början av TMR:s svar den 26 februari 2026 på Naturvårdsverkets rapport från tillsynsbesöket, om vilket bolag rapporten avser."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Svar på Naturvårdsverkets rapport från tillsynsbesöket 9 december 2025 hos TMR
+    Tillsynsrapporten är tillställd TMResponsibility AB (556685-2439) och det framgår av rapporten att det är TMResponsibility AB som är godkänd producentansvarsorganisation.
+    I tillsynsrapporten finns en skrivning om att tillsynsbesöket har genomförts hos TMResponsibility Nordic AB, 559351-2436.
+    TMResponsibility Nordic AB är systerbolag till TMResponsibility AB och verksam i samma lokaler. Vidare är TMResponsibility Nordic AB godkänd som insamlingssystem för förpackningar för materialåtervinning. Denna verksamhet behandlades inte vid tillsynsbesöket.
+    Förslagsvis klargörs att TMResponsibility Nordic AB inte omfattas av tillsynsrapporten.
+
+- id: s1b
+  sida: "1"
+  sammanhang: "TMR:s svar på den första bristen i rapporten, om 5 kap. 11 § 3."
+  amnen: [publicering, provning-och-tillsyn]
+  text: |-
+    Punkt 1 (5 kap. 11 § punkt 3 i förordning (2022:1274) ”Förpackningsförordningen”)
+    TMR delar Naturvårdsverkets uppfattning och har publicerat efterfrågad information i icke-inloggat läge så att alla, tex producenter som ännu inte är anslutna till TMR kan läsa differentieringskriterierna. Se bild från hemsidan respektive länk https://tmr.se/om-oss/.
+  anmarkning: "I pdf-filens textlager saknas bokstäverna ”ff” (”dierentieringskriterierna”); här återgivet som på sidan."
+
+- id: s2
+  sida: "2"
+  sammanhang: "TMR:s svar på den andra bristen i rapporten, om 5 kap. 11 § 4: TMR citerar promemorian om syftet med 11 §."
+  amnen: [publicering, likabehandling]
+  text: |-
+    I tillsynsrapporten anges att informationen ska vara "tillräcklig för att det ska uppfylla syftet med det ovan nämnda lagrummet”. Syftet med lagrummet är (enligt dep-PM) följande (sidan 172):
+    Att offentliggöra dessa uppgifter bidrar till att skapa en transparens på marknaden. Producenterna kan t.ex. bilda sig en uppfattning om hur avgifterna som producenterna betalar till producentansvarsorganisationen beräknas och på så vis avgöra om de behandlas lika som andra producenter i detta avseende. För att information ska vara lättillgänglig bör den publiceras på en webbplats.
+  anmarkning: "I pdf-filens textlager saknas bokstäverna ”ff” (”oentliggöra”); här återgivet som på sidan."
+
+- id: s4
+  sida: "4"
+  sammanhang: "Slutet av TMR:s svar."
+  amnen: [publicering, provning-och-tillsyn]
+  text: |-
+    Om Naturvårdsverket anser att ytterligare information ska publiceras önskar TMR att
+    Naturvårdsverket preciserar vad denna information ska avse.

@@ -1,0 +1,23 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Fakturans rader. Den andra av de två fakturor till kunder som Naturvårdsverket begärde in från NPA inför tillsynsbesöket den 3 december 2025."
+  amnen: [avgift-per-kg, provning-och-tillsyn]
+  text: |-
+    Art.nr Benämning Antal A-pris Belopp
+    Fakturan avser förpackningsredovisning 2025-10-01 - 2025-10-31.
+    3110 Pappersförpackningar - Förenlig - Privat 35.080,00 7,00 245.560,00
+    3150 Pappersförpackningar - Begränsad - Priva 1.158,00 10,00 11.580,00
+    3210 Pappersförpackningar - Förenlig - Ej pri 5.725,00 0,10 572,50
+    4110 Plastförpackningar - Förenlig - Privat b 2.259,00 11,90 26.882,10
+    4130 Plastförpackningar - Begränsad - Privat 2.166,00 15,10 32.706,60
+    4150 Plastförpackningar - Ej förenlig - Priva 555,00 17,10 9.490,50
+    4210 Plastförpackningar - Förenlig - Ej priva 966,00 0,20 193,20
+    5120 Stålförpackningar - Förenlig - Privat br 13,00 20,70 269,10
+    […]
+    63 Återföring papper -1,00 207.476,44 -207.476,44
+    64 Återföring plast -1,00 81.628,56 -81.628,56
+    65 Återföring metall -1,00 199,88 -199,88
+    Moms (25,00% på 37.949,12) 9.487,30
+    Öresavrundning -0,42
+    Att betala SEK 47.436,00
+  anmarkning: "Benämningarna är avkortade på fakturan. Utelämnat här är raderna med numren på de krediterade fakturorna."

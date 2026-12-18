@@ -1,0 +1,11 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Fakturans rader. En av de fyra fakturor till kunder som TMR lämnade till Naturvårdsverket inför tillsynsbesöket den 9 december 2025."
+  amnen: [avgift-per-kg, provning-och-tillsyn]
+  text: |-
+    Period 2025-07-01 - 2025-09-30
+    Insamling och återvinning enligt avtal
+    412 Hushåll (Privat bruk) - Plast A 230,00 kg 11,50 2 645,00
+    Belopp före moms 2 645,00
+    Summa att betala 3 306,00
+  anmarkning: "Fakturan är inskannad och saknar textlager. Raderna är avlästa från sidans bild och kontrollerade mot den. Kolumnerna är Artikel, Benämning, Antal, Enhet, à-pris och Belopp."

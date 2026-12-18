@@ -1,0 +1,123 @@
+- id: s3
+  sida: "3"
+  sammanhang: "Bild 3 i NPA:s presentation vid tillsynsbesöket den 3 december 2025, agendan."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Agenda
+    • Revisionsområden enligt förhandsinformation;
+    • Rutiner för internkontroll och miljöbalkens bestämmelser om egenkontroll
+    • Hur NPA arbetar för att uppfylla förordningens bestämmelser om
+    • likabehandling av producenter
+    • beräkning av förpackningsavgifter
+    • behandling av förpackningsavfall
+    • Information som ska göras tillgänglig
+    • Syftet är att samla underlag för att kunna bedöma lagefterlevnad och identifiera eventuella åtgärder för att uppfylla gällande bestämmelser
+  anmarkning: "Presentationen är inskannad och saknar textlager. Texten är avläst från sidans bild och kontrollerad mot den."
+
+- id: s13
+  sida: "13"
+  sammanhang: "Bild 13 i NPA:s presentation vid tillsynsbesöket den 3 december 2025, Faktureringsprocessen. Bilden är en tabell med fyra kolumner; här står kolumnerna efter varandra."
+  amnen: [avgiftssattning, avgift-per-kg]
+  text: |-
+    Faktureringsprocessen
+    Salesforce
+    • Avgifter enligt kommunicerad prislista läggs i systemet.
+    • Samtliga producenter rapporterar periodens volymer senast den ”25e” efter avslutad period.
+    • Samtliga producenter omfattas av samma avgifter per artikel,
+    Kundportal/Middleware
+    • Faktureringsunderlag baserat på producenternas rapporterade volymer skapas.
+    • Faktureringsfil läses in i SVEA -bank
+    SVEA bank (factoring partner)
+    • SVEA bank ställer ut faktura enligt underlag med 30 dagars kredittid.
+    • SVEA bank ansvarar för påminnelser och inkasso.
+    • SVEA bank mottar producenternas betalningar.
+    • SVEA bank genererar redovisningsunderlag till NPA.
+    • SVEA Bank betalar ut producenternas inbetalningar till NPA.
+    Xledger (ekonomisystem)
+    • Xledger mottar redovisningsunderlag från SVEA Bank.
+    • NPA redovisar in och betalar in moms till Skatteverket.
+    • NPA mottar producentavgifterna från SVEA.
+  anmarkning: "Presentationen är inskannad och saknar textlager. Texten är avläst från sidans bild och kontrollerad mot den."
+
+- id: s15
+  sida: "15"
+  sammanhang: "Bild 15 i NPA:s presentation vid tillsynsbesöket den 3 december 2025."
+  amnen: [likabehandling, differentiering]
+  text: |-
+    Olika delar av likabehandling
+    • Förpackningsavgifterna är lika för alla – enligt publicerad avgiftslista
+    • NPA har ett tydligt uppdrag enligt ägardirektiv att motverka korssubventionering – dvs varje förpackning (och därmed producent) ska så långt möjligt bära sina egna kostnader
+    • NPA gör en enhetlig bedömning av tillämplig avgift
+    • Förpackning / ej förpackning
+    • Privat / annat en än privat bruk
+    • Återvinningsbarhet (differentiering av avgifter)
+    • Alla producenter har tillgång till samma information och kontaktvägar
+  anmarkning: "Presentationen är inskannad och saknar textlager. Texten är avläst från sidans bild och kontrollerad mot den."
+
+- id: s16
+  sida: "16"
+  sammanhang: "Bild 16 i NPA:s presentation vid tillsynsbesöket den 3 december 2025. Till höger på bilden står en skärmbild av en tidningsartikel om återföringen."
+  amnen: [avgiftsandringar, likabehandling]
+  text: |-
+    Återföring av överskott
+    • NPA drivs utan vinstintresse → eventuella överskott återförs
+    • Återföring av överskott sker på lika sätt till alla producenter
+    • i relation till relevanta artikelgrupper och volymer satt på marknaden
+    • Bakgrund till nu aktuellt överskott
+    • Lägre indexutveckling
+    • Kommunernas utbyggnad av den fastighetsnära insamlingen långsammare än aviserat
+  anmarkning: "Presentationen är inskannad och saknar textlager. Texten är avläst från sidans bild och kontrollerad mot den."
+
+- id: s19
+  sida: "19"
+  sammanhang: "Bild 19 i NPA:s presentation vid tillsynsbesöket den 3 december 2025."
+  amnen: [avgiftssattning, differentiering]
+  text: |-
+    Indirekta kostnader
+    • Omkostnader nycklas ut på respektive artikel baserat på omsättning
+    • Alla artiklar ska ha samma marginal över tid (och den marginalen ska vara 0 när systemet är i fortfarighet)
+    • Differentiering baserad på bedömd självkostnad mappad mot bedömningskriterier
+    • För plast: RecyClass
+    • För papper: NV:s föreskrift (5%)
+  anmarkning: "Presentationen är inskannad och saknar textlager. Texten är avläst från sidans bild och kontrollerad mot den."
+
+- id: s20
+  sida: "20"
+  sammanhang: "Bild 20 i NPA:s presentation vid tillsynsbesöket den 3 december 2025. Rutan till höger har rubriken PROCESS."
+  amnen: [avgiftssattning, avgift-per-kg]
+  text: |-
+    Beräkningsprincip avgifter
+    • Kostnadsmassa / Volym = Förpackningsavgift
+    • Differentiering inom en kategori och materialslag fastställs utifrån återvinningsbarhet
+    • Kostnadsmassa
+    • Kostnader för kommunal insamling – allokeras per materialslag och inom Privat bruk
+    • Fasta kostnader för mottagning av verksamheters förpackningar – allokeras per materialslag och inom Annat än privat bruk
+    • Fasta operationella kostnader – allokeras per materialslag baserat på vikt
+    • Materialdirekta operationella kostnader – allokeras per materialslag
+    • Återvinningskostnader - allokeras per materialslag per artikel
+    • Netto, inkl det återvunna materialets eventuella värde
+    • Volymberäkning
+    • Baseras på producenternas prognostiserade volymer per artikel
+    PROCESS
+    Avgiftskalkyl allokerar direkta och indirekta kostnader till respektive affärsområde, materialslag och artikel
+    Baserat på prognostiserade volymer per artikel, beräknas förpackningsavgiften
+    Avgifterna kommuniceras minst 3 månader innan de träder i kraft.
+    Avgifter per artikel gäller för samtliga anslutna producenter samtidigt.
+  anmarkning: "Presentationen är inskannad och saknar textlager. Texten är avläst från sidans bild och kontrollerad mot den."
+
+- id: s33
+  sida: "33"
+  sammanhang: "Bild 33 i NPA:s presentation vid tillsynsbesöket den 3 december 2025."
+  amnen: [publicering, differentiering, marknaden]
+  text: |-
+    Målgrupp: producenter
+    • Webbplats, nyhetsbrev och annonsering
+    • Inkl. förklarande webinarier och instruktionsfilmer
+    • Nyhetsbrev skickas till samtliga anslutna företag
+    • Exponering i olika sammanhang (t ex förpackningsrelaterade mässor och seminarier, återvinningsrelaterade event och forum, mm)
+    • Kostnadslogik styr mot minskade förpackningsmängder och mer materialåtervinningsbara förpackningar
+    • Bör noteras att konkurrens mellan PRO:er minskar möjligheter till tydligare avgiftsstyrning – saknas enhetliga bedömningskriterier
+    • Anslutna producenter listas på hemsidan (uppdateras ca varannan månad)
+    • Producenter anslutna till Näringslivets Producentansvar
+    • Förpackningsavgifter listas på hemsidan Aktuella förpackningsavgifter - NPA
+  anmarkning: "Presentationen är inskannad och saknar textlager. Texten är avläst från sidans bild och kontrollerad mot den."

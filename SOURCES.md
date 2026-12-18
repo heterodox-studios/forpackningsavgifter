@@ -3659,3 +3659,147 @@ it can be had.
 - **Terms** Allmän handling. Ärende NV-26-116473, svar på punkterna 1–3 i begäran den 4 december 2026. Tredje utskicket av utlämnande del 2; i de två första, den 17 och 18 december, var vissa uppgifter inte maskade.
 - **Status** filed in Uppföljning av NV-26-113396
 
+## Diariekort NV-26-088219, Naturvårdsverkets tillsyn av NPA 2026
+
+- **id** `nv-26-116473-diariekort-nv-26-088219`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-16
+- **SHA-256** `d665028cc1cfc1e152dcd3354f5b3c4e6a3184ead393f14ff9d0b7083ad9de28`
+- **Terms** Allmän handling, bilaga till utlämnande del 2 i NV-26-116473.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Diariekort NV-26-088220, Naturvårdsverkets tillsyn av TMR 2026
+
+- **id** `nv-26-116473-diariekort-nv-26-088220`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-16
+- **SHA-256** `fd4221e90c50fbe7b0a0d4047799d0cc25afed11731624efbd1552f35bd2691a`
+- **Terms** Allmän handling, bilaga till utlämnande del 2 i NV-26-116473.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Diariekort NV-25-052932, Naturvårdsverkets tillsyn av NPA 2025
+
+- **id** `nv-26-116473-diariekort-nv-25-052932`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-17
+- **SHA-256** `7692ebd086ac3194292b27f735f9396c033d492a055b2b1e0f964639d31b2bed`
+- **Terms** Allmän handling, bilaga till utlämnande del 2 i NV-26-116473.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Diariekort NV-25-052925, Naturvårdsverkets tillsyn av TMR 2025
+
+- **id** `nv-26-116473-diariekort-nv-25-052925`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-17
+- **SHA-256** `9787b0b8fc7d24441ae5c607e7521550bd75c45d2cd418b3d84886aa8c557b7d`
+- **Terms** Allmän handling, bilaga till utlämnande del 2 i NV-26-116473.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Faktura från NPA till en kund, förpackningsredovisning juli–september 2025 (maskad)
+
+- **id** `nv-26-116473-faktura-npa-1`
+- **Publisher** NPA
+- **Date** 2025-10-17
+- **SHA-256** `fefcbe9bf3c83e0a223bf15fa5faf3753659d46c40bee4b6e3ce48f515edd7d0`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052932, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Faktura från NPA till en kund, förpackningsredovisning oktober 2025 (maskad)
+
+- **id** `nv-26-116473-faktura-npa-2`
+- **Publisher** NPA
+- **Date** 2025-11-21
+- **SHA-256** `4f3a4003a3afe11a46a714660a42e08070cc0f7cae0d2f9f996316705916d995`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052932, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Faktura från TMR till en kund, juli–september 2025 (maskad)
+
+- **id** `nv-26-116473-faktura-tmr-1`
+- **Publisher** TMR
+- **Date** 2025-10-03
+- **SHA-256** `76c11dfa72adedfde88ba530c6eeb7889596381461e3ec9066beb0f4389e375d`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Faktura från TMR till en kund, juli–september 2025, med minimidebitering (maskad)
+
+- **id** `nv-26-116473-faktura-tmr-2`
+- **Publisher** TMR
+- **Date** Fakturadatumet är maskerat. Fakturan avser perioden 1 juli–30 september 2025.
+- **SHA-256** `970c9c7359cb02007913f47d794ce09c5616fa866efb4e2d8af27cbd32c53970`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, fakturadatum, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Faktura från TMR till en kund, oktober 2025 (maskad)
+
+- **id** `nv-26-116473-faktura-tmr-3`
+- **Publisher** TMR
+- **Date** Fakturadatumet är maskerat. Fakturan avser perioden 1–31 oktober 2025.
+- **SHA-256** `16bf5475c7d7f40e98958864a870ea3ed6847cf5be77d1240086e34cd59c6455`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, fakturadatum, kundnummer och VAT-nummer är maskerade. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Faktura från TMR till en kund, november 2025 (maskad)
+
+- **id** `nv-26-116473-faktura-tmr-4`
+- **Publisher** TMR
+- **Date** Fakturadatumet är maskerat. Fakturan avser perioden 1–30 november 2025.
+- **SHA-256** `36f197b2f2268f496dce9c7a1b4b246ad78d2117a27e601c5044fecc980c8590`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Kunden, fakturanummer, fakturadatum, kundnummer, referens och VAT-nummer är maskerade. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## TMR:s svar på rapporten från Naturvårdsverkets tillsynsbesök, 26 februari 2026
+
+- **id** `nv-26-116473-tmr-svar-2026-02-26`
+- **Publisher** TMR
+- **Date** 2026-02-26
+- **SHA-256** `25dd82402baf90b55055ef5b15c855cc17f53c4ce0edee994042df3e0c58c9a9`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## E-post mellan Naturvårdsverket och TMR om rutinen för avfallsbehandling och sekretess enligt 31 kap. 16 § offentlighets- och sekretesslagen, 17–19 december 2025 (maskad)
+
+- **id** `nv-26-116473-sekretess-31-16-osl`
+- **Publisher** Naturvårdsverket och TMResponsibility AB
+- **Date** 2025-12-19
+- **SHA-256** `aa117e73170227381b14f15d91a4714c5f6f37ec8d0118c569f6caa31c66939b`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. TMR:s text om rutinen och den bifogade produktionsrapporten är maskerade. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## E-post mellan Naturvårdsverket och NPA om underlag inför tillsynen, 27 november 2025–14 januari 2026 (maskad)
+
+- **id** `nv-26-116473-npa-fraga-om-underlag`
+- **Publisher** Naturvårdsverket och Näringslivets Producentansvar i Sverige AB
+- **Date** 2026-01-14
+- **SHA-256** `e9f8025ed037b3de6dd818f2f2e82d809ea45013abebde64d6a05ab303c6eb3c`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052932, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Vissa uppgifter är maskerade. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## E-post mellan Naturvårdsverket och TMR efter tillsynsbesöket, 10–17 december 2025
+
+- **id** `nv-26-116473-tack-for-igar`
+- **Publisher** Naturvårdsverket och TMResponsibility AB
+- **Date** 2025-12-17
+- **SHA-256** `fe3f547565cc5cbfc04fcbfe83500a663f5fdc261021f3f13f52cd1d6583864d`
+- **Terms** Allmän handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## NPA:s presentation vid Naturvårdsverkets tillsynsbesök den 3 december 2025 (maskad)
+
+- **id** `nv-26-116473-npa-presentation-2025-12-03`
+- **Publisher** NPA
+- **Date** 2025-12-03
+- **SHA-256** `aba7b52ad360c55c7abb37253c65b6a1e03399444d53eda29789b2caac17fc7f`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052932, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Vissa uppgifter är maskerade. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## TMR:s presentation vid Naturvårdsverkets tillsynsbesök den 9 december 2025
+
+- **id** `nv-26-116473-tmr-presentation-2025-12-09`
+- **Publisher** TMR
+- **Date** 2025-12-09
+- **SHA-256** `471565e206cd5cd4525179c2859e58bceaf8f97f94bae53e8e5b5353c11d31a2`
+- **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Citeras, sprids inte vidare.
+- **Status** filed in Uppföljning av NV-26-113396
+

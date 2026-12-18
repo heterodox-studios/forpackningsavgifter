@@ -1,0 +1,43 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Diariekortets huvud, utskrivet den 2026-12-17, för Naturvårdsverkets tillsyn av TMR 2025. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Diariekort 2026-12-17
+    Ärendemening: Tillsyn- PRO förpackningar
+  tabell:
+    - ["Fält", "Uppgift"]
+    - ["Processtillhörighet", "4.4.01 Hantera tillsynsfrågor"]
+    - ["Ärendenr", "NV-25-052925"]
+    - ["Registrerat:", "2025-11-04"]
+    - ["Startat:", "2025-11-04"]
+    - ["Sekretess:", "Sekretess"]
+    - ["Avdelning:", ""]
+    - ["Enhet:", ""]
+    - ["Ansvarig:", "Anna Baggström"]
+    - ["Status:", "Avslutat"]
+    - ["Avslutat:", "2026-12-16"]
+  anmarkning: "Fälten Avdelning, Enhet och Kommentar är tomma på diariekortet."
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Nr Datum Riktn. Avsändare/Mottagare Beskrivning
+  tabell:
+    - ["Nr", "Datum", "Riktn.", "Avsändare/Mottagare", "Beskrivning", "Sekretess"]
+    - ["0001", "2025-11-04", "UT", "TMR", "E-post bokning av besök", ""]
+    - ["0002", "2025-12-09", "UPP", "", "Tillsynsbesök", ""]
+    - ["0003", "2025-12-10", "UPP", "", "Presentation från TMR", ""]
+    - ["0004", "2025-12-17", "UPP", "", "Begäran om komplettering", ""]
+    - ["0005", "2025-12-19", "UPP", "", "Komplettering", "Sekretess"]
+    - ["0006", "2026-01-23", "UPP", "", "Tillsynsrapport TMR", ""]
+    - ["0007", "2026-01-23", "UT", "carl.lundqvist@tmr.se, Jan Troell <jan.troell@tmr.se>", "Expedierat - Rapport från Naturvårdsverkets tillsynsbesök", ""]
+    - ["0008", "2026-02-26", "IN", "Jan Troell <jan.troell@tmr.se>", "Svar på rapport från Naturvårdsverkets tillsynsbesök", ""]
+    - ["0009", "2026-04-17", "UPP", "", "Beslut om att avsluta tillsynsärende", ""]
+    - ["0010", "2026-04-17", "UT", "Jan Troell <jan.troell@tmr.se>, Kontakt <carl.lundqvist@tmr.se>", "Expedierat - Beslut om avslut av tillsynsärende", ""]
+    - ["0011", "2026-04-17", "IN", "Jan Troell <jan.troell@tmr.se>", "Svar från PRO: Beslut om avslut av tillsynsärende", ""]
+    - ["0012", "2025-12-02", "IN", "TMR", "Tillsynsunderlag", ""]
+  lankar: [ej-begard, ej-begard, nv-26-116473-tmr-presentation-2025-12-09, nv-26-116473-tack-for-igar, nv-26-116473-sekretess-31-16-osl, nv-25-052925-tillsynsrapport, nv-25-052925-tillsynsrapport, nv-26-116473-tmr-svar-2026-02-26, begard:nv-2026-12-04-begaran-tillsyn, begard:nv-2026-12-04-begaran-tillsyn, begard:nv-2026-12-04-begaran-tillsyn, nv-26-116473-faktura-tmr-1]
+  anmarkning: "Kolumnen Sekretess har ingen rubrik på diariekortet; markeringen står längst till höger på raden. Kolumnen längst till höger är tillagd här och visar om handlingen finns på den här webbplatsen. Rad 0012 länkar till den första av de fyra fakturorna från TMR:s kunder, som Naturvårdsverket lämnade ut som tillsynsunderlaget."

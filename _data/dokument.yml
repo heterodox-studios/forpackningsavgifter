@@ -1023,6 +1023,34 @@
   redacted: true
   original_sha256: 2b755319b3f8480f530e9a2c33d60f01a824a0b4df6203f5293475725d731471
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116359-svar/nv-26-116359-svar.pdf
+- key: nv-26-116473-diariekort-nv-25-052925/nv-26-116473-diariekort-nv-25-052925.pdf
+  sha256: b398c9b13f757edf672b3186842ccd5c431aa1585ea7bab6b5c6d00f4634d5d6
+  bytes: 64805
+  source_id: nv-26-116473-diariekort-nv-25-052925
+  redacted: false
+  original_sha256: 9787b0b8fc7d24441ae5c607e7521550bd75c45d2cd418b3d84886aa8c557b7d
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-diariekort-nv-25-052925/nv-26-116473-diariekort-nv-25-052925.pdf
+- key: nv-26-116473-diariekort-nv-25-052932/nv-26-116473-diariekort-nv-25-052932.pdf
+  sha256: 8b853f752723b4e291f0e0b724f29527c0baf12a23951022f07dd464e7971ff2
+  bytes: 63201
+  source_id: nv-26-116473-diariekort-nv-25-052932
+  redacted: false
+  original_sha256: 7692ebd086ac3194292b27f735f9396c033d492a055b2b1e0f964639d31b2bed
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-diariekort-nv-25-052932/nv-26-116473-diariekort-nv-25-052932.pdf
+- key: nv-26-116473-diariekort-nv-26-088219/nv-26-116473-diariekort-nv-26-088219.pdf
+  sha256: fdbed6c6e89b174360295007c663cd131e2b6cf63b2531ace23c5e247776c864
+  bytes: 60146
+  source_id: nv-26-116473-diariekort-nv-26-088219
+  redacted: false
+  original_sha256: d665028cc1cfc1e152dcd3354f5b3c4e6a3184ead393f14ff9d0b7083ad9de28
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-diariekort-nv-26-088219/nv-26-116473-diariekort-nv-26-088219.pdf
+- key: nv-26-116473-diariekort-nv-26-088220/nv-26-116473-diariekort-nv-26-088220.pdf
+  sha256: 014064cdb63df456fb961f3c48fa7fd1a1fc83170530c7b476f2846fb2e2a939
+  bytes: 62087
+  source_id: nv-26-116473-diariekort-nv-26-088220
+  redacted: false
+  original_sha256: fd4221e90c50fbe7b0a0d4047799d0cc25afed11731624efbd1552f35bd2691a
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-diariekort-nv-26-088220/nv-26-116473-diariekort-nv-26-088220.pdf
 - key: nv-26-116473-flexite/nv-26-116473-flexite.pdf
   sha256: c462463ef57a1c42969fa7430df299dda4c9c071a55ad311dd32bea81008faf8
   bytes: 120989
@@ -1065,6 +1093,13 @@
   redacted: true
   original_sha256: ff2e572f2cbab0f39e876f2a794161fe1e96d239bb067a1085b296a244cf02fa
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-svar-maskning/nv-26-116473-svar-maskning.pdf
+- key: nv-26-116473-tack-for-igar/nv-26-116473-tack-for-igar.pdf
+  sha256: d9089f0054c0aef461e5c56c69f70e6c5eb82cb6e2d7e24e3206b77d2ca992b4
+  bytes: 579298
+  source_id: nv-26-116473-tack-for-igar
+  redacted: true
+  original_sha256: fe3f547565cc5cbfc04fcbfe83500a663f5fdc261021f3f13f52cd1d6583864d
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-tack-for-igar/nv-26-116473-tack-for-igar.pdf
 - key: nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.pdf
   sha256: 238d64b830ed9a724be8fbe6cd17f6919ab0d2ec913dbba8e0939f6555dad727
   bytes: 65453
@@ -2439,6 +2474,66 @@
   source_id: nv-26-116359-svar
   redacted: false
   privat: true
+- key: nv-26-116473-diariekort-nv-25-052925/nv-26-116473-diariekort-nv-25-052925.pdf
+  sha256: 9787b0b8fc7d24441ae5c607e7521550bd75c45d2cd418b3d84886aa8c557b7d
+  bytes: 66651
+  source_id: nv-26-116473-diariekort-nv-25-052925
+  redacted: false
+  privat: true
+- key: nv-26-116473-diariekort-nv-25-052932/nv-26-116473-diariekort-nv-25-052932.pdf
+  sha256: 7692ebd086ac3194292b27f735f9396c033d492a055b2b1e0f964639d31b2bed
+  bytes: 64231
+  source_id: nv-26-116473-diariekort-nv-25-052932
+  redacted: false
+  privat: true
+- key: nv-26-116473-diariekort-nv-26-088219/nv-26-116473-diariekort-nv-26-088219.pdf
+  sha256: d665028cc1cfc1e152dcd3354f5b3c4e6a3184ead393f14ff9d0b7083ad9de28
+  bytes: 61738
+  source_id: nv-26-116473-diariekort-nv-26-088219
+  redacted: false
+  privat: true
+- key: nv-26-116473-diariekort-nv-26-088220/nv-26-116473-diariekort-nv-26-088220.pdf
+  sha256: fd4221e90c50fbe7b0a0d4047799d0cc25afed11731624efbd1552f35bd2691a
+  bytes: 63970
+  source_id: nv-26-116473-diariekort-nv-26-088220
+  redacted: false
+  privat: true
+- key: nv-26-116473-faktura-npa-1/nv-26-116473-faktura-npa-1.pdf
+  sha256: fefcbe9bf3c83e0a223bf15fa5faf3753659d46c40bee4b6e3ce48f515edd7d0
+  bytes: 152825
+  source_id: nv-26-116473-faktura-npa-1
+  redacted: false
+  privat: true
+- key: nv-26-116473-faktura-npa-2/nv-26-116473-faktura-npa-2.pdf
+  sha256: 4f3a4003a3afe11a46a714660a42e08070cc0f7cae0d2f9f996316705916d995
+  bytes: 150551
+  source_id: nv-26-116473-faktura-npa-2
+  redacted: false
+  privat: true
+- key: nv-26-116473-faktura-tmr-1/nv-26-116473-faktura-tmr-1.pdf
+  sha256: 76c11dfa72adedfde88ba530c6eeb7889596381461e3ec9066beb0f4389e375d
+  bytes: 242295
+  source_id: nv-26-116473-faktura-tmr-1
+  redacted: false
+  privat: true
+- key: nv-26-116473-faktura-tmr-2/nv-26-116473-faktura-tmr-2.pdf
+  sha256: 970c9c7359cb02007913f47d794ce09c5616fa866efb4e2d8af27cbd32c53970
+  bytes: 261996
+  source_id: nv-26-116473-faktura-tmr-2
+  redacted: false
+  privat: true
+- key: nv-26-116473-faktura-tmr-3/nv-26-116473-faktura-tmr-3.pdf
+  sha256: 16bf5475c7d7f40e98958864a870ea3ed6847cf5be77d1240086e34cd59c6455
+  bytes: 289497
+  source_id: nv-26-116473-faktura-tmr-3
+  redacted: false
+  privat: true
+- key: nv-26-116473-faktura-tmr-4/nv-26-116473-faktura-tmr-4.pdf
+  sha256: 36f197b2f2268f496dce9c7a1b4b246ad78d2117a27e601c5044fecc980c8590
+  bytes: 297326
+  source_id: nv-26-116473-faktura-tmr-4
+  redacted: false
+  privat: true
 - key: nv-26-116473-flexite/nv-26-116473-flexite.pdf
   sha256: b85549f6cfef45183a37c738b4997c4ae007b0eb39043b5f2a24c133895d69a6
   bytes: 89417
@@ -2475,6 +2570,18 @@
   source_id: nv-26-116473-maskning-vat-nr
   redacted: false
   privat: true
+- key: nv-26-116473-npa-fraga-om-underlag/nv-26-116473-npa-fraga-om-underlag.pdf
+  sha256: e9f8025ed037b3de6dd818f2f2e82d809ea45013abebde64d6a05ab303c6eb3c
+  bytes: 1204363
+  source_id: nv-26-116473-npa-fraga-om-underlag
+  redacted: false
+  privat: true
+- key: nv-26-116473-npa-presentation-2025-12-03/nv-26-116473-npa-presentation-2025-12-03.pdf
+  sha256: aba7b52ad360c55c7abb37253c65b6a1e03399444d53eda29789b2caac17fc7f
+  bytes: 18274678
+  source_id: nv-26-116473-npa-presentation-2025-12-03
+  redacted: false
+  privat: true
 - key: nv-26-116473-paminnelse/nv-26-116473-paminnelse.eml
   sha256: a4ca68a96ee38af237859149416081466c41f60798a802862a7b5b7e37153b6d
   bytes: 4252
@@ -2487,6 +2594,12 @@
   source_id: nv-26-116473-paminnelse
   redacted: false
   privat: true
+- key: nv-26-116473-sekretess-31-16-osl/nv-26-116473-sekretess-31-16-osl.pdf
+  sha256: aa117e73170227381b14f15d91a4714c5f6f37ec8d0118c569f6caa31c66939b
+  bytes: 1560701
+  source_id: nv-26-116473-sekretess-31-16-osl
+  redacted: false
+  privat: true
 - key: nv-26-116473-svar-maskning/nv-26-116473-svar-maskning.eml
   sha256: 8074c6da39da9d32c83e549eace9cf7a7e9556d4efd822a12ab3ec1c908a81f5
   bytes: 32734
@@ -2497,6 +2610,24 @@
   sha256: ff2e572f2cbab0f39e876f2a794161fe1e96d239bb067a1085b296a244cf02fa
   bytes: 134092
   source_id: nv-26-116473-svar-maskning
+  redacted: false
+  privat: true
+- key: nv-26-116473-tack-for-igar/nv-26-116473-tack-for-igar.pdf
+  sha256: fe3f547565cc5cbfc04fcbfe83500a663f5fdc261021f3f13f52cd1d6583864d
+  bytes: 580617
+  source_id: nv-26-116473-tack-for-igar
+  redacted: false
+  privat: true
+- key: nv-26-116473-tmr-presentation-2025-12-09/nv-26-116473-tmr-presentation-2025-12-09.pdf
+  sha256: 471565e206cd5cd4525179c2859e58bceaf8f97f94bae53e8e5b5353c11d31a2
+  bytes: 984526
+  source_id: nv-26-116473-tmr-presentation-2025-12-09
+  redacted: false
+  privat: true
+- key: nv-26-116473-tmr-svar-2026-02-26/nv-26-116473-tmr-svar-2026-02-26.pdf
+  sha256: 25dd82402baf90b55055ef5b15c855cc17f53c4ce0edee994042df3e0c58c9a9
+  bytes: 595628
+  source_id: nv-26-116473-tmr-svar-2026-02-26
   redacted: false
   privat: true
 - key: nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.eml

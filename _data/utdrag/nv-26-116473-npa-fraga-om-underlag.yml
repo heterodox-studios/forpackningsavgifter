@@ -1,0 +1,41 @@
+- id: s7b
+  sida: "7"
+  sammanhang: "E-post från en handläggare på Naturvårdsverket till NPA den 27 november 2025, inför tillsynsbesöket."
+  amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg]
+  text: |-
+    Hej Helena,
+    Vi ser fram emot att träffa er nästa vecka!
+    Som en del av tillsynen av er som producentansvarsorganisation skulle vi vilja granska två fakturor gällande produktavgifter.
+    Vi undrar därför om vi skulle kunna ta del av den senaste fakturan gällande produktavgifter ni skickat till följande aktörer:
+    [maskerat]
+    Detta är för att se hur ni uppfyller kravet om likabehandling samt hänsyn till mängd förpackningar som aktören släpper på marknaden enligt 5 kap. 5-6 §§ Förordning (2022:1274) om producentansvar för förpackningar.
+    Vi ses ju redan på onsdag nästa vecka, om det finns möjlighet vore det fint om vi kunde få möjlighet att ta del av dessa dokument senast måndag. Om det inte är möjligt kan vi granska denna del efter platsbesöket.
+  anmarkning: "Sidan är inskannad. Texten är avläst från sidans bild och kontrollerad mot den. Naturvårdsverket har maskerat namnen på de två kunderna."
+
+- id: s6b
+  sida: "6"
+  sammanhang: "NPA:s svar den 2 december 2025, med de två fakturorna bifogade."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Hej Anna,
+    Ber om ursäkt för sent svar, det föll tyvärr mellan stolarna hos oss. Bifogar önskade dokument.
+    Några kommentarer:
+
+- id: s7
+  sida: "7"
+  sammanhang: "Samma e-post, fortsättningen på nästa sida."
+  amnen: [avgiftsandringar, likabehandling, avgift-per-kg]
+  text: |-
+    Vi har också genomfört en återföring av avgifterna under oktober, därav kreditbeloppet på fakturorna. Läs mer om detta här. NPA återför 350 miljoner till producenter - NPA
+    Alla producenter får samma återföring i kr/kg. Varje producent ser sin egen beräkning av beloppet som återförs på den kundportal NPA tillhandahåller. Vi visar gärna den för berörda producenter när ni kommer imorgon.
+  anmarkning: "Sidan är inskannad. Texten är avläst från sidans bild och kontrollerad mot den. ”NPA återför 350 miljoner till producenter - NPA” är en länk i e-posten."
+
+- id: s6
+  sida: "6"
+  sammanhang: "E-post från handläggaren till NPA den 5 december 2025, två dagar efter tillsynsbesöket."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Hej Helena,
+    Stort tack för ett trevligt besök hos er i onsdags, det var mycket informativt och givande.
+    Tack också för fakturaunderlaget du skickade i början av veckan.
+    Har du möjlighet att skicka presentationerna ni gick igenom i onsdags?

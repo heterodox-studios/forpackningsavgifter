@@ -1,0 +1,40 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Diariekortets huvud, utskrivet den 2026-12-16, för Naturvårdsverkets tillsyn av TMR 2026. Uppgifterna står i kolumner på diariekortet och är här ställda under varandra."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Diariekort 2026-12-16
+    Ärendemening: Tillsyn - producentansvarsorganisation TMR
+  tabell:
+    - ["Fält", "Uppgift"]
+    - ["Processtillhörighet", "4.4.01 Hantera tillsynsfrågor"]
+    - ["Ärendenr", "NV-26-088220"]
+    - ["Registrerat:", "2026-08-28"]
+    - ["Startat:", "2026-08-28"]
+    - ["Sekretess:", "Sekretess"]
+    - ["Avdelning:", ""]
+    - ["Enhet:", ""]
+    - ["Ansvarig:", "Anna Baggström"]
+    - ["Status:", "Avslutat"]
+    - ["Avslutat:", "2026-11-02"]
+  anmarkning: "Fälten Avdelning, Enhet och Kommentar är tomma på diariekortet."
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Diariekortets förteckning över handlingarna i ärendet."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Nr Datum Riktn. Avsändare/Mottagare Beskrivning
+  tabell:
+    - ["Nr", "Datum", "Riktn.", "Avsändare/Mottagare", "Beskrivning", "Sekretess"]
+    - ["0001", "2026-08-28", "UT", "info@tmr.se", "E-post bokning av tillsynsbesök", ""]
+    - ["0002", "2026-08-28", "IN", "Jan Troell", "Svar på bokning", ""]
+    - ["0003", "2026-08-28", "UT", "TMR", "Svar till TMR", ""]
+    - ["0004", "2026-09-09", "UPP", "Naturvårdsverket, TMR", "Agenda tillsynsbesök", ""]
+    - ["0005", "2026-10-14", "UPP", "TMR, Naturvårdsverket", "Svar på e-post gällande agenda", ""]
+    - ["0006", "2026-10-13", "UPP", "", "E-post Presentation från TMR", ""]
+    - ["0007", "2026-10-14", "UT", "TMR", "E-post NV:s presentation till TMR", ""]
+    - ["0008", "2026-10-21", "UPP", "NV, Naturvårdsverket", "E-post tillsynsrapport till TMR", ""]
+    - ["0009", "2026-10-20", "UT", "TMR", "Expediering tillsynsrapport", "Sekretess"]
+    - ["0010", "2026-10-21", "IN", "Naturvårdsverket", "E-post Respons TMR", "Sekretess"]
+  anmarkning: "Kolumnen Sekretess har ingen rubrik på diariekortet; markeringen står längst till höger på raden."

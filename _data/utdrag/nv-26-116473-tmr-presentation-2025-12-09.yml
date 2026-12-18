@@ -1,0 +1,59 @@
+- id: s3
+  sida: "3"
+  sammanhang: "Bild 3 i TMR:s presentation vid tillsynsbesöket den 9 december 2025, om företaget."
+  amnen: [marknaden]
+  text: |-
+    • 15 personer inklusive två heltidskonsulter samt några deltidskonsulter (miljö)
+    • Ca 30 producentkunder per anställd => producentnära, personlig rådgivning
+    […]
+    • Numera uppdelade i tre bolag eftersom TMR AB bara får arbeta med svenskt producentansvar för förpackningsavfall (TMR Nordic och TMR Production)
+    • Omsättning ca 700 mnkr (TMR AB 500 mnkr)
+
+- id: s8
+  sida: "8"
+  sammanhang: "Bild 8. Överst citeras 5 kap. 5 §; under den står fyra rutor."
+  amnen: [likabehandling, ovriga-avgifter]
+  text: |-
+    5 § En producentansvarsorganisation ska ge producenter oavsett storlek och ursprung möjlighet att uppfylla kravet i 4 kap. 1 § utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde enligt 2 eller 3 §.
+    Enhetliga priser, ingen anslutningsavgift
+    Inga rabatter
+    Alla får ansluta sig
+    Ökning av antal kunder med drygt 25% under 2024
+  anmarkning: "Rutornas text är avläst från sidans bild; pdf-filens textlager blandar rutorna."
+
+- id: s9
+  sida: "9"
+  sammanhang: "Bild 9. Till vänster citeras 5 kap. 6 §; till höger står följande."
+  amnen: [avgiftssattning, avgift-per-kg]
+  text: |-
+    Förpackningsavgiftens kostnadskomponenter
+    1. Insamling och information (Kammarkollegiet, ansvarig PRO)
+    2. Hantering av avfall (transport, balning, transport)
+    3. Behandling av förpackningsavfall (återvinning)
+    4. Administration (rapportering, design för återvinnig, rådgivning och regelefterlevnad)
+    https://tmr.se/producentansvar/#avgifter
+  anmarkning: "Texten är avläst från sidans bild; pdf-filens textlager blandar kolumnerna. Stavningen ”återvinnig” är presentationens."
+
+- id: s16
+  sida: "16"
+  sammanhang: "Bild 16, om 5 kap. 11 §."
+  amnen: [publicering]
+  text: |-
+    11 § Information som producentansvarsorganisationen ska göra tillgänglig https://tmr.se/om-oss/
+    • 1. vilka som äger PRO
+    2. vilka producenter som har anlitat PRO,
+    3. hur den ersättning som tas ut från en producent ska beräknas, per kilogram för övriga förpackningar,
+    4. på vilka grunder PRO väljer att anlita aktörer för att hantera avfall, och
+    5. hur PRO verksamhet bidrar till att nå materialåtervinningsmålen och målet för minskad nedskräpning i 2 kap.
+
+- id: s17
+  sida: "17"
+  sammanhang: "Bild 17, om 5 kap. 12 §."
+  amnen: [avgiftssattning, provning-och-tillsyn]
+  text: |-
+    5 kap. 12 § rutiner för intern kontroll
+    Rutiner för rätt förpackningsavgift (startmöte, uppföljning)
+    IT-system sammanställer, larmar och rapporterar. Ansvarig person kontrollerar uppgifter innan godkännande.
+    Internutbildning, mejl, seminarier, manualer
+    Dialog med Naturvårdsverket
+    Externa konsulter för granskning

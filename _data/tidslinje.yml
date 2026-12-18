@@ -179,6 +179,42 @@
   sources: [nv-25-004563-delredovisning-2]
 
 
+- date: 2025-11-27
+  matter: "—"
+  spar: [tillsyn, npa]
+  typ: handling
+  sv: >-
+    Inför tillsynsbesöket ber Naturvårdsverket NPA om två fakturor till kunder, för att se hur NPA uppfyller kravet om likabehandling och hänsyn till mängd förpackningar enligt 5 kap. 5–6 §§.
+  sources: [nv-26-116473-npa-fraga-om-underlag]
+
+
+- date: 2025-12-02
+  matter: "—"
+  spar: [tillsyn, npa, per-kilo]
+  typ: handling
+  sv: >-
+    NPA skickar de två fakturorna. De tar ut avgift per kilo förpackningar och krediterar en återföring av avgifter; NPA skriver att alla producenter får samma återföring i kr/kg.
+  sources: [nv-26-116473-npa-fraga-om-underlag, nv-26-116473-faktura-npa-1, nv-26-116473-faktura-npa-2]
+
+
+- date: 2025-12-03
+  matter: "—"
+  spar: [tillsyn, npa, per-kilo]
+  typ: handling
+  sv: >-
+    Naturvårdsverket gör tillsynsbesök hos NPA. På agendan i NPA:s presentation står bland annat beräkning av förpackningsavgifter. Enligt presentationen beräknas förpackningsavgiften som kostnadsmassa delad med volym, och omkostnader nycklas ut på respektive artikel baserat på omsättning.
+  sources: [nv-26-116473-npa-presentation-2025-12-03, nv-26-116473-diariekort-nv-25-052932]
+
+
+- date: 2025-12-09
+  matter: "—"
+  spar: [tillsyn, tmr, lagsta]
+  typ: handling
+  sv: >-
+    Naturvårdsverket gör tillsynsbesök hos TMR. Till underlaget hör fyra fakturor till TMR:s kunder. En av dem, för juli–september 2025, har en rad ”Kvar till 1000 SEK (minimidebitering)” på 87,50 kronor, så att beloppet före moms blir 1 000 kronor.
+  sources: [nv-26-116473-tmr-presentation-2025-12-09, nv-26-116473-faktura-tmr-2, nv-26-116473-diariekort-nv-25-052925]
+
+
 - date: 2025-12-12
   matter: "—"
   spar: [npa, per-kilo]
@@ -195,6 +231,15 @@
   sv: >-
     En ny version av TMR:s prislista för 2026 skapas. Den anger lägre kiloavgifter från den 1 januari 2026 än versionen från augusti 2025, till exempel 12,95 i stället för 13,63 kronor per kilo för Plast A och 20,66 i stället för 24,80 för stålplåt, för privat bruk. När den publicerades framgår inte; den låg på TMR:s webbplats i februari 2026.
   sources: [tmr-prislista-2026-01, tmr-prislista-2026-01-aug2025]
+
+
+- date: 2025-12-17
+  matter: "—"
+  spar: [tillsyn, tmr]
+  typ: handling
+  sv: >-
+    TMR har skrivit att det har lagt till information på sin webbplats utifrån 5 kap. 11 § 3. Naturvårdsverket svarar att verket stämmer av internt vilken nivå som är lämplig gällande punkterna i 5 kap. 11 §.
+  sources: [nv-26-116473-tack-for-igar]
 
 
 - date: 2026-01-23
@@ -222,6 +267,15 @@
   sv: >-
     Företagarna yttrar sig över Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. Företagarna skriver att delredovisningen saknar en grundlig analys av hur de nya skyldigheterna påverkar små och medelstora företag och hur den samlade kostnadsbilden ser ut.
   sources: [kn2025-02333-remissvar-foretagarna]
+
+
+- date: 2026-02-26
+  matter: "—"
+  spar: [tillsyn, tmr]
+  typ: handling
+  sv: >-
+    TMR svarar på rapporten från tillsynsbesöket. TMR skriver att det har publicerat differentieringskriterierna så att de kan läsas utan inloggning.
+  sources: [nv-26-116473-tmr-svar-2026-02-26]
 
 
 - date: 2026-03-18
@@ -330,6 +384,15 @@
   sv: >-
     Livsmedelsföretagen yttrar sig över Naturvårdsverkets andra delredovisning om EU-förordningen om förpackningar. Livsmedelsföretagen skriver att många nya producenter är små och medelstora företag, och att sanktionsavgifterna behöver ta hänsyn till företagets storlek.
   sources: [kn2025-02333-remissvar-livsmedelsforetagen]
+
+
+- date: 2026-04-14
+  matter: "—"
+  spar: [tillsyn, npa, tmr]
+  typ: handling
+  sv: >-
+    Enligt diariekorten beslutar Naturvårdsverket den 14 april att lämna tillsynsärendet om NPA utan ytterligare åtgärd, och den 17 april att avsluta tillsynsärendet om TMR.
+  sources: [nv-26-116473-diariekort-nv-25-052932, nv-26-116473-diariekort-nv-25-052925]
 
 
 - date: 2026-05-08
@@ -636,6 +699,15 @@
   sv: >-
     Naturvårdsverket begär ytterligare komplettering från PiW och ger PiW tillfälle att yttra sig över NPA:s skrivelse.
   sources: [nv-26-022147-handling-0009, nv-26-100419-beslut]
+
+
+- date: 2026-08-28
+  matter: "—"
+  spar: [tillsyn, npa, tmr]
+  typ: handling
+  sv: >-
+    Naturvårdsverket öppnar nya tillsynsärenden om NPA och TMR. Båda avslutas den 2 november 2026. Flera av handlingarna är markerade med sekretess i diariekorten.
+  sources: [nv-26-116473-diariekort-nv-26-088219, nv-26-116473-diariekort-nv-26-088220]
 
 
 - date: 2026-08-29
