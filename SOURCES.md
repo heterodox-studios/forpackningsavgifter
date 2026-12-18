@@ -3623,3 +3623,30 @@ it can be had.
 - **Terms** E-post till Naturvårdsverket, svar i ärende NV-26-116473.
 - **Status** filed in Uppföljning av NV-26-113396
 
+## Svar om omaskade företagsnamn i utlämnande del 2 och om diariekorten för 2025
+
+- **id** `nv-26-116473-maskning-foretagsnamn`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-17
+- **SHA-256** `e12eae0bbe1f7d6af1638d60fd3f0e2a955777cb632f7c3c1f19bad54f4e8444`
+- **Terms** E-post till Naturvårdsverket, svar i ärende NV-26-116473. Citerar Naturvårdsverkets e-post samma dag kl. 15.57 i sin helhet.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Svar om omaskade VAT-nummer i det korrigerade utlämnandet
+
+- **id** `nv-26-116473-maskning-vat-nr`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-18
+- **SHA-256** `c567fc54c16b64f148a13021c0b5342887c262f57b2d62a78f3f7286e75cf98d`
+- **Terms** E-post till Naturvårdsverket, svar i ärende NV-26-116473. Citerar Naturvårdsverkets e-post samma dag kl. 08.45 i sin helhet.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Utlämnande del 2: handlingar från tillsynen av NPA och TMR
+
+- **id** `nv-26-116473-utlamnande-2`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-18
+- **SHA-256** `70aa4604827eb3a0174919699b5644c6afa4d30b7d58cb5745d140c89fc54767`
+- **Terms** Allmän handling. Ärende NV-26-116473, svar på punkterna 1–3 i begäran den 4 december 2026. Tredje utskicket av utlämnande del 2; i de två första, den 17 och 18 december, var vissa uppgifter inte maskade.
+- **Status** filed in Uppföljning av NV-26-113396
+

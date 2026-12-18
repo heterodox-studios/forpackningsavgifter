@@ -1037,6 +1037,20 @@
   redacted: false
   original_sha256: cd5fb4daae08efc37e3c38deb3361ad6fad30bfc9523d86d0f12ef9934ddb3ba
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-kom-utkast-epr/nv-26-116473-kom-utkast-epr.pdf
+- key: nv-26-116473-maskning-foretagsnamn/nv-26-116473-maskning-foretagsnamn.pdf
+  sha256: 9617ae260d84ab1a075ced57e6ba5ffdd28dd9787621f7a8021e9cf0ae7481fe
+  bytes: 77644
+  source_id: nv-26-116473-maskning-foretagsnamn
+  redacted: true
+  original_sha256: e12eae0bbe1f7d6af1638d60fd3f0e2a955777cb632f7c3c1f19bad54f4e8444
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-maskning-foretagsnamn/nv-26-116473-maskning-foretagsnamn.pdf
+- key: nv-26-116473-maskning-vat-nr/nv-26-116473-maskning-vat-nr.pdf
+  sha256: 69909e881418559c3f4bd5254eddc71f0a763904aa36cb423657f01c4a9426db
+  bytes: 71103
+  source_id: nv-26-116473-maskning-vat-nr
+  redacted: true
+  original_sha256: c567fc54c16b64f148a13021c0b5342887c262f57b2d62a78f3f7286e75cf98d
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-maskning-vat-nr/nv-26-116473-maskning-vat-nr.pdf
 - key: nv-26-116473-paminnelse/nv-26-116473-paminnelse.pdf
   sha256: 4fd98882e8962194e6ca53dc9642f1e4d4a5e3e3c5e1da1a868e71cec5a15ec8
   bytes: 67651
@@ -1051,6 +1065,13 @@
   redacted: true
   original_sha256: 36b7fe8a920cb8883e49290a72c5369d467cd59de195840d346bc6301b1b127f
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.pdf
+- key: nv-26-116473-utlamnande-2/nv-26-116473-utlamnande-2.pdf
+  sha256: ec37b078388fd38bb2f8966854cea0819eb0236478596c449fa5840946b9d7ca
+  bytes: 78201
+  source_id: nv-26-116473-utlamnande-2
+  redacted: true
+  original_sha256: 70aa4604827eb3a0174919699b5644c6afa4d30b7d58cb5745d140c89fc54767
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-utlamnande-2/nv-26-116473-utlamnande-2.pdf
 - key: nv-fordjupat-stod/nv-fordjupat-stod.pdf
   sha256: 276afb1cb3066b9d56394a61ed88ceeb8f66048b4fa1bacdfefa42143d4f38c2
   bytes: 957287
@@ -2423,6 +2444,30 @@
   source_id: nv-26-116473-kom-utkast-epr
   redacted: false
   privat: true
+- key: nv-26-116473-maskning-foretagsnamn/nv-26-116473-maskning-foretagsnamn.eml
+  sha256: 1938f9a1cc5356990f5433bf3a2536cb020826ce77387c0b27161d398c1737e5
+  bytes: 11208
+  source_id: nv-26-116473-maskning-foretagsnamn
+  redacted: false
+  privat: true
+- key: nv-26-116473-maskning-foretagsnamn/nv-26-116473-maskning-foretagsnamn.pdf
+  sha256: e12eae0bbe1f7d6af1638d60fd3f0e2a955777cb632f7c3c1f19bad54f4e8444
+  bytes: 79176
+  source_id: nv-26-116473-maskning-foretagsnamn
+  redacted: false
+  privat: true
+- key: nv-26-116473-maskning-vat-nr/nv-26-116473-maskning-vat-nr.eml
+  sha256: dca0894a8b156a0c46259a1ccf0e6714512e843fbbeec684c696c58801a70f83
+  bytes: 5714
+  source_id: nv-26-116473-maskning-vat-nr
+  redacted: false
+  privat: true
+- key: nv-26-116473-maskning-vat-nr/nv-26-116473-maskning-vat-nr.pdf
+  sha256: c567fc54c16b64f148a13021c0b5342887c262f57b2d62a78f3f7286e75cf98d
+  bytes: 72485
+  source_id: nv-26-116473-maskning-vat-nr
+  redacted: false
+  privat: true
 - key: nv-26-116473-paminnelse/nv-26-116473-paminnelse.eml
   sha256: a4ca68a96ee38af237859149416081466c41f60798a802862a7b5b7e37153b6d
   bytes: 4252
@@ -2445,6 +2490,18 @@
   sha256: 36b7fe8a920cb8883e49290a72c5369d467cd59de195840d346bc6301b1b127f
   bytes: 66559
   source_id: nv-26-116473-utlamnande-1
+  redacted: false
+  privat: true
+- key: nv-26-116473-utlamnande-2/nv-26-116473-utlamnande-2.eml
+  sha256: bc7ec0ddc8662696860567a989bec77587111db7bf3ee111586b0ef85c97d727
+  bytes: 34017530
+  source_id: nv-26-116473-utlamnande-2
+  redacted: false
+  privat: true
+- key: nv-26-116473-utlamnande-2/nv-26-116473-utlamnande-2.pdf
+  sha256: 70aa4604827eb3a0174919699b5644c6afa4d30b7d58cb5745d140c89fc54767
+  bytes: 79413
+  source_id: nv-26-116473-utlamnande-2
   redacted: false
   privat: true
 - key: nv-fordjupat-stod/nv-fordjupat-stod.pdf

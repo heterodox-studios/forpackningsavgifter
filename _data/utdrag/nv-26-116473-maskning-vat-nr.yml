@@ -1,0 +1,20 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Heterodox AB:s svar den 18 december 2026 kl. 09.53 i NV-26-116473, på det korrigerade utlämnandet samma morgon."
+  amnen: [handlaggning]
+  text: |-
+    Hej Anna,
+    OBS. Utlämnandet innehåller fortfarande uppgifter som inte är maskade.
+    Tack för det korrigerade utlämnandet och för diariekorten.
+    Igår hittade jag företagsnamnen när jag läste igenom era svar. Idag bad jag mitt AI-verktyg att arkivera dokumenten och den hittade några ytterligare omaskade uppgifter som kan identifiera producenter: längst ner på TMR-fakturorna finns “Kundens VAT-nr” som innehåller kundens organisationsnummer. AI:n är uppenbarligen noggrannare än jag.
+    Som igår vill jag uppmärksamma er på detta och be att få hela utlämnandet igen, maskat. Gmail låter mig bara radera hela mejl, inte enskilda bilagor. Då kan jag radera det jag har fått tidigare. Som sagt har jag inget intresse av enskilda kunders volymer, men det är mycket intressant att se exempel på fakturor och hur avgifterna presenteras där.
+    Jag ber om ursäkt för att jag inte hittade allt första gången, och för att det har blivit så många omgångar.
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Naturvårdsverkets e-post den 18 december 2026 kl. 08.45 med det korrigerade utlämnandet, som den citeras i svaret. Heterodox AB har inte arkiverat originalet med bilagorna: fyra fakturor visade kundens VAT-nummer, och verket skickade ut handlingarna igen samma dag kl. 15.23."
+  amnen: [handlaggning]
+  text: |-
+    Hej Edmund,
+    De handlingar som inte är maskade i bifogat material innehåller inte uppgifter som behöver maskas.
+    Tack för att du uppmärksammade att några av handlingarna innehöll företagsnamn som inte var maskade. De är nu maskade och bifogade. Även diariekorten som inte kom med är nu tillagda.

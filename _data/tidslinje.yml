@@ -1142,6 +1142,15 @@
   sources: [nv-26-116473-paminnelse]
 
 
+- date: 2026-12-17
+  matter: "Uppföljning av NV-26-113396"
+  spar: [utlamnande, tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket lämnar ut en andra del i NV-26-116473: fakturaunderlag, kompletterande frågor och svar och organisationernas redovisning av åtgärder från tillsynen av NPA och TMR 2025, och diariekorten för tillsynen 2026. Verket skriver att Returpack inte har tillsynats, och att begäran om behovsutredningen och om uppföljningen av tillsynsplanen är under utredning. Heterodox AB svarar samma dag att en av bilagorna visar företagsnamn som inte är maskade, och att diariekorten för tillsynen 2025 inte kom med.
+  sources: [nv-26-116473-maskning-foretagsnamn]
+
+
 - date: 2026-12-18
   matter: "KN2025/02333"
   spar: [lagstiftning, per-kilo]
@@ -1149,3 +1158,12 @@
   sv: >-
     Heterodox AB kompletterar skrivelsen av den 24 november 2026 i ärende KN2025/02333 med en e-post till Regeringskansliets registrator. Den hänvisar till underlaget på den här webbplatsen och anger att en producent med 15 kilo papper om året betalar 3 000 kronor hos NPA eller 4 000 kronor hos TMR, varav omkring 100 kronor för förpackningarna.
   sources: [kn-komplettering-2026-12-18]
+
+
+- date: 2026-12-18
+  matter: "Uppföljning av NV-26-113396"
+  spar: [utlamnande, tillsyn]
+  typ: handling
+  sv: >-
+    Naturvårdsverket skickar ut utlämnande del 2 igen, med företagsnamnen maskade och diariekorten för tillsynen 2025 tillagda. Heterodox AB svarar att kundens VAT-nummer står omaskade på TMR:s fakturor, och verket skickar samma eftermiddag ut handlingarna en tredje gång, med VAT-numren maskade.
+  sources: [nv-26-116473-maskning-vat-nr, nv-26-116473-utlamnande-2]
