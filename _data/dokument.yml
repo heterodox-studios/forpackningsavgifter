@@ -1058,6 +1058,13 @@
   redacted: true
   original_sha256: 9c3275d21c7a611886fad3ac2fa2aa95907bca9c5bb6d3d92e9099b9cdd10852
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-paminnelse/nv-26-116473-paminnelse.pdf
+- key: nv-26-116473-svar-maskning/nv-26-116473-svar-maskning.pdf
+  sha256: cb3c68b21f0569363fc73ac4d168d176ab095cbf366493567fe9084577d1670c
+  bytes: 132146
+  source_id: nv-26-116473-svar-maskning
+  redacted: true
+  original_sha256: ff2e572f2cbab0f39e876f2a794161fe1e96d239bb067a1085b296a244cf02fa
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-svar-maskning/nv-26-116473-svar-maskning.pdf
 - key: nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.pdf
   sha256: 238d64b830ed9a724be8fbe6cd17f6919ab0d2ec913dbba8e0939f6555dad727
   bytes: 65453
@@ -2478,6 +2485,18 @@
   sha256: 9c3275d21c7a611886fad3ac2fa2aa95907bca9c5bb6d3d92e9099b9cdd10852
   bytes: 68857
   source_id: nv-26-116473-paminnelse
+  redacted: false
+  privat: true
+- key: nv-26-116473-svar-maskning/nv-26-116473-svar-maskning.eml
+  sha256: 8074c6da39da9d32c83e549eace9cf7a7e9556d4efd822a12ab3ec1c908a81f5
+  bytes: 32734
+  source_id: nv-26-116473-svar-maskning
+  redacted: false
+  privat: true
+- key: nv-26-116473-svar-maskning/nv-26-116473-svar-maskning.pdf
+  sha256: ff2e572f2cbab0f39e876f2a794161fe1e96d239bb067a1085b296a244cf02fa
+  bytes: 134092
+  source_id: nv-26-116473-svar-maskning
   redacted: false
   privat: true
 - key: nv-26-116473-utlamnande-1/nv-26-116473-utlamnande-1.eml

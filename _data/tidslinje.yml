@@ -1165,5 +1165,5 @@
   spar: [utlamnande, tillsyn]
   typ: handling
   sv: >-
-    Naturvårdsverket skickar ut utlämnande del 2 igen, med företagsnamnen maskade och diariekorten för tillsynen 2025 tillagda. Heterodox AB svarar att kundens VAT-nummer står omaskade på TMR:s fakturor, och verket skickar samma eftermiddag ut handlingarna en tredje gång, med VAT-numren maskade.
-  sources: [nv-26-116473-maskning-vat-nr, nv-26-116473-utlamnande-2]
+    Naturvårdsverket skickar ut utlämnande del 2 igen, med företagsnamnen maskade och diariekorten för tillsynen 2025 tillagda. Heterodox AB svarar att kundens VAT-nummer står omaskade på TMR:s fakturor. Handläggaren svarar att det är verkets uppgift att maska rätt uppgifter, och verket skickar samma eftermiddag ut handlingarna en tredje gång, med VAT-numren maskade.
+  sources: [nv-26-116473-maskning-vat-nr, nv-26-116473-svar-maskning, nv-26-116473-utlamnande-2]

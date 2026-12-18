@@ -3641,6 +3641,15 @@ it can be had.
 - **Terms** E-post till Naturvårdsverket, svar i ärende NV-26-116473. Citerar Naturvårdsverkets e-post samma dag kl. 08.45 i sin helhet.
 - **Status** filed in Uppföljning av NV-26-113396
 
+## Svar om maskningen av fakturorna i utlämnande del 2
+
+- **id** `nv-26-116473-svar-maskning`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-18
+- **SHA-256** `ff2e572f2cbab0f39e876f2a794161fe1e96d239bb067a1085b296a244cf02fa`
+- **Terms** Allmän handling. Ärende NV-26-116473, e-post från handläggaren. Citerar Heterodox AB:s e-post kl. 09.53 och Naturvårdsverkets e-post kl. 08.45.
+- **Status** filed in Uppföljning av NV-26-113396
+
 ## Utlämnande del 2: handlingar från tillsynen av NPA och TMR
 
 - **id** `nv-26-116473-utlamnande-2`

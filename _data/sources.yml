@@ -6089,6 +6089,23 @@
   matter: "Uppföljning av NV-26-113396"
   filed_on: 2026-12-18
 
+- id: nv-26-116473-svar-maskning
+  title: "Svar om maskningen av fakturorna i utlämnande del 2"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-18
+  tid: "10.23"
+  sha256: "ff2e572f2cbab0f39e876f2a794161fe1e96d239bb067a1085b296a244cf02fa"
+  terms: "Allmän handling. Ärende NV-26-116473, e-post från handläggaren. Citerar Heterodox AB:s e-post kl. 09.53 och Naturvårdsverkets e-post kl. 08.45."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-18
+
 - id: nv-26-116473-utlamnande-2
   title: "Utlämnande del 2: handlingar från tillsynen av NPA och TMR"
   publisher: "Naturvårdsverket"
