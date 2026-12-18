@@ -85,6 +85,13 @@
   redacted: false
   original_sha256: 3795deb841f791ff37b082785c2f72417ec5e7002e05efb895e26eff055d218c
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/kn-forarbeten-svar-rapport/kn-forarbeten-svar-rapport.pdf
+- key: kn-komplettering-2026-12-18/kn-komplettering-2026-12-18.pdf
+  sha256: 228900a6b59539ab2ae6bd42d139ba613446229ea4ae68c882d35e0a8bb830ea
+  bytes: 66034
+  source_id: kn-komplettering-2026-12-18
+  redacted: true
+  original_sha256: 9ace28cf70f7fce0929be9c74f6e2267632b6945fefd6c62e622cdcbf104a524
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/kn-komplettering-2026-12-18/kn-komplettering-2026-12-18.pdf
 - key: kn-skrivelse-2026-11-24/kn-skrivelse-2026-11-24.pdf
   sha256: 8b1c66f4dfd8964e2093b385eb68994df5115a8431db85820c0484d04f4d3188
   bytes: 240002
@@ -1168,6 +1175,18 @@
   source_id: kn-forarbeten-svar-rapport
   redacted: false
   privat: true
+- key: kn-komplettering-2026-12-18/kn-komplettering-2026-12-18.eml
+  sha256: 76a76dfdc9a6e446f1cd4ab3641ebb5015f3f1025829e6d1f995e315d9bc64a5
+  bytes: 3127
+  source_id: kn-komplettering-2026-12-18
+  redacted: false
+  privat: true
+- key: kn-komplettering-2026-12-18/kn-komplettering-2026-12-18.pdf
+  sha256: 9ace28cf70f7fce0929be9c74f6e2267632b6945fefd6c62e622cdcbf104a524
+  bytes: 67088
+  source_id: kn-komplettering-2026-12-18
+  redacted: false
+  privat: true
 - key: kn-skrivelse-2026-11-24/kn-skrivelse-2026-11-24.pdf
   sha256: b65e2e97c424561a4749785f6621368aebbb064ba693fb7bdfba9a908add6ccd
   bytes: 246268
@@ -1634,6 +1653,12 @@
   sha256: 948968c9ab6d1629ab24ac7bc69e9612744cb08e76f7f1b237739cdb978f46b3
   bytes: 452382
   source_id: npa-forpackningsavgifter-20260608-01
+  redacted: false
+  privat: true
+- key: npa-forpackningsavgifter-20261130-01/npa-forpackningsavgifter-20261130-01.pdf
+  sha256: 2d62b54872b418a55a6baabab8bc8b630f62ac85e349f16d9f1788a2fca07132
+  bytes: 223116
+  source_id: npa-forpackningsavgifter-20261130-01
   redacted: false
   privat: true
 - key: npa-instruktioner-2-3/npa-instruktioner-2-3.pdf

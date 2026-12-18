@@ -848,6 +848,23 @@
   matter: "KN2025/02333"
   filed_on: 2026-11-24
 
+- id: kn-komplettering-2026-12-18
+  title: "Komplettering till skrivelse i ärende KN2025/02333"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Regeringskansliet, Klimat- och näringslivsdepartementets registratur"
+  date: 2026-12-18
+  tid: "15.03"
+  sha256: "9ace28cf70f7fce0929be9c74f6e2267632b6945fefd6c62e622cdcbf104a524"
+  terms: "E-post till Regeringskansliet."
+  public: false
+  filed: true
+  matter: "KN2025/02333"
+  filed_on: 2026-12-18
+
 - id: nv-25-004563-delredovisning-2
   title: "Förslag till komplettering av EU-förordningen om förpackningar i svensk rätt (delredovisning av ett regeringsuppdrag)"
   publisher: "Naturvårdsverket"

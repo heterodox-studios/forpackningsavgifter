@@ -565,6 +565,15 @@ it can be had.
 - **Terms** E-post till Regeringskansliet.
 - **Status** filed in KN2025/02333
 
+## Komplettering till skrivelse i ärende KN2025/02333
+
+- **id** `kn-komplettering-2026-12-18`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-18
+- **SHA-256** `9ace28cf70f7fce0929be9c74f6e2267632b6945fefd6c62e622cdcbf104a524`
+- **Terms** E-post till Regeringskansliet.
+- **Status** filed in KN2025/02333
+
 ## Förslag till komplettering av EU-förordningen om förpackningar i svensk rätt (delredovisning av ett regeringsuppdrag)
 
 - **id** `nv-25-004563-delredovisning-2`
