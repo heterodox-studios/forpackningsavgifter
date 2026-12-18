@@ -20,6 +20,13 @@ Målet är att förpackningsavgiften tas ut per kilo, utan fasta avgifter och l�
 
 Förordningen (2022:1274) ska ersättas av regler som kompletterar EU:s förpackningsförordning, och Naturvårdsverkets utkast tar bort den enda svenska regeln som nämner producenternas storlek, se [Förordningen ska ersättas](/analys/dyrt-att-vara-liten/framat/#forordningen-ska-ersattas). Ta upp frågan i era remissvar och i era kontakter med Regeringskansliet. Det vi föreslår står i [Vad förordningen bör säga](/analys/dyrt-att-vara-liten/framat/#vad-forordningen-bor-saga): att avgiften bara får tas ut per kilo eller per förpackning. [Hör gärna av er](/kontakt/) om ni vill ha underlaget i en annan form.
 
+## Namninsamlingar {#namninsamlingar}
+
+Två namninsamlingar vänder sig till EU:s beslutsfattare om producentansvaret för små företag. Båda tar upp att reglerna slår hårdast mot de minsta, men de föreslår andra lösningar än en avgift enbart per kilo.
+
+- **[EU EPR and Packaging Requirements: Make Compliance Work for Small Creators Too](https://etsy.quorum.us/campaign/168062/)** är Etsys kampanj för säljare i EU. Den vill ha samma uppgifter och mallar för registrering i alla medlemsländer, en förenklad deklaration för säljare med små volymer, på sikt en gemensam digital ingång, och att säljare som är etablerade i EU slipper utse ett behörigt ombud i andra länder.
+- **[Stop destroying EU micro-businesses: Immediate moratorium on cross-border EPR fees](https://www.change.org/p/stop-destroying-eu-micro-businesses-immediate-moratorium-on-cross-border-epr-fees)** på change.org är startad av EuMEA (Micro Enterprises Alliance). Den vill ha ett omedelbart uppehåll i böter, registreringskrav och krav på behörigt ombud för mikroföretag som säljer till andra medlemsländer, ett tröskelvärde under vilket små säljare och mikroföretag slipper de gränsöverskridande kraven, och en gemensam portal för registrering i hela EU.
+
 ## Om du är journalist eller forskare {#journalist}
 
 Allt på webbplatsen bygger på källor som går att kontrollera. [Referensdelen](/referens/) återger dem ordagrant, med sidhänvisning och länk till originalet. Använd gärna siffrorna och diagrammen, med en hänvisning till sidan. Har du frågor, eller hittar du ett fel, se [Kontakt](/kontakt/). Fel rättas, och rättelsen syns.
