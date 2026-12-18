@@ -1,0 +1,57 @@
+# Extracts from NPA, Förpackningsavgifter, version 20261130-01 (2 s.).
+# Tables are reproduced row by row; cells the PDF's text layer splits over
+# two lines are joined.
+
+- id: s1
+  sida: "1"
+  sammanhang: "Sidhuvudet på s. 1, ovanför avgiftstabellerna."
+  amnen: [publicering, avgiftsandringar]
+  text: |-
+    Förpackningsavgifter
+    Beslutade i NPA 2026-11-30
+    Publicerade på npa.se 2026-12-01
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Tabellen för privat bruk på s. 1. Avgift SEK/kg, med tre kolumner för gällande datum."
+  amnen: [avgift-per-kg, differentiering, avgiftsandringar]
+  text: |-
+    Privat bruk
+    Avgift SEK / kg
+  tabell:
+    - ["Art nr", "Artikel", "Materialåtervinning", "2026-01-01", "2026-04-01", "2027-01-01"]
+    - ["3110", "Pappersförpackningar", "Förenlig med materialåtervinning", "6,67", "6,67", "6,67"]
+    - ["3150", "Pappersförpackningar", "Begränsat alt. ej förenlig med materialåtervinning", "9,65", "9,65", "9,65"]
+    - ["4110", "Plastförpackningar", "Förenlig med materialåtervinning", "13,40", "13,40", "13,40"]
+    - ["4130", "Plastförpackningar", "Begränsat förenlig med materialåtervinning", "18,02", "18,02", "18,02"]
+    - ["4150", "Plastförpackningar", "Ej förenlig med materialåtervinning", "19,56", "19,56", "19,56"]
+    - ["5110", "Aluminiumförpackningar", "Förenlig med materialåtervinning", "12,59", "12,59", "12,59"]
+    - ["5120", "Stålförpackningar", "Förenlig med materialåtervinning", "21,49", "21,49", "21,49"]
+    - ["6110", "Glasförpackningar", "Förenlig med materialåtervinning", "2,80", "2,80", "2,80"]
+    - ["7110", "Träförpackningar – engångs", "", "13,70", "15,70", "15,70"]
+    - ["8110", "Textilförpackningar", "", "13,70", "15,70", "15,70"]
+    - ["8120", "Keramikförpackningar", "", "13,70", "15,70", "15,70"]
+    - ["8130", "Förpackningar av övriga material", "", "13,70", "15,70", "15,70"]
+
+- id: s2
+  sida: "2"
+  sammanhang: "Tabellen för annat än privat bruk på s. 2. Avgift SEK/kg, med två kolumner för gällande datum."
+  amnen: [avgift-per-kg, differentiering]
+  text: |-
+    Annat än för privat bruk
+    Avgift SEK / kg
+  tabell:
+    - ["Art nr", "Artikel", "Materialåtervinning", "2026-01-01", "2027-01-01"]
+    - ["3210", "Pappersförpackningar", "Förenlig med materialåtervinning", "0,01", "0,01"]
+    - ["3250", "Pappersförpackningar", "Begränsat alt. ej förenlig med materialåtervinning", "0,05", "0,05"]
+    - ["4210", "Plastförpackningar", "Förenlig med materialåtervinning", "0,10", "0,10"]
+    - ["4215", "Plastförpackningar – i system för återanvändning", "", "0,05", "0,05"]
+    - ["4250", "Plastförpackningar", "Begränsat alt. ej förenlig med materialåtervinning", "10,55", "10,55"]
+    - ["5210", "Aluminiumförpackningar", "Förenlig med materialåtervinning", "0,01", "0,01"]
+    - ["5220", "Stålförpackningar", "Förenlig med materialåtervinning", "0,01", "0,01"]
+    - ["6210", "Glasförpackningar", "Förenlig med materialåtervinning", "6,70", "6,70"]
+    - ["7210", "Träförpackningar – engångs", "", "2,50", "2,50"]
+    - ["7215", "Träförpackningar – i system för återanvändning", "", "0,05", "0,05"]
+    - ["8210", "Textilförpackningar", "", "0,23", "0,23"]
+    - ["8220", "Keramikförpackningar", "", "0,23", "0,23"]
+    - ["8230", "Förpackningar av övriga material", "", "0,23", "0,23"]

@@ -345,6 +345,18 @@ it can be had.
 - **Terms** Utskottsbetänkande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729)
 - **Status** public
 
+## Förpackningsavgifter, version 20261130-01
+
+- **id** `npa-forpackningsavgifter-20261130-01`
+- **Publisher** NPA
+- **Date** 2026-11-30
+- **URL** <https://admin.npa.se/wp-content/uploads/2026/12/Forpackningsavgifter-2026-och-2027-version-20261130-01-SWE.pdf>
+- **Retrieved** 2026-12-18
+- **SHA-256** `2d62b54872b418a55a6baabab8bc8b630f62ac85e349f16d9f1788a2fca07132`
+- **Archived** <https://web.archive.org/web/20261218102032/https://admin.npa.se/wp-content/uploads/2026/12/Forpackningsavgifter-2026-och-2027-version-20261130-01-SWE.pdf>
+- **Terms** © NPA. Citeras och arkiveras, sprids inte vidare.
+- **Status** public
+
 ## Förpackningsavgifter, version 20260608-01
 
 - **id** `npa-forpackningsavgifter-20260608-01`

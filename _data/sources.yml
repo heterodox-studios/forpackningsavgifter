@@ -500,6 +500,20 @@
   public: true
   filed: false
 
+- id: npa-forpackningsavgifter-20261130-01
+  title: "Förpackningsavgifter, version 20261130-01"
+  publisher: "NPA"
+  upphov: foretag
+  kind: prislista
+  omfattning: urval
+  date: 2026-11-30
+  url: "https://admin.npa.se/wp-content/uploads/2026/12/Forpackningsavgifter-2026-och-2027-version-20261130-01-SWE.pdf"
+  retrieved: 2026-12-18
+  sha256: "2d62b54872b418a55a6baabab8bc8b630f62ac85e349f16d9f1788a2fca07132"
+  wayback: "https://web.archive.org/web/20261218102032/https://admin.npa.se/wp-content/uploads/2026/12/Forpackningsavgifter-2026-och-2027-version-20261130-01-SWE.pdf"
+  terms: "© NPA. Citeras och arkiveras, sprids inte vidare."
+  public: true
+
 - id: npa-forpackningsavgifter-20260608-01
   title: "Förpackningsavgifter, version 20260608-01"
   publisher: "NPA"
