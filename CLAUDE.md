@@ -52,7 +52,10 @@ one. Anything else stays out, and when in doubt it stays out.
    Parliament, NPA, TMR and Heterodox AB — whose people write in a professional
    role in the matters on the site. Personnummer and private postal addresses
    are always removed. Originals containing personal data never enter the
-   public store.
+   public store. Every new copy in the public store is checked with the
+   leak check (`PRO-complaint/.claude/skills/intake/leakcheck.py --show`)
+   after `redact.py` and before the sync; a hit stops the sync until it is
+   read in context and approved in `leakcheck-approved.tsv`, with a reason.
 8. **Third-party copies.** No documents in git; the hook refuses them.
    Company-authored documents are excerpted and linked, never hosted, and a
    copy of each is kept in the private archive. Authority-authored documents
