@@ -9,7 +9,10 @@
 #
 # A store folder is laid out exactly as its bucket: <source-id>/<filename>,
 # with an optional sidecar <filename>.meta.yml (source_id, redacted,
-# original_sha256). README.txt, dotfiles and sidecars are not documents.
+# original_sha256). README.txt, dotfiles and sidecars are not documents. A
+# sidecar is any file named after another file in its folder plus a suffix:
+# <filename>.meta.yml, and <filename>.txt, the plain text of a document kept
+# beside it in the private archive so that the archive can be searched.
 #
 # Public-store entries get a url under the site's store_url. Private-archive
 # entries get `privat: true` and never a url: the site can say a copy is
@@ -62,9 +65,11 @@ stores.each do |folder, privat|
       warn "skipped #{File.basename(folder)}/#{sid}/: no source '#{sid}' in _data/sources.yml"
       next
     end
-    Dir.children(dir).sort.each do |name|
+    names = Dir.children(dir).sort
+    names.each do |name|
       path = File.join(dir, name)
       next if name.start_with?(".") || name.end_with?(".meta.yml") || !File.file?(path)
+      next if names.any? { |other| other != name && name.start_with?("#{other}.") }
 
       meta = File.exist?("#{path}.meta.yml") ? (YAML.safe_load_file("#{path}.meta.yml") || {}) : {}
       if meta["source_id"] && meta["source_id"] != sid

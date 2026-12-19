@@ -71,6 +71,13 @@ no claims about intent. Context lines for extracts say where a passage sits,
 never what it means. Passages that cut against any position are extracted as
 readily as those that support it.
 
+## Writing the reference section
+
+Summaries, context lines and other text under `/referens/` are written from
+the sources and their extracts alone. The analysis in the private working
+repository is not read while writing them, so that its positions cannot seep
+into text that has to be neutral.
+
 ## Dates
 
 The reasoning behind rule 5, so it is not relitigated: a publication date

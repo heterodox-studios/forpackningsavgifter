@@ -44,6 +44,7 @@ class StoreTest < Minitest::Test
         File.write(File.join(pub, "README.txt"), "not a document")
         FileUtils.mkdir_p(File.join(priv, SID))
         File.write(File.join(priv, SID, "original.txt"), "abc")
+        File.write(File.join(priv, SID, "original.txt.txt"), "the text, a sidecar")
         FileUtils.mkdir_p(File.join(priv, "okand-kalla"))
         File.write(File.join(priv, "okand-kalla", "x.txt"), "x")
 
