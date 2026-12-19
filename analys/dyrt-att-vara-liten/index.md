@@ -45,9 +45,10 @@ Ersättningen ska beräknas med hänsyn till hur mycket förpackningar producent
 <summary>De starkaste invändningarna, och var de besvaras</summary>
 
 - **”Alla betalar samma belopp, så det är ingen diskriminering.”** Lagen mäter per kilo, inte per kund. [Vad det kostar att vara liten](/analys/dyrt-att-vara-liten/kostnad/#invandning)
+- **”3 000 kronor är inte mycket pengar.”** Staten tog bort sin egen avgift på 500 kronor för producenter under ett ton, eftersom den blev cirka 10 kronor per vara. [Vad det kostar att vara liten](/analys/dyrt-att-vara-liten/kostnad/#invandning)
 - **”Vissa kostnader uppstår per producent och per år.”** Lagen lägger dem i avgiften per kilo. [Vad avgiften ska följa](/analys/dyrt-att-vara-liten/enheten/#invandning)
 - **”Siffrorna är uppskattningar.”** Uppskattningen är redovisad steg för steg, och även taket ger en höjning under en procent. Bara PRO:erna har underlaget för exakta tal. [Lösningen är enkel och kostar ingenting totalt](/analys/dyrt-att-vara-liten/losningen/#invandning)
-- **”Förordningen säger bara att mängden ska beaktas, och årsavgiften är något annat än förpackningsavgiften.”** 6 § gäller hela ersättningen, och storleken är inte en av de omständigheter som får spela roll. [Vad lagen säger](/analys/dyrt-att-vara-liten/lagen/#invandning)
+- **”Förordningen säger bara att mängden ska beaktas, och årsavgiften är något annat än förpackningsavgiften.”** Under golvet tas ingen hänsyn alls till mängden, och golvet tas ut som förpackningsavgift. Årsavgiften ryms i den ersättning 6 § gäller, och samma kostnader kan tas ut i kilopriset. [Vad lagen säger](/analys/dyrt-att-vara-liten/lagen/#invandning)
 - **”Administrativa kostnader kan motivera olika behandling.”** Bara när skillnaden är nödvändig och visad, och PRO:erna bär redan samma kostnader i kilopriset. [Diskriminerar villkoren?](/analys/dyrt-att-vara-liten/diskriminering/#invandning)
 - **”Lagstiftaren kände till fasta avgifter och lät dem vara.”** Inget i förarbetena visar att någon övervägde dem. [Vad lagstiftaren avsåg](/analys/dyrt-att-vara-liten/lagstiftaren/#invandning)
 - **”Reservregeln är en nödlösning för staten, inte en modell för en PRO.”** Den är det enda ställe där förordningen säger hur producenterna själva debiteras, och den har ingen fast del per producent. [Livet utan PRO](/analys/dyrt-att-vara-liten/livet-utan-pro/#invandning)

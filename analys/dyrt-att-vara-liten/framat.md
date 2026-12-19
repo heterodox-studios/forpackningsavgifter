@@ -37,7 +37,7 @@ Till NPA och TMR, om ni behåller de fasta delarna:
 
 - **Redovisa vad de kostar och ger.** Hur mycket årsavgiften och utfyllnaden gav 2025, och hur många producenter som betalade utfyllnad. Totaler räcker, inga uppgifter om enskilda producenter.
 - **Redovisa vad de ska täcka.** Vilka kostnader årsavgiften och golvet betalar, och hur beloppen är räknade. Naturvårdsverket har skrivit att handlingarna inte förklarar hur NPA:s årsavgift är konstruerad, se [Vad Naturvårdsverket har gjort hittills](#hittills).
-- **Redovisa hur de uppfyller kraven** i [5 kap. 5 §](/referens/forordning-2022-1274/#5-kap-5) och [art. 46.5](/referens/ppwr-2025-40/#artikel-46-5): varför en producent med 15 kilo papper ska betala 30–40 gånger så mycket per kilo som en stor ([Vad det kostar att vara liten](/analys/dyrt-att-vara-liten/kostnad/)).
+- **Redovisa hur de uppfyller kraven** i [5 kap. 5 §](/referens/forordning-2022-1274/#5-kap-5) och [art. 46.5](/referens/ppwr-2025-40/#artikel-46-5): varför en producent med 15 kilo papper ska betala 30–42 gånger så mycket per kilo som en stor ([Vad det kostar att vara liten](/analys/dyrt-att-vara-liten/kostnad/)).
 - **Ta under tiden de minsta stegen.** NPA: låt licensen för Gröna Punkten vara något producenten väljer till, inte något den måste be om att slippa, och skriv valet i prislistan. NPA: dela årsavgiften och den lägsta debiteringen efter hur stor del av året avtalet gäller. TMR: ta inte ut den lägsta debiteringen för kvartal utan förpackningar, och dela den efter hur stor del av kvartalet avtalet gäller.
 
 Till Naturvårdsverket, om verket inte prövar avgifterna:
@@ -65,12 +65,14 @@ Det har alltså sagts två gånger från verket att en fast avgift är tillåten
 
 Beslutet i november säger hur verket ser på sin roll: utöver att mängden ska beaktas ställer det inga närmare krav på hur avgiften beräknas. Enligt svaret i december har verket inte heller några rättsliga analyser av bestämmelserna, och inga beräkningar av vad avgifterna betyder för små producenter utöver dem vi själva har lämnat in. En motiverad bedömning av om en fast avgift uppfyller [5 kap. 5 §](/referens/forordning-2022-1274/#5-kap-5) eller [art. 46.5](/referens/ppwr-2025-40/#artikel-46-5) syns alltså inte i något av det verket har lämnat ut eller beskrivit.
 
+Att ingripa mot golven är inte heller att ställa nya krav. Verket har redan ställt ett: PRO:n _”ska ta ut en högre ersättning från en producent”_ för vissa förpackningar som är svåra att materialåtervinna {% include ref.html id="nfs-2022-11" u="paragraf-7" t="NFS 2022:11 7 §" %}{% include ref.html id="nfs-2022-11" u="paragraf-8" t="8 §" %}. För en producent under golvet får den föreskriften ingen verkan, eftersom räkningen är golvet hur förpackningen än ser ut. Och 2022 bedömde verket att små producenter inte behövde någon särskild hänsyn, just för att 6 § kräver att avgiften tar hänsyn till mängden. Under golvet gör den inte det ([Vad lagen säger](/analys/dyrt-att-vara-liten/lagen/#invandning)). Att se till att verkets egna föreskrifter och den förutsättning verket själv byggde på gäller också för de minsta är tillsyn, inte nya krav.
+
 ## Naturvårdsverket kan agera nu {#naturvardsverket-kan-agera-nu}
 
 - **Verket är tillsynsmyndighet** för PRO:erna, enligt förordningen (2022:1274) och EU:s förpackningsförordning {% include ref.html id="miljotillsynsforordningen-2011-13" u="2-kap-24-a" t="miljötillsynsförordningen 2 kap. 24 a §" %}.
 - **Verket kan förelägga.** En tillsynsmyndighet får i det enskilda fallet besluta om de förelägganden och förbud som behövs, enligt 26 kap. 9 § miljöbalken {% include ref.html id="miljobalken-1998-808" u="26-kap-9" t="miljöbalken 26 kap. 9 §" %}.
 - **Verket kan ompröva villkoren i ett godkännande** självmant, om det behövs för att PRO:n ska uppfylla kraven {% include ref.html id="forordning-2022-1274" u="5-kap-26" t="5 kap. 26 §" %}. Att återkalla godkännandet är sista utvägen.
-- **Ett föreläggande är proportionerligt här.** Ändringen är intäktsneutral, gäller en prislista och kostar PRO:n ingenting.
+- **Ett föreläggande är proportionerligt här.** Ändringen är intäktsneutral och gäller en prislista. Det PRO:n behöver göra är att ändra kilopriserna och sluta fakturera de fasta delarna. Den får in lika mycket som i dag.
 
 ## Förordningen ska ersättas {#forordningen-ska-ersattas}
 
