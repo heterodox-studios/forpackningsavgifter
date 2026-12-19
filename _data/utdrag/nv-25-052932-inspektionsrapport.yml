@@ -9,3 +9,33 @@
     - beräkning av förpackningsavgifter,
     - behandling av förpackningsavfall,
     - information som producentansvarsorganisationer ska göra tillgänglig.
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Rapporten, under rubriken ”Resultat”."
+  amnen: [provning-och-tillsyn, publicering]
+  text: |-
+    Vid granskningen noterades följande brist
+    1. Det saknades tillgänglig information på NPA:s webbplats gällande på vilka grunder producentansvarsorganisationen väljer att anlita aktörer för att hantera avfall.
+
+- id: s2
+  sida: "2–3"
+  sammanhang: "Rapporten, under rubriken ”Tillsynsmetodik”: vad granskningen byggde på."
+  amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg]
+  text: |-
+    Vid tillsynsbesöket gjordes en muntlig granskning av NPA:s efterlevnad av utvalda bestämmelser i förordningen om producentansvar och miljöbalkens krav om egenkontroll. Vid besöket presenterade NPA vilka rutiner de hade för att säkerställa att de följer de bestämmelser i förordningen som granskades.
+    Naturvårdsverket har också haft följande stöd för granskningen:
+    - kontroll av NPA:s information på webbplatsen www.npa.se
+    - granskning av två fakturaunderlag från NPA:s kunder
+    - granskning av underlaget NPA presenterade vid besöket
+    - granskning av svar på kompletterande frågor som skickats till NPA efter besöket.
+    Det kan finnas avvikelser från gällande lagstiftning som Naturvårdsverket inte noterade vid tillsynsbesöket. Det är alltid verksamhetsutövaren som ansvarar för att lagstiftningen följs och att brister i verksamheten åtgärdas.
+
+- id: s4
+  sida: "4"
+  sammanhang: "Bilaga 1, ”Kontrollerade punkter”: de bestämmelser om avgifterna som granskades."
+  amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg]
+  text: |-
+    Följande paragrafer i förordning (2022:1274) om producentansvar för förpackningar granskades vid tillsynsbesöket:
+    5 kap 5 § En producentansvarsorganisation ska ge producenter oavsett storlek och ursprung möjlighet att uppfylla kravet i 4 kap. 1 § utan villkor som diskriminerar någon producent, om producentens förpackningar omfattas av producentansvarsorganisationens ansvarsområde enligt 2 eller 3 §.
+    5 kap. 6 § Vid beräkningen av den ersättning som en producentansvarsorganisation tar ut från en producent (förpackningsavgiften) ska producentansvarsorganisationen ta hänsyn till den mängd förpackningar som producenten tillhandahåller på den svenska marknaden.

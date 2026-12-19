@@ -20,6 +20,19 @@
     1. Det saknades tillgänglig information på TMR:s webbplats gällande hur den ersättning som tas ut från en producent ska beräknas, angett i kronor per såld förpackning som ingår i ett retursystem och per kilogram för övriga förpackningar.
     Enligt 5 kap. 11 § punkt 3 i förordning (2022:1274) om producentansvar för förpackningar ska producentansvarsorganisationen göra ovanstående information tillgänglig. I dagsläget finns denna information tillgänglig för befintliga kunder, som kan ta del av bedömningsgrunderna när de loggar in på TMR:s kundsida. Naturvårdsverket anser att information om vad som ingår i respektive förpackningskategori ska offentliggöras för att skapa transparens på marknaden.
 
+- id: s3
+  sida: "3"
+  sammanhang: "Rapporten, under rubriken ”Tillsynsmetodik”: vad granskningen byggde på."
+  amnen: [provning-och-tillsyn, likabehandling, avgift-per-kg]
+  text: |-
+    Vid tillsynsbesöket gjordes dels en muntlig granskning av TMR:s efterlevnad av utvalda bestämmelser i förordningen om producentansvar och miljöbalkens krav om egenkontroll. Vid besöket presenterade TMR vilka rutiner de hade för att säkerställa att de följer de bestämmelser i förordningen som granskades.
+    Naturvårdsverket har haft följande stöd för granskningen:
+    - muntliga frågor vid tillsynsbesöket
+    - kontroll av TMR:s information på webbplatsen tmr.se
+    - granskning av fyra fakturaunderlag från TMR:s kunder
+    - granskning av underlaget TMR presenterade vid besöket
+    Det kan finnas avvikelser från gällande lagstiftning som Naturvårdsverket inte noterade vid tillsynsbesöket. Det är alltid verksamhetsutövaren som ansvarar för att lagstiftningen följs och att brister i verksamheten åtgärdas.
+
 - id: s4-5
   sida: "4–5"
   sammanhang: "Bilaga 1, ”Kontrollerade punkter”: de bestämmelser om avgifterna som granskades."
