@@ -1,22 +1,24 @@
 ---
-title: "Hur avgifterna godkändes"
+title: "Hur avgifterna godkändes och granskades"
 permalink: /analys/dyrt-att-vara-liten/godkannandet/
 kind: analys
 serie: dyrt-att-vara-liten
 ordning: 8
-description: "Hur Naturvårdsverket godkände NPA och TMR 2023: vad ansökningarna sa om avgifterna, vad besluten säger och vad som inte prövades."
+description: "Hur Naturvårdsverket godkände NPA och TMR 2023 och granskade avgifterna i tillsynen 2025: vad ansökningarna och PRO:erna sa, vad verket hade framför sig och vad som inte prövades."
 ---
 
 NPA:s ansökan 2023 lovade kilopriser, men en bilaga till samma ansökan satte en årsavgift på 2 500 kronor och en lägsta debitering på 500 kronor. Det är 3 000 kronor om året för den som säljer en enda förpackad vara. Naturvårdsverket godkände båda PRO:erna den 24 oktober 2023, och besluten visar inte att någon räknade på vad det blir per kilo.
 
 TMR:s lägsta debitering på 1 000 kronor per kvartal verkar inte finnas i TMR:s ansökan alls. Ansökan beskriver en avgift enbart per kilo {% include ref.html id="nv-02952-23-ansokan" u="s6b" t="TMR, ansökan s. 6" %}, och golvet syns inte i något av det som har lämnats ut. TMR:s avgiftsunderlag är dock sekretessbelagt (se [nedan](#invandning)).
 
+När verket i december 2025 granskade avgifterna i en tillsyn hos båda PRO:erna, byggde granskningen på fakturor till kunder och på PRO:ernas egna presentationer. NPA:s fakturor visade inte de fasta delarna, TMR:s golv syntes på en av TMR:s fakturor, och ingen av presentationerna nämnde dem. Rapporterna tar inte upp dem, se [Tillsynen 2025](#tillsynen-2025).
+
 ## Vad ansökningarna sa {#vad-ansokningarna-sa}
 
 - **NPA:s ansökan lovade kilopriser.** _”Priserna och villkoren kommer vara transparanta och icke-diskriminerande (pris tas ut baserat på SEK/kg)”_ {% include ref.html id="nv-02916-23-ansokan" u="s5b" t="NPA, ansökan s. 5" %}.
 - **En bilaga till samma ansökan prissatte annorlunda.** _”Alla producenter betalar en årsavgift på 2 500 kronor”_, och _”Minst 500 kronor per år debiteras i förpackningsavgift”_ {% include ref.html id="nv-02916-23-bilaga-4" u="s19" t="NPA, bilaga 4 s. 19" %}. Samma bilaga motiverade kilopriset med att _”Kostnaden för att samla in och behandla en förpackning från en liten producent är samma som för en stor producent”_ {% include ref.html id="nv-02916-23-bilaga-4" u="s18" t="NPA, bilaga 4 s. 18" %}.
 - **TMR:s ansökan beskrev en avgift enbart per kilo.** _”Förpackningsavgift erläggs per kilo material som producenten satt på marknaden”_ {% include ref.html id="nv-02952-23-ansokan" u="s6b" t="TMR, ansökan s. 6" %}.
-- **Handläggaren bekräftar skillnaden.** På frågan om det godkända materialet visar någon avgift som inte beror på mängden, _”oavsett hur avgiften betecknas”_, svarade en handläggare på verket ja för NPA och nej för TMR {% include ref.html id="nv-26-080836-epost-05" u="s4" t="NV om NPA" %}{% include ref.html id="nv-26-080838-epost-05" u="s4" t="NV om TMR" %}.
+- **Handläggaren bekräftar skillnaden.** På frågan om det godkända materialet visar någon avgift som inte beror på mängden, _”oavsett hur avgiften betecknas”_ {% include ref.html id="nv-26-080836-epost-02" u="s2-3" t="Heterodox AB:s fråga om NPA" %}{% include ref.html id="nv-26-080838-epost-02" u="s3" t="Heterodox AB:s fråga om TMR" %}, svarade en handläggare på verket ja för NPA och nej för TMR {% include ref.html id="nv-26-080836-epost-05" u="s4" t="NV om NPA" %}{% include ref.html id="nv-26-080838-epost-05" u="s4" t="NV om TMR" %}.
 - **TMR:s golv syns först i prislistan för 2024.** Den första prislista som finns arkiverad, för första kvartalet 2024, säger: _”Minsta debitering per kvartal är 1000 kr”_ {% include ref.html id="tmr-prislista-2024" u="s1" t="TMR, prislista Q1 2024" %}. Prislistan är odaterad, men pdf-filen skapades den 10 februari 2024, knappt fyra månader efter godkännandet (uppgiften står i källförteckningen).
 
 ## Vad Naturvårdsverket beslutade {#vad-naturvardsverket-beslutade}
@@ -37,11 +39,52 @@ Ansökan visade också vad NPA:s årsavgift innehöll: _”Alla företag betalar
 
 Returpack, som driver pantsystemet, tar ut sin administration per förpackning: _”Förpackningsavgiften delas upp i en administrationsavgift och en tilläggsavgift […] Administrationsavgiften används för att täcka kostnaden för att administrera och driva pantsystemet”_ {% include ref.html id="returpack-pant-och-avgifter-2026" u="s3" t="Returpack, bilaga 3 s. 3" %}. Avgiften är 0,24 kronor per liten plastflaska och 0 kronor per burk. Det finns ingen årsavgift och ingen lägsta debitering. Pantsystemet bär alltså sin administration utan en fast avgift per producent.
 
+## Tillsynen 2025 {#tillsynen-2025}
+
+I december 2025 besökte Naturvårdsverket båda PRO:erna i tillsyn. Två av de fem områden som granskades var _”likabehandling av producenter”_ och _”beräkning av förpackningsavgifter”_ {% include ref.html id="nv-25-052932-inspektionsrapport" u="s1" t="NV, rapport om NPA s. 1" %}{% include ref.html id="nv-25-052925-tillsynsrapport" u="s1" t="NV, rapport om TMR s. 1" %}. Bland bestämmelserna som kontrollerades fanns kravet på villkor som inte diskriminerar någon producent _”oavsett storlek”_ och kravet på hänsyn till mängden, [5 kap. 5 och 6 §§](/referens/forordning-2022-1274/#5-kap-5) {% include ref.html id="nv-25-052932-inspektionsrapport" u="s4" t="NV, rapport om NPA, bilaga 1" %}{% include ref.html id="nv-25-052925-tillsynsrapport" u="s4-5" t="NV, rapport om TMR, bilaga 1" %}.
+
+Rapporterna från januari 2026 noterade inga brister i avgifterna. Bristerna gällde vad PRO:erna publicerar på sina webbplatser enligt [5 kap. 11 §](/referens/forordning-2022-1274/#5-kap-11) {% include ref.html id="nv-25-052932-inspektionsrapport" u="s1b" t="NV, rapport om NPA s. 1" %}{% include ref.html id="nv-25-052925-tillsynsrapport" u="s1-2" t="NV, rapport om TMR s. 1–2" %}.
+
+### Vad verket hade framför sig {#tillsynen-underlaget}
+
+- **Fakturor till kunder.** Verket bad NPA om _”den senaste fakturan gällande produktavgifter”_ till två kunder som verket själv valde, _”för att se hur ni uppfyller kravet om likabehandling samt hänsyn till mängd förpackningar som aktören släpper på marknaden enligt 5 kap. 5-6 §§”_ {% include ref.html id="nv-26-116473-npa-fraga-om-underlag" u="s7b" t="NV till NPA, 27 november 2025" %}. Från TMR granskade verket fyra fakturor {% include ref.html id="nv-25-052925-tillsynsrapport" u="s3" t="NV, rapport om TMR s. 3" %}. Hur de valdes framgår inte av det som har lämnats ut.
+- **PRO:ernas presentationer**, muntliga frågor och PRO:ernas webbplatser {% include ref.html id="nv-25-052932-inspektionsrapport" u="s2" t="NV, rapport om NPA s. 2–3" %}{% include ref.html id="nv-25-052925-tillsynsrapport" u="s3" t="NV, rapport om TMR s. 3" %}.
+- **Inga frågor om avgifterna efteråt.** Efter besöken skrev verket till båda PRO:erna att det hade _”fått svar på det mesta”_. Den fråga som återstod gällde hur förpackningsavfallet behandlas enligt 15 kap. 10 § miljöbalken {% include ref.html id="nv-26-116473-npa-fraga-om-underlag" u="s4" t="NV till NPA, 22 december 2025" %}{% include ref.html id="nv-26-116473-tack-for-igar" u="s1" t="NV till TMR, 17 december 2025" %}.
+
+### Fakturorna kunde inte visa NPA:s fasta delar {#tillsynen-npa}
+
+Båda NPA-fakturorna har bara rader med kilopriser och en återföring av ett överskott {% include ref.html id="nv-26-116473-faktura-npa-1" u="s1" t="NPA, faktura 1" %}{% include ref.html id="nv-26-116473-faktura-npa-2" u="s1" t="NPA, faktura 2" %}. Ingen av dem har en rad för årsavgiften på 2 500 kronor eller för den lägsta debiteringen på 500 kronor. Båda tas ut per år {% include ref.html id="npa-forpackningsavgifter-20251124-01" u="s1d" t="NPA, prislista" %}{% include ref.html id="npa-forpackningsavgifter-20251124-01" u="s1e" t="NPA, prislista" %}, och den senaste fakturan för ett kvartal eller en månad behöver inte visa en avgift som tas ut en gång om året.
+
+Den ena kunden var liten. Fakturan för tredje kvartalet 2025 gäller 1 141 kilo förpackningar och 749,80 kronor i kiloavgifter {% include ref.html id="nv-26-116473-faktura-npa-1" u="s1" t="NPA, faktura 1" %}. Om kvartalet är typiskt för kundens år blir det omkring 3 000 kronor om året i kiloavgifter, och årsavgiften lägger till omkring 83 procent till det. Det syns inte på fakturan. Kilopriserna på fakturorna är desamma som i NPA:s prislista för 2025 {% include ref.html id="npa-forpackningsavgifter-20240826-01" u="s1" t="NPA, prislista 2025" %}{% include ref.html id="npa-forpackningsavgifter-20240826-01" u="s2" t="NPA, prislista 2025" %}, så de visar att samma kilopris gäller för en liten och en stor kund. Det är den del av avgiften som den här analysen inte ifrågasätter.
+
+Fakturorna visar också återföringen av överskottet. NPA förklarade den för verket: _”Alla producenter får samma återföring i kr/kg”_ {% include ref.html id="nv-26-116473-npa-fraga-om-underlag" u="s7" t="NPA till NV, 2 december 2025" %}. Det som betalas tillbaka följer alltså kilona, medan årsavgiften och den lägsta debiteringen inte gör det.
+
+### TMR:s faktura visade golvet {#tillsynen-tmr}
+
+En av TMR:s fyra fakturor gällde tredje kvartalet 2025: 250 kilo plast från verksamheter och 75 kilo plast från hushåll, 912,50 kronor i kiloavgifter. Under dem står en rad _”Kvar till 1000 SEK (minimidebitering)”_ på 87,50 kronor {% include ref.html id="nv-26-116473-faktura-tmr-2" u="s1" t="TMR, faktura 2" %}. Det är den lägsta debiteringen i bruk, på en faktura som verket hade framför sig när det granskade [5 kap. 5 och 6 §§](/referens/forordning-2022-1274/#5-kap-5). Rapporten nämner den inte {% include ref.html id="nv-25-052925-tillsynsrapport" u="s1-2" t="NV, rapport om TMR" %}.
+
+### Vad PRO:erna sa om avgifterna {#tillsynen-presentationerna}
+
+- **NPA** beskrev beräkningen som _”Kostnadsmassa / Volym = Förpackningsavgift”_ {% include ref.html id="nv-26-116473-npa-presentation-2025-12-03" u="s20" t="NPA, presentation bild 20" %}, och omkostnaderna som något som _”nycklas ut på respektive artikel baserat på omsättning”_ {% include ref.html id="nv-26-116473-npa-presentation-2025-12-03" u="s19" t="NPA, presentation bild 19" %}. Om likabehandling: _”Förpackningsavgifterna är lika för alla – enligt publicerad avgiftslista”_, och NPA har ett uppdrag att _”motverka korssubventionering – dvs varje förpackning (och därmed producent) ska så långt möjligt bära sina egna kostnader”_ {% include ref.html id="nv-26-116473-npa-presentation-2025-12-03" u="s15" t="NPA, presentation bild 15" %}.
+- **TMR** skrev under 5 kap. 5 §: _”Enhetliga priser, ingen anslutningsavgift”_ och _”Inga rabatter”_ {% include ref.html id="nv-26-116473-tmr-presentation-2025-12-09" u="s8" t="TMR, presentation bild 8" %}. Under 6 § räknade TMR upp förpackningsavgiftens kostnadskomponenter, och den fjärde var _”Administration (rapportering, design för återvinnig, rådgivning och regelefterlevnad)”_ {% include ref.html id="nv-26-116473-tmr-presentation-2025-12-09" u="s9" t="TMR, presentation bild 9" %}.
+
+Ingen av presentationerna, så som de har lämnats ut, nämner NPA:s årsavgift, licensen för Gröna Punkten eller någon av de två lägsta debiteringarna. I presentationerna, så som de har lämnats ut, följer avgiften bara mängden, med administrationen och omkostnaderna i kilopriset. Det är den avgift som den här analysen ber om. TMR har senare skrivit till oss att golvet täcker fasta kostnader för varje producent, _”så att de inte läggs på övriga producenter via kilopriset”_ {% include ref.html id="tmr-svar-2026-11-19" u="s1" t="TMR, 19 november 2026" %}. I presentationen för verket låg administrationen i förpackningsavgiften.
+
+### Vad tillsynen inte prövade {#tillsynen-provade-inte}
+
+Verket granskade alltså likabehandlingen och beräkningen av avgifterna med fakturor som för NPA inte kunde visa de fasta delarna, och som för TMR visade golvet på en rad som rapporten inte tar upp. PRO:ernas egna beskrivningar av hur avgiften beräknas nämnde inte de fasta delarna, och verket frågade inte efter dem. Det stämmer med vad en handläggare skrev nio månader efter besöken: _”Vi har dock inte granskat de två godkända producentansvarsorganisationernas avgifter i detalj och hur de är beräknade”_ {% include ref.html id="nv-26-116473-flexite" u="s3" t="NV till en företagare, 7 september 2026" %}.
+
+Hur ärendena avslutades vet vi inte. Enligt diarierna beslutade verket den 14 april 2026 att lämna ärendet om NPA _”utan ytterligare åtgärd”_ och den 17 april att avsluta ärendet om TMR {% include ref.html id="nv-26-116473-diariekort-nv-25-052932" u="s1b" t="diariekort NV-25-052932" %}{% include ref.html id="nv-26-116473-diariekort-nv-25-052925" u="s1b" t="diariekort NV-25-052925" %}. Diariekortet för TMR anger ändå att ärendet avslutades den 16 december 2026 {% include ref.html id="nv-26-116473-diariekort-nv-25-052925" u="s1" t="diariekort NV-25-052925" %}. Besluten har inte lämnats ut. Det är inte ett avslag: vi begärde verkets uppföljning i båda ärendena den 4 december 2026 {% include ref.html id="nv-2026-12-04-begaran-tillsyn" u="s1b" t="vår begäran, 4 december 2026" %}, besluten kom inte med i utlämnandet, och verket har inte sagt något om den delen {% include ref.html id="nv-26-116473-maskning-foretagsnamn" u="s1-2" t="NV, 17 december 2026" %}.
+
+Verket gjorde en ny tillsyn av båda PRO:erna hösten 2026, och handlingarna i den är sekretessmarkerade i diariet {% include ref.html id="nv-26-116473-diariekort-nv-26-088219" u="s1b" t="diariekort NV-26-088219" %}{% include ref.html id="nv-26-116473-diariekort-nv-26-088220" u="s1b" t="diariekort NV-26-088220" %}. Att en handling är sekretessmarkerad i diariet betyder inte att den har prövats och hållits inne. Vi har bara begärt diariekorten för den tillsynen, inte handlingarna i den {% include ref.html id="nv-2026-12-04-begaran-tillsyn" u="s1c" t="vår begäran, 4 december 2026" %}. Enligt verket har den tillsynen inte haft fokus på avgifterna: _”När det gäller tillsyn 2026 har tillsynen mot PRO:er har fokus inte legat på avgifter”_ {% include ref.html id="nv-26-113396-svar" u="s1b" t="NV, 2 december 2026" %}.
+
 Vad verket har gjort sedan godkännandena står i [Vad Naturvårdsverket har gjort hittills](/analys/dyrt-att-vara-liten/framat/#hittills).
 
 ## Starkaste invändningen {#invandning}
 
 **Handlingarna är bara delvis läsbara.** TMR:s avgiftsunderlag är sekretessbelagt i sin helhet, och NPA:s kalkyl är maskad. Att verket inte prövade avgifterna bygger därför på besluten, inte på hela akten. Det stöds av en handläggares svar i september 2026 om att verket inte har granskat avgifterna _”i detalj och hur de är beräknade”_ {% include ref.html id="nv-26-116473-flexite" u="s3" t="NV till en företagare, 7 september 2026" %}, men det svaret är inte heller en genomgång av akten.
+
+**En tillsyn är ett stickprov, inte en prövning av hela avgiften.** Det säger rapporterna själva: _”Det kan finnas avvikelser från gällande lagstiftning som Naturvårdsverket inte noterade vid tillsynsbesöket”_ {% include ref.html id="nv-25-052932-inspektionsrapport" u="s2" t="NV, rapport om NPA s. 3" %}. Att rapporterna inte noterar någon brist i avgifterna betyder alltså inte att verket har godkänt de fasta delarna. Det är just poängen här. Tillsynen 2025 var det tillfälle då verket uttryckligen granskade likabehandling och beräkningen av avgifterna, och de fasta delarna kom inte med i granskningen. Vi har inte sett besluten som avslutade ärendena, och de kan säga mer.
 
 **Handläggarens ”nej” för TMR kan förklaras på flera sätt.** Golvet kan ha kommit efter godkännandet (det syns första gången i prislistan för 2024), ett av de sekretessbelagda underlagen kan innehålla det, eller verket ser en lägsta debitering som ett faktureringsvillkor och inte som en avgift. Vi vet inte vilket. Gäller det sista är det just den läsningen den här analysen bestrider.
 
