@@ -16,7 +16,7 @@ NPA:s fasta avgifter gav omkring 18,2 miljoner kronor 2025, nästan allt i årsa
 | Årsavgift utan Gröna Punkten  | 18,1 miljoner kr  | ingen            |
 | Utfyllnad upp till golvet     | 0,1 miljoner kr   | 0,25 miljoner kr |
 | Summa som inte följer mängden | 18,2 miljoner kr  | 0,25 miljoner kr |
-| Nettoomsättning 2025          | 3 328 miljoner kr | 632 miljoner kr  |
+| Nettoomsättning 2025          | 3 328 miljoner kr {% include ref.html id="npa-arsredovisning-2025" u="s4" t="NPA, årsredovisning 2025" %} | 632 miljoner kr {% include ref.html id="tmr-arsredovisning-2025" u="s4" t="TMR, årsredovisning 2025" %} |
 | Andel av omsättningen         | 0,55 %            | 0,04 %           |
 
 Andelen är den höjning av kilopriserna som behövs för att ta bort de fasta delarna utan att PRO:erna förlorar något, se [Lösningen](/analys/dyrt-att-vara-liten/losningen/). Strikt räknat ska summan delas med det kilopriserna ger, alltså omsättningen minus de fasta delarna, men skillnaden syns inte på två decimaler. Årsavgiften är räknad ur antalet producenter. Utfyllnaden är en uppskattning, och den förklaras nedan.

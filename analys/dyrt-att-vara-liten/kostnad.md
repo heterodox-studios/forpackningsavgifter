@@ -27,7 +27,7 @@ Vad ett kilo papper kostar, beroende på hur mycket producenten sätter på mark
 
 Beloppen är räknade här ur prislistorna, med mängden jämnt fördelad över året. Hos TMR kostar ett ojämnt år mer, eftersom golvet gäller per kvartal. Fler mängder och en webbutik som räknat exempel finns [längre ned](#hela-skalan). På sidan [Vad kostar det?](/kalkylator/) går det att räkna på egna mängder.
 
-För en producent med 15 kilo är den fasta delen 30–40 gånger vad förpackningarna kostar till kilopris. Under omkring 75 kilo hos NPA och 627 kilo hos TMR spelar mängden ingen roll alls för vad producenten betalar. Då har inte heller avgiftens miljöstyrning någon verkan: en producent som halverar sina förpackningar sparar ingenting.
+För en producent med 15 kilo är den fasta delen 30–42 gånger vad förpackningarna kostar till kilopris. Under omkring 75 kilo hos NPA och 627 kilo hos TMR spelar mängden ingen roll alls för vad producenten betalar. Då har inte heller avgiftens miljöstyrning någon verkan: en producent som halverar sina förpackningar sparar ingenting.
 
 Det rör många producenter. Enligt Naturvårdsverkets register satte en fjärdedel av de registrerade producenterna ut mindre än 1 000 kilo förpackningar 2021 {% include ref.html id="nv-konsekvensutredning-nfs-2022-11" u="s31" t="NV, konsekvensutredning s. 31" %}, se [Hur stora producenterna är](#storlekar). Promemorian till förordningen hade uppskattat mellan 20 och 40 procent {% include ref.html id="m2021-02118-promemoria-publicerad" u="s216-217" t="promemoria M2021/02118 s. 216–217" %}.
 
