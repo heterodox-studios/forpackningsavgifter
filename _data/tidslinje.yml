@@ -1239,3 +1239,31 @@
   sv: >-
     Naturvårdsverket skickar ut utlämnande del 2 igen, med företagsnamnen maskade och diariekorten för tillsynen 2025 tillagda. Heterodox AB svarar att kundens VAT-nummer står omaskade på TMR:s fakturor. Handläggaren svarar att det är verkets uppgift att maska rätt uppgifter, och verket skickar samma eftermiddag ut handlingarna en tredje gång, med VAT-numren maskade.
   sources: [nv-26-116473-maskning-vat-nr, nv-26-116473-svar-maskning, nv-26-116473-utlamnande-2]
+
+
+- date: 2026-12-21
+  matter: "Uppföljning av NV-26-113396"
+  spar: [utlamnande, tillsyn]
+  typ: begaran
+  sv: >-
+    Heterodox AB svarar på utlämnande del 2 i NV-26-116473 och begär det som återstår: besluten som avslutade tillsynen av NPA och TMR 2025, frågorna från andra länder som Naturvårdsverket nämnde i augusti, och organisationernas beskrivningar av sina rutiner för intern kontroll med Naturvårdsverkets granskning av dem. Heterodox AB frågar också om NPA:s årsavgift och lägsta debitering och TMR:s lägsta debitering granskades i detalj vid tillsynen 2025.
+  sources: [nv-26-116473-begaran-2026-12-21]
+
+
+- date: 2026-12-21
+  matter: "NV-26-113396"
+  spar: [bedomning, arsavgift, lagsta]
+  typ: begaran
+  sv: >-
+    Heterodox AB frågar handläggaren vid Naturvårdsverket och handläggaren vid Regeringskansliet om någon av dem har frågat NPA eller TMR något mer om de fasta avgifterna och de lägsta debiteringarna sedan den 29 augusti 2026, och i så fall vad organisationerna svarade.
+  sources: [nv-26-113396-fraga-npa-tmr-2026-12-21]
+
+
+- date: 2026-12-21
+  matter: "Anslutning till NPA och TMR"
+  spar: [npa, tmr, arsavgift, lagsta, grona-punkten]
+  typ: begaran
+  sv: >-
+    Heterodox AB frågar NPA om den lägsta debiteringen, årsavgiften och licensavgiften för Gröna Punkten, och TMR om den minsta debiteringen: hur beloppen är framräknade, om organisationens rutiner för intern kontroll bedömer dem mot 5 kap. 5 och 6 §§ förordningen (2022:1274) och artikel 46.5 i förordning (EU) 2025/40, hur ofta de prövas och om en producent kan avstå från dem.
+  sources: [npa-intern-kontroll-2026-12-21, tmr-intern-kontroll-2026-12-21]
+

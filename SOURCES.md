@@ -3803,3 +3803,39 @@ it can be had.
 - **Terms** Handling i Naturvårdsverkets tillsynsärende NV-25-052925, utlämnad som bilaga till utlämnande del 2 i NV-26-116473. Citeras, sprids inte vidare.
 - **Status** filed in Uppföljning av NV-26-113396
 
+## Svar om det som återstår av begäran, och en fråga om avgifterna i tillsynen 2025
+
+- **id** `nv-26-116473-begaran-2026-12-21`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-21
+- **SHA-256** `dff3cb754c2c27bebb895b67654e0cc4741245a382fdf51222401394f705d649`
+- **Terms** E-post till Naturvårdsverket, svar i ärende NV-26-116473 på utlämnande del 2. Citerar Naturvårdsverkets e-post den 18 december 2026 kl. 15.23.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Fråga om Naturvårdsverket eller Regeringskansliet har frågat NPA och TMR mer om de fasta avgifterna
+
+- **id** `nv-26-113396-fraga-npa-tmr-2026-12-21`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-21
+- **SHA-256** `64d84906c1a630f33a8c6c2fb8f98015a04d5220e2d7a200dc3411b615eb23b5`
+- **Terms** E-post till två handläggare, en vid Naturvårdsverket och en vid Regeringskansliet, i samma tråd som brevet den 4 december 2026. Citerar tidigare meddelanden i tråden.
+- **Status** filed in NV-26-113396
+
+## Frågor till NPA om den interna kontrollen av årsavgiften och den lägsta debiteringen
+
+- **id** `npa-intern-kontroll-2026-12-21`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-21
+- **SHA-256** `dcc3cc1bdc1d2fd4ff6fbc51ec5be7d98c72841c472811d3046eb79f6d4e1839`
+- **Terms** E-post till NPA:s producentservice.
+- **Status** filed in Anslutning till NPA och TMR
+
+## Frågor till TMR om den interna kontrollen av den minsta debiteringen
+
+- **id** `tmr-intern-kontroll-2026-12-21`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-21
+- **SHA-256** `6ae452b006da0b10b16bc80fe912e89d563bfe96fd2244395da1a14337c57e83`
+- **Terms** E-post till TMR:s vd, en medarbetare och kundtjänsten.
+- **Status** filed in Anslutning till NPA och TMR
+

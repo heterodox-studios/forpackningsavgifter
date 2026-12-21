@@ -6375,3 +6375,73 @@
   filed: true
   matter: "Uppföljning av NV-26-113396"
   filed_on: 2026-12-18
+
+# --- Intake 2026-12-21: frågor om tillsynen 2025 och om PRO:ernas interna kontroll av de fasta avgifterna
+
+- id: nv-26-116473-begaran-2026-12-21
+  title: "Svar om det som återstår av begäran, och en fråga om avgifterna i tillsynen 2025"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-12-21
+  tid: "11.55"
+  sha256: "dff3cb754c2c27bebb895b67654e0cc4741245a382fdf51222401394f705d649"
+  terms: "E-post till Naturvårdsverket, svar i ärende NV-26-116473 på utlämnande del 2. Citerar Naturvårdsverkets e-post den 18 december 2026 kl. 15.23."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-21
+
+- id: nv-26-113396-fraga-npa-tmr-2026-12-21
+  title: "Fråga om Naturvårdsverket eller Regeringskansliet har frågat NPA och TMR mer om de fasta avgifterna"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket och Regeringskansliet, Klimat- och näringslivsdepartementet"
+  date: 2026-12-21
+  tid: "11.54"
+  sha256: "64d84906c1a630f33a8c6c2fb8f98015a04d5220e2d7a200dc3411b615eb23b5"
+  terms: "E-post till två handläggare, en vid Naturvårdsverket och en vid Regeringskansliet, i samma tråd som brevet den 4 december 2026. Citerar tidigare meddelanden i tråden."
+  public: false
+  filed: true
+  matter: "NV-26-113396"
+  filed_on: 2026-12-21
+
+- id: npa-intern-kontroll-2026-12-21
+  title: "Frågor till NPA om den interna kontrollen av årsavgiften och den lägsta debiteringen"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "NPA"
+  date: 2026-12-21
+  tid: "12.30"
+  sha256: "dcc3cc1bdc1d2fd4ff6fbc51ec5be7d98c72841c472811d3046eb79f6d4e1839"
+  terms: "E-post till NPA:s producentservice."
+  public: false
+  filed: true
+  matter: "Anslutning till NPA och TMR"
+  filed_on: 2026-12-21
+
+- id: tmr-intern-kontroll-2026-12-21
+  title: "Frågor till TMR om den interna kontrollen av den minsta debiteringen"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "TMR"
+  date: 2026-12-21
+  tid: "12.30"
+  sha256: "6ae452b006da0b10b16bc80fe912e89d563bfe96fd2244395da1a14337c57e83"
+  terms: "E-post till TMR:s vd, en medarbetare och kundtjänsten."
+  public: false
+  filed: true
+  matter: "Anslutning till NPA och TMR"
+  filed_on: 2026-12-21

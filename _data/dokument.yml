@@ -330,6 +330,13 @@
   redacted: false
   original_sha256: fb351a43909258d576db5eb241aff55a6971bab8a1598add21ca58e9f54adfd5
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/m2022-01451-regeringsbeslut/m2022-01451-regeringsbeslut.pdf
+- key: npa-intern-kontroll-2026-12-21/npa-intern-kontroll-2026-12-21.pdf
+  sha256: 061af50144c25af8bd327d41d5db535eb62325dbe048e6ce640e41d1e93c16a4
+  bytes: 68213
+  source_id: npa-intern-kontroll-2026-12-21
+  redacted: true
+  original_sha256: dcc3cc1bdc1d2fd4ff6fbc51ec5be7d98c72841c472811d3046eb79f6d4e1839
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/npa-intern-kontroll-2026-12-21/npa-intern-kontroll-2026-12-21.pdf
 - key: nv-02916-23-beslut/nv-02916-23-beslut.pdf
   sha256: f882097e9f173c1b1b85da22616bfb5e9ac779bf66440a4499b786ba587a30a7
   bytes: 1855079
@@ -904,6 +911,13 @@
   redacted: false
   original_sha256: b1bdc2a6a093b6adffc94413227bbadfca4cda7b7db63f5a0cb63e4b54fa74db
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-foljdfragor/nv-26-113396-foljdfragor.pdf
+- key: nv-26-113396-fraga-npa-tmr-2026-12-21/nv-26-113396-fraga-npa-tmr-2026-12-21.pdf
+  sha256: 43728cc9432c877ae8a87d1958848cf3cd179cd9984e5b146b4a134832c7feb4
+  bytes: 166150
+  source_id: nv-26-113396-fraga-npa-tmr-2026-12-21
+  redacted: true
+  original_sha256: 64d84906c1a630f33a8c6c2fb8f98015a04d5220e2d7a200dc3411b615eb23b5
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-fraga-npa-tmr-2026-12-21/nv-26-113396-fraga-npa-tmr-2026-12-21.pdf
 - key: nv-26-113396-mottagningsbekraftelse/nv-26-113396-mottagningsbekraftelse.pdf
   sha256: 367b4890ec8329c130a28df31fce6b238298b86e7ba575e1f7551048bcd3ed56
   bytes: 75271
@@ -1023,6 +1037,13 @@
   redacted: true
   original_sha256: 2b755319b3f8480f530e9a2c33d60f01a824a0b4df6203f5293475725d731471
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116359-svar/nv-26-116359-svar.pdf
+- key: nv-26-116473-begaran-2026-12-21/nv-26-116473-begaran-2026-12-21.pdf
+  sha256: fdca514c26266c4019cdbdcffa49f6a1a141336d4cfeb14871f48ccd39d94f0a
+  bytes: 66836
+  source_id: nv-26-116473-begaran-2026-12-21
+  redacted: true
+  original_sha256: dff3cb754c2c27bebb895b67654e0cc4741245a382fdf51222401394f705d649
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-begaran-2026-12-21/nv-26-116473-begaran-2026-12-21.pdf
 - key: nv-26-116473-diariekort-nv-25-052925/nv-26-116473-diariekort-nv-25-052925.pdf
   sha256: b398c9b13f757edf672b3186842ccd5c431aa1585ea7bab6b5c6d00f4634d5d6
   bytes: 64805
@@ -1142,6 +1163,13 @@
   redacted: false
   original_sha256: 73ba955f36c532ca638236e12bd72f367a8dd87496cf009086c4a445b7688827
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/sfs-2022-1275-utfardad/sfs-2022-1275-utfardad.pdf
+- key: tmr-intern-kontroll-2026-12-21/tmr-intern-kontroll-2026-12-21.pdf
+  sha256: fbdfb89a41f7c17fe753f355a4a5cf8bcd8c83f01051209cc62a2ac9842e8fca
+  bytes: 67587
+  source_id: tmr-intern-kontroll-2026-12-21
+  redacted: true
+  original_sha256: 6ae452b006da0b10b16bc80fe912e89d563bfe96fd2244395da1a14337c57e83
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/tmr-intern-kontroll-2026-12-21/tmr-intern-kontroll-2026-12-21.pdf
 - key: ep-ta-10-2026-0345/ep-ta-10-2026-0345.pdf
   sha256: a9a483c7e2860f30fef90f897baa434f085c62ab41d9e2d9ed06fbc4df2a5f20
   bytes: 157347
@@ -1736,6 +1764,18 @@
   source_id: npa-instruktioner-3-0
   redacted: false
   privat: true
+- key: npa-intern-kontroll-2026-12-21/npa-intern-kontroll-2026-12-21.eml
+  sha256: 01f611581e3012cef2ef05e66658528da9204d95b393dee9351877e9027675c0
+  bytes: 7055
+  source_id: npa-intern-kontroll-2026-12-21
+  redacted: false
+  privat: true
+- key: npa-intern-kontroll-2026-12-21/npa-intern-kontroll-2026-12-21.pdf
+  sha256: dcc3cc1bdc1d2fd4ff6fbc51ec5be7d98c72841c472811d3046eb79f6d4e1839
+  bytes: 69312
+  source_id: npa-intern-kontroll-2026-12-21
+  redacted: false
+  privat: true
 - key: npa-producentservice-2026-09/npa-producentservice-2026-09.pdf
   sha256: 725a553738989077df68c8f32269fe0b4bd830488d6fe94b9fee641a3af78e8e
   bytes: 135067
@@ -2318,6 +2358,18 @@
   source_id: nv-26-113396-foljdfragor
   redacted: false
   privat: true
+- key: nv-26-113396-fraga-npa-tmr-2026-12-21/nv-26-113396-fraga-npa-tmr-2026-12-21.eml
+  sha256: 355cdd7a665d9ab20256827f8bdd96b6fdb096d06dc5c2211de1785cae9cb4a0
+  bytes: 28289
+  source_id: nv-26-113396-fraga-npa-tmr-2026-12-21
+  redacted: false
+  privat: true
+- key: nv-26-113396-fraga-npa-tmr-2026-12-21/nv-26-113396-fraga-npa-tmr-2026-12-21.pdf
+  sha256: 64d84906c1a630f33a8c6c2fb8f98015a04d5220e2d7a200dc3411b615eb23b5
+  bytes: 169203
+  source_id: nv-26-113396-fraga-npa-tmr-2026-12-21
+  redacted: false
+  privat: true
 - key: nv-26-113396-mottagningsbekraftelse/nv-26-113396-mottagningsbekraftelse.pdf
   sha256: 775ffc9a7f6ebd91ec2979901d8ac9271ed3ebbb7e38d3b487603af42dd7a95b
   bytes: 76584
@@ -2472,6 +2524,18 @@
   sha256: 2b755319b3f8480f530e9a2c33d60f01a824a0b4df6203f5293475725d731471
   bytes: 102928
   source_id: nv-26-116359-svar
+  redacted: false
+  privat: true
+- key: nv-26-116473-begaran-2026-12-21/nv-26-116473-begaran-2026-12-21.eml
+  sha256: 3d462860610468669478e1c919142ba527183cdf859d458730fa1fa40ccf9feb
+  bytes: 3186
+  source_id: nv-26-116473-begaran-2026-12-21
+  redacted: false
+  privat: true
+- key: nv-26-116473-begaran-2026-12-21/nv-26-116473-begaran-2026-12-21.pdf
+  sha256: dff3cb754c2c27bebb895b67654e0cc4741245a382fdf51222401394f705d649
+  bytes: 67974
+  source_id: nv-26-116473-begaran-2026-12-21
   redacted: false
   privat: true
 - key: nv-26-116473-diariekort-nv-25-052925/nv-26-116473-diariekort-nv-25-052925.pdf
@@ -2802,6 +2866,18 @@
   sha256: df64535c12939b28d5579f9852b8ec7fe0a4779bb591326407a8e809b7f6a8df
   bytes: 161033
   source_id: tmr-fragor-2026-11-24
+  redacted: false
+  privat: true
+- key: tmr-intern-kontroll-2026-12-21/tmr-intern-kontroll-2026-12-21.eml
+  sha256: 00ef7994c1549d09e4d136cf68a25ed666c2b3bcaae461d732e4c9b1f43e55eb
+  bytes: 7025
+  source_id: tmr-intern-kontroll-2026-12-21
+  redacted: false
+  privat: true
+- key: tmr-intern-kontroll-2026-12-21/tmr-intern-kontroll-2026-12-21.pdf
+  sha256: 6ae452b006da0b10b16bc80fe912e89d563bfe96fd2244395da1a14337c57e83
+  bytes: 68619
+  source_id: tmr-intern-kontroll-2026-12-21
   redacted: false
   privat: true
 - key: tmr-kund-2026-08-31/tmr-kund-2026-08-31.pdf
