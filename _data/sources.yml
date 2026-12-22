@@ -6566,3 +6566,70 @@
   terms: "© Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Kommissionens webbsida för småföretag, på engelska; inte bindande. Datumen står i sidans metadata, inte i texten."
   public: true
   filed: false
+
+- id: m-6211-26-aktbilaga-47
+  title: "Föreläggande, aktbilaga 47: tillfälle att slutföra talan"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: föreläggande
+  omfattning: hel
+  fran: "Mark- och miljödomstolen"
+  till: "Johan von der Burg"
+  date: 2026-12-17
+  sha256: "8068e7dcabcad72a359c4eeb9bf6f77d6c5262d8ef873d68f98733bb6db177f1"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-12-22
+
+- id: m-6211-26-begaran-dagboksblad-2026-12-22
+  title: "Begäran om aktuellt dagboksblad"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Mark- och miljödomstolen"
+  date: 2026-12-22
+  tid: "16.16"
+  sha256: "2aee655c8b19aa669a1ee179b1c3d7dd181f0569098a2ec5d1b6a878ab7a23ff"
+  terms: "E-post till domstolen."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-12-22
+
+- id: m-6211-26-handlingar-2026-12-22
+  title: "Svar med dagboksblad, 22 december 2026"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: e-post
+  omfattning: hel
+  fran: "Mark- och miljödomstolen"
+  till: "Heterodox AB"
+  date: 2026-12-22
+  tid: "16.22"
+  sha256: "749e2835f1754d1f16baabe81c37af18dfdfd7518d825d9fcfd76538fb51ac25"
+  terms: "Allmän handling. Dagboksbladet låg ensamt i en zip-fil."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-12-22
+
+- id: m-6211-26-dagboksblad-2026-12-22
+  title: "Dagboksblad M 6211-26, 22 december 2026"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: dagboksblad
+  omfattning: hel
+  fran: "Mark- och miljödomstolen"
+  till: "Heterodox AB"
+  date: 2026-12-22
+  sha256: "22384774f8f497526610d24bf62e58436c0c11e98abf0c7037508d5031832ce4"
+  terms: "Allmän handling, bilaga till domstolens svar."
+  bifogad_till: m-6211-26-handlingar-2026-12-22
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-12-22

@@ -1223,6 +1223,15 @@
   sources: [nv-26-116473-maskning-foretagsnamn]
 
 
+- date: 2026-12-17
+  matter: "M 6211-26"
+  spar: [tillsyn]
+  typ: handling
+  sv: >-
+    Mark- och miljödomstolen ger tillfälle att slutföra talan senast den 15 januari 2027. Därefter avgörs målet på det underlag som då finns hos domstolen. Domstolen skriver att den inte kan ge något förhandsbesked om vilka ställningstaganden som kan komma att göras i ett framtida avgörande.
+  sources: [m-6211-26-aktbilaga-47]
+
+
 - date: 2026-12-18
   matter: "KN2025/02333"
   spar: [lagstiftning, per-kilo]
@@ -1293,3 +1302,12 @@
   sv: >-
     Heterodox AB frågar handläggaren vid Naturvårdsverket om de frågor från andra länder som nämns i handläggarens e-post till NPA och TMR den 29 augusti 2026: vilka länder de kom från, om det var myndigheter eller företag som frågade och hur frågorna kom in. Heterodox AB ber också om frågorna och Naturvårdsverkets svar, även om de inte är diarieförda.
   sources: [nv-26-113396-fraga-andra-lander-2026-12-22]
+
+
+- date: 2026-12-22
+  matter: "M 6211-26"
+  spar: [tillsyn]
+  typ: handling
+  sv: >-
+    På begäran av Heterodox AB skickar domstolen ett aktuellt dagboksblad. Efter den 15 september 2026 har två handlingar tillkommit: Heterodox AB:s skrivelse den 14 december och domstolens föreläggande den 17 december.
+  sources: [m-6211-26-begaran-dagboksblad-2026-12-22, m-6211-26-handlingar-2026-12-22, m-6211-26-dagboksblad-2026-12-22]

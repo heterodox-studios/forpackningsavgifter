@@ -3905,3 +3905,39 @@ it can be had.
 - **Terms** © Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Kommissionens webbsida för småföretag, på engelska; inte bindande. Datumen står i sidans metadata, inte i texten.
 - **Status** public
 
+## Föreläggande, aktbilaga 47: tillfälle att slutföra talan
+
+- **id** `m-6211-26-aktbilaga-47`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-12-17
+- **SHA-256** `8068e7dcabcad72a359c4eeb9bf6f77d6c5262d8ef873d68f98733bb6db177f1`
+- **Terms** Allmän handling.
+- **Status** filed in M 6211-26
+
+## Begäran om aktuellt dagboksblad
+
+- **id** `m-6211-26-begaran-dagboksblad-2026-12-22`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-22
+- **SHA-256** `2aee655c8b19aa669a1ee179b1c3d7dd181f0569098a2ec5d1b6a878ab7a23ff`
+- **Terms** E-post till domstolen.
+- **Status** filed in M 6211-26
+
+## Svar med dagboksblad, 22 december 2026
+
+- **id** `m-6211-26-handlingar-2026-12-22`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-12-22
+- **SHA-256** `749e2835f1754d1f16baabe81c37af18dfdfd7518d825d9fcfd76538fb51ac25`
+- **Terms** Allmän handling. Dagboksbladet låg ensamt i en zip-fil.
+- **Status** filed in M 6211-26
+
+## Dagboksblad M 6211-26, 22 december 2026
+
+- **id** `m-6211-26-dagboksblad-2026-12-22`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-12-22
+- **SHA-256** `22384774f8f497526610d24bf62e58436c0c11e98abf0c7037508d5031832ce4`
+- **Terms** Allmän handling, bilaga till domstolens svar.
+- **Status** filed in M 6211-26
+
