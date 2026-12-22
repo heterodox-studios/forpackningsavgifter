@@ -6578,6 +6578,7 @@
   date: 2026-12-17
   sha256: "8068e7dcabcad72a359c4eeb9bf6f77d6c5262d8ef873d68f98733bb6db177f1"
   terms: "Allmän handling."
+  bifogad_till: m-6211-26-epost-2026-12-17
   public: false
   filed: true
   matter: "M 6211-26"
@@ -6588,6 +6589,7 @@
   publisher: "Heterodox AB"
   upphov: egen
   kind: e-post
+  begar: true
   omfattning: hel
   fran: "Heterodox AB"
   till: "Mark- och miljödomstolen"
@@ -6605,6 +6607,7 @@
   publisher: "Nacka tingsrätt, mark- och miljödomstolen"
   upphov: domstol
   kind: e-post
+  besvarar: [m-6211-26-begaran-dagboksblad-2026-12-22]
   omfattning: hel
   fran: "Mark- och miljödomstolen"
   till: "Heterodox AB"
@@ -6629,6 +6632,41 @@
   sha256: "22384774f8f497526610d24bf62e58436c0c11e98abf0c7037508d5031832ce4"
   terms: "Allmän handling, bilaga till domstolens svar."
   bifogad_till: m-6211-26-handlingar-2026-12-22
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-12-22
+
+- id: m-6211-26-epost-2026-12-17
+  title: "E-post från Nacka tingsrätt i M 6211-26, 17 december 2026"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: e-post
+  omfattning: hel
+  fran: "Mark- och miljödomstolen"
+  till: "Johan von der Burg"
+  date: 2026-12-17
+  tid: "14.57"
+  sha256: "f92e5aa17cfee4f474bc5dce08b2dce80c95ef986aac8f58d035bcc56d453d84"
+  terms: "Allmän handling."
+  public: false
+  filed: true
+  matter: "M 6211-26"
+  filed_on: 2026-12-22
+
+- id: m-6211-26-begaran-dagboksblad-2026-12-22-kvitto
+  title: "Mottagningsbekräftelse"
+  publisher: "Nacka tingsrätt, mark- och miljödomstolen"
+  upphov: domstol
+  kind: e-post
+  kvitterar: [m-6211-26-begaran-dagboksblad-2026-12-22]
+  omfattning: hel
+  fran: "Mark- och miljödomstolen"
+  till: "Heterodox AB"
+  date: 2026-12-22
+  tid: "16.16"
+  sha256: "fabdcf1eb0e31a4294aad6da7c148d985d5efb3935a4c1c15a839bca93460fe8"
+  terms: "Automatiskt svar."
   public: false
   filed: true
   matter: "M 6211-26"

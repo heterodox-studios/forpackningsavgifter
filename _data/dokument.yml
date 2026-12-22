@@ -148,6 +148,13 @@
   redacted: true
   original_sha256: 2aee655c8b19aa669a1ee179b1c3d7dd181f0569098a2ec5d1b6a878ab7a23ff
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/m-6211-26-begaran-dagboksblad-2026-12-22/m-6211-26-begaran-dagboksblad-2026-12-22.pdf
+- key: m-6211-26-begaran-dagboksblad-2026-12-22-kvitto/m-6211-26-begaran-dagboksblad-2026-12-22-kvitto.pdf
+  sha256: 9c178b91af5de10dab0168710071250f71eca34e6dc0154be0f3a934e36f12a1
+  bytes: 61260
+  source_id: m-6211-26-begaran-dagboksblad-2026-12-22-kvitto
+  redacted: true
+  original_sha256: fabdcf1eb0e31a4294aad6da7c148d985d5efb3935a4c1c15a839bca93460fe8
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/m-6211-26-begaran-dagboksblad-2026-12-22-kvitto/m-6211-26-begaran-dagboksblad-2026-12-22-kvitto.pdf
 - key: m-6211-26-bilaga-m/m-6211-26-bilaga-m.pdf
   sha256: e05dcff78ebda798325a9ef69a81a2993fa4f718ccbdfb4a303bbb3d734d1e69
   bytes: 698420
@@ -197,6 +204,13 @@
   redacted: true
   original_sha256: 213767ebb8db491a22ab8da993a4afa2a4581efbed19d3b07d77de79cb2c53b7
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/m-6211-26-epost-2026-09-11/m-6211-26-epost-2026-09-11.pdf
+- key: m-6211-26-epost-2026-12-17/m-6211-26-epost-2026-12-17.pdf
+  sha256: 95dedff7bc15f6ae6dd1ec2ec4e2b40799ebbd631d376163c338de0e9476908c
+  bytes: 108348
+  source_id: m-6211-26-epost-2026-12-17
+  redacted: true
+  original_sha256: f92e5aa17cfee4f474bc5dce08b2dce80c95ef986aac8f58d035bcc56d453d84
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/m-6211-26-epost-2026-12-17/m-6211-26-epost-2026-12-17.pdf
 - key: m-6211-26-foljebrev-2026-07-20/m-6211-26-foljebrev-2026-07-20.pdf
   sha256: 6af535c65d570403b3a0f68bb24392c3386ecf564caf6827e0f899b54a54fc54
   bytes: 81882
@@ -1516,6 +1530,18 @@
   source_id: m-6211-26-begaran-dagboksblad-2026-12-22
   redacted: false
   privat: true
+- key: m-6211-26-begaran-dagboksblad-2026-12-22-kvitto/m-6211-26-begaran-dagboksblad-2026-12-22-kvitto.eml
+  sha256: 16330ea64224fa2fbc65fc855a9852ad6193df32e2474464cfd67e6044f63064
+  bytes: 4884
+  source_id: m-6211-26-begaran-dagboksblad-2026-12-22-kvitto
+  redacted: false
+  privat: true
+- key: m-6211-26-begaran-dagboksblad-2026-12-22-kvitto/m-6211-26-begaran-dagboksblad-2026-12-22-kvitto.pdf
+  sha256: fabdcf1eb0e31a4294aad6da7c148d985d5efb3935a4c1c15a839bca93460fe8
+  bytes: 62249
+  source_id: m-6211-26-begaran-dagboksblad-2026-12-22-kvitto
+  redacted: false
+  privat: true
 - key: m-6211-26-bilaga-m/m-6211-26-bilaga-m.pdf
   sha256: 736c8b2d5798620ce3b335f33c5765cbf9bb42edeb7186484905a1e87686e748
   bytes: 708013
@@ -1562,6 +1588,18 @@
   sha256: 213767ebb8db491a22ab8da993a4afa2a4581efbed19d3b07d77de79cb2c53b7
   bytes: 105373
   source_id: m-6211-26-epost-2026-09-11
+  redacted: false
+  privat: true
+- key: m-6211-26-epost-2026-12-17/m-6211-26-epost-2026-12-17.eml
+  sha256: d8227a8c8effe755e732b3f5378d3a6111ec241798a171baf64d8eb0c020fb15
+  bytes: 153533
+  source_id: m-6211-26-epost-2026-12-17
+  redacted: false
+  privat: true
+- key: m-6211-26-epost-2026-12-17/m-6211-26-epost-2026-12-17.pdf
+  sha256: f92e5aa17cfee4f474bc5dce08b2dce80c95ef986aac8f58d035bcc56d453d84
+  bytes: 110206
+  source_id: m-6211-26-epost-2026-12-17
   redacted: false
   privat: true
 - key: m-6211-26-foljebrev-2026-07-20/m-6211-26-foljebrev-2026-07-20.pdf

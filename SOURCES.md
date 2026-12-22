@@ -3941,3 +3941,21 @@ it can be had.
 - **Terms** Allmän handling, bilaga till domstolens svar.
 - **Status** filed in M 6211-26
 
+## E-post från Nacka tingsrätt i M 6211-26, 17 december 2026
+
+- **id** `m-6211-26-epost-2026-12-17`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-12-17
+- **SHA-256** `f92e5aa17cfee4f474bc5dce08b2dce80c95ef986aac8f58d035bcc56d453d84`
+- **Terms** Allmän handling.
+- **Status** filed in M 6211-26
+
+## Mottagningsbekräftelse
+
+- **id** `m-6211-26-begaran-dagboksblad-2026-12-22-kvitto`
+- **Publisher** Nacka tingsrätt, mark- och miljödomstolen
+- **Date** 2026-12-22
+- **SHA-256** `fabdcf1eb0e31a4294aad6da7c148d985d5efb3935a4c1c15a839bca93460fe8`
+- **Terms** Automatiskt svar.
+- **Status** filed in M 6211-26
+
