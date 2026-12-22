@@ -1,0 +1,17 @@
+# Extracts from the European Commission's web page "Extended producer responsibility. A guide for
+# Small Businesses under the Packaging and Packaging Waste Regulation", printed to PDF on
+# 22 December 2026. English original, verbatim. sida is the page of the printout.
+
+- id: sarskilda-villkor
+  sida: "1"
+  sammanhang: "Avsnittet ”You may benefit from special conditions”, inledningen."
+  amnen: [likabehandling, sma-producenter]
+  text: |-
+    Member States and Producer Responsibility Organisations (PROs) must ensure that producers who only make small amounts of packaging available in their Member State do not face disproportionate burdens. This was already the case under previous legislation. Special conditions for smaller companies may include:
+
+- id: fees
+  sida: "2"
+  sammanhang: "Samma avsnitt, den första av tre underrubriker: ”Fees”. De andra två är ”Administrative procedures” och ”Record keeping and inspections”."
+  amnen: [avgiftssattning, sma-producenter]
+  text: |-
+    Member States can exempt small producers from administrative costs, such as registration fees. They can also set proportionate, flat EPR-fees.

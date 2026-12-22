@@ -1446,6 +1446,18 @@
   source_id: kn2026-01451-remissvar-npa
   redacted: false
   privat: true
+- key: kommissionen-epr-smaforetag-2026-10/kommissionen-epr-smaforetag-2026-10.html
+  sha256: 478604d760c13462795be58c8fee7164050272794cabcd7dfdac4b374a67675f
+  bytes: 80408
+  source_id: kommissionen-epr-smaforetag-2026-10
+  redacted: false
+  privat: true
+- key: kommissionen-epr-smaforetag-2026-10/kommissionen-epr-smaforetag-2026-10.pdf
+  sha256: f867b9841572fee7f22bdb343b476a9f45934ced1c0b18999d1714c733c6b580
+  bytes: 472050
+  source_id: kommissionen-epr-smaforetag-2026-10
+  redacted: false
+  privat: true
 - key: m-6211-26-aktbilaga-23/m-6211-26-aktbilaga-23.pdf
   sha256: 0574a058c66a5ef75605baa9eebd2877221f2aa0b490119c5faf46f5f1ba9765
   bytes: 339398
