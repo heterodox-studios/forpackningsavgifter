@@ -925,6 +925,13 @@
   redacted: false
   original_sha256: b1bdc2a6a093b6adffc94413227bbadfca4cda7b7db63f5a0cb63e4b54fa74db
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-foljdfragor/nv-26-113396-foljdfragor.pdf
+- key: nv-26-113396-fraga-andra-lander-2026-12-22/nv-26-113396-fraga-andra-lander-2026-12-22.pdf
+  sha256: 9d6a81e6faa50f88ab11cf59af1434a0e002d22acdadb8fd58cd388d94bb2d20
+  bytes: 163202
+  source_id: nv-26-113396-fraga-andra-lander-2026-12-22
+  redacted: true
+  original_sha256: fb24036e1fbc9da2a30455ac08ecdc3f8a3c7c6d8c0409acb2afc357909e3817
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-113396-fraga-andra-lander-2026-12-22/nv-26-113396-fraga-andra-lander-2026-12-22.pdf
 - key: nv-26-113396-fraga-npa-tmr-2026-12-21/nv-26-113396-fraga-npa-tmr-2026-12-21.pdf
   sha256: 43728cc9432c877ae8a87d1958848cf3cd179cd9984e5b146b4a134832c7feb4
   bytes: 166150
@@ -2403,6 +2410,18 @@
   sha256: b1bdc2a6a093b6adffc94413227bbadfca4cda7b7db63f5a0cb63e4b54fa74db
   bytes: 84350
   source_id: nv-26-113396-foljdfragor
+  redacted: false
+  privat: true
+- key: nv-26-113396-fraga-andra-lander-2026-12-22/nv-26-113396-fraga-andra-lander-2026-12-22.eml
+  sha256: 9808a4ad40e6443dd80dc3621a6cadf19c1b0cec1b5d92472e5ad4834ddc228e
+  bytes: 31310
+  source_id: nv-26-113396-fraga-andra-lander-2026-12-22
+  redacted: false
+  privat: true
+- key: nv-26-113396-fraga-andra-lander-2026-12-22/nv-26-113396-fraga-andra-lander-2026-12-22.pdf
+  sha256: fb24036e1fbc9da2a30455ac08ecdc3f8a3c7c6d8c0409acb2afc357909e3817
+  bytes: 166307
+  source_id: nv-26-113396-fraga-andra-lander-2026-12-22
   redacted: false
   privat: true
 - key: nv-26-113396-fraga-npa-tmr-2026-12-21/nv-26-113396-fraga-npa-tmr-2026-12-21.eml

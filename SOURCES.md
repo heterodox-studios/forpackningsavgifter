@@ -3884,3 +3884,12 @@ it can be had.
 - **Terms** Allmän handling. Ärende NV-26-116473, e-post från handläggaren, svar på Heterodox AB:s e-post kl. 12.32. Citerar tidigare meddelanden i tråden.
 - **Status** filed in Uppföljning av NV-26-113396
 
+## Fråga om frågorna från andra länder om vad det kostar att vara producent i Sverige
+
+- **id** `nv-26-113396-fraga-andra-lander-2026-12-22`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-22
+- **SHA-256** `fb24036e1fbc9da2a30455ac08ecdc3f8a3c7c6d8c0409acb2afc357909e3817`
+- **Terms** E-post till en handläggare vid Naturvårdsverket, i samma tråd som brevet den 4 december 2026. Citerar tidigare meddelanden i tråden.
+- **Status** filed in NV-26-113396
+
