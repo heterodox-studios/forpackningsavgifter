@@ -435,6 +435,13 @@
   redacted: false
   original_sha256: 99e24cd074eaffd7dfcba213e909fbed89c85cedd46192ba5e09cdfbe68f91ea
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-25-004563-delredovisning-3/nv-25-004563-delredovisning-3.pdf
+- key: nv-25-052925-beslut-avslut/nv-25-052925-beslut-avslut.pdf
+  sha256: 45695e5c59e0b7f6658a97d028d0b3050e8d40d1d49aa5964e40e6fd3d237e52
+  bytes: 149265
+  source_id: nv-25-052925-beslut-avslut
+  redacted: false
+  original_sha256: 3620c2d74668484a5f330357fc1d4cd985dd330da57467077a21e40cdd25b524
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-25-052925-beslut-avslut/nv-25-052925-beslut-avslut.pdf
 - key: nv-25-052925-tillsynsrapport/nv-25-052925-tillsynsrapport.pdf
   sha256: afad7d138af0c26b3ebf38675661ea491547968c0016cdea252d85e9dd8ddbf1
   bytes: 239238
@@ -442,6 +449,13 @@
   redacted: false
   original_sha256: d1f5220049582cffdad8cee2076f7cc2a85d042c8776b6da2f72a45721894240
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-25-052925-tillsynsrapport/nv-25-052925-tillsynsrapport.pdf
+- key: nv-25-052932-beslut-avslut/nv-25-052932-beslut-avslut.pdf
+  sha256: 9ff34be1d0a0444253ac416f984dc4fe40234736917d745304ee4b34ac47d04f
+  bytes: 128997
+  source_id: nv-25-052932-beslut-avslut
+  redacted: false
+  original_sha256: 00c96a4bd7a7cd18469f977413bc33991cf6172e4e0fef6a14f4752dd3b1c850
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-25-052932-beslut-avslut/nv-25-052932-beslut-avslut.pdf
 - key: nv-25-052932-inspektionsrapport/nv-25-052932-inspektionsrapport.pdf
   sha256: d2ab5abef9f9733bcd68271524ae00255d0999f0350aa9a3868904639c53bc15
   bytes: 240157
@@ -1079,6 +1093,13 @@
   redacted: true
   original_sha256: b85549f6cfef45183a37c738b4997c4ae007b0eb39043b5f2a24c133895d69a6
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-flexite/nv-26-116473-flexite.pdf
+- key: nv-26-116473-foljdfraga-2026-12-22/nv-26-116473-foljdfraga-2026-12-22.pdf
+  sha256: b1acf09285b992cf31e704e7f5532cf9cd347d5d09393d3b7d788d063a5f75db
+  bytes: 83616
+  source_id: nv-26-116473-foljdfraga-2026-12-22
+  redacted: true
+  original_sha256: 4277d237fd1cd164d9b1aa2027671ea434a6e3f67b422a4309d288240c55b0c2
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-foljdfraga-2026-12-22/nv-26-116473-foljdfraga-2026-12-22.pdf
 - key: nv-26-116473-kom-utkast-epr/nv-26-116473-kom-utkast-epr.pdf
   sha256: d13aea03332a9fc9fe24d9bf796cef3c13ca1d0a8cc7ea0e228812969468779e
   bytes: 858437
@@ -1107,6 +1128,20 @@
   redacted: true
   original_sha256: 9c3275d21c7a611886fad3ac2fa2aa95907bca9c5bb6d3d92e9099b9cdd10852
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-paminnelse/nv-26-116473-paminnelse.pdf
+- key: nv-26-116473-svar-2026-12-21/nv-26-116473-svar-2026-12-21.pdf
+  sha256: df818da8c1f35785043219d161639fb8ba770953ded090bcc338f0ad0e21ebb1
+  bytes: 71245
+  source_id: nv-26-116473-svar-2026-12-21
+  redacted: true
+  original_sha256: 8d2ec0f583452ca671070d0b5c9026c5bcb7dc0a9135f4a77fe00c0fe2ed38c1
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-svar-2026-12-21/nv-26-116473-svar-2026-12-21.pdf
+- key: nv-26-116473-svar-arsavgiften-2026-12-22/nv-26-116473-svar-arsavgiften-2026-12-22.pdf
+  sha256: 47bf192e76cadb8510d5ec624a48f2b55dc499af43c94738fd81d7f11b7c7a39
+  bytes: 143926
+  source_id: nv-26-116473-svar-arsavgiften-2026-12-22
+  redacted: true
+  original_sha256: 656b1a3f669b4de9e43fb97489b59c7509a170aa0aff994f6c61979b79f83b3a
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-svar-arsavgiften-2026-12-22/nv-26-116473-svar-arsavgiften-2026-12-22.pdf
 - key: nv-26-116473-svar-maskning/nv-26-116473-svar-maskning.pdf
   sha256: cb3c68b21f0569363fc73ac4d168d176ab095cbf366493567fe9084577d1670c
   bytes: 132146
@@ -1926,10 +1961,22 @@
   source_id: nv-25-004563-delredovisning-3
   redacted: false
   privat: true
+- key: nv-25-052925-beslut-avslut/nv-25-052925-beslut-avslut.pdf
+  sha256: 3620c2d74668484a5f330357fc1d4cd985dd330da57467077a21e40cdd25b524
+  bytes: 145644
+  source_id: nv-25-052925-beslut-avslut
+  redacted: false
+  privat: true
 - key: nv-25-052925-tillsynsrapport/nv-25-052925-tillsynsrapport.pdf
   sha256: d1f5220049582cffdad8cee2076f7cc2a85d042c8776b6da2f72a45721894240
   bytes: 226875
   source_id: nv-25-052925-tillsynsrapport
+  redacted: false
+  privat: true
+- key: nv-25-052932-beslut-avslut/nv-25-052932-beslut-avslut.pdf
+  sha256: 00c96a4bd7a7cd18469f977413bc33991cf6172e4e0fef6a14f4752dd3b1c850
+  bytes: 129645
+  source_id: nv-25-052932-beslut-avslut
   redacted: false
   privat: true
 - key: nv-25-052932-inspektionsrapport/nv-25-052932-inspektionsrapport.pdf
@@ -2604,6 +2651,18 @@
   source_id: nv-26-116473-flexite
   redacted: false
   privat: true
+- key: nv-26-116473-foljdfraga-2026-12-22/nv-26-116473-foljdfraga-2026-12-22.eml
+  sha256: febad4fc25e60795cabeed3d59e445df0e4b61cba83c440f4a184a4125b87ab5
+  bytes: 11731
+  source_id: nv-26-116473-foljdfraga-2026-12-22
+  redacted: false
+  privat: true
+- key: nv-26-116473-foljdfraga-2026-12-22/nv-26-116473-foljdfraga-2026-12-22.pdf
+  sha256: 4277d237fd1cd164d9b1aa2027671ea434a6e3f67b422a4309d288240c55b0c2
+  bytes: 85479
+  source_id: nv-26-116473-foljdfraga-2026-12-22
+  redacted: false
+  privat: true
 - key: nv-26-116473-kom-utkast-epr/nv-26-116473-kom-utkast-epr.pdf
   sha256: cd5fb4daae08efc37e3c38deb3361ad6fad30bfc9523d86d0f12ef9934ddb3ba
   bytes: 720725
@@ -2662,6 +2721,30 @@
   sha256: aa117e73170227381b14f15d91a4714c5f6f37ec8d0118c569f6caa31c66939b
   bytes: 1560701
   source_id: nv-26-116473-sekretess-31-16-osl
+  redacted: false
+  privat: true
+- key: nv-26-116473-svar-2026-12-21/nv-26-116473-svar-2026-12-21.eml
+  sha256: e81e0f3bd722d268bffcac1a91d5531fb16f04e1cb01440a500ca842ee3692e5
+  bytes: 387925
+  source_id: nv-26-116473-svar-2026-12-21
+  redacted: false
+  privat: true
+- key: nv-26-116473-svar-2026-12-21/nv-26-116473-svar-2026-12-21.pdf
+  sha256: 8d2ec0f583452ca671070d0b5c9026c5bcb7dc0a9135f4a77fe00c0fe2ed38c1
+  bytes: 72352
+  source_id: nv-26-116473-svar-2026-12-21
+  redacted: false
+  privat: true
+- key: nv-26-116473-svar-arsavgiften-2026-12-22/nv-26-116473-svar-arsavgiften-2026-12-22.eml
+  sha256: c8df661477815716b53a50b071ac024176b401ef145af5702ad30991bc46ea8c
+  bytes: 39647
+  source_id: nv-26-116473-svar-arsavgiften-2026-12-22
+  redacted: false
+  privat: true
+- key: nv-26-116473-svar-arsavgiften-2026-12-22/nv-26-116473-svar-arsavgiften-2026-12-22.pdf
+  sha256: 656b1a3f669b4de9e43fb97489b59c7509a170aa0aff994f6c61979b79f83b3a
+  bytes: 146189
+  source_id: nv-26-116473-svar-arsavgiften-2026-12-22
   redacted: false
   privat: true
 - key: nv-26-116473-svar-maskning/nv-26-116473-svar-maskning.eml

@@ -3839,3 +3839,48 @@ it can be had.
 - **Terms** E-post till TMR:s vd, en medarbetare och kundtjänsten.
 - **Status** filed in Anslutning till NPA och TMR
 
+## Svar om besluten som avslutade tillsynen 2025 och om de lägsta debiteringarna
+
+- **id** `nv-26-116473-svar-2026-12-21`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-21
+- **SHA-256** `8d2ec0f583452ca671070d0b5c9026c5bcb7dc0a9135f4a77fe00c0fe2ed38c1`
+- **Terms** Allmän handling. Ärende NV-26-116473, e-post från handläggaren, svar på Heterodox AB:s e-post kl. 11.55. Citerar den.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Beslut om avslut av tillsynsärendet om NPA (NV-25-052932)
+
+- **id** `nv-25-052932-beslut-avslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-04-14
+- **SHA-256** `00c96a4bd7a7cd18469f977413bc33991cf6172e4e0fef6a14f4752dd3b1c850`
+- **Terms** Allmän handling, bilaga till svaret den 21 december 2026 i NV-26-116473.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Beslut om avslut av tillsynsärendet om TMR (NV-25-052925)
+
+- **id** `nv-25-052925-beslut-avslut`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-04-17
+- **SHA-256** `3620c2d74668484a5f330357fc1d4cd985dd330da57467077a21e40cdd25b524`
+- **Terms** Allmän handling, bilaga till svaret den 21 december 2026 i NV-26-116473.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Följdfråga om NPA:s årsavgift i tillsynen 2025
+
+- **id** `nv-26-116473-foljdfraga-2026-12-22`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-22
+- **SHA-256** `4277d237fd1cd164d9b1aa2027671ea434a6e3f67b422a4309d288240c55b0c2`
+- **Terms** E-post till handläggaren, svar i ärende NV-26-116473. Citerar tidigare meddelanden i tråden.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Svar om NPA:s årsavgift i tillsynen 2025
+
+- **id** `nv-26-116473-svar-arsavgiften-2026-12-22`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-22
+- **SHA-256** `656b1a3f669b4de9e43fb97489b59c7509a170aa0aff994f6c61979b79f83b3a`
+- **Terms** Allmän handling. Ärende NV-26-116473, e-post från handläggaren, svar på Heterodox AB:s e-post kl. 12.32. Citerar tidigare meddelanden i tråden.
+- **Status** filed in Uppföljning av NV-26-113396
+

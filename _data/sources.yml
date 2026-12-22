@@ -6445,3 +6445,91 @@
   filed: true
   matter: "Anslutning till NPA och TMR"
   filed_on: 2026-12-21
+
+# --- Intake 2026-12-22: Naturvårdsverkets svar om de fasta avgifterna i tillsynen 2025, och besluten som avslutade den
+
+- id: nv-26-116473-svar-2026-12-21
+  title: "Svar om besluten som avslutade tillsynen 2025 och om de lägsta debiteringarna"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  delsvar: [nv-2026-12-04-begaran-tillsyn]
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  omfattning: hel
+  date: 2026-12-21
+  tid: "14.54"
+  sha256: "8d2ec0f583452ca671070d0b5c9026c5bcb7dc0a9135f4a77fe00c0fe2ed38c1"
+  terms: "Allmän handling. Ärende NV-26-116473, e-post från handläggaren, svar på Heterodox AB:s e-post kl. 11.55. Citerar den."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-21
+
+- id: nv-25-052932-beslut-avslut
+  title: "Beslut om avslut av tillsynsärendet om NPA (NV-25-052932)"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: beslut
+  bifogad_till: nv-26-116473-svar-2026-12-21
+  fran: "Naturvårdsverket"
+  till: "NPA"
+  omfattning: urval
+  date: 2026-04-14
+  sha256: "00c96a4bd7a7cd18469f977413bc33991cf6172e4e0fef6a14f4752dd3b1c850"
+  terms: "Allmän handling, bilaga till svaret den 21 december 2026 i NV-26-116473."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-21
+
+- id: nv-25-052925-beslut-avslut
+  title: "Beslut om avslut av tillsynsärendet om TMR (NV-25-052925)"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: beslut
+  bifogad_till: nv-26-116473-svar-2026-12-21
+  fran: "Naturvårdsverket"
+  till: "TMR"
+  omfattning: urval
+  date: 2026-04-17
+  sha256: "3620c2d74668484a5f330357fc1d4cd985dd330da57467077a21e40cdd25b524"
+  terms: "Allmän handling, bilaga till svaret den 21 december 2026 i NV-26-116473."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-21
+
+- id: nv-26-116473-foljdfraga-2026-12-22
+  title: "Följdfråga om NPA:s årsavgift i tillsynen 2025"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  omfattning: hel
+  date: 2026-12-22
+  tid: "12.32"
+  sha256: "4277d237fd1cd164d9b1aa2027671ea434a6e3f67b422a4309d288240c55b0c2"
+  terms: "E-post till handläggaren, svar i ärende NV-26-116473. Citerar tidigare meddelanden i tråden."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-22
+
+- id: nv-26-116473-svar-arsavgiften-2026-12-22
+  title: "Svar om NPA:s årsavgift i tillsynen 2025"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  omfattning: hel
+  date: 2026-12-22
+  tid: "15.05"
+  sha256: "656b1a3f669b4de9e43fb97489b59c7509a170aa0aff994f6c61979b79f83b3a"
+  terms: "Allmän handling. Ärende NV-26-116473, e-post från handläggaren, svar på Heterodox AB:s e-post kl. 12.32. Citerar tidigare meddelanden i tråden."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-22

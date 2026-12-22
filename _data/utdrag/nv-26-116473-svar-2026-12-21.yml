@@ -1,0 +1,17 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Svar från handläggaren på Naturvårdsverket den 21 december 2026 kl. 14.54, på de fyra punkterna i Heterodox AB:s begäran samma dag: besluten som avslutade tillsynen av NPA (punkt 1) och TMR (punkt 2), frågorna från andra länder (punkt 3) och organisationernas rutiner för intern kontroll (punkt 4)."
+  amnen: [provning-och-tillsyn, handlaggning]
+  text: |-
+    Nedan följer svaren på dina frågor:
+    1. Dokumentet bifogas
+    2. Dokumentet bifogas
+    3. Det finns ingen ytterligare handling att lämna ut gällande den här delen av din begäran.
+    4. Det finns ingen ytterligare handling att lämna ut gällande den här delen av din begäran.
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Samma svar: på frågan om NPA:s årsavgift och lägsta debitering och TMR:s lägsta debitering granskades i detalj vid tillsynen 2025."
+  amnen: [provning-och-tillsyn, minimiavgift]
+  text: |-
+    5. Jag kan bekräfta att Naturvårdsverket inte granskade TMR och NPA:s lägsta debitering vid tillsynsbesöken.
