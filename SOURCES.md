@@ -3901,6 +3901,7 @@ it can be had.
 - **URL** <https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste/extended-producer-responsibility-packaging-small-businesses_en>
 - **Retrieved** 2026-12-22
 - **SHA-256** `f867b9841572fee7f22bdb343b476a9f45934ced1c0b18999d1714c733c6b580`
+- **Archived** <https://web.archive.org/web/20261022072039/https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste/extended-producer-responsibility-packaging-small-businesses_en>
 - **Terms** © Europeiska unionen. Vidareutnyttjande tillåtet, beslut 2011/833/EU. Kommissionens webbsida för småföretag, på engelska; inte bindande. Datumen står i sidans metadata, inte i texten.
 - **Status** public
 
