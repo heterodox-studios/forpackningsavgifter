@@ -1,0 +1,34 @@
+- id: s1
+  sida: "1"
+  sammanhang: "Heterodox AB:s svar den 23 december 2026 kl. 14.41 i NV-26-116476: syftet med begäran, och frågan om Naturvårdsverket har en löpande sammanställning av uppgifter om producentansvarsorganisationerna."
+  amnen: [handlaggning, sma-producenter, arsavgift, minimiavgift]
+  text: |-
+    Tack för svaret och för presentationen från kommissionen.
+    Syftet med min begäran är att få en bild av hur små producenter har reagerat på producentansvarsorganisationernas (PRO:ernas) fasta avgifter och lägsta debiteringar och hur ni har svarat dem.
+    Jag vill inte att min begäran ska ge er onödigt mycket arbete. Det kanske redan finns en sammanställning hos er, och det vore i så fall mycket bra.
+    I er tillsynsplan för 2026 (NV-25-057734, s. 8) står att tillsynen inom producentansvar bland annat är ”händelsestyrd tillsyn utifrån inkomna uppgifter till myndigheten”. Har ni någon löpande sammanställning av sådana uppgifter om producentansvarsorganisationerna, till exempel ett register över klagomål och synpunkter från producenter? I så fall tar jag gärna del av den.
+
+- id: s1b
+  sida: "1"
+  sammanhang: "Den begränsade begäran: de tre senaste besvarade ärendena om de fasta avgifterna eller de lägsta debiteringarna."
+  amnen: [handlaggning, arsavgift, minimiavgift]
+  text: |-
+    I övrigt begränsar jag min begäran till följande:
+    De tre senaste besvarade ärendena, hos kundtjänst eller i diariet, med era svar, som
+    - gäller producentansvaret för förpackningar (hos kundtjänst området Producentansvar och kategorin Förpackningar),
+    - i ärenderubriken eller meddelandet har något ord som ”årsavgift”, ”fast avgift”, ”administrativ avgift”, ”minimiavgift”, ”lägsta avgift”, ”minimidebitering” eller ”lägsta debitering” (även böjda, till exempel ”fasta avgifter”),
+    - gäller PRO:ernas fasta avgifter eller lägsta debiteringar, alltså inte kilopriset, och
+    - inte kommer från mig.
+    Ett exempel är ärende NV202663841, som jag redan har fått och som ni inte behöver skicka igen.
+    Om ni inte kan söka på det sättet får ni gärna berätta hur ni kan söka, så anpassar jag begäran. Personuppgifter får gärna maskeras.
+
+- id: s1c
+  sida: "1"
+  sammanhang: "Hur begäran är anpassad efter de två avgöranden som Naturvårdsverket hänvisade till."
+  amnen: [handlaggning]
+  text: |-
+    Jag har tittat på de två avgöranden ni hänvisar till, RÅ 1991 ref. 50 och HFD 2018 ref. 8, och har anpassat min begäran efter dem. Jag förstår att det finns en gräns för hur mycket ni behöver gå igenom manuellt. I HFD 2018 ref. 8 skrev domstolen också att en myndighet bör använda sammanställningar som den känner till, även från en annan del av verksamheten, om handlingarna då kan sökas fram utan större arbetsinsats. Därför frågar jag ovan om en sådan sammanställning.
+  hanvisar:
+    - {till: "ra-1991-ref-50#efterforskning", text: "RÅ 1991 ref. 50, s. 177: efterforskningar"}
+    - {till: "hfd-2018-ref-8#manuell-genomgang", text: "HFD 2018 ref. 8, s. 4: manuell genomgång"}
+    - {till: "hfd-2018-ref-8#sammanstallningar", text: "HFD 2018 ref. 8, s. 4: sammanställningar"}

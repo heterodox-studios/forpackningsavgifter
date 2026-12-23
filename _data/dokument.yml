@@ -1219,6 +1219,27 @@
   redacted: true
   original_sha256: 70aa4604827eb3a0174919699b5644c6afa4d30b7d58cb5745d140c89fc54767
   url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116473-utlamnande-2/nv-26-116473-utlamnande-2.pdf
+- key: nv-26-116476-begaran-2026-12-23/nv-26-116476-begaran-2026-12-23.pdf
+  sha256: 0fcc2fb2be4a7e7902c625985ebe29dfe211b479e9c831a625c2aa33acc80bb2
+  bytes: 74759
+  source_id: nv-26-116476-begaran-2026-12-23
+  redacted: true
+  original_sha256: f17627e67774007d1867607b4e9d3fb929825f41f99ec87dfa1126776ff293fa
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116476-begaran-2026-12-23/nv-26-116476-begaran-2026-12-23.pdf
+- key: nv-26-116476-kom-tac-presentation/nv-26-116476-kom-tac-presentation.pdf
+  sha256: 4cc899c3204080f3725733956171097c5e74c7988f53a48e20022c4627f96ce8
+  bytes: 481382
+  source_id: nv-26-116476-kom-tac-presentation
+  redacted: false
+  original_sha256: 5247862a10b4b61340e912d6e5f9f861bdffbac2debb78a9a6fb0149bfa5e106
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116476-kom-tac-presentation/nv-26-116476-kom-tac-presentation.pdf
+- key: nv-26-116476-svar/nv-26-116476-svar.pdf
+  sha256: 560b029a295164919a911e321626e7587baaba9dcd6caedee5650aaae48e7db7
+  bytes: 67879
+  source_id: nv-26-116476-svar
+  redacted: true
+  original_sha256: e493dd19e69f3d95960ccd8ad638c402e43e70f949ee790ab2af4b54a98d3f0c
+  url: https://forpackningsavgifter-files-public.s3.eu-north-1.amazonaws.com/nv-26-116476-svar/nv-26-116476-svar.pdf
 - key: nv-fordjupat-stod/nv-fordjupat-stod.pdf
   sha256: 276afb1cb3066b9d56394a61ed88ceeb8f66048b4fa1bacdfefa42143d4f38c2
   bytes: 957287
@@ -2932,6 +2953,36 @@
   sha256: 70aa4604827eb3a0174919699b5644c6afa4d30b7d58cb5745d140c89fc54767
   bytes: 79413
   source_id: nv-26-116473-utlamnande-2
+  redacted: false
+  privat: true
+- key: nv-26-116476-begaran-2026-12-23/nv-26-116476-begaran-2026-12-23.eml
+  sha256: 83dbfc80f46be458dc3438c205fbd7289ee6bdaee05d6147c9e1a3c646e9ca4c
+  bytes: 11396
+  source_id: nv-26-116476-begaran-2026-12-23
+  redacted: false
+  privat: true
+- key: nv-26-116476-begaran-2026-12-23/nv-26-116476-begaran-2026-12-23.pdf
+  sha256: f17627e67774007d1867607b4e9d3fb929825f41f99ec87dfa1126776ff293fa
+  bytes: 76276
+  source_id: nv-26-116476-begaran-2026-12-23
+  redacted: false
+  privat: true
+- key: nv-26-116476-kom-tac-presentation/nv-26-116476-kom-tac-presentation.pdf
+  sha256: 5247862a10b4b61340e912d6e5f9f861bdffbac2debb78a9a6fb0149bfa5e106
+  bytes: 459755
+  source_id: nv-26-116476-kom-tac-presentation
+  redacted: false
+  privat: true
+- key: nv-26-116476-svar/nv-26-116476-svar.eml
+  sha256: f7382dceb2e73d00724aef906b7f98e2d9217649b503c65625c87ed363322db0
+  bytes: 636487
+  source_id: nv-26-116476-svar
+  redacted: false
+  privat: true
+- key: nv-26-116476-svar/nv-26-116476-svar.pdf
+  sha256: e493dd19e69f3d95960ccd8ad638c402e43e70f949ee790ab2af4b54a98d3f0c
+  bytes: 69127
+  source_id: nv-26-116476-svar
   redacted: false
   privat: true
 - key: nv-fordjupat-stod/nv-fordjupat-stod.pdf

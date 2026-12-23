@@ -1311,3 +1311,21 @@
   sv: >-
     På begäran av Heterodox AB skickar domstolen ett aktuellt dagboksblad. Efter den 15 september 2026 har två handlingar tillkommit: Heterodox AB:s skrivelse den 14 december och domstolens föreläggande den 17 december.
   sources: [m-6211-26-begaran-dagboksblad-2026-12-22, m-6211-26-begaran-dagboksblad-2026-12-22-kvitto, m-6211-26-handlingar-2026-12-22, m-6211-26-dagboksblad-2026-12-22]
+
+
+- date: 2026-12-23
+  matter: "Uppföljning av NV-26-113396"
+  spar: [utlamnande, bedomning]
+  typ: handling
+  sv: >-
+    Naturvårdsverket svarar på begäran den 4 december om skrivelser om producentansvarsorganisationernas avgifter. Verket lämnar ut en presentation från Europeiska kommissionen den 23 september 2026 om bland annat små producenter. För inkomna skrivelser, andras analyser och verkets egna svar gav sökningarna ”ett mycket stort antal träffar”, och verket bedömer att det ”saknar möjlighet att identifiera och tillmötesgå” begäran i de delarna. Heterodox AB kan begära ett överklagbart beslut. Svaret nämner inte diariekorten eller utdraget ur diariet, som begärdes i första hand.
+  sources: [nv-26-116476-svar, nv-26-116476-kom-tac-presentation]
+
+
+- date: 2026-12-23
+  matter: "Uppföljning av NV-26-113396"
+  spar: [utlamnande, bedomning]
+  typ: begaran
+  sv: >-
+    Heterodox AB begränsar begäran till de tre senaste besvarade ärendena om producentansvarsorganisationernas fasta avgifter eller lägsta debiteringar. Heterodox AB frågar också om Naturvårdsverket har en löpande sammanställning av uppgifter om organisationerna, till exempel ett register över klagomål från producenter. Begäran är anpassad efter de två avgöranden som verket hänvisade till i sitt svar.
+  sources: [nv-26-116476-begaran-2026-12-23, ra-1991-ref-50, hfd-2018-ref-8]

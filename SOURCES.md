@@ -3569,6 +3569,28 @@ it can be had.
 - **Terms** Domstolsavgörande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Texten är lagen.nus återgivning av referatet.
 - **Status** public
 
+## RÅ 1991 ref. 50, Regeringsrättens dom den 7 juni 1991 om en begäran att få ta del av ”dagens post”
+
+- **id** `ra-1991-ref-50`
+- **Publisher** Regeringsrätten (referat, inskannat av allmanhandling.se)
+- **Date** 1991-06-07
+- **URL** <https://allmanhandling.se/wp-content/uploads/2011/11/RA_1991_ref_50.pdf>
+- **Retrieved** 2026-12-23
+- **Archived** <https://web.archive.org/web/20260317204145/https://allmanhandling.se/wp-content/uploads/2011/11/RA_1991_ref_50.pdf>
+- **Terms** Domstolsavgörande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Texten är läst maskinellt ur de inskannade sidorna 175–177 i årsboken och korrekturläst mot dem.
+- **Status** public
+
+## HFD 2018 ref. 8, Högsta förvaltningsdomstolens dom den 23 februari 2018 om hur en myndighet ska söka efter allmänna handlingar
+
+- **id** `hfd-2018-ref-8`
+- **Publisher** Högsta förvaltningsdomstolen
+- **Date** 2018-02-23
+- **URL** <https://www.domstol.se/globalassets/filer/domstol/hogstaforvaltningsdomstolen/2020/referat/hfd-2018-ref.-8.pdf>
+- **Retrieved** 2026-12-23
+- **Archived** <https://web.archive.org/web/20260315151313/https://www.domstol.se/globalassets/filer/domstol/hogstaforvaltningsdomstolen/2020/referat/hfd-2018-ref.-8.pdf>
+- **Terms** Domstolsavgörande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Mål nr 781-17.
+- **Status** public
+
 ## Förpackningsavgifterna och små producenter – en webbplats
 
 - **id** `forhandsbesked-2026-12-11-nv`
@@ -3958,4 +3980,31 @@ it can be had.
 - **SHA-256** `fabdcf1eb0e31a4294aad6da7c148d985d5efb3935a4c1c15a839bca93460fe8`
 - **Terms** Automatiskt svar.
 - **Status** filed in M 6211-26
+
+## Svar på begäran om skrivelser om producentansvarsorganisationernas avgifter
+
+- **id** `nv-26-116476-svar`
+- **Publisher** Naturvårdsverket
+- **Date** 2026-12-23
+- **SHA-256** `e493dd19e69f3d95960ccd8ad638c402e43e70f949ee790ab2af4b54a98d3f0c`
+- **Terms** Allmän handling. Ärende NV-26-116476, svar på begäran den 4 december 2026.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Interpretation of key provisions and measures to minimise burdens for producers, TAC 23 September 2026
+
+- **id** `nv-26-116476-kom-tac-presentation`
+- **Publisher** Europeiska kommissionen
+- **Date** 2026-09-23
+- **SHA-256** `5247862a10b4b61340e912d6e5f9f861bdffbac2debb78a9a6fb0149bfa5e106`
+- **Terms** © Europeiska unionen 2026, Creative Commons Erkännande 4.0. Presentation från Europeiska kommissionen, Ares(2026)9393901 enligt filnamnet, utlämnad av Naturvårdsverket i NV-26-116476. Inte bindande.
+- **Status** filed in Uppföljning av NV-26-113396
+
+## Begränsad begäran: de tre senaste besvarade ärendena om de fasta avgifterna
+
+- **id** `nv-26-116476-begaran-2026-12-23`
+- **Publisher** Heterodox AB
+- **Date** 2026-12-23
+- **SHA-256** `f17627e67774007d1867607b4e9d3fb929825f41f99ec87dfa1126776ff293fa`
+- **Terms** E-post till Naturvårdsverket, svar i ärende NV-26-116476. Citerar Naturvårdsverkets e-post samma dag kl. 13.22.
+- **Status** filed in Uppföljning av NV-26-113396
 

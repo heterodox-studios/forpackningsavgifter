@@ -108,6 +108,16 @@
   forklaring: "Samlingen av Regeringsrättens vägledande avgöranden. RÅ 1995 ref. 62 är referat 62 från 1995. Regeringsrätten heter sedan 2011 Högsta förvaltningsdomstolen."
   kalla: ra-1995-ref-62
 
+- term: HFD
+  full: Högsta förvaltningsdomstolen
+  forklaring: "Sveriges högsta allmänna förvaltningsdomstol, före 2011 Regeringsrätten. HFD 2018 ref. 8 är referat 8 från 2018 i domstolens årsbok."
+  kalla: hfd-2018-ref-8
+
+- term: RIKAB
+  full: Radiotjänst i Kiruna AB
+  forklaring: "Bolaget som hade hand om ärenden om radio- och tv-avgifter. Part i HFD 2018 ref. 8."
+  kalla: hfd-2018-ref-8
+
 - term: MÖD
   full: Miljööverdomstolen
   forklaring: "Svea hovrätt som högsta instans i miljömål. MÖD 2009:16 är ett av domstolens vägledande avgöranden från 2009."
@@ -122,3 +132,8 @@
   full: Europeiska gemenskapernas officiella tidning
   forklaring: "EU:s officiella tidning före 2003, då den bytte namn till Europeiska unionens officiella tidning."
   kalla: direktiv-2000-78
+
+- term: TAC
+  full: Technical Adaptation Committee
+  forklaring: "Kommitté med företrädare för medlemsstaterna som biträder kommissionen i frågor om avfall och förpackningar, enligt artikel 39 i avfallsdirektivet."
+  kalla: nv-26-116476-kom-tac-presentation

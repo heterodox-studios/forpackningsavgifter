@@ -5947,6 +5947,34 @@
   public: true
   filed: false
 
+- id: ra-1991-ref-50
+  title: "RÅ 1991 ref. 50, Regeringsrättens dom den 7 juni 1991 om en begäran att få ta del av ”dagens post”"
+  publisher: "Regeringsrätten (referat, inskannat av allmanhandling.se)"
+  upphov: domstol
+  kind: dom
+  omfattning: urval
+  date: 1991-06-07
+  url: "https://allmanhandling.se/wp-content/uploads/2011/11/RA_1991_ref_50.pdf"
+  retrieved: 2026-12-23
+  wayback: "https://web.archive.org/web/20260317204145/https://allmanhandling.se/wp-content/uploads/2011/11/RA_1991_ref_50.pdf"
+  terms: "Domstolsavgörande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Texten är läst maskinellt ur de inskannade sidorna 175–177 i årsboken och korrekturläst mot dem."
+  public: true
+  filed: false
+
+- id: hfd-2018-ref-8
+  title: "HFD 2018 ref. 8, Högsta förvaltningsdomstolens dom den 23 februari 2018 om hur en myndighet ska söka efter allmänna handlingar"
+  publisher: "Högsta förvaltningsdomstolen"
+  upphov: domstol
+  kind: dom
+  omfattning: urval
+  date: 2018-02-23
+  url: "https://www.domstol.se/globalassets/filer/domstol/hogstaforvaltningsdomstolen/2020/referat/hfd-2018-ref.-8.pdf"
+  retrieved: 2026-12-23
+  wayback: "https://web.archive.org/web/20260315151313/https://www.domstol.se/globalassets/filer/domstol/hogstaforvaltningsdomstolen/2020/referat/hfd-2018-ref.-8.pdf"
+  terms: "Domstolsavgörande, fritt att återge (1 kap. 9 § upphovsrättslagen 1960:729). Mål nr 781-17."
+  public: true
+  filed: false
+
 # --- Förhandsbesked om webbplatsen till NPA, TMR och Naturvårdsverket
 
 - id: forhandsbesked-2026-12-11-nv
@@ -6671,3 +6699,53 @@
   filed: true
   matter: "M 6211-26"
   filed_on: 2026-12-22
+
+- id: nv-26-116476-svar
+  title: "Svar på begäran om skrivelser om producentansvarsorganisationernas avgifter"
+  publisher: "Naturvårdsverket"
+  upphov: myndighet
+  kind: e-post
+  delsvar: [nv-2026-12-04-begaran-skrivelser]
+  omfattning: hel
+  fran: "Naturvårdsverket"
+  till: "Heterodox AB"
+  date: 2026-12-23
+  tid: "13.22"
+  sha256: "e493dd19e69f3d95960ccd8ad638c402e43e70f949ee790ab2af4b54a98d3f0c"
+  terms: "Allmän handling. Ärende NV-26-116476, svar på begäran den 4 december 2026."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-23
+
+- id: nv-26-116476-kom-tac-presentation
+  title: "Interpretation of key provisions and measures to minimise burdens for producers, TAC 23 September 2026"
+  publisher: "Europeiska kommissionen"
+  upphov: eu
+  kind: presentation
+  bifogad_till: nv-26-116476-svar
+  omfattning: urval
+  date: 2026-09-23
+  sha256: "5247862a10b4b61340e912d6e5f9f861bdffbac2debb78a9a6fb0149bfa5e106"
+  terms: "© Europeiska unionen 2026, Creative Commons Erkännande 4.0. Presentation från Europeiska kommissionen, Ares(2026)9393901 enligt filnamnet, utlämnad av Naturvårdsverket i NV-26-116476. Inte bindande."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-23
+
+- id: nv-26-116476-begaran-2026-12-23
+  title: "Begränsad begäran: de tre senaste besvarade ärendena om de fasta avgifterna"
+  publisher: "Heterodox AB"
+  upphov: egen
+  kind: e-post
+  omfattning: hel
+  fran: "Heterodox AB"
+  till: "Naturvårdsverket"
+  date: 2026-12-23
+  tid: "14.41"
+  sha256: "f17627e67774007d1867607b4e9d3fb929825f41f99ec87dfa1126776ff293fa"
+  terms: "E-post till Naturvårdsverket, svar i ärende NV-26-116476. Citerar Naturvårdsverkets e-post samma dag kl. 13.22."
+  public: false
+  filed: true
+  matter: "Uppföljning av NV-26-113396"
+  filed_on: 2026-12-23
