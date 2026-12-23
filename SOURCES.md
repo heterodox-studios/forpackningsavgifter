@@ -3547,6 +3547,18 @@ it can be had.
 - **Terms** En konsultrapport till kommissionen, inte kommissionens vägledning. Citeras. Kopian ligger hos den portugisiska miljömyndigheten.
 - **Status** public
 
+## Development of Guidance on Extended Producer Responsibility (EPR): Final Report
+
+- **id** `bio-2014-epr-guidance`
+- **Publisher** BIO Intelligence Service m.fl., på uppdrag av Europeiska kommissionen
+- **Date** 2014 (pdf-filen skapad 1 juli 2014)
+- **URL** <https://ec.europa.eu/environment/pdf/waste/target_review/Guidance%20on%20EPR%20-%20Final%20Report.pdf>
+- **Retrieved** 2026-12-11
+- **SHA-256** `cd1f0132e39afc87ad66952aba2885f8c0b5547ffbc9ecdd808219b84ee45a8f`
+- **Archived** <https://web.archive.org/web/20261105061344/https://ec.europa.eu/environment/pdf/waste/target_review/Guidance%20on%20EPR%20-%20Final%20Report.pdf>
+- **Terms** En konsultrapport till kommissionen, inte kommissionens vägledning. Citeras.
+- **Status** public
+
 ## RÅ 1995 ref. 62, Regeringsrättens dom den 30 oktober 1995 om minimiavgift i Kristianstads sophämtningstaxa
 
 - **id** `ra-1995-ref-62`

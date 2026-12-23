@@ -5919,6 +5919,21 @@
   public: true
   filed: false
 
+- id: bio-2014-epr-guidance
+  title: "Development of Guidance on Extended Producer Responsibility (EPR): Final Report"
+  publisher: "BIO Intelligence Service m.fl., på uppdrag av Europeiska kommissionen"
+  upphov: eu
+  kind: rapport
+  omfattning: urval
+  datering: "2014 (pdf-filen skapad 1 juli 2014)"
+  url: "https://ec.europa.eu/environment/pdf/waste/target_review/Guidance%20on%20EPR%20-%20Final%20Report.pdf"
+  retrieved: 2026-12-11
+  sha256: "cd1f0132e39afc87ad66952aba2885f8c0b5547ffbc9ecdd808219b84ee45a8f"
+  wayback: "https://web.archive.org/web/20261105061344/https://ec.europa.eu/environment/pdf/waste/target_review/Guidance%20on%20EPR%20-%20Final%20Report.pdf"
+  terms: "En konsultrapport till kommissionen, inte kommissionens vägledning. Citeras."
+  public: true
+  filed: false
+
 - id: ra-1995-ref-62
   title: "RÅ 1995 ref. 62, Regeringsrättens dom den 30 oktober 1995 om minimiavgift i Kristianstads sophämtningstaxa"
   publisher: "Regeringsrätten (referat återgivet av lagen.nu)"
