@@ -130,4 +130,41 @@ class HanvisningarTest < Minitest::Test
     l, = Hanvisningar.resolve(src, { "brev" => [{ "id" => "s1", "text" => "i ärende KN2023/01167" }] }, [])
     assert_equal [["KN2023/01167", "/referens/db/"]], l["brev"]["s1"].map { |x| [x["label"], x["url"]] }
   end
+
+  DOMAR = [
+    { "id" => "hfd-2018-ref-8", "upphov" => "domstol", "kind" => "dom", "title" => "HFD 2018 ref. 8, dom den 23 februari 2018" },
+    { "id" => "ra-1991-ref-50", "upphov" => "domstol", "kind" => "dom", "title" => "RÅ 1991 ref. 50, dom den 7 juni 1991" },
+    { "id" => "mod-2009-16", "upphov" => "domstol", "kind" => "dom", "title" => "MÖD 2009:16, dom" },
+    { "id" => "brev", "upphov" => "myndighet", "title" => "Brev" },
+  ].freeze
+
+  def dom_links(sid, extract)
+    ut = { "hfd-2018-ref-8" => [{ "id" => "hjalpa", "sida" => "3", "text" => "x" }] }
+    ut[sid] = [{ "id" => "s1", "text" => "x" }.merge(extract)]
+    l, m = Hanvisningar.resolve(DOMAR, ut, [])
+    [((l[sid] || {})["s1"] || []).map { |x| [x["label"], x["url"]] }, m]
+  end
+
+  def test_rulings_cited_by_their_reference
+    l, = dom_links("brev", "text" => "(jfr. RÅ 1991 ref. 50 och HFD 2018 ref. 8) samt MÖD 2009:16")
+    assert_equal [["RÅ 1991 ref. 50", "/referens/ra-1991-ref-50/"], ["HFD 2018 ref. 8", "/referens/hfd-2018-ref-8/"],
+                  ["MÖD 2009:16", "/referens/mod-2009-16/"]], l
+  end
+
+  def test_ruling_not_on_the_site_is_listed_as_missing
+    l, m = dom_links("brev", "text" => "se HFD 2015 ref. 1")
+    assert_equal [], l
+    assert_equal ["brev#s1"], m["HFD 2015 ref. 1"]
+  end
+
+  def test_ruling_does_not_link_to_itself
+    l, = dom_links("ra-1991-ref-50", "text" => "RÅ 1991 ref. 50")
+    assert_equal [], l
+  end
+
+  def test_hand_picked_extract_replaces_the_link_to_the_whole_ruling
+    l, = dom_links("brev", "text" => "RÅ 1991 ref. 50 och HFD 2018 ref. 8",
+                           "hanvisar" => [{ "till" => "hfd-2018-ref-8#hjalpa", "text" => "HFD 2018 ref. 8, s. 3" }])
+    assert_equal [["RÅ 1991 ref. 50", "/referens/ra-1991-ref-50/"], ["HFD 2018 ref. 8, s. 3", "/referens/hfd-2018-ref-8/#hjalpa"]], l
+  end
 end

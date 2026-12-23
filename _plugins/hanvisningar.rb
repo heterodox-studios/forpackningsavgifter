@@ -15,10 +15,17 @@
 #   - an act, föreskrift, proposition, betänkande or EU act cited by number;
 #   - an ärende cited by its diarienummer, when it has a page here, or else
 #     its register (dagboksblad, diariekort) when that is here;
+#   - a ruling cited by its reference ("RÅ 1991 ref. 50", "MÖD 2009:16");
 #   - "bilaga P", when the citing document belongs to a matter in which a
 #     source here was given in as bilaga P (`bilaga`, with `bilaga_i` when the
 #     source's own matter is another). A bilaga given in as two documents
 #     links to both.
+# An extract may also name extracts in other documents by hand, where the text
+# is about a passage it does not cite by page:
+#   hanvisar:
+#     - {till: "hfd-2018-ref-8#hjalpa", text: "HFD 2018 ref. 8, s. 3"}
+# Such a link replaces the one to the whole document.
+#
 # "kapitel 3.2", "avsnitt 4" and "punkt 2" point inside the citing document
 # and are not resolved.
 #
@@ -55,6 +62,7 @@ module Hanvisningar
   PROP  = /\bprop(?:\.|osition)\s*(\d{4}\/\d{2}:\d+)/i
   BET   = /\bbet(?:\.|änkande)\s*(\d{4}\/\d{2}:[A-Za-zÅÄÖåäö]+\d+)/i
   EU    = /\b(?:direktiv|förordning|beslut)\s*(?:\(E[GU]\)\s*)?(?:nr\s*)?(\d{2,4}\/\d{1,4})(?:\/E[GU])?|\(EU\)\s*(?:nr\s*)?(\d{4}\/\d{1,4})/i
+  DOM   = /\b((?:RÅ|HFD|NJA)\s+\d{4}\s+ref\.\s+\d+|(?:MÖD|NJA)\s+\d{4}:\d+)/
   # "bilaga P", "Bilaga R2": a capital letter, optionally with a digit.
   BILAGA = /\b[Bb]ilaga ([A-ZÅÄÖ]\d?)\b/
   DNR   = /\b(NV-\d{2}-\d{5,6}|NV-\d{5}-\d{2}|M\s?\d{4}-\d{2}|[A-Z]{1,2}\d{4}\/\d{5})\b/
@@ -86,6 +94,8 @@ module Hanvisningar
         reg["EU #{m[1]}"] ||= s if (m = t.match(/(\d{2,4}\/\d{1,4})/))
       when "myndighet"
         reg["NFS #{m[1]}"] ||= s if s["kind"] == "föreskrift" && (m = t.match(/\bNFS\s*(\d{4}:\d+)/))
+      when "domstol"
+        reg[norm(m[1])] ||= s if s["kind"] == "dom" && (m = t.match(/\A#{DOM.source}/))
       end
     end
     reg
@@ -143,7 +153,9 @@ module Hanvisningar
   #   missing { code => [ "source_id#extract_id", ... ] }
   def resolve(sources, utdrag_by_source, arenden, base = "")
     reg = register(sources)
-    own_code = reg.to_h { |code, s| [s["id"], code] }
+    # A ruling's own code is left out: a bare "12 §" in it is a paragraph of an
+    # act, never of the ruling.
+    own_code = reg.reject { |_, s| s["upphov"] == "domstol" }.to_h { |code, s| [s["id"], code] }
     known_ids = sources.map { |s| s["id"] }.to_set
     matters = arenden.to_h { |a| [a["namn"].to_s.gsub(/\s+/, " "), a["namn"]] }
     by_id = sources.to_h { |s| [s["id"], s] }
@@ -210,6 +222,7 @@ module Hanvisningar
         text.scan(NFS) { c = "NFS #{$1}"; add.call(c, c) unless c == self_code }
         text.scan(PROP) { c = "prop. #{$1}"; add.call("Prop. #{$1}", c) unless c == self_code }
         text.scan(BET) { c = "bet. #{$1}"; add.call("Bet. #{$1}", c) unless c == self_code }
+        text.scan(DOM) { add.call(norm($1), norm($1)) }
         text.scan(EU) { c = "EU #{$1 || $2}"; add.call(code_label(c, reg), c) unless c == self_code }
         src = by_id[sid] || {}
         own_matter = (src["matter"] || by_id[src["del_av"].to_s]&.dig("matter")).to_s
@@ -231,6 +244,10 @@ module Hanvisningar
           elsif known_ids.none? { |i| i.start_with?(d.downcase.gsub(/[^a-z0-9]+/, "-")) }
             missing["dnr #{d}"] << "#{sid}##{u['id']}"
           end
+        end
+
+        (u["hanvisar"] || []).each do |h|
+          found << { "label" => h["text"].to_s, "url" => "#{base}/referens/#{h['till'].to_s.sub('#', '/#')}" }
         end
 
         uniq = found.uniq { |f| f["url"] }

@@ -607,6 +607,14 @@ Dir.glob(File.join(ROOT, "_data", "utdrag", "*.yml")).sort.each do |path|
     (u["relaterat"] || []).each do |r|
       err "#{label}##{id}: relaterat '#{r}' is not an extract in this file." unless ids.include?(r.to_s)
     end
+    # Hand-picked links to extracts in other documents (_plugins/hanvisningar.rb).
+    (u["hanvisar"] || []).each do |h|
+      src, ut = h["till"].to_s.split("#", 2)
+      fil = File.join(File.dirname(path), "#{src}.yml")
+      finns = sources.key?(src) && File.file?(fil) && (load_yaml(fil) || []).any? { |x| x["id"].to_s == ut }
+      err "#{label}##{id}: hanvisar '#{h['till']}' is not an extract on the site." unless finns
+      err "#{label}##{id}: hanvisar '#{h['till']}' has no text." if h["text"].to_s.strip.empty?
+    end
     quoted = [u["text"].to_s, u["tabell"].to_s].join("\n")
     if MISSPELLINGS.any? { |bad| quoted.include?(bad) } && u["anmarkning"].to_s.strip.empty?
       err "#{label}##{id}: the quoted text misspells an organisation's name. Keep it verbatim and add an anmarkning giving the registered name."

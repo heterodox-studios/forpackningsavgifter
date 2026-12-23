@@ -21,6 +21,7 @@
 # by eye, since verify.rb checks only `text`.
 #   sections:
 #     - {p: "0-6", sammanhang: "...", amnen: [..], anmarkning: "...", relaterat: [s3]}
+#     - {p: "7", ..., hanvisar: [{till: "source-id#extract-id", text: "link text"}]}
 #     - {text: "literal lines", sida: "2", sammanhang: "...", amnen: [..]}
 #
 # A `p` section takes paragraphs a..b (numbered by paras.rb), one per line,
@@ -75,6 +76,10 @@ ARGV.each do |spec_path|
     out << "  text: |-\n#{lit(text)}"
     out << "  anmarkning: #{q(s['anmarkning'])}\n" if s["anmarkning"]
     out << "  relaterat: [#{Array(s["relaterat"]).join(", ")}]\n" if s["relaterat"]
+    if s["hanvisar"]
+      out << "  hanvisar:\n"
+      s["hanvisar"].each { |h| out << "    - {till: #{q(h['till'])}, text: #{q(h['text'])}}\n" }
+    end
     if s["tabell"]
       out << "  tabell:\n"
       s["tabell"].each { |row| out << "    - [#{row.map { |c| q(c.to_s) }.join(", ")}]\n" }

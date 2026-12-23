@@ -213,6 +213,16 @@ class CheckPublishableTest < Minitest::Test
     assert_match(/relaterat 's9'/, out)
   end
 
+  def test_hanvisar_must_name_an_extract_and_have_a_text
+    ok, out = run_check(reference(extract("s1") + extract("s2", "avgift", "  hanvisar:\n    - {till: \"s1#s1\", text: \"S1, s. 1\"}\n")))
+    assert ok, out
+    ok, out = run_check(reference(extract("s1", "avgift", "  hanvisar:\n    - {till: \"s1#s9\", text: \"X\"}\n    - {till: \"okand#s1\", text: \"X\"}\n    - {till: \"s1#s1\"}\n")))
+    refute ok
+    assert_match(/hanvisar 's1#s9' is not an extract/, out)
+    assert_match(/hanvisar 'okand#s1' is not an extract/, out)
+    assert_match(/hanvisar 's1#s1' has no text/, out)
+  end
+
   MISSPELT = "Näringslivets Producentansvar AB"
 
   def misspelt_extract(extra = "")
