@@ -1,3 +1,12 @@
+- id: s5
+  sida: "5"
+  sammanhang: "Avsnitt 3, inledningen: hur verket prioriterar, och vad som menas med händelsestyrd och egeninitierad tillsyn."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Till grund för Naturvårdsverkets prioriteringar ligger Naturvårdsverkets behovsutredning 2025–2027. Naturvårdsverket är dock inte en renodlad tillsynsmyndighet varför även myndighetens övriga verksamhet och fördelningen av förvaltningsanslaget mellan olika sakområden påverkar tillgängliga resurser per tillsynsområde. Naturvårdsverket har en pågående verksamhetsutveckling i syfte att över tid stärka vår tillsynsverksamhet för att möta tillsynsbehovet.
+    För att bättre beskriva vilken tillsyn som kommer att ske 2026 används begreppen händelsestyrd och egeninitierad tillsyn. Den händelsestyrda tillsynen avser alla inkommande tillsynsärenden som myndigheten har en skyldighet att agera på. Uppskattad tid för den händelsestyrda tillsynen baseras på erfarenheter från tidigare år plus tillägg ifall nya regler har trätt i kraft som innebär fler inkommande ärenden.
+    Egeninitierad tillsyn är planerad tillsyn som vidtas på eget initiativ.
+
 - id: s7
   sida: "7"
   sammanhang: "Avsnitt 3.4 Producentansvar, underrubriken Tillsynsbehov enligt behovsutredningen."
@@ -22,12 +31,27 @@
     Målsättningen är även att antalet anmälda producenter som inte har uppgett vilken producentansvarsorganisation de anlitar ska minska med 50 %. Tillsynen kommer bedrivas både genom informationsutskick och att starta tillsynsärenden mot potentiella producenter. Urval av tillsynsobjekt kommer ske utifrån inkommande tips, sammanställningar av underlag som redan finns tillgängligt hos Naturvårdsverket och genom samverkan med andra aktörer.
     Naturvårdsverket kommer att genomföra insatser för att öka antalet producenter inom samtliga producentansvar. Insatser för att se till att producenter anlitar en producentansvarsorganisation kommer att genomföras inom flera producentansvar.
 
+- id: s7-8
+  sida: "7–8"
+  sammanhang: "Avsnitt 3.4, Prioriteringar 2026: tillsynen av producenter som inte rapporterar i tid."
+  amnen: [provning-och-tillsyn, statliga-avgifter]
+  text: |-
+    När det gäller den rapportering som anmälda producenter är skyldiga att göra kommer Naturvårdsverket genomföra förebyggande åtgärder i form av informationsutskick för att få så många producenter som möjligt att inkomma med sin rapport i tid. Naturvårdsverket kommer att följa upp samtliga producenter som inte har rapporterat i tid genom att starta tillsynsärenden och besluta om miljösanktionsavgifter i de fall aktuella bestämmelser är tillämpliga.
+    Målet med tillsynen är att antalet rapporter som inte inkommit i tid ska minska med 50 % år 2026 jämfört med 2025. Naturvårdsverket kommer att starta tillsynsärenden mot producenter som inte har rapporterat i tid inom samtliga producentansvar.
+
 - id: s8
   sida: "8"
   sammanhang: "Avsnitt 3.4, Prioriteringar 2026: tillsynen av producentansvarsorganisationerna."
   amnen: [provning-och-tillsyn]
   text: |-
     Naturvårdsverket kommer även att bedriva riktad tillsyn mot producentansvarsorganisationer med fokus på att kontrollera att de följer gällande bestämmelser och Naturvårdsverkets beslut för godkännande av organisationerna inklusive hantering av insamlat avfall i enlighet med avfallshierarkin. Målet är att Naturvårdsverket ska genomföra tillsyn av samtliga producentansvarsorganisationer under 2026.
+
+- id: s8c
+  sida: "8"
+  sammanhang: "Avsnitt 3.4, Prioriteringar 2026: tillsyn utifrån uppgifter som kommer in till verket, och på verkets eget initiativ."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    Naturvårdsverkets tillsyn inom producentansvar kommer bedrivas både som händelsestyrd tillsyn utifrån inkomna uppgifter till myndigheten och som egeninitierad tillsyn utifrån uppgifter som Naturvårdsverket redan har tillgång till eller skaffar sig tillgång till genom andra aktörer.
 
 - id: s8b
   sida: "8"
@@ -37,3 +61,17 @@
     Tillgängliga resurser för tillsyn inom producentansvaret (inklusive administration av register och hantering av tillsynsavgifter) är ca 11 årsarbetskrafter, vilket motsvarar ca 21 % av det identifierade tillsynsbehovet.
     Den tillsyn som genomförs under året kan komma att minska resursbehovet framöver genom ökad regelefterlevnad inom de områden som tillsynen bedrivs.
     Konsekvenserna av att tillgängliga resurser inte motsvarar behovet fullt ut blir att tillsyn endast kommer kunna riktas mot ett urval av verksamheter med producentansvar och producentansvarsorganisationer. Det riskerar att leda till att tillsynen inte bidrar till minskade avfallsmängder och ökad materialåtervinning i nödvändig utsträckning. Det kan även leda till konkurrensnackdelar för de verksamheter som tar sitt producentansvar genom att kostnaderna för insamling och behandling av uttjänta produkter inte fördelas på ett sätt som motsvarar marknaden och att principen “förorenaren betalar” inte följs fullt ut.
+
+- id: s9
+  sida: "9"
+  sammanhang: "Avsnitt 4, Uppföljning och utvärdering: när planen och tillsynen följs upp."
+  amnen: [provning-och-tillsyn]
+  text: |-
+    En uppföljning av tillsynsplanen är viktigt för fortsatt lärande. Även resultatet av tillsynen utvärderas för att ge input till kommande år. Delar av uppföljningen/utvärderingen kommer att rapporteras i samband med årsredovisningen.
+    Uppföljning av tillsynsplanen sker vid tertial 1 och 2 samt vid årets slut.
+    En utvärdering av tillsynsplanen och årets utförda tillsyn görs sent på året i samband med den årliga revideringen av behovsutredningen. Följande frågeställningar behandlas i utvärderingen:
+    -   Hur har tillsynen bidragit till att säkerställa regelefterlevnad?
+    -   Vilken kunskap om regelefterlevnad har erhållits under året?
+    -   Vilka erfarenheter/lärdomar kan dras av utförd tillsyn vad gäller resurstillsättning, vald metodik och dess effektivitet?
+    -   Saknas rutiner eller annat stöd för tillsynen?
+    -   Finns behov av att stärka personalens kompetens?
